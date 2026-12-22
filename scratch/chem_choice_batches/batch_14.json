@@ -1,0 +1,239 @@
+[
+  {
+    "code": "进阶训练5·第12题",
+    "source": "试题调研原创｜新情境·二甲醚-氧气燃料电池｜书本P089｜深度解析P60",
+    "title": "绿色电源“二甲醚－氧气燃料电池”的工作原理如图所示，其中 X 电极、Y 电极均为多孔性 Pt 电极。下列说法正确的是",
+    "items": [
+      ["A", "Y 电极上发生反应 O<sub>2</sub> + 4e<sup>-</sup> + 2H<sub>2</sub>O === 4OH<sup>-</sup>"],
+      ["B", "X 电极的电势高于 Y 电极的"],
+      ["C", "X 电极上发生反应 (CH<sub>3</sub>)<sub>2</sub>O - 12e<sup>-</sup> + 3H<sub>2</sub>O === 2CO<sub>2</sub>↑ + 12H<sup>+</sup>"],
+      ["D", "若有 8 mol H<sup>+</sup> 通过质子交换膜，则 Y 电极在标准状况下吸收 67.2 L 氧气"]
+    ],
+    "correct": "C",
+    "analyze": "【突破口】H<sup>+</sup> 从 X 电极区移向 Y 电极区，根据原电池中阳离子向正极移动可知，Y 电极为正极，X 电极为负极，则氧气从 c 处通入，二甲醚从 b 口加入。X 电极为负极，发生氧化反应，电极反应式为 (CH<sub>3</sub>)<sub>2</sub>O - 12e<sup>-</sup> + 3H<sub>2</sub>O === 2CO<sub>2</sub>↑ + 12H<sup>+</sup>，C 正确；Y 电极为正极，发生还原反应，电极反应式为 O<sub>2</sub> + 4e<sup>-</sup> + 4H<sup>+</sup> === 2H<sub>2</sub>O，A 错误。原电池中正极的电势高于负极的电势，则 Y 电极的电势高于 X 电极的，B 错误。若有 8 mol 氢离子通过质子交换膜，说明电路中转移 8 mol 电子，根据正极的电极反应式 O<sub>2</sub> + 4e<sup>-</sup> + 4H<sup>+</sup> === 2H<sub>2</sub>O 可知，Y 电极消耗 2 mol O<sub>2</sub>，在标准状况下的体积为 44.8 L，D 错误。<br><b>【巧解】</b>逻辑判断法！选项 A 考查电极反应式的书写，酸性介质中不能出现 OH<sup>-</sup>，直接排除 A。选项 B 传达的信息是 X 电极为正极，选项 C 中 X 电极上发生氧化反应，传达的信息是 X 电极是负极，二者矛盾，必有一项是正确的，根据燃料电池中有氧气通入的一极为正极，直接得出 Y 电极为正极，排除 B，得出答案为 C。",
+    "crop": ["p084.jpg", [0.420, 0.212, 0.768, 0.368]]
+  },
+  {
+    "code": "进阶训练5·第13题",
+    "source": "2025·福建福州模拟改编｜书本P089｜深度解析P61",
+    "title": "<i>T</i> ℃ 时，向容积为 2 L 的密闭容器中通入 1 mol CO<sub>2</sub> 和一定量的 H<sub>2</sub>，发生反应 CO<sub>2</sub>(g) + 2H<sub>2</sub>(g) ⇌ HCHO(g) + H<sub>2</sub>O(g)，达到平衡时，HCHO 的分压（分压 = 总压 × 物质的量分数）与起始 <i>n</i>(H<sub>2</sub>)/<i>n</i>(CO<sub>2</sub>) 的变化关系如图所示。已知通入 2 mol H<sub>2</sub> 时，容器内的总压强为 1.2<i>p</i> kPa。下列说法错误的是",
+    "items": [
+      ["A", "5 min 时，反应到达 c 点，<i>v</i>(H<sub>2</sub>) = 0.1 mol·L<sup>-1</sup>·min<sup>-1</sup>"],
+      ["B", "b 点时，反应的平衡常数 <i>K</i><sub>p</sub> = 1.25/<i>p</i> kPa<sup>-1</sup>"],
+      ["C", "容器内 H<sub>2</sub>O 的体积分数保持不变，说明反应达到平衡状态"],
+      ["D", "c 点时，再通入 CO<sub>2</sub> 和 H<sub>2</sub>O，使二者的分压均增大 0.2<i>p</i> kPa，平衡正向移动"]
+    ],
+    "correct": "D",
+    "analyze": "由题图可知，c 点时，起始 <i>n</i>(H<sub>2</sub>)/<i>n</i>(CO<sub>2</sub>) = 2，设起始时 <i>n</i>(H<sub>2</sub>) = 2 mol，<i>n</i>(CO<sub>2</sub>) = 1 mol，反应到达 c 点时，消耗 CO<sub>2</sub> 的物质的量为 <i>x</i> mol，列三段式：CO<sub>2</sub>(g) + 2H<sub>2</sub>(g) ⇌ HCHO(g) + H<sub>2</sub>O(g)，起始量/mol 分别为 1、2、0、0，转化量/mol 分别为 <i>x</i>、2<i>x</i>、<i>x</i>、<i>x</i>，平衡量/mol 分别为 1 - <i>x</i>、2 - 2<i>x</i>、<i>x</i>、<i>x</i>。平衡时，气体的总物质的量 <i>n</i><sub>总</sub> = [(1 - <i>x</i>) + (2 - 2<i>x</i>) + <i>x</i> + <i>x</i>] mol = (3 - <i>x</i>) mol，则 c 点平衡压强 <i>p</i><sub>平</sub> = (3 - <i>x</i>)/3 × 1.2<i>p</i> kPa，根据 HCHO 的分压为 0.2<i>p</i> kPa，则有 [<i>x</i>/(3 - <i>x</i>)] × [(3 - <i>x</i>)/3 × 1.2<i>p</i> kPa] = 0.2<i>p</i> kPa，解得 <i>x</i> = 0.5，所以 <i>v</i>(HCHO) = (0.5 mol / 2 L) / 5 min = 0.05 mol·L<sup>-1</sup>·min<sup>-1</sup>，<i>v</i>(H<sub>2</sub>) = 0.1 mol·L<sup>-1</sup>·min<sup>-1</sup>，A 项正确。a、b、c 点温度相同，故 <i>K</i><sub>p</sub>(a) = <i>K</i><sub>p</sub>(b) = <i>K</i><sub>p</sub>(c)，由上述分析可知，c 点时，<i>n</i><sub>总</sub> = (3 - <i>x</i>) mol = 2.5 mol，<i>p</i><sub>平</sub> = (3 - <i>x</i>)/3 × 1.2<i>p</i> kPa = <i>p</i> kPa，<i>p</i>(CO<sub>2</sub>) = (0.5/2.5) × <i>p</i> kPa = 0.2<i>p</i> kPa，同理：<i>p</i>(H<sub>2</sub>) = 0.4<i>p</i> kPa，<i>p</i>(HCHO) = 0.2<i>p</i> kPa，<i>p</i>(H<sub>2</sub>O) = 0.2<i>p</i> kPa，则 <i>K</i><sub>p</sub>(b) = <i>K</i><sub>p</sub>(c) = [<i>p</i>(H<sub>2</sub>O)·<i>p</i>(HCHO)] / [<i>p</i>(CO<sub>2</sub>)·<i>p</i><sup>2</sup>(H<sub>2</sub>)] = (0.2<i>p</i> × 0.2<i>p</i>) / [0.2<i>p</i> × (0.4<i>p</i>)<sup>2</sup>] kPa<sup>-1</sup> = 1.25/<i>p</i> kPa<sup>-1</sup>，B 项正确。由题意可知，在恒温恒容的密闭容器中，若容器内 H<sub>2</sub>O 的体积分数保持不变，则各物质的浓度保持不变，反应达到平衡状态，C 项正确。c 点时，<i>K</i><sub>p</sub>(c) = (0.2<i>p</i> × 0.2<i>p</i>) / [0.2<i>p</i> × (0.4<i>p</i>)<sup>2</sup>] kPa<sup>-1</sup>，再通入 CO<sub>2</sub> 和 H<sub>2</sub>O，使二者的分压均增大 0.2<i>p</i> kPa，此时 <i>Q</i>(c) = (0.4<i>p</i> × 0.2<i>p</i>) / [0.4<i>p</i> × (0.4<i>p</i>)<sup>2</sup>] kPa<sup>-1</sup> = <i>K</i><sub>p</sub>(c)，平衡不移动，D 项错误。<br><b>【速解】</b>虽然再通入 CO<sub>2</sub> 和 H<sub>2</sub>O 后使总压强增大，但根据 <i>Q</i>(c) 的表达式可知，二者分压正好约掉，故改变条件后，<i>Q</i>(c) = <i>K</i><sub>p</sub>(c)，所以平衡不移动，D 项错误。",
+    "crop": ["p084.jpg", [0.581, 0.525, 0.768, 0.642]]
+  },
+  {
+    "code": "进阶训练5·第14题",
+    "source": "高考溯源题｜新考法·溶液中的配位平衡曲线｜书本P089｜深度解析P61",
+    "title": "已知：① Ag<sup>+</sup> + NH<sub>3</sub> ⇌ [Ag(NH<sub>3</sub>)]<sup>+</sup> <i>K</i><sub>1</sub> = 10<sup>3.32</sup>；② [Ag(NH<sub>3</sub>)]<sup>+</sup> + NH<sub>3</sub> ⇌ [Ag(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup> <i>K</i><sub>2</sub>。Ag<sup>+</sup>、[Ag(NH<sub>3</sub>)]<sup>+</sup>、[Ag(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup> 的分布分数 <i>δ</i> { 如 <i>δ</i>(Ag<sup>+</sup>) = <i>c</i>(Ag<sup>+</sup>) / (<i>c</i>(Ag<sup>+</sup>) + <i>c</i>{[Ag(NH<sub>3</sub>)]<sup>+</sup>} + <i>c</i>{[Ag(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup>}) } 与 lg <i>c</i>(NH<sub>3</sub>) 的变化关系如图所示。下列说法正确的是",
+    "items": [
+      ["A", "曲线 b 代表 [Ag(NH<sub>3</sub>)]<sup>+</sup>"],
+      ["B", "[Ag(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup> ⇌ Ag<sup>+</sup> + 2NH<sub>3</sub> 的平衡常数 <i>K</i> = 10<sup>-3.61</sup>"],
+      ["C", "<i>K</i><sub>2</sub> = 10<sup>3.90</sup>"],
+      ["D", "当 <i>c</i>(NH<sub>3</sub>) &lt; 0.01 mol·L<sup>-1</sup> 时，Ag 主要以 [Ag(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup> 的形式存在"]
+    ],
+    "correct": "C",
+    "analyze": "链接 2025 年黑吉辽蒙卷 T15 银氨配位平衡体系图像分析。<br>随着 <i>c</i>(NH<sub>3</sub>) 的增大，<i>δ</i>(Ag<sup>+</sup>) 逐渐减小，<i>δ</i>([Ag(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup>) 逐渐增大，<i>δ</i>([Ag(NH<sub>3</sub>)]<sup>+</sup>) 先增大后减小，则曲线 a 代表 Ag<sup>+</sup>，曲线 b 代表 [Ag(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup>，曲线 c 代表 [Ag(NH<sub>3</sub>)]<sup>+</sup>，A 错误。当 Ag<sup>+</sup> 与 [Ag(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup> 浓度相等时，<i>c</i>(NH<sub>3</sub>) = 10<sup>-3.61</sup> mol·L<sup>-1</sup>，反应 ③ [Ag(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup> ⇌ Ag<sup>+</sup> + 2NH<sub>3</sub> 的平衡常数 <i>K</i> = <i>c</i>(Ag<sup>+</sup>)·<i>c</i><sup>2</sup>(NH<sub>3</sub>) / <i>c</i>([Ag(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup>) = (10<sup>-3.61</sup>)<sup>2</sup> = 10<sup>-7.22</sup>。由盖斯定律可知，反应 ③ = -反应 ① - 反应 ②，则 <i>K</i> = 1/(<i>K</i><sub>1</sub>·<i>K</i><sub>2</sub>)，<i>K</i><sub>2</sub> = 1/(10<sup>-7.22</sup> × 10<sup>3.32</sup>) = 10<sup>3.90</sup>，B 错误，C 正确。当溶液中 <i>c</i>(NH<sub>3</sub>) &gt; 0.01 mol·L<sup>-1</sup> 时，即 lg <i>c</i>(NH<sub>3</sub>) &gt; -2 时，银元素主要以 [Ag(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup> 形式存在，D 错误。",
+    "crop": ["p084.jpg", [0.398, 0.775, 0.768, 0.908]]
+  },
+  {
+    "code": "进阶训练6·第1题",
+    "source": "2025·湖南长沙模拟｜书本P090｜深度解析P61",
+    "title": "物质性质决定用途，下列两者对应关系错误的是",
+    "items": [
+      ["A", "明矾溶液显酸性，中国古代利用明矾溶液清除铜镜表面的铜锈"],
+      ["B", "NaHCO<sub>3</sub> 溶液显碱性，常作烘焙糕点的膨松剂"],
+      ["C", "维生素 C 具有还原性，可用作食品抗氧化剂"],
+      ["D", "二氧化硅中存在光的全反射，并且有硬度和柔韧度，可作光导纤维"]
+    ],
+    "correct": "B",
+    "analyze": "明矾溶于水电离出的 Al<sup>3+</sup> 水解使溶液显酸性，可以清除铜镜表面的铜锈 [Cu<sub>2</sub>(OH)<sub>2</sub>CO<sub>3</sub>]，A 正确。NaHCO<sub>3</sub> 常作烘焙糕点的膨松剂是利用了 NaHCO<sub>3</sub> 遇酸或受热分解生成 CO<sub>2</sub> 气体，B 错误。维生素 C 具有还原性，可以与氧化剂反应，用作食品抗氧化剂，C 正确。二氧化硅作光导纤维利用了其存在光的全反射，并且有硬度和柔韧度，D 正确。<br><b>【速解】</b>结合常识！NaHCO<sub>3</sub> 溶液显碱性与作烘焙糕点的膨松剂没有直接的因果关系，在烘焙中，使用的是 NaHCO<sub>3</sub> 固体，其遇酸或受热分解，产生二氧化碳气体，使糕点内部形成多孔结构，从而变得膨松。"
+  },
+  {
+    "code": "进阶训练6·第2题",
+    "source": "2025·山东济南模拟｜新形式·以制备流程为载体考查物质结构｜书本P090｜深度解析P61",
+    "title": "我国学者用氮气为氮源制备物质甲的过程如图所示（各选项化学用语及模型见下图）。下列说法正确的是",
+    "items": [
+      ["A", "LiH 的电子式（见图示）"],
+      ["B", "基态 Si 原子的价层电子排布图（见图示）"],
+      ["C", "CN<sub>2</sub><sup>2-</sup> 中 C 原子的杂化方式：sp"],
+      ["D", "CN<sub>2</sub><sup>2-</sup> 的球棍模型（见图示）"]
+    ],
+    "correct": "C",
+    "analyze": "LiH 是离子化合物，其电子式为 Li<sup>+</sup>[:H]<sup>-</sup>，A 错误。基态 Si 原子的价层电子排布为 3s<sup>2</sup>3p<sup>2</sup>，根据洪特规则，3p 能级的两个电子应分别占据不同的轨道且自旋方向相同，B 错误。CN<sub>2</sub><sup>2-</sup> 中 C 周围有 2 个 σ 键，且 C 的孤电子对数为 (4 + 2 - 3 × 2)/2 = 0，则 C 的价层电子对数为 2，其杂化方式为 sp，C 正确。CN<sub>2</sub><sup>2-</sup> 中 C 的杂化方式为 sp，空间结构为直线形，其球棍模型应为直线形，而不是折线形，D 错误。<br><b>【巧解】</b>类比法！原子总数、价电子总数均相同的分子或离子互称为等电子体，等电子体具有相似的结构特征（包括立体结构和化学键类型）。将 CN<sub>2</sub><sup>2-</sup> 与常见的物质 CO<sub>2</sub> 进行类比，二者互为等电子体，则 CN<sub>2</sub><sup>2-</sup> 空间结构应为直线形，中心原子 C 应采取 sp 杂化，C 正确。",
+    "crops": [
+      ["p085.jpg", [0.245, 0.410, 0.815, 0.475]],
+      ["p085.jpg", [0.250, 0.492, 0.680, 0.606]]
+    ]
+  },
+  {
+    "code": "进阶训练6·第3题",
+    "source": "2025·吉林长春模拟｜书本P090｜深度解析P61-P62",
+    "title": "氨基磺酸（H<sub>2</sub>NSO<sub>3</sub>H）可作漂白助剂。氨基磺酸在常温下稳定，高温时能完全分解：2H<sub>2</sub>NSO<sub>3</sub>H ===（高温）SO<sub>2</sub>↑ + SO<sub>3</sub>↑ + 2H<sub>2</sub>↑ + N<sub>2</sub>↑ + H<sub>2</sub>O。设 <i>N</i><sub>A</sub> 为阿伏加德罗常数的值，下列说法正确的是",
+    "items": [
+      ["A", "标准状况下，11.2 L SO<sub>3</sub> 所含分子数为 0.5<i>N</i><sub>A</sub>"],
+      ["B", "该反应生成 2 mol H<sub>2</sub> 时转移电子数为 4<i>N</i><sub>A</sub>"],
+      ["C", "相同条件下，14 g N<sub>2</sub> 与 16 g O<sub>2</sub> 所含原子数均为 <i>N</i><sub>A</sub>"],
+      ["D", "SO<sub>2</sub> 分子中，S 的杂化方式为 sp<sup>3</sup>"]
+    ],
+    "correct": "C",
+    "analyze": "标准状况下，SO<sub>3</sub> 为固体，不能利用气体摩尔体积求算其物质的量，进而不能求算其分子数，A 错误。H<sub>2</sub>NSO<sub>3</sub>H 中 N 为 -3 价，S 为 +6 价，H 为 +1 价，由化学方程式知，该反应生成 1 mol N<sub>2</sub>，转移 6 mol 电子，则生成 2 mol H<sub>2</sub> 时转移电子数为 6<i>N</i><sub>A</sub>，B 错误。14 g N<sub>2</sub> 的物质的量为 0.5 mol，氮原子数目为 <i>N</i><sub>A</sub>，16 g O<sub>2</sub> 的物质的量为 0.5 mol，氧原子数目为 <i>N</i><sub>A</sub>，所含原子数均为 <i>N</i><sub>A</sub>，C 正确。SO<sub>2</sub> 的中心原子 S 的价层电子对数为 2 + (6 - 2 × 2)/2 = 3，则 S 的杂化方式为 sp<sup>2</sup>，D 错误。<br><b>【巧解】</b>比例法！根据分子式比例分析，N<sub>2</sub> 与 O<sub>2</sub> 的摩尔质量比为 28∶32 = 7∶8，题中 N<sub>2</sub> 与 O<sub>2</sub> 质量比为 14∶16 = 7∶8，即两者的物质的量相同（均为 0.5 mol），二者单分子中均含 2 个原子，总原子数之比为 1∶1，由此直接得出两者原子数相等（均为 <i>N</i><sub>A</sub>），C 正确。"
+  },
+  {
+    "code": "进阶训练6·第4题",
+    "source": "2025·江苏无锡模拟｜书本P090｜深度解析P62",
+    "title": "在给定条件下，下列制备过程涉及的物质转化不可实现的是",
+    "items": [
+      ["A", "制备纯碱：饱和 NaCl 溶液 —(NH<sub>3</sub>、CO<sub>2</sub>)→ NaHCO<sub>3</sub> —(△)→ Na<sub>2</sub>CO<sub>3</sub>"],
+      ["B", "生产玻璃：CaCO<sub>3</sub> —(高温)→ CaO —(SiO<sub>2</sub>、高温)→ CaSiO<sub>3</sub>"],
+      ["C", "制备硫酸：FeS<sub>2</sub> —(O<sub>2</sub>、高温)→ SO<sub>2</sub> —(H<sub>2</sub>O<sub>2</sub>)→ H<sub>2</sub>SO<sub>4</sub>"],
+      ["D", "制备硝酸：NH<sub>3</sub> —(O<sub>2</sub>、催化剂、加热)→ NO<sub>2</sub> —(H<sub>2</sub>O)→ HNO<sub>3</sub>"]
+    ],
+    "correct": "D",
+    "analyze": "纯碱工业是在饱和食盐水中通入 NH<sub>3</sub> 和 CO<sub>2</sub> 先得到 NaHCO<sub>3</sub>，然后 NaHCO<sub>3</sub> 受热分解为 Na<sub>2</sub>CO<sub>3</sub>，A 不符合题意。CaCO<sub>3</sub> 受热分解生成 CaO，CaO 与 SiO<sub>2</sub> 在高温条件下反应生成 CaSiO<sub>3</sub>，B 不符合题意。FeS<sub>2</sub> 可以与氧气在高温条件下反应生成 SO<sub>2</sub>，SO<sub>2</sub> 与过氧化氢反应生成硫酸，C 不符合题意。NH<sub>3</sub> 与 O<sub>2</sub> 在催化剂的条件下反应生成 NO，NO 与氧气反应生成 NO<sub>2</sub>，NO<sub>2</sub> 与水反应生成硝酸，D 符合题意。"
+  },
+  {
+    "code": "进阶训练6·第5题",
+    "source": "教材溯源题｜书本P091｜深度解析P62",
+    "title": "天然气水合物（笼状化合物）的结构如图所示，下列判断不正确的是",
+    "items": [
+      ["A", "CH<sub>4</sub> 和 H<sub>2</sub>O 分子中心原子杂化方式相同"],
+      ["B", "CH<sub>4</sub> 与 H<sub>2</sub>O 分子组成的笼子之间存在氢键和范德华力"],
+      ["C", "水分子构成的笼子的腔径大于 CH<sub>4</sub> 分子的粒径"],
+      ["D", "该天然气水合物笼状物质中存在共价键、氢键、范德华力"]
+    ],
+    "correct": "B",
+    "analyze": "链接人教版选择性必修 2 P80“科学·技术·社会”。<br>CH<sub>4</sub> 中的中心 C 原子的价层电子对数为 4 + (1/2) × (4 - 1 × 4) = 4，属于 sp<sup>3</sup> 杂化；H<sub>2</sub>O 中的中心 O 原子的价层电子对数为 2 + (1/2) × (6 - 2 × 1) = 4，属于 sp<sup>3</sup> 杂化，A 正确。水分子间通过氢键形成分子笼，把甲烷分子包裹在分子笼里，甲烷分子中的碳原子与水分子不能形成氢键，水分子与笼内的甲烷分子间存在范德华力，B 错误。甲烷分子要被水分子构成的笼子“包裹”，所以水分子构成的腔径大于 CH<sub>4</sub> 分子的粒径，C 正确。该天然气水合物笼状物质中分子的原子之间形成共价键，水分子间形成氢键，分子间存在范德华力，D 正确。<br><b>【速解】</b>套用定义！氢键是由已经与电负性很大的原子（N、O、F 等）形成共价键的氢原子与另一个电负性很大的原子（N、O、F 等）之间形成的作用力，而 CH<sub>4</sub> 中 C—H 键的极性相对较小，不能使 H 原子呈现足够大的正电性，无法与 H<sub>2</sub>O 分子中的 O 原子形成氢键，B 错误。",
+    "crop": ["p086.jpg", [0.605, 0.115, 0.772, 0.220]]
+  },
+  {
+    "code": "进阶训练6·第6题",
+    "source": "高考溯源题｜书本P091｜深度解析P62",
+    "title": "有机物 Z 常用于治疗心律失常，Z 可由有机物 X 和 Y 在一定条件下反应制得。下列叙述错误的是",
+    "items": [
+      ["A", "室温下 Z 与足量 Br<sub>2</sub> 加成，所得产物的分子中有 4 个手性碳原子"],
+      ["B", "X、Y 分子中 C 原子的杂化类型均存在 sp<sup>2</sup>、sp<sup>3</sup>"],
+      ["C", "Z 分子能发生加成反应和水解反应"],
+      ["D", "Y 的同分异构体中属于羧酸的有 13 种（不考虑立体异构）"]
+    ],
+    "correct": "D",
+    "analyze": "链接 2024 年江苏卷 T9 以药物合成为载体考查有机物结构与性质。<br>Z 中含碳碳双键，可以与足量 Br<sub>2</sub> 加成，所得产物（五元环和侧链的碳碳双键均加成上 Br 原子）分子中有 4 个手性碳原子，A 正确。X、Y 分子中，饱和碳原子采取 sp<sup>3</sup> 杂化，碳氧双键、苯环上的碳原子采取 sp<sup>2</sup> 杂化，B 正确。Z 分子中含苯环和碳碳双键，能发生加成反应，含酯基，能发生水解反应，C 正确。根据 Y 的结构简式可知，Y 的同分异构体的分子式为 C<sub>5</sub>H<sub>9</sub>BrO<sub>2</sub>，不饱和度为 1，由题意可知，所求同分异构体属于羧酸，故该分子结构中含有 1 个 —Br 和 1 个羧基，还有 1 个 —C<sub>4</sub>H<sub>8</sub>，该同分异构体属于链状烃的衍生物，可先看成 C<sub>4</sub>H<sub>9</sub>—COOH，运用“取代法”，先找丁基个数，再根据“等效氢法”找出一溴代物的种类：正丁基（C—C—C—C—COOH）有 4 种、仲丁基（C—C(COOH)—C—C）有 4 种、异丁基（(CH<sub>3</sub>)<sub>2</sub>CH—CH<sub>2</sub>—COOH）有 3 种、叔丁基（(CH<sub>3</sub>)<sub>3</sub>C—COOH）有 1 种，共 4 + 4 + 3 + 1 = 12 种，故 Y 的同分异构体中属于羧酸的有 12 种，D 错误。<br><b>【速解】</b>简单优先法则！观察四个选项，D 项考查同分异构体的数目判断，比较复杂，而前三个选项比较简单，都可以根据本身结构快速确认正误，因此可先判断前三个选项，从而快速得出 D 错误。",
+    "crop": ["p086.jpg", [0.215, 0.275, 0.640, 0.346]]
+  },
+  {
+    "code": "进阶训练6·第7题",
+    "source": "教材溯源题｜书本P091｜深度解析P62",
+    "title": "从干海带中提取碘的实验流程如下。下列说法错误的是",
+    "items": [
+      ["A", "氧化步骤中氯水可用过氧化氢代替"],
+      ["B", "试剂 X 可以为 NaOH，反萃取的离子方程式为 3I<sub>2</sub> + 6OH<sup>-</sup> === 5I<sup>-</sup> + IO<sub>3</sub><sup>-</sup> + 3H<sub>2</sub>O"],
+      ["C", "CCl<sub>4</sub> 可循环利用以有效提高干海带提碘的产率"],
+      ["D", "操作Ⅰ要用到普通漏斗、烧杯和玻璃棒"]
+    ],
+    "correct": "C",
+    "analyze": "链接鲁科版必修第二册 P33“项目活动 1”。<br>由题给流程分析可得，加入氯水的目的是将 I<sup>-</sup> 氧化为 I<sub>2</sub>，过氧化氢也能将 I<sup>-</sup> 氧化为 I<sub>2</sub>，故氧化步骤中氯水可用过氧化氢代替，A 正确。反萃取是把碘单质转化为易溶于水的盐，试剂 X 可以为 NaOH，反萃取的离子方程式为 3I<sub>2</sub> + 6OH<sup>-</sup> === 5I<sup>-</sup> + IO<sub>3</sub><sup>-</sup> + 3H<sub>2</sub>O，B 正确。CCl<sub>4</sub> 可循环利用以降低生产成本，但不能提高干海带提碘的产率，C 错误。操作Ⅰ是将固体碘单质分离出来，操作方法为过滤，要用到普通漏斗、烧杯和玻璃棒，D 正确。<br><b>【巧解】</b>结合性质！过氧化氢具有强氧化性，且还原产物无污染，绿色环保，工艺流程中涉及“氧化”步骤时，常用过氧化氢作氧化剂，A 正确。",
+    "crop": ["p086.jpg", [0.135, 0.458, 0.720, 0.576]]
+  },
+  {
+    "code": "进阶训练6·第8题",
+    "source": "2025·湖南长沙联考改编｜书本P091｜深度解析P62",
+    "title": "硫代硫酸盐是具有应用前景的浸金试剂。硫代硫酸根离子（S<sub>2</sub>O<sub>3</sub><sup>2-</sup>）可看作 SO<sub>4</sub><sup>2-</sup> 中的一个 O 原子被 S 原子替代的产物。MgS<sub>2</sub>O<sub>3</sub>·6H<sub>2</sub>O 的晶胞形状为长方体，边长分别为 <i>a</i> nm、<i>b</i> nm、<i>c</i> nm，其结构如图所示，已知 MgS<sub>2</sub>O<sub>3</sub>·6H<sub>2</sub>O 的摩尔质量是 <i>M</i> g·mol<sup>-1</sup>，设 <i>N</i><sub>A</sub> 为阿伏加德罗常数的值，下列说法正确的是",
+    "items": [
+      ["A", "晶胞中 [Mg(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup> 的个数为 3"],
+      ["B", "若晶胞中 A 的分数坐标为 (0, 0, 0)，则 B 的分数坐标为 (<i>a</i>, 0, <i>c</i>)"],
+      ["C", "S<sub>2</sub>O<sub>3</sub><sup>2-</sup> 的中心硫原子的杂化方式为 sp<sup>3</sup>"],
+      ["D", "该晶体的密度为 4<i>M</i> / (<i>N</i><sub>A</sub><i>abc</i>) g·cm<sup>-3</sup>"]
+    ],
+    "correct": "C",
+    "analyze": "晶胞中 [Mg(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup> 的个数为 8 × 1/8 + 2 × 1/2 + 4 × 1/4 + 1 = 4，A 错误。若晶胞中 A 的分数坐标为 (0, 0, 0)，B 为右上顶角，分数坐标为 (1, 0, 1)，B 错误。S<sub>2</sub>O<sub>3</sub><sup>2-</sup> 可看作 SO<sub>4</sub><sup>2-</sup> 中的一个 O 原子被 S 原子替代的产物，S<sub>2</sub>O<sub>3</sub><sup>2-</sup> 的中心硫原子的杂化方式与 SO<sub>4</sub><sup>2-</sup> 的中心硫原子的杂化方式相同，均为 sp<sup>3</sup>，C 正确。MgS<sub>2</sub>O<sub>3</sub>·6H<sub>2</sub>O 的摩尔质量是 <i>M</i> g·mol<sup>-1</sup>，1 nm = 10<sup>-7</sup> cm，其密度应为 4<i>M</i> / (<i>abc</i> × 10<sup>-21</sup><i>N</i><sub>A</sub>) g·cm<sup>-3</sup>，D 错误。",
+    "crop": ["p086.jpg", [0.448, 0.802, 0.768, 0.916]]
+  },
+  {
+    "code": "进阶训练6·第9题",
+    "source": "试题调研原创｜书本P092｜深度解析P62-P63",
+    "title": "某种离子液体的结构如图所示，X、Y、Z、M、Q 为原子序数依次增大的短周期元素，Z 的原子序数等于 X、Y 原子序数之和，Q 为非金属性最强的元素。下列说法错误的是",
+    "items": [
+      ["A", "简单离子半径：Q &lt; M"],
+      ["B", "最高价氧化物对应水化物的酸性：Z &lt; M"],
+      ["C", "X、M、Q 可以组成离子化合物"],
+      ["D", "基态原子未成对电子数：Q &gt; Y &gt; Z"]
+    ],
+    "correct": "D",
+    "analyze": "第一步 根据共价键数目确定元素种类或范围：X、Q 成 1 个键（H、F、Cl）；Z 成 4 个键（C、Si）；M 成 3 个键（在阳离子中成 4 个键，为 N、P）；Y 成 4 个键（在阴离子中，为 B、Al）。<br>第二步 利用题干其他信息确定元素：Q 为元素周期表中非金属性最强的元素，则 Q 为 F。根据 X、Y、Z、M、Q 为原子序数依次增大的短周期元素，结合第一步可知，X 为 H。根据 Z 的原子序数等于 X(H)、Y 原子序数之和，且 Z 的原子序数小于 Q(F) 的，并结合第一步可知，Z 为 C，Y 为 B。根据 M 的原子序数小于 Q(F) 的可知，M 为 N。综上所述，X、Y、Z、M、Q 分别为 H、B、C、N、F。<br>第三步 利用元素周期律口诀等速判正误：A 项，N<sup>3-</sup> 和 F<sup>-</sup> 具有相同的电子层结构，根据口诀“层大径大，序大径小”可知，简单离子半径：F<sup>-</sup> &lt; N<sup>3-</sup>，正确。B 项，根据口诀“氧稳最酸化非右(上)”中“最酸”右上强可知，酸性 H<sub>2</sub>CO<sub>3</sub> &lt; HNO<sub>3</sub>，正确。C 项，H、N、F 可以组成 NH<sub>4</sub>F，NH<sub>4</sub>F 是离子化合物，正确。D 项，基态碳原子的价层电子排布为 2s<sup>2</sup>2p<sup>2</sup>，核外有 2 个未成对电子；基态氟原子的价层电子排布为 2s<sup>2</sup>2p<sup>5</sup>，核外有 1 个未成对电子；基态硼原子的价层电子排布为 2s<sup>2</sup>2p<sup>1</sup>，核外有 1 个未成对电子，则基态原子未成对电子数：C &gt; F = B，错误。",
+    "crop": ["p087.jpg", [0.660, 0.138, 0.945, 0.228]]
+  },
+  {
+    "code": "进阶训练6·第10题",
+    "source": "2025·安徽安庆模拟改编｜新融合·实验+化学平衡｜书本P092｜深度解析P63",
+    "title": "某同学设计下述实验检验 [Ag(NH<sub>3</sub>)<sub>2</sub>]Cl 溶液中的 Ag<sup>+</sup>，下列说法不正确的是",
+    "items": [
+      ["A", "Ⅰ 中的 <i>c</i>(Ag<sup>+</sup>) 较小，不足以与 Cl<sup>-</sup> 形成沉淀"],
+      ["B", "Ⅱ 中存在溶解平衡：AgI(s) ⇌ Ag<sup>+</sup>(aq) + I<sup>-</sup>(aq)"],
+      ["C", "Ⅲ 说明 NH<sub>3</sub> 与 H<sup>+</sup> 的结合能力小于与 Ag<sup>+</sup> 的结合能力"],
+      ["D", "配离子与其他离子能否反应，其本质是平衡移动"]
+    ],
+    "correct": "C",
+    "analyze": "对比Ⅰ和Ⅳ的实验现象可知，Ⅰ中没有沉淀产生，说明Ⅰ中的 <i>c</i>(Ag<sup>+</sup>) 较小，不足以与 Cl<sup>-</sup> 形成沉淀，A 正确。Ⅱ中产生黄色沉淀即生成 AgI 沉淀，AgI 沉淀存在溶解平衡：AgI(s) ⇌ Ag<sup>+</sup>(aq) + I<sup>-</sup>(aq)，B 正确。对比Ⅰ和Ⅲ的实验现象可知，Ⅲ中产生白色沉淀说明 [Ag(NH<sub>3</sub>)<sub>2</sub>]Cl 和氢离子反应，有大量银离子生成，银离子和氯离子结合生成 AgCl 沉淀，说明 NH<sub>3</sub> 与 H<sup>+</sup> 的结合能力大于与 Ag<sup>+</sup> 的结合能力，C 错误。对比Ⅰ和Ⅱ的实验现象，可以得出配离子与其他离子能否反应，其本质是平衡移动，D 正确。<br><b>【速解】</b>Ag<sup>+</sup>、H<sup>+</sup> 与 NH<sub>3</sub> 结合形成配位键存在竞争关系，H<sup>+</sup> 半径小，与 NH<sub>3</sub> 结合能力强，C 错误。",
+    "crop": ["p087.jpg", [0.265, 0.280, 0.900, 0.525]]
+  },
+  {
+    "code": "进阶训练6·第11题",
+    "source": "试题调研原创｜书本P092｜深度解析P63",
+    "title": "MgSO<sub>4</sub>·7H<sub>2</sub>O 样品受热分解过程的热重曲线如图所示。下列说法错误的是",
+    "items": [
+      ["A", "b 点 → c 点的化学方程式为 MgSO<sub>4</sub>·H<sub>2</sub>O ===（150～200 ℃）MgSO<sub>4</sub> + H<sub>2</sub>O↑"],
+      ["B", "d 点对应的固体的化学式为 Mg<sub>3</sub>O(SO<sub>4</sub>)<sub>2</sub>"],
+      ["C", "1 000 ℃ 时所得固体是纯净物"],
+      ["D", "e 点对应的固体是碱性氧化物"]
+    ],
+    "correct": "C",
+    "analyze": "由题图可知，a 点对应固体质量为 24.60 g，则起始时 MgSO<sub>4</sub>·7H<sub>2</sub>O 为 0.1 mol，a 点 → b 点减少的质量为 24.60 g - 13.80 g = 10.80 g，即失去 0.6 mol H<sub>2</sub>O，b 点处对应物质的化学式为 MgSO<sub>4</sub>·H<sub>2</sub>O；b 点 → c 点减少的质量为 1.80 g，即失去 0.1 mol H<sub>2</sub>O，c 点处对应物质的化学式为 MgSO<sub>4</sub>，则 b 点 → c 点的化学方程式为 MgSO<sub>4</sub>·H<sub>2</sub>O ===（150～200 ℃）MgSO<sub>4</sub> + H<sub>2</sub>O↑，A 正确。根据平均值原理，d 点物质组成介于 c 点和 e 点之间，即可以看成由 MgSO<sub>4</sub> 和 MgO 组成，假设参与组成的 MgSO<sub>4</sub>、MgO 的物质的量分别为 <i>x</i> mol、<i>y</i> mol，d 点对应固体的质量为 9.33 g，则 120<i>x</i> + 40<i>y</i> = 9.33，根据元素守恒可知，该点对应固体产物中 Mg 元素的物质的量为 0.1 mol，则 <i>x</i> + <i>y</i> = 0.1，联立解得 <i>x</i> = 533/8000、<i>y</i> = 267/8000，即 <i>x</i> ≈ 2<i>y</i>，则 d 点对应的固体的化学式可以看成 MgO·2MgSO<sub>4</sub>，即 Mg<sub>3</sub>O(SO<sub>4</sub>)<sub>2</sub>，B 正确。1 000 ℃ 时，对应的固体质量介于 d 点和 e 点之间，故此时对应的物质是混合物，C 错误。e 点对应的固体的质量为 4.00 g，根据元素守恒可知，该点对应固体产物中 Mg 元素的质量为 2.40 g（0.1 mol Mg），则该点对应固体中 O 元素的质量为 1.60 g，即含有 0.1 mol O，<i>n</i>(Mg)/<i>n</i>(O) = 1，则 e 点对应物质的化学式为 MgO，MgO 是碱性氧化物，D 正确。<br><b>【速解】</b>结论判断法！对于热重曲线，不管纵轴代表质量还是残留率，图像中“平台”上的点所对应的物质都是同一种纯净物，相邻两个“平台”间曲线上的点所对应的物质是由这两个“平台”上的点所对应的物质组成的混合物，可直接判断 C 错误。",
+    "crop": ["p087.jpg", [0.420, 0.668, 0.785, 0.838]]
+  },
+  {
+    "code": "进阶训练6·第12题",
+    "source": "2025·北京石景山区模拟｜书本P093｜深度解析P63",
+    "title": "一定温度下，在三个体积均为 2 L 的恒容密闭容器中充入气体 PCl<sub>5</sub> 发生反应：PCl<sub>5</sub>(g) ⇌ PCl<sub>3</sub>(g) + Cl<sub>2</sub>(g)。<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;text-align:center;margin:6px 0;\"><tr><th rowspan=\"2\">编号</th><th rowspan=\"2\">温度/℃</th><th>起始物质的量/mol</th><th colspan=\"2\">平衡物质的量/mol</th><th rowspan=\"2\">达到平衡所需时间/s</th></tr><tr><th>PCl<sub>5</sub>(g)</th><th>PCl<sub>3</sub>(g)</th><th>Cl<sub>2</sub>(g)</th></tr><tr><td>Ⅰ</td><td>320</td><td>0.40</td><td>0.10</td><td>0.10</td><td><i>t</i><sub>1</sub></td></tr><tr><td>Ⅱ</td><td>320</td><td>0.80</td><td></td><td></td><td><i>t</i><sub>2</sub></td></tr><tr><td>Ⅲ</td><td>410</td><td>0.40</td><td>0.15</td><td>0.15</td><td><i>t</i><sub>3</sub></td></tr></table>下列说法正确的是",
+    "items": [
+      ["A", "反应达到平衡时，容器Ⅰ中的平均速率 <i>v</i>(PCl<sub>5</sub>) = 0.1/<i>t</i><sub>1</sub> mol·L<sup>-1</sup>·s<sup>-1</sup>"],
+      ["B", "该反应正反应为放热反应"],
+      ["C", "反应Ⅱ的平衡常数为 1/60"],
+      ["D", "平衡常数 <i>K</i>：容器Ⅱ &gt; 容器Ⅲ"]
+    ],
+    "correct": "C",
+    "analyze": "反应达到平衡时，容器Ⅰ中的平均速率 <i>v</i>(PCl<sub>5</sub>) = Δ<i>c</i>(PCl<sub>5</sub>)/Δ<i>t</i> = (0.10 mol / 2 L) / <i>t</i><sub>1</sub> s = 0.05/<i>t</i><sub>1</sub> mol·L<sup>-1</sup>·s<sup>-1</sup>，A 错误。从容器Ⅰ和容器Ⅲ的反应来看，温度升高，平衡时产物的量增加，说明在容器Ⅰ的基础上升温，平衡会正向移动，则该反应正反应是吸热反应，B 错误。容器Ⅰ和容器Ⅱ的反应温度相同，温度不变，平衡常数不变，则反应Ⅱ的平衡常数 <i>K</i> = <i>c</i>(PCl<sub>3</sub>)·<i>c</i>(Cl<sub>2</sub>) / <i>c</i>(PCl<sub>5</sub>) = (0.05 × 0.05) / 0.15 = 1/60，C 正确。反应温度容器Ⅱ &lt; 容器Ⅲ，经分析该反应是吸热反应，升高温度，<i>K</i> 增大，则平衡常数 <i>K</i>：容器Ⅱ &lt; 容器Ⅲ，D 错误。"
+  },
+  {
+    "code": "进阶训练6·第13题",
+    "source": "2025·河南郑州模拟改编｜新素材·锌-空气二次电池｜书本P093｜深度解析P63-P64",
+    "title": "我国化学家通过对过渡金属基尖晶石氧化物（NiCo<sub>2</sub>O<sub>4</sub>）进行性能优化，成功开发出锌－空气二次电池，其工作原理如图所示。下列说法错误的是",
+    "items": [
+      ["A", "充电时，b 电极与电源的正极相连"],
+      ["B", "充电时，a 电极的电极反应式为 [Zn(OH)<sub>4</sub>]<sup>2-</sup> + 2e<sup>-</sup> === Zn + 4OH<sup>-</sup>"],
+      ["C", "放电时，OH<sup>-</sup> 通过阴离子交换膜从左室移向右室"],
+      ["D", "放电过程中，a 电极区附近溶液 pH 减小，b 电极区附近溶液 pH 增大"]
+    ],
+    "correct": "C",
+    "analyze": "题中装置为二次电池，放电时，碱性条件下 Zn 转化为 [Zn(OH)<sub>4</sub>]<sup>2-</sup>，Zn 的化合价升高，发生失电子的氧化反应，则 a 电极为原电池的负极，b 电极为原电池的正极；充电过程与放电过程互为逆过程，则充电时 b 电极为阳极，与电源的正极相连，A 项正确。充电时，a 电极为阴极，发生还原反应，电极反应式为 [Zn(OH)<sub>4</sub>]<sup>2-</sup> + 2e<sup>-</sup> === Zn + 4OH<sup>-</sup>，B 项正确。放电时，OH<sup>-</sup> 通过阴离子交换膜从右室（正极区）向左室（负极区）移动，C 项错误。放电过程中 a 电极（负极）的电极反应式为 Zn - 2e<sup>-</sup> + 4OH<sup>-</sup> === [Zn(OH)<sub>4</sub>]<sup>2-</sup>，消耗 OH<sup>-</sup>，则 a 电极区附近溶液 pH 减小；b 电极（正极）的电极反应式为 O<sub>2</sub> + 4e<sup>-</sup> + 2H<sub>2</sub>O === 4OH<sup>-</sup>，产生 OH<sup>-</sup>，且消耗水，则 b 电极区附近溶液 pH 增大，D 项正确。<br><b>【巧解】</b>逻辑判断法！观察四个选项，选项 A、B 传达的信息是充电时，b 电极为阳极，a 电极为阴极，则 a 电极上发生得电子的还原反应，结合原子守恒和电荷守恒，选项 B 中电极反应式成立，由于该题是单选题，选择错误选项，则这两个选项均正确。由上述分析可知，放电时，a、b 电极分别为负极、正极，选项 C 中传达的信息是放电时，OH<sup>-</sup> 通过阴离子交换膜从左室（a 极区为正极区）移向右室（b 极区为负极区），与选项 A、B 矛盾，可直接判断 C 错误。",
+    "crop": ["p088.jpg", [0.155, 0.495, 0.715, 0.610]]
+  },
+  {
+    "code": "进阶训练6·第14题",
+    "source": "高考溯源题｜书本P093｜深度解析P64",
+    "title": "常温下，用 0.100 0 mol·L<sup>-1</sup> 的盐酸滴定 20.00 mL 未知浓度的一元碱 BOH 溶液。溶液中，pH、B<sup>+</sup> 的分布系数 <i>δ</i> 随滴加盐酸体积的变化关系如图所示。已知：B<sup>+</sup> 的分布系数 <i>δ</i>(B<sup>+</sup>) = <i>c</i>(B<sup>+</sup>) / (<i>c</i>(B<sup>+</sup>) + <i>c</i>(BOH))。下列叙述正确的是",
+    "items": [
+      ["A", "<i>K</i><sub>b</sub>(BOH) = 1.0 × 10<sup>-6</sup>"],
+      ["B", "滴定时，可以选择甲基橙作指示剂"],
+      ["C", "滴定过程中，水的电离程度：n &lt; m &lt; p"],
+      ["D", "n 点对应溶液中，粒子浓度大小关系为 <i>c</i>(Cl<sup>-</sup>) &gt; <i>c</i>(B<sup>+</sup>)"]
+    ],
+    "correct": "B",
+    "analyze": "链接 2020 年全国Ⅰ卷 T13 电解质溶液双纵轴图像。<br>【起点】溶液 pH = 11，则 <i>c</i>(OH<sup>-</sup>) = 10<sup>-3</sup> mol·L<sup>-1</sup>，由电离平衡 BOH ⇌ B<sup>+</sup> + OH<sup>-</sup> 可知，<i>K</i><sub>b</sub>(BOH) = <i>c</i>(B<sup>+</sup>)·<i>c</i>(OH<sup>-</sup>) / <i>c</i>(BOH) = (10<sup>-3</sup> × 10<sup>-3</sup>) / (0.100 0 - 10<sup>-3</sup>) ≈ 1.0 × 10<sup>-5</sup>，A 错误。<br>【恰好完全反应点】滴定达到终点时，消耗 20.00 mL 盐酸，则 <i>n</i>(BOH) = <i>n</i>(HCl)，则 <i>c</i>(BOH) = 0.100 0 mol·L<sup>-1</sup>，此时溶液中溶质为 BCl，溶液呈酸性，可选用甲基橙作指示剂，B 正确。<br>向 BOH 溶液中滴加盐酸，溶液的碱性逐渐减弱，碱电离产生的 OH<sup>-</sup> 对水电离的抑制作用逐渐减弱，则在恰好完全反应时，水的电离程度最大，因此水的电离程度：m &lt; n &lt; p，C 错误。<br>【半反应点】n 点对应溶液中 <i>c</i>(BOH) = <i>c</i>(BCl)，溶液显碱性，则 <i>c</i>(OH<sup>-</sup>) &gt; <i>c</i>(H<sup>+</sup>)，根据电荷守恒 <i>c</i>(Cl<sup>-</sup>) + <i>c</i>(OH<sup>-</sup>) = <i>c</i>(B<sup>+</sup>) + <i>c</i>(H<sup>+</sup>) 可知，<i>c</i>(B<sup>+</sup>) &gt; <i>c</i>(Cl<sup>-</sup>)，D 错误。<br><b>【巧解】</b>酸滴定弱碱一般选用甲基橙作指示剂，而碱滴定弱酸一般选用酚酞作指示剂，由题意可知，用盐酸滴定一元弱碱 BOH，可选甲基橙作指示剂，B 正确。<br><b>【易错警示】</b>切勿忽略酸碱滴定曲线中的“特殊点”，常抓“半反应点”判断是哪两种溶质的等量混合，抓“恰好完全反应点”判断生成的溶质及溶液的酸碱性，抓溶液呈“中性”的点判断过量或不足的物质。",
+    "crop": ["p088.jpg", [0.495, 0.825, 0.772, 0.948]]
+  }
+]

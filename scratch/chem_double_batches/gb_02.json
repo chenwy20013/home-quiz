@@ -1,0 +1,402 @@
+[
+  {
+    "code": "双练高考·考点3·第1题",
+    "source": "2025·山东潍坊调研｜高考基础练P007｜解析P070",
+    "question_type": 1,
+    "title": "下列叙述不涉及氧化还原反应的是（　　）",
+    "items": [
+      ["A", "谷物发酵酿造食醋"],
+      ["B", "双氧水消毒"],
+      ["C", "N<sub>2</sub> 参与氮的循环"],
+      ["D", "小苏打作膨松剂"]
+    ],
+    "correct": "D",
+    "analyze": "【考查点】氧化还原反应的判断。<br>谷物发酵酿造食醋的过程包括淀粉水解为葡萄糖、葡萄糖氧化分解为乙醇、乙醇氧化为乙酸，涉及氧化还原反应，A 项不符合题意；<br>双氧水（H<sub>2</sub>O<sub>2</sub>）消毒利用了过氧化氢中过氧键的强氧化性，B 项不符合题意；<br>自然界中氮气参与氮的循环过程包括：根瘤菌作用下，氮气转化为氮的化合物，雷电作用下，氮气转化为 NO 等，涉及氧化还原反应，C 项不符合题意；<br>小苏打作膨松剂是利用碳酸氢钠受热分解或与面粉发酵生成的有机酸反应生成二氧化碳的原理，为非氧化还原反应，D 项符合题意。"
+  },
+  {
+    "code": "双练高考·考点3·第2题",
+    "source": "2025·浙江杭州模拟｜高考基础练P007｜解析P070",
+    "question_type": 1,
+    "title": "六氟合铂酸氙（XePtF<sub>6</sub>，其中 Pt 为 +5 价）是人类发现的第一个稀有气体化合物，与水反应方程式为 XePtF<sub>6</sub> + H<sub>2</sub>O → O<sub>2</sub>↑ + Xe↑ + PtO<sub>2</sub> + HF（未配平），下列说法不正确的是（　　）",
+    "items": [
+      ["A", "六氟合铂酸氙中 Xe 为 +1 价"],
+      ["B", "XePtF<sub>6</sub> 有强氧化性"],
+      ["C", "每生成 1 mol O<sub>2</sub>，转移 4 mol 电子"],
+      ["D", "HF 是还原产物"]
+    ],
+    "correct": "D",
+    "analyze": "【考查点】以六氟合铂酸氙与水反应为载体考查氧化还原反应基本概念等。<br>【解题关键】由反应方程式可知，XePtF<sub>6</sub> 中氙元素、铂元素的化合价降低，被还原，六氟合铂酸氙是氧化剂，H<sub>2</sub>O 中氧元素的化合价升高，被氧化，水是还原剂，反应的化学方程式为 2XePtF<sub>6</sub> + 6H<sub>2</sub>O === O<sub>2</sub>↑ + 2Xe↑ + 2PtO<sub>2</sub> + 12HF。<br>六氟合铂酸氙分子中铂元素为 +5 价、氟元素为 -1 价，由化合价代数和为 0 可知，氙元素为 +1 价，A 项正确；<br>六氟合铂酸氙具有强氧化性，B 项正确；<br>由反应方程式可知，生成 1 mol O<sub>2</sub> 时，转移电子的物质的量为 4 mol，C 项正确；<br>反应中氟元素和氢元素的化合价没有发生变化，氟化氢既不是氧化产物也不是还原产物，D 项错误。"
+  },
+  {
+    "code": "双练高考·考点3·第3题",
+    "source": "2023·湖南卷·10｜高考基础练P007｜解析P070-P071",
+    "question_type": 1,
+    "title": "油画创作通常需要用到多种无机颜料。研究发现，在不同的空气湿度和光照条件下，颜料雌黄（As<sub>2</sub>S<sub>3</sub>）褪色的主要原因是发生了以下两种化学反应（如图所示）：<br>下列说法正确的是（　　）",
+    "items": [
+      ["A", "S<sub>2</sub>O<sub>3</sub><sup>2-</sup> 和 SO<sub>4</sub><sup>2-</sup> 的空间结构都是正四面体形"],
+      ["B", "反应Ⅰ和Ⅱ中，元素 As 和 S 都被氧化"],
+      ["C", "反应Ⅰ和Ⅱ中，参加反应的 <i>n</i>(O<sub>2</sub>)/<i>n</i>(H<sub>2</sub>O)：Ⅰ &lt; Ⅱ"],
+      ["D", "反应Ⅰ和Ⅱ中，氧化 1 mol As<sub>2</sub>S<sub>3</sub> 转移的电子数之比为 3∶7"]
+    ],
+    "correct": "D",
+    "analyze": "【考查点】以颜料雌黄褪色的主要原因为载体考查氧化还原反应规律及相关计算等。<br>SO<sub>4</sub><sup>2-</sup> 中 4 个硫氧键相同，其空间结构为正四面体形，S<sub>2</sub>O<sub>3</sub><sup>2-</sup> 可看成是一个 S 原子取代了 SO<sub>4</sub><sup>2-</sup> 中的一个 O 原子，故其空间结构为四面体形，A 项错误；<br>由图示转化可知，反应Ⅰ中只有 S 元素被氧化，反应Ⅱ中 As、S 元素均被氧化，B 项错误；<br>根据反应物和产物及氧化还原反应规律可知，反应Ⅰ为 2As<sub>2</sub>S<sub>3</sub> + 6O<sub>2</sub> + 3H<sub>2</sub>O === 2As<sub>2</sub>O<sub>3</sub> + 3H<sub>2</sub>S<sub>2</sub>O<sub>3</sub>，反应Ⅱ为 As<sub>2</sub>S<sub>3</sub> + 7O<sub>2</sub> + 6H<sub>2</sub>O === 2H<sub>3</sub>AsO<sub>4</sub> + 3H<sub>2</sub>SO<sub>4</sub>，则参加反应的 <i>n</i>(O<sub>2</sub>)/<i>n</i>(H<sub>2</sub>O)：Ⅰ &gt; Ⅱ，C 项错误；<br>根据反应Ⅰ、Ⅱ可知，1 mol As<sub>2</sub>S<sub>3</sub> 发生反应时，两反应转移的电子分别为 12 mol 和 28 mol，个数之比为 3∶7，D 项正确。",
+    "crop": ["p168.jpg", [0.10, 0.585, 0.45, 0.668]]
+  },
+  {
+    "code": "双练高考·考点3·第4题",
+    "source": "2025·陕西模拟考试｜高考基础练P007｜解析P071",
+    "question_type": 1,
+    "title": "按如图流程处理含 Al<sub>2</sub>O<sub>3</sub> 和 Fe<sub>2</sub>O<sub>3</sub> 的工业废渣。已知草酸（H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>）是二元弱酸，在紫外光照下可与 Fe(Ⅲ) 发生氧化还原反应。下列说法正确的是（　　）",
+    "items": [
+      ["A", "“酸浸”后，溶液中铁主要以 Fe<sup>2+</sup> 形式存在"],
+      ["B", "草酸溶液中，<i>c</i>(H<sup>+</sup>) = <i>c</i>(C<sub>2</sub>O<sub>4</sub><sup>2-</sup>) + <i>c</i>(HC<sub>2</sub>O<sub>4</sub><sup>-</sup>) + <i>c</i>(OH<sup>-</sup>)"],
+      ["C", "“沉铁”时，还原产物与氧化产物的物质的量之比为 1∶1"],
+      ["D", "“沉铝”时，为使 Al<sup>3+</sup> 沉淀完全，应加入过量 NaOH"]
+    ],
+    "correct": "C",
+    "analyze": "【考查点】以处理含 Al<sub>2</sub>O<sub>3</sub> 和 Fe<sub>2</sub>O<sub>3</sub> 工业废渣的工艺流程为载体考查氧化还原反应相关分析等。<br>【流程梳理】在“酸浸”步骤中 Fe<sub>2</sub>O<sub>3</sub>、Al<sub>2</sub>O<sub>3</sub> 分别与草酸反应生成 Fe<sup>3+</sup>、Al<sup>3+</sup>，紫外光照下三价铁离子与草酸发生氧化还原反应生成草酸亚铁沉淀和二氧化碳，在“沉铝”步骤中加入氢氧化钠，Al<sup>3+</sup> 转化为氢氧化铝沉淀。<br>“酸浸”后，溶液中的铁主要以 Fe<sup>3+</sup> 的形式存在，A 错误；<br>草酸溶液中存在电荷守恒，即 <i>c</i>(H<sup>+</sup>) = 2<i>c</i>(C<sub>2</sub>O<sub>4</sub><sup>2-</sup>) + <i>c</i>(HC<sub>2</sub>O<sub>4</sub><sup>-</sup>) + <i>c</i>(OH<sup>-</sup>)，B 错误；<br>“沉铁”时发生反应：2Fe<sup>3+</sup> + 3H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> ==(紫外光照)== 2FeC<sub>2</sub>O<sub>4</sub>↓ + 2CO<sub>2</sub>↑ + 6H<sup>+</sup>，故还原产物（FeC<sub>2</sub>O<sub>4</sub>）和氧化产物（CO<sub>2</sub>）的物质的量之比为 1∶1，C 正确；<br>过量氢氧化钠与 Al<sup>3+</sup> 反应生成 [Al(OH)<sub>4</sub>]<sup>-</sup>，故氢氧化钠不能过量，D 错误。",
+    "crop": ["p168.jpg", [0.52, 0.112, 0.96, 0.200]]
+  },
+  {
+    "code": "双练高考·考点3·第5题",
+    "source": "2024·北京卷·10｜高考基础练P007｜解析P071",
+    "question_type": 1,
+    "title": "可采用 Deacon 催化氧化法将工业副产物 HCl 制成 Cl<sub>2</sub>，实现氯资源的再利用。反应的热化学方程式：4HCl(g) + O<sub>2</sub>(g) ==(CuO)== 2Cl<sub>2</sub>(g) + 2H<sub>2</sub>O(g)　Δ<i>H</i> = -114.4 kJ·mol<sup>-1</sup>。下图所示为该法的一种催化机理。<br>下列说法不正确的是（　　）",
+    "items": [
+      ["A", "Y 为反应物 HCl，W 为生成物 H<sub>2</sub>O"],
+      ["B", "反应制得 1 mol Cl<sub>2</sub>，须投入 2 mol CuO"],
+      ["C", "升高反应温度，HCl 被 O<sub>2</sub> 氧化制 Cl<sub>2</sub> 的反应平衡常数减小"],
+      ["D", "图中转化涉及的反应中有两个属于氧化还原反应"]
+    ],
+    "correct": "B",
+    "analyze": "【考查点】Deacon 催化氧化法将工业副产物 HCl 制成 Cl<sub>2</sub>。<br>【关键一步】首先结合题图及反应的热化学方程式知，Y、Z 是反应物 HCl 和 O<sub>2</sub>，X、W 是生成物 Cl<sub>2</sub> 和 H<sub>2</sub>O；然后根据原子守恒进行分析，CuO 与 Y 反应生成 Cu(OH)Cl，则 Y 为 HCl，故 Z 为 O<sub>2</sub>；CuCl<sub>2</sub> 分解生成 X 和 CuCl，则 X 为 Cl<sub>2</sub>，故 W 为 H<sub>2</sub>O。<br>由上述分析知，A 正确；<br>CuO 是催化剂，反应前后的量不变，故反应制得 1 mol Cl<sub>2</sub>，不一定要投入 2 mol CuO，B 错误；<br>该反应为放热反应，升高温度平衡常数减小，C 正确；<br>分析图中各元素化合价知，有单质参与的两个反应均为氧化还原反应：2CuCl<sub>2</sub> === Cl<sub>2</sub>(g) + 2CuCl、4CuCl + O<sub>2</sub> === 2Cu<sub>2</sub>OCl<sub>2</sub>，D 正确。",
+    "crop": ["p168.jpg", [0.52, 0.528, 0.96, 0.635]]
+  },
+  {
+    "code": "双练高考·考点3·第6题",
+    "source": "2025·天星原创｜高考基础练P007-P008｜解析P071",
+    "question_type": 1,
+    "title": "在古代，橘红色的铅丹（Pb<sub>3</sub>O<sub>4</sub>）用于入药和炼丹，人们对其中重金属铅的毒性认识不足。已知：Pb<sub>3</sub>O<sub>4</sub> 与 HNO<sub>3</sub> 溶液发生反应 Pb<sub>3</sub>O<sub>4</sub> + 4H<sup>+</sup> === PbO<sub>2</sub> + 2Pb<sup>2+</sup> + 2H<sub>2</sub>O，PbO<sub>2</sub> 为棕黑色粉末。某化学兴趣小组对铅丹的一些性质进行实验探究。<br><table border=\"1\" cellspacing=\"0\" cellpadding=\"4\"><tr><th>实验操作</th><th>现象</th></tr><tr><td>①将适量铅丹样品放入小烧杯中，加入 2 mL 6 mol·L<sup>-1</sup> 的 HNO<sub>3</sub> 溶液，搅拌</td><td>固体由橘红色变为棕黑色</td></tr><tr><td>②将上述混合物过滤，所得滤渣分为两份，向其中一份加入 2 mL 浓盐酸，加热</td><td>有刺激性气味的黄绿色气体产生</td></tr><tr><td>③向另一份滤渣中加入硝酸酸化的 Mn(NO<sub>3</sub>)<sub>2</sub> 溶液，搅拌</td><td>得到紫色溶液</td></tr></table>下列说法错误的是（　　）",
+    "items": [
+      ["A", "Pb<sub>3</sub>O<sub>4</sub> 中 Pb(Ⅱ) 和 Pb(Ⅳ) 的物质的量之比为 2∶1"],
+      ["B", "操作①反应中体现 HNO<sub>3</sub> 的酸性和氧化性"],
+      ["C", "操作②中发生反应：PbO<sub>2</sub> + 4HCl(浓) ==(△)== PbCl<sub>2</sub> + Cl<sub>2</sub>↑ + 2H<sub>2</sub>O"],
+      ["D", "操作③中的现象证明在酸性溶液中，氧化性：PbO<sub>2</sub> &gt; MnO<sub>4</sub><sup>-</sup>"]
+    ],
+    "correct": "B",
+    "analyze": "【考查点】探究铅丹的性质。<br>第一步，找出有关 Pb<sub>3</sub>O<sub>4</sub> 的关键信息。题给已知信息：Pb<sub>3</sub>O<sub>4</sub> 与 HNO<sub>3</sub> 溶液发生反应 Pb<sub>3</sub>O<sub>4</sub> + 4H<sup>+</sup> === PbO<sub>2</sub> + 2Pb<sup>2+</sup> + 2H<sub>2</sub>O。<br>第二步，分析反应。由反应 Pb<sub>3</sub>O<sub>4</sub> + 4H<sup>+</sup> === PbO<sub>2</sub> + 2Pb<sup>2+</sup> + 2H<sub>2</sub>O 可知，在该反应中 HNO<sub>3</sub> 具有酸性，不具有氧化性，产物 Pb<sup>2+</sup> 与 PbO<sub>2</sub> 的化合价分别为 +2 和 +4，二者物质的量之比为 2∶1，则 Pb<sub>3</sub>O<sub>4</sub> 中 Pb(Ⅱ) 和 Pb(Ⅳ) 物质的量之比为 2∶1。<br>第三步，得出结论。A 正确、B 错误。<br>操作②中生成的有刺激性气味的黄绿色气体为氯气，浓 HCl 被氧化为氯气，则 PbO<sub>2</sub> 被还原，反应的化学方程式为 PbO<sub>2</sub> + 4HCl(浓) ==(△)== PbCl<sub>2</sub> + Cl<sub>2</sub>↑ + 2H<sub>2</sub>O，C 正确。<br>操作③中得到紫色溶液，说明有 MnO<sub>4</sub><sup>-</sup> 生成，证明在酸性条件下 PbO<sub>2</sub> 能够将 Mn<sup>2+</sup> 氧化为 MnO<sub>4</sub><sup>-</sup>，氧化性：PbO<sub>2</sub> &gt; MnO<sub>4</sub><sup>-</sup>，D 正确。"
+  },
+  {
+    "code": "双练高考·考点3·第7题",
+    "source": "2025·河北石家庄检测｜高考基础练P008｜解析P071",
+    "question_type": 5,
+    "title": "（14 分）KMnO<sub>4</sub> 具有强氧化性，在实验室中和工业上常用作氧化剂。某实验小组欲制备 KMnO<sub>4</sub> 并测定其纯度。<br>Ⅰ. KMnO<sub>4</sub> 的制备。制备原理如图 1 所示。<br>已知：<br>ⅰ. 墨绿色锰酸钾（K<sub>2</sub>MnO<sub>4</sub>）在强碱性环境中能稳定存在，弱碱性环境中发生反应生成 KMnO<sub>4</sub>；<br>ⅱ. 相关物质的溶解度曲线如图 2 所示。<br>（1）将 KClO<sub>3</sub> 和 KOH 两种固体在坩埚中加热，熔融后加入 MnO<sub>2</sub> 粉末并不断搅拌，继续加热后冷却可得含 K<sub>2</sub>MnO<sub>4</sub> 的墨绿色产物。<br>①该实验中所用坩埚的材质为<u>　　　　</u>（填选项字母）。<br>A. 陶瓷　　B. 石英　　C. 铁<br>②该反应的化学方程式为<u>　　　　　　　　　　　　</u>。<br>（2）将（1）中所得墨绿色产物用 KOH 浓溶液浸取，并利用浸取液制备 KMnO<sub>4</sub>，实验装置如图 3 所示。<br>①仪器 D 的名称为<u>　　　　</u>，试剂 X 为<u>　　　　</u>。<br>②当三颈烧瓶中 pH 计读数为 11.4 时，有大量 MnO<sub>2</sub> 固体生成，关闭止水夹。三颈烧瓶中发生反应：<br>□ MnO<sub>4</sub><sup>2-</sup> + □ CO<sub>2</sub> === □ MnO<sub>4</sub><sup>-</sup> + □ MnO<sub>2</sub>↓ + □ CO<sub>3</sub><sup>2-</sup>，配平该离子方程式。<br>③分离得到 KMnO<sub>4</sub> 固体的操作为先过滤、再<u>　　　　　　</u>、过滤、洗涤、干燥。<br>Ⅱ. KMnO<sub>4</sub> 纯度的测定。<br>（3）称量 <i>m</i> g（2）中所得 KMnO<sub>4</sub> 产品，加入一定量的硫酸并配成 100 mL 酸性 KMnO<sub>4</sub> 溶液。准确量取 25.00 mL，用 <i>c</i> mol·L<sup>-1</sup> Na<sub>2</sub>C<sub>2</sub>O<sub>4</sub> 溶液滴定（杂质不参加反应），平行实验三次，消耗 Na<sub>2</sub>C<sub>2</sub>O<sub>4</sub> 标准液的平均体积为 <i>V</i> mL。<br>①达到滴定终点时，溶液颜色的变化为<u>　　　　　　</u>。<br>②以 <i>M</i> g·mol<sup>-1</sup> 表示 KMnO<sub>4</sub> 的摩尔质量，则产品的纯度为<u>　　　　　　</u>（用含 <i>c</i>、<i>V</i>、<i>M</i>、<i>m</i> 的代数式表示）。",
+    "items": [],
+    "correct": "（1）①C（2 分）　②3MnO<sub>2</sub> + KClO<sub>3</sub> + 6KOH ==(高温)== 3K<sub>2</sub>MnO<sub>4</sub> + KCl + 3H<sub>2</sub>O（2 分）<br>（2）①球形干燥管（1 分）　饱和 NaHCO<sub>3</sub> 溶液（1 分）　②3　2　2　1　2（共 2 分）　③蒸发浓缩、冷却结晶（2 分）<br>（3）①由紫色变为无色（2 分）　②(1.6 × 10<sup>-3</sup> × <i>cVM</i>) / <i>m</i> × 100%（2 分，其他合理答案均可给分）",
+    "analyze": "【命题立意】制备 KMnO<sub>4</sub> 并测定其纯度的实验。<br>【解题思路】（1）①加热条件下 SiO<sub>2</sub> 能与 KOH 发生反应，陶瓷和石英的主要成分含 SiO<sub>2</sub>，故选用铁坩埚。<br>②由题目信息可知，该反应的反应物有 KClO<sub>3</sub>、KOH、MnO<sub>2</sub>，反应后得到 K<sub>2</sub>MnO<sub>4</sub>，结合原子守恒及得失电子守恒配平化学方程式为 3MnO<sub>2</sub> + KClO<sub>3</sub> + 6KOH ==(高温)== 3K<sub>2</sub>MnO<sub>4</sub> + KCl + 3H<sub>2</sub>O。<br>（2）①仪器 D 的名称为球形干燥管；由实验装置可知，装置 A 用于制取 CO<sub>2</sub>，装置 B 是除杂装置，用于除去 CO<sub>2</sub> 中的 HCl，故试剂 X 为饱和 NaHCO<sub>3</sub> 溶液。<br>②该反应中 MnO<sub>4</sub><sup>2-</sup> 发生歧化反应，Mn 的化合价由 +6（MnO<sub>4</sub><sup>2-</sup>）变为 +4（MnO<sub>2</sub>）和 +7（MnO<sub>4</sub><sup>-</sup>），CO<sub>2</sub> → CO<sub>3</sub><sup>2-</sup>，C 的化合价未发生变化，根据得失电子守恒、电荷守恒及原子守恒配平该反应的离子方程式为 3MnO<sub>4</sub><sup>2-</sup> + 2CO<sub>2</sub> === 2MnO<sub>4</sub><sup>-</sup> + MnO<sub>2</sub>↓ + 2CO<sub>3</sub><sup>2-</sup>。<br>③先过滤分离出 MnO<sub>2</sub>，结合题给溶解度信息可知，KMnO<sub>4</sub> 的溶解度随温度的升高而增大，故从溶液中获得 KMnO<sub>4</sub>，可采用蒸发浓缩、冷却结晶的方式，过滤、洗涤、干燥得到产品。<br>（3）①利用 Na<sub>2</sub>C<sub>2</sub>O<sub>4</sub> 滴定 KMnO<sub>4</sub>，发生反应 16H<sup>+</sup> + 5C<sub>2</sub>O<sub>4</sub><sup>2-</sup> + 2MnO<sub>4</sub><sup>-</sup> === 10CO<sub>2</sub>↑ + 2Mn<sup>2+</sup> + 8H<sub>2</sub>O，达到滴定终点时 KMnO<sub>4</sub> 被完全消耗，故滴定终点的溶液颜色变化为由紫色变为无色。<br>②由题目信息知，滴定时消耗的 <i>n</i>(C<sub>2</sub>O<sub>4</sub><sup>2-</sup>) = <i>c</i> mol·L<sup>-1</sup> × <i>V</i> × 10<sup>-3</sup> L，结合①中的离子方程式可知，25.00 mL 待测液中所含的 <i>n</i>(MnO<sub>4</sub><sup>-</sup>) = (2/5)<i>n</i>(C<sub>2</sub>O<sub>4</sub><sup>2-</sup>) = (2<i>c</i>/5) mol·L<sup>-1</sup> × <i>V</i> × 10<sup>-3</sup> L，则 <i>m</i> g 产品中含有的 KMnO<sub>4</sub> 的物质的量为 (100 mL / 25.00 mL) × (2<i>c</i>/5) mol·L<sup>-1</sup> × <i>V</i> × 10<sup>-3</sup> L，故产品纯度为 [4 × (2<i>c</i>/5) mol·L<sup>-1</sup> × <i>V</i> × 10<sup>-3</sup> L × <i>M</i> g·mol<sup>-1</sup>] / (<i>m</i> g) × 100% = (1.6 × 10<sup>-3</sup> × <i>cVM</i>) / <i>m</i> × 100%。",
+    "crops": [
+      ["p169.jpg", [0.07, 0.575, 0.502, 0.648]],
+      ["p169.jpg", [0.07, 0.765, 0.498, 0.908]],
+      ["p169.jpg", [0.535, 0.270, 0.96, 0.422]]
+    ]
+  },
+  {
+    "code": "双练高考·考点3创新·第1题",
+    "source": "2025·安徽江淮十校联考｜高考基础练P009｜解析P071",
+    "question_type": 1,
+    "title": "医典、古诗富载化学知识，下述之物见其氧化性者为（　　）",
+    "items": [
+      ["A", "石胆（CuSO<sub>4</sub>）：“石胆能化铁为铜”"],
+      ["B", "石炭（C）：“炉火照天地，红星乱紫烟”"],
+      ["C", "石灰（CaO）：“以水沃之，即热蒸而解”"],
+      ["D", "石钟乳（CaCO<sub>3</sub>）：“色黄，以苦酒（醋）洗刷则白”"]
+    ],
+    "correct": "A",
+    "analyze": "【考查点】通过医典、古诗考查物质氧化性。<br>化铁为铜，发生反应 Fe + CuSO<sub>4</sub> === Cu + FeSO<sub>4</sub>，硫酸铜中铜元素化合价降低，硫酸铜表现其氧化性，A 项正确；<br>碳单质燃烧生成一氧化碳或二氧化碳，发生氧化还原反应，碳单质表现其还原性，B 项错误；<br>石灰与水反应生成氢氧化钙，没有化合价的变化，未发生氧化还原反应，C 项错误；<br>碳酸钙与醋酸反应生成醋酸钙、水和二氧化碳，未发生氧化还原反应，D 项错误。"
+  },
+  {
+    "code": "双练高考·考点3创新·第2题",
+    "source": "2024·黑吉辽卷·6｜高考基础练P009｜解析P071",
+    "question_type": 1,
+    "title": "H<sub>2</sub>O<sub>2</sub> 分解的“碘钟”反应美轮美奂。将一定浓度的三种溶液（①H<sub>2</sub>O<sub>2</sub> 溶液；②淀粉、丙二酸和 MnSO<sub>4</sub> 混合溶液；③KIO<sub>3</sub>、稀硫酸混合溶液）混合，溶液颜色在无色和蓝色之间来回振荡，周期性变色；几分钟后，稳定为蓝色。下列说法错误的是（　　）",
+    "items": [
+      ["A", "无色→蓝色：生成 I<sub>2</sub>"],
+      ["B", "蓝色→无色：I<sub>2</sub> 转化为化合态"],
+      ["C", "H<sub>2</sub>O<sub>2</sub> 起漂白作用"],
+      ["D", "淀粉作指示剂"]
+    ],
+    "correct": "C",
+    "analyze": "【考查点】氧化还原反应、实验现象分析。<br>【原理对接】溶液混合后，过氧化氢与碘酸钾反应生成碘单质，淀粉遇碘单质变蓝；之后碘单质与丙二酸反应被消耗，溶液蓝色褪去，如此循环往复，形成“碘钟”反应。<br>由无色变为蓝色，是因为反应生成碘单质，淀粉遇碘单质变蓝，A 正确；<br>由蓝色变为无色，说明碘单质被消耗，即碘单质转化为化合态，B 正确；<br>由上述分析可知，过氧化氢作还原剂，C 错误；<br>淀粉作指示剂，与碘单质作用而显示颜色，D 正确。"
+  },
+  {
+    "code": "双练高考·考点3创新·第3题",
+    "source": "2025·山西长治监测｜高考基础练P009｜解析P071-P072",
+    "question_type": 1,
+    "title": "一种用氢气制备 H<sub>2</sub>O<sub>2</sub> 的工艺过程简单、能耗低，其反应原理如图所示，已知钯（Pd）常以 +2 价形式存在。下列有关说法不正确的是（　　）",
+    "items": [
+      ["A", "H<sub>2</sub>O<sub>2</sub> 的结构式为 H—O—O—H，是极性分子"],
+      ["B", "反应①、②均为氧化还原反应"],
+      ["C", "反应②中有 1 mol O<sub>2</sub> 参加反应时，转移电子的物质的量为 2 mol"],
+      ["D", "反应中 [PdCl<sub>2</sub>O<sub>2</sub>]<sup>2-</sup> 为该反应的催化剂"]
+    ],
+    "correct": "D",
+    "analyze": "【考查点】氢气制备 H<sub>2</sub>O<sub>2</sub> 的反应原理。<br>H<sub>2</sub>O<sub>2</sub> 的结构式为 H—O—O—H，H<sub>2</sub>O<sub>2</sub> 的立体结构如图所示，分子中正负电中心不重合，是极性分子，A 项正确；<br>反应①中氢气变为 HCl，反应②中氧元素由 0 价变为 -1 价，反应①②均为氧化还原反应，B 项正确；<br>反应②中有 1 mol O<sub>2</sub> 参加反应时，转移电子的物质的量为 2 mol，C 项正确；<br>由图可知，反应中 [PdCl<sub>4</sub>]<sup>2-</sup> 消耗又生成，为该反应的催化剂，D 项错误。",
+    "crop": ["p170.jpg", [0.12, 0.625, 0.44, 0.752]],
+    "analyze_crops": [
+      ["p395.jpg", [0.242, 0.062, 0.432, 0.120]]
+    ]
+  },
+  {
+    "code": "双练高考·考点3创新·第4题",
+    "source": "2025·晋豫名校联考｜高考基础练P009｜解析P072",
+    "question_type": 1,
+    "title": "微生物在电子供体的作用下可将 Sb(+5)（存在形式为 SbO<sub>3</sub><sup>-</sup>）还原为更易被去除的 Sb(+3)（最终转化为 Sb<sub>2</sub>S<sub>3</sub> 去除），根据电子供体的不同可分为自养还原和异养还原，为去除水中的锑(+5)酸盐，某课题组建立升流式硫自养固定床生物反应器，其反应机理如图所示。下列说法正确的是（　　）",
+    "items": [
+      ["A", "该反应器可以实现 S 的循环利用"],
+      ["B", "发生歧化反应时生成 1 mol SO<sub>4</sub><sup>2-</sup>，理论上需要 3 mol S 参与反应"],
+      ["C", "生成 Sb<sub>2</sub>S<sub>3</sub> 沉淀的离子方程式为 3H<sub>2</sub>S + 2Sb<sup>3+</sup> === Sb<sub>2</sub>S<sub>3</sub>↓ + 6H<sup>+</sup>"],
+      ["D", "Sb(+5) 的去除过程中每一步都发生了氧化还原反应"]
+    ],
+    "correct": "C",
+    "analyze": "【考查点】去除水中的锑(+5)酸盐的反应机理。<br>在去除 Sb(+5) 过程中，最终生成 Sb<sub>2</sub>S<sub>3</sub>，没有生成 S 的反应，故未实现 S 的循环利用，A 项错误；<br>根据反应机理图可知，S 单质歧化生成 SO<sub>4</sub><sup>2-</sup> 和 H<sub>2</sub>S，反应的离子方程式为 4S + 4H<sub>2</sub>O === 3H<sub>2</sub>S↑ + SO<sub>4</sub><sup>2-</sup> + 2H<sup>+</sup>，当生成 1 mol SO<sub>4</sub><sup>2-</sup> 时，理论上需要 4 mol S 参与歧化反应，B 项错误；<br>根据反应机理图可知，生成 Sb<sub>2</sub>S<sub>3</sub> 沉淀的离子方程式为 3H<sub>2</sub>S + 2Sb<sup>3+</sup> === Sb<sub>2</sub>S<sub>3</sub>↓ + 6H<sup>+</sup>，C 项正确；<br>Sb(+3) 的沉淀去除步骤未发生氧化还原反应，D 项错误。",
+    "crop": ["p170.jpg", [0.52, 0.198, 0.96, 0.352]]
+  },
+  {
+    "code": "双练高考·考点3创新·第5题",
+    "source": "2025·河北邢台质检｜高考基础练P009｜解析P072",
+    "question_type": 1,
+    "title": "化学上常用标准电极电势 <i>E</i><sup>θ</sup>(氧化型/还原型) 比较物质的氧化能力。<i>E</i><sup>θ</sup> 值越高，氧化型物质的氧化能力越强，<i>E</i><sup>θ</sup> 值越低，还原型物质的还原能力越强。<i>E</i><sup>θ</sup> 值与体系的 pH 有关。根据表格信息，判断下列说法错误的是（　　）<br><table border=\"1\" cellspacing=\"0\" cellpadding=\"4\"><tr><th>氧化型物质/还原型物质</th><th>PbO<sub>2</sub>/PbSO<sub>4</sub></th><th>MnO<sub>4</sub><sup>-</sup>/Mn<sup>2+</sup></th><th>Fe<sup>3+</sup>/Fe<sup>2+</sup></th><th>Cl<sub>2</sub>/Cl<sup>-</sup></th><th>VO<sub>2</sub><sup>+</sup>/VO<sup>2+</sup></th><th>BrO<sub>3</sub><sup>-</sup>/Br<sup>-</sup></th></tr><tr><th><i>E</i><sup>θ</sup>（酸性条件中）</th><td>1.685 V</td><td>1.51 V</td><td>0.77 V</td><td>1.36 V</td><td>0.991 V</td><td>1.423 V</td></tr></table>",
+    "items": [
+      ["A", "实验室可用 KBrO<sub>3</sub> 与浓盐酸反应制备 Cl<sub>2</sub>"],
+      ["B", "酸性条件中，氧化性强弱顺序为 MnO<sub>4</sub><sup>-</sup> &gt; Cl<sub>2</sub> &gt; VO<sub>2</sub><sup>+</sup> &gt; Fe<sup>3+</sup>"],
+      ["C", "已知 <i>E</i><sup>θ</sup>[Fe(OH)<sub>3</sub>/Fe(OH)<sub>2</sub>] &lt; 0.77 V，则 Fe(OH)<sub>2</sub> 的还原性弱于 Fe<sup>2+</sup> 的还原性"],
+      ["D", "向硫酸酸化的 FeSO<sub>4</sub> 溶液中加入 (VO<sub>2</sub>)<sub>2</sub>SO<sub>4</sub>，充分反应后滴加 KSCN 溶液，可观察到溶液变红"]
+    ],
+    "correct": "C",
+    "analyze": "【考查点】用标准电极电势比较物质的氧化能力。<br>根据题干信息及表格数据可知，BrO<sub>3</sub><sup>-</sup> 氧化性强于 Cl<sub>2</sub>，即实验室可用 KBrO<sub>3</sub> 与浓盐酸反应制备 Cl<sub>2</sub>，A 项正确；<br>根据题干信息，<i>E</i><sup>θ</sup> 值越高，氧化型物质的氧化能力越强，氧化性强弱顺序：MnO<sub>4</sub><sup>-</sup> &gt; Cl<sub>2</sub> &gt; VO<sub>2</sub><sup>+</sup> &gt; Fe<sup>3+</sup>，B 项正确；<br><i>E</i><sup>θ</sup> 值越低，还原型物质的还原能力越强，<i>E</i><sup>θ</sup>[Fe(OH)<sub>3</sub>/Fe(OH)<sub>2</sub>] &lt; 0.77 V，结合表格数据，说明 Fe(OH)<sub>2</sub> 的还原性强于 Fe<sup>2+</sup> 的还原性，C 项错误；<br>根据表格数据可知，VO<sub>2</sub><sup>+</sup> 可将 Fe<sup>2+</sup> 氧化为 Fe<sup>3+</sup>，反应后滴加 KSCN 溶液，可观察到溶液变红，D 项正确。"
+  },
+  {
+    "code": "双练高考·热考题型1·第1题",
+    "source": "2024·海南卷·1｜高考基础练P010｜解析P072",
+    "question_type": 1,
+    "title": "化学为实现社会可持续发展贡献巨大。下列说法错误的是（　　）",
+    "items": [
+      ["A", "以竹代塑，可减少白色污染"],
+      ["B", "使用人工合成杀虫剂，对环境无影响"],
+      ["C", "无纸化办公，可减少人工合成油墨的使用"],
+      ["D", "使用无磷洗涤剂，可减少水体污染"]
+    ],
+    "correct": "B",
+    "analyze": "【考查点】化学与可持续发展。<br>竹制品代替塑料制品，可减少塑料的使用，减少白色污染，A 项正确；<br>人工合成杀虫剂的主要成分为有机物，有毒，对环境有污染，B 项错误；<br>无纸化办公可减少纸张和油墨的使用，对环境友好，C 项正确；<br>含磷洗涤剂使用后排放到水体中会造成水体富营养化，引起水华和赤潮现象等，故使用无磷洗涤剂可降低水体污染，D 项正确。"
+  },
+  {
+    "code": "双练高考·热考题型1·第2题",
+    "source": "2025·贵州贵阳摸底｜高考基础练P010｜解析P072",
+    "question_type": 1,
+    "title": "“贵阳市信息技术服务产业集群”入选首批国家级战略性新兴产业集群名单，为“强省会”行动和全省经济社会高质量发展提供了强劲动力。下列有关说法正确的是（　　）",
+    "items": [
+      ["A", "第三代半导体材料氮化镓属于合金"],
+      ["B", "“大数据中心”电子设备芯片的主要硅材料是 SiO<sub>2</sub>"],
+      ["C", "在 5G 通信设备制造中有广泛应用的环氧树脂是新型无机非金属材料"],
+      ["D", "高频通信材料中的液晶既具有液体的流动性，又表现出类似晶体的各向异性"]
+    ],
+    "correct": "D",
+    "analyze": "【考查点】化学与科技。<br>第三代半导体材料氮化镓属于无机化合物，A 项错误；<br>“大数据中心”电子设备芯片的主要硅材料是 Si，B 项错误；<br>在 5G 通信设备制造中有广泛应用的环氧树脂是有机高分子材料，C 项错误；<br>高频通信材料中的液晶既具有液体的流动性，又表现出类似晶体的各向异性，D 项正确。"
+  },
+  {
+    "code": "双练高考·热考题型1·第3题",
+    "source": "2024·广西卷·1｜高考基础练P010｜解析P072",
+    "question_type": 1,
+    "title": "《天工开物》记载：软浆车榨蔗汁，一石（dàn）汁下石灰五合，取汁煎糖，冷凝成黑沙，黄泥水淋下成白糖。下列说法错误的是（　　）",
+    "items": [
+      ["A", "石灰可中和蔗汁中的酸性物质"],
+      ["B", "“冷凝成黑沙”是结晶过程"],
+      ["C", "“黄泥水淋下”的目的是脱色"],
+      ["D", "“白糖”的主要成分是葡萄糖"]
+    ],
+    "correct": "D",
+    "analyze": "【考查点】以《天工开物》为载体考查化学知识。<br>石灰具有强碱性，可中和蔗汁中的酸性物质，A 项正确；<br>“冷凝成黑沙”为冷却结晶，B 项正确；<br>“黄泥水淋下”的目的是将“黑沙”变为“白糖”，为脱色，C 项正确；<br>“白糖”从甘蔗中提取，主要成分为蔗糖，D 项错误。"
+  },
+  {
+    "code": "双练高考·热考题型1·第4题",
+    "source": "2024·湖北卷·1｜高考基础练P010｜解析P072",
+    "question_type": 1,
+    "title": "劳动人民的发明创造是中华优秀传统文化的组成部分。下列化学原理描述错误的是（　　）",
+    "items": [
+      ["A", "发明：制墨｜关键操作：松木在窑内焖烧｜化学原理：发生不完全燃烧"],
+      ["B", "发明：陶瓷｜关键操作：黏土高温烧结｜化学原理：形成新的化学键"],
+      ["C", "发明：造纸｜关键操作：草木灰水浸泡树皮｜化学原理：促进纤维素溶解"],
+      ["D", "发明：火药｜关键操作：硫黄、硝石和木炭混合，点燃｜化学原理：发生氧化还原反应"]
+    ],
+    "correct": "C",
+    "analyze": "【考查点】化学与传统文化。<br>根据松木在窑内焖烧可知，燃烧时空气的量不足，松木发生不完全燃烧，A 正确；<br>黏土烧成陶瓷的过程中有化学变化发生，因此有新的化学键形成，B 正确；<br>用草木灰水（主要成分为碳酸钾，水解使溶液呈碱性）浸泡树皮可促进木质素的溶解，纤维素不溶于水，在碱性条件下不水解，故 C 错误；<br>火药点燃时发生反应的化学方程式为 2KNO<sub>3</sub> + S + 3C ==(点燃)== K<sub>2</sub>S + N<sub>2</sub>↑ + 3CO<sub>2</sub>↑，是氧化还原反应，D 正确。"
+  },
+  {
+    "code": "双练高考·热考题型1·第5题",
+    "source": "2025·豫西北教研联盟检测｜高考基础练P010｜解析P072",
+    "question_type": 1,
+    "title": "化学与生产、生活密切相关。下列说法正确的是（　　）",
+    "items": [
+      ["A", "腈纶织物可广泛用作衣物和床上用品"],
+      ["B", "农田使用铵态氮肥要深施覆土，以防止氮肥被氧化"],
+      ["C", "维生素 C、亚硝酸钠均可作为食品添加剂中的营养强化剂"],
+      ["D", "在牙膏中添加氟化物可起到预防龋齿作用，原因是氟化物具有氧化性可杀菌"]
+    ],
+    "correct": "A",
+    "analyze": "【考查点】化学与生产、生活。<br>腈纶为人造纤维，质地柔软结实，其织物可广泛用作衣物和床上用品，A 项正确；<br>农田使用铵态氮肥要深施覆土，目的是防止产生的 NH<sub>3</sub> 逸出，一般情况下，氮肥不会被氧化，B 项错误；<br>维生素 C 可作为食品添加剂中的营养强化剂，亚硝酸钠可作为食品防腐剂，C 项错误；<br>牙膏中氟化物预防龋齿的原理是将牙釉质中的 Ca<sub>5</sub>(PO<sub>4</sub>)<sub>3</sub>OH 转化为更难溶的 Ca<sub>5</sub>(PO<sub>4</sub>)<sub>3</sub>F，化学方程式为 Ca<sub>5</sub>(PO<sub>4</sub>)<sub>3</sub>OH(s) + F<sup>-</sup>(aq) ⇌ Ca<sub>5</sub>(PO<sub>4</sub>)<sub>3</sub>F(s) + OH<sup>-</sup>(aq)，该原理与氧化杀菌无关，D 项错误。"
+  },
+  {
+    "code": "双练高考·热考题型1·第6题",
+    "source": "2025·广东惠州调研｜高考基础练P010｜解析P072",
+    "question_type": 1,
+    "title": "美食文化是中华灿烂文明的一部分，讲究“色香味形”。下列说法正确的是（　　）",
+    "items": [
+      ["A", "蒸鱼时加少许料酒和食醋提香，是由于酒和醋发生酯化反应生成酯"],
+      ["B", "做红烧肉时通常用老抽上色，老抽的焦糖色是因为葡萄糖水解形成的"],
+      ["C", "烹煮食物的后期加入食盐调味，能避免 NaCl 长时间受热而分解"],
+      ["D", "煎炸食物前加入少许淀粉塑形，淀粉和纤维素是同分异构体"]
+    ],
+    "correct": "A",
+    "analyze": "【考查点】化学与生活。<br>蒸鱼时加入少许料酒和食醋提香，是由于料酒中的 CH<sub>3</sub>CH<sub>2</sub>OH 和醋中的 CH<sub>3</sub>COOH 发生酯化反应生成具有香味的乙酸乙酯，A 项正确；<br>葡萄糖是单糖（关键点），不能发生水解反应，B 项错误；<br>烹煮食物的后期加入食盐调味，能避免 KIO<sub>3</sub> 长时间受热而分解，C 项错误；<br>淀粉和纤维素的化学式均为 (C<sub>6</sub>H<sub>10</sub>O<sub>5</sub>)<sub><i>n</i></sub>，由于 <i>n</i> 值不同，二者均为混合物，不互为同分异构体（易错点：互为同分异构体的物质是化合物），D 项错误。"
+  },
+  {
+    "code": "双练高考·热考题型1·第7题",
+    "source": "2025·湖北黄冈调研｜高考基础练P010｜解析P072",
+    "question_type": 1,
+    "title": "劳动才能创造价值。下列职业的工作内容以及工作实例描述不恰当的是（　　）",
+    "items": [
+      ["A", "职业：化工工程师｜工作内容（之一）：医药开发｜工作实例：长效缓释降压药制备：将高分子与药物混合压成黏结性很强的片剂"],
+      ["B", "职业：科技考古研究员｜工作内容（之一）：文物断代｜工作实例：用 <sup>14</sup>C 断代法测定曾侯乙编钟的铸造年代"],
+      ["C", "职业：环境保护工程师｜工作内容（之一）：环境监测｜工作实例：用滴定法测定湖水中氨氮含量"],
+      ["D", "职业：测试工程师｜工作内容（之一）：材料测试｜工作实例：用高精度化学检测仪器检测武钢出厂钢材的元素含量"]
+    ],
+    "correct": "B",
+    "analyze": "【考查点】各职业的工作内容及工作实例描述的判断。<br>将高分子材料与药物混合压成黏结性很强的片剂，该片剂可缓慢降解，以达到缓释效果，A 不符合题意；<br><sup>14</sup>C 断代法利用死亡生物体内 <sup>14</sup>C 不断衰变的原理对文物进行年代检测，曾侯乙编钟属于青铜器，不能用 <sup>14</sup>C 断代法测定曾侯乙编钟的铸造年代，B 符合题意；<br>滴定法测湖水中氨氮含量时，先调节水样的 pH，加入碱性物质使水样呈弱碱性，然后加热蒸馏释放出氨，并用酸溶液吸收产生的 NH<sub>3</sub>，再用标准溶液滴定剩余的酸，通过测量 NH<sub>3</sub> 消耗的酸的量来计算湖水中氨氮的含量，C 不符合题意；<br>测试工程师在进行材料测试时，可以用高精度化学检测仪器检测钢材的元素含量，D 不符合题意。"
+  },
+  {
+    "code": "双练高考·热考题型2·第1题",
+    "source": "2023·北京卷·16节选｜高考基础练P011｜解析P072",
+    "question_type": 5,
+    "title": "（2 分）尿素 [CO(NH<sub>2</sub>)<sub>2</sub>] 合成的发展体现了化学科学与技术的不断进步。十九世纪初，用氰酸银（AgOCN）与 NH<sub>4</sub>Cl 在一定条件下反应制得 CO(NH<sub>2</sub>)<sub>2</sub>，实现了由无机物到有机物的合成。该反应的化学方程式是<u>　　　　　　　　　　　　</u>。",
+    "items": [],
+    "correct": "AgOCN + NH<sub>4</sub>Cl === CO(NH<sub>2</sub>)<sub>2</sub> + AgCl（2 分）",
+    "analyze": "【命题立意】考查陌生反应方程式的书写。<br>【解题思路】根据题中信息和元素守恒分析，可知 AgOCN 和氯化铵反应生成尿素和氯化银，由原子守恒可配平反应的化学方程式。"
+  },
+  {
+    "code": "双练高考·热考题型2·第2题",
+    "source": "2025·豫西北教研联盟检测｜高考基础练P011｜解析P072",
+    "question_type": 5,
+    "title": "（4 分）利用 SiCl<sub>4</sub> 对废弃的锂离子电池正极材料 LiCoO<sub>2</sub> 进行氯化处理并再生的一种工艺流程如图所示。<br>“烧渣”是 LiCl、CoCl<sub>2</sub> 和 SiO<sub>2</sub> 的混合物，则“氯化焙烧”过程中发生反应的化学方程式为<u>　　　　　　　　　　　　</u>。<br>“氯化焙烧”后剩余的 SiCl<sub>4</sub> 应先除去，否则水浸时会产生大量烟雾，用化学方程式表示其形成原因为<u>　　　　　　　　　　　　</u>。",
+    "items": [],
+    "correct": "（每空 2 分）4LiCoO<sub>2</sub> + 3SiCl<sub>4</sub> ==(焙烧)== 4LiCl + 4CoCl<sub>2</sub> + 3SiO<sub>2</sub> + O<sub>2</sub>↑<br>SiCl<sub>4</sub> + 3H<sub>2</sub>O === 4HCl↑ + H<sub>2</sub>SiO<sub>3</sub>↓",
+    "analyze": "【命题立意】考查新情境下陌生反应方程式的书写。<br>【解题思路】流程图中“氯化焙烧”时加入的物质为 LiCoO<sub>2</sub>、SiCl<sub>4</sub>，生成物有氧气和烧渣，结合“烧渣”的成分可写出“氯化焙烧”过程中发生反应的化学方程式为 4LiCoO<sub>2</sub> + 3SiCl<sub>4</sub> ==(焙烧)== 4LiCl + 4CoCl<sub>2</sub> + 3SiO<sub>2</sub> + O<sub>2</sub>↑。<br>水浸时会产生大量烟雾，说明 SiCl<sub>4</sub> 水解时有 HCl 生成，该反应的化学方程式为 SiCl<sub>4</sub> + 3H<sub>2</sub>O === 4HCl↑ + H<sub>2</sub>SiO<sub>3</sub>↓。",
+    "crop": ["p172.jpg", [0.06, 0.325, 0.492, 0.528]]
+  },
+  {
+    "code": "双练高考·热考题型2·第3题",
+    "source": "2024·浙江卷6月·18改编｜高考基础练P011｜解析P072-P073",
+    "question_type": 5,
+    "title": "（10 分）矿物资源的综合利用有多种方法，如铅锌矿（主要成分为 PbS、ZnS）的利用有火法和电解法等。<br>已知：①PbCl<sub>2</sub>(s) ⇌(热水/冷却) PbCl<sub>2</sub>(aq) ⇌(HCl) H<sub>2</sub>[PbCl<sub>4</sub>]；<br>②电解前后 ZnS 总量不变；③AgF 易溶于水。<br>请回答：<br>（1）根据富氧煅烧（在空气流中煅烧）和通电电解（如图 1、图 2）的结果，PbS 中硫元素体现的性质是<u>　　　　</u>（选填“氧化性”“还原性”“酸性”“热稳定性”之一）。产物 B 中有少量 Pb<sub>3</sub>O<sub>4</sub>，该物质可溶于浓盐酸，Pb 元素转化为 [PbCl<sub>4</sub>]<sup>2-</sup>，写出该反应的化学方程式<u>　　　　　　　　　　　　</u>；<br>从该反应液中提取 PbCl<sub>2</sub> 的步骤如下：加热条件下，加入<u>　　　　</u>（填一种反应试剂），充分反应，趁热过滤，冷却结晶，得到产品。<br>（2）下列说法正确的是<u>　　　　</u>。<br>A. 电解池中发生的总反应是 PbS === Pb + S（反应条件省略）<br>B. 产物 B 主要是铅氧化物与锌氧化物<br>C. 1 mol 化合物 C 在水溶液中最多可中和 2 mol NaOH<br>D. ClF 的氧化性弱于 Cl<sub>2</sub><br>（3）D 的结构如图 3 所示（X = F 或 Cl）。<br>设计实验先除去样品 D 中的硫元素，再用除去硫元素后的溶液探究 X 为何种元素。<br>①实验方案：取 D 的溶液，加入足量 NaOH 溶液，加热充分反应，然后<u>　　　　　　　　　　　　</u>。<br>②写出 D（用 HSO<sub>3</sub>X 表示）的溶液与足量 NaOH 溶液反应的化学方程式<u>　　　　　　　　　　　　</u>。",
+    "items": [],
+    "correct": "（除标明外，每空 2 分）<br>（1）还原性（1 分）　Pb<sub>3</sub>O<sub>4</sub> + 14HCl(浓) === 3H<sub>2</sub>[PbCl<sub>4</sub>] + Cl<sub>2</sub>↑ + 4H<sub>2</sub>O　PbO 或 Pb(OH)<sub>2</sub> 或 PbCO<sub>3</sub><br>（2）AB（1 分）<br>（3）①加入 Ba(NO<sub>3</sub>)<sub>2</sub> 或 Ba(OH)<sub>2</sub> 溶液，过滤取上层清液，加入硝酸酸化的 AgNO<sub>3</sub> 溶液，若产生白色沉淀，则有 Cl<sup>-</sup>，反之则有 F<sup>-</sup>　②HSO<sub>3</sub>X + 3NaOH === Na<sub>2</sub>SO<sub>4</sub> + NaX + 2H<sub>2</sub>O",
+    "analyze": "【命题立意】考查火法和电解法综合利用铅锌矿。<br>【解题思路】（1）由题图知，电解池中阴极上 Pb<sup>2+</sup> 得电子转化为 Pb，阳极上 Fe<sup>2+</sup> 被氧化为 Fe<sup>3+</sup>，结合已知②知，在电解液中，Fe<sup>3+</sup> 被 PbS 还原为 Fe<sup>2+</sup>，PbS 被氧化生成 Pb<sup>2+</sup> 和 S，结合富氧煅烧（在空气流中煅烧）时生成了 SO<sub>2</sub> 知，PbS 中硫元素体现的性质是还原性；Pb<sub>3</sub>O<sub>4</sub> 转化为 [PbCl<sub>4</sub>]<sup>2-</sup> 时 Pb 的化合价降低，被还原，则 Cl<sup>-</sup> 应被氧化为 Cl<sub>2</sub>，根据元素守恒及得失电子守恒知，该反应的化学方程式为 Pb<sub>3</sub>O<sub>4</sub> + 14HCl(浓) === 3H<sub>2</sub>[PbCl<sub>4</sub>] + Cl<sub>2</sub>↑ + 4H<sub>2</sub>O；由已知①知，从该反应液中提取 PbCl<sub>2</sub>，即使平衡逆向移动，可通过消耗 HCl 达到该目的，为避免引入杂质，加热条件下，加入 PbO、Pb(OH)<sub>2</sub>、PbCO<sub>3</sub> 均可行。<br>（2）由上述分析知，电解池中的总反应可表达为 PbS === Pb + S，A 正确；根据元素守恒分析，产物 B 主要是铅氧化物与锌氧化物，B 正确；化合物 C 由 SO<sub>2</sub> 与 ClF 等物质的量反应生成，根据各元素的成键特点知化合物 C 应是如图所示结构（SO<sub>2</sub>ClF），则 1 mol 化合物 C 在水溶液中可水解生成 1 mol H<sub>2</sub>SO<sub>4</sub>、1 mol HF、1 mol HCl，则最多可中和 4 mol NaOH，C 错误；ClF 中 Cl 呈 +1 价，更容易得电子，因此 ClF 的氧化性强于 Cl<sub>2</sub>，D 错误。<br>（3）①探究 X 为何种元素，即探究溶液中是否存在 Cl<sup>-</sup> 或 F<sup>-</sup>，加入 NaOH 溶液加热充分反应后，硫元素转化为 SO<sub>4</sub><sup>2-</sup>，故先加入 Ba(NO<sub>3</sub>)<sub>2</sub> 或 Ba(OH)<sub>2</sub> 溶液除去 SO<sub>4</sub><sup>2-</sup>，结合已知③知，过滤后取上层清液，再加入硝酸酸化的 AgNO<sub>3</sub> 溶液，若产生白色沉淀，则有 Cl<sup>-</sup>，反之则有 F<sup>-</sup>。<br>②D 水解生成 H<sub>2</sub>SO<sub>4</sub> 和 HX，则与足量 NaOH 溶液反应的化学方程式为 HSO<sub>3</sub>X + 3NaOH === Na<sub>2</sub>SO<sub>4</sub> + NaX + 2H<sub>2</sub>O。",
+    "crops": [
+      ["p172.jpg", [0.525, 0.252, 0.95, 0.388]],
+      ["p172.jpg", [0.57, 0.388, 0.90, 0.522]],
+      ["p172.jpg", [0.680, 0.675, 0.788, 0.755]]
+    ],
+    "analyze_crops": [
+      ["p396.jpg", [0.163, 0.298, 0.232, 0.365]]
+    ]
+  },
+  {
+    "code": "双练高考·专题一综合·第1题",
+    "source": "2024·重庆卷·1｜高考基础练P012｜解析P073",
+    "question_type": 1,
+    "title": "“五味调和百味香”，下列调味品（如图所示）的有效成分表达错误的是（　　）",
+    "items": [
+      ["A", "白砂糖：C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>"],
+      ["B", "食盐：NaCl"],
+      ["C", "白醋：醋酸"],
+      ["D", "味精：谷氨酸钠"]
+    ],
+    "correct": "A",
+    "analyze": "【考查点】化学与生活。<br>白砂糖的有效成分为蔗糖（C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>），A 项错误；<br>精制食盐的有效成分为 NaCl，B 项正确；<br>白醋的有效成分为醋酸，C 项正确；<br>味精的有效成分为谷氨酸钠，D 项正确。",
+    "crop": ["p173.jpg", [0.08, 0.155, 0.47, 0.270]]
+  },
+  {
+    "code": "双练高考·专题一综合·第2题",
+    "source": "2025·广东惠州调研｜高考基础练P012｜解析P073",
+    "question_type": 1,
+    "title": "我国科技发展迅猛，与化学家们的功劳密不可分。下列说法正确的是（　　）",
+    "items": [
+      ["A", "新能源半导体的新核“芯”碳化硅，属于分子晶体"],
+      ["B", "飞船返回舱表层材料中的玻璃纤维属于天然有机高分子材料"],
+      ["C", "长征五号遥八运载火箭使用了煤油液氧推进剂，煤油是纯净物"],
+      ["D", "天宫空间站使用石墨烯存储器，石墨烯与足球烯（C<sub>60</sub>）互为同素异形体"]
+    ],
+    "correct": "D",
+    "analyze": "【考查点】化学与科技。<br>碳化硅属于共价晶体，A 项错误；<br>玻璃纤维属于无机非金属材料，B 项错误；<br>煤油是混合物，C 项错误；<br>石墨烯与足球烯为碳元素的不同单质，互为同素异形体，D 项正确。"
+  },
+  {
+    "code": "双练高考·专题一综合·第3题",
+    "source": "2025·山西运城调研｜高考基础练P012｜解析P073",
+    "question_type": 1,
+    "title": "室温下，下列离子在指定溶液中能大量共存的是（　　）",
+    "items": [
+      ["A", "在 KNO<sub>3</sub> 溶液中：MnO<sub>4</sub><sup>-</sup>、OH<sup>-</sup>、Zn<sup>2+</sup>、Fe<sup>2+</sup>"],
+      ["B", "在 FeCl<sub>3</sub> 溶液中：SO<sub>4</sub><sup>2-</sup>、SCN<sup>-</sup>、Mg<sup>2+</sup>、NH<sub>4</sub><sup>+</sup>"],
+      ["C", "在 AlCl<sub>3</sub> 溶液中：Na<sup>+</sup>、K<sup>+</sup>、HCO<sub>3</sub><sup>-</sup>、NO<sub>3</sub><sup>-</sup>"],
+      ["D", "在稀盐酸中：NO<sub>3</sub><sup>-</sup>、SO<sub>4</sub><sup>2-</sup>、Na<sup>+</sup>、K<sup>+</sup>"]
+    ],
+    "correct": "D",
+    "analyze": "【考查点】指定溶液中离子共存的判断。<br>KNO<sub>3</sub> 溶液中，OH<sup>-</sup> 和 Zn<sup>2+</sup>、Fe<sup>2+</sup> 反应会生成沉淀，且 MnO<sub>4</sub><sup>-</sup> 具有氧化性，Fe<sup>2+</sup> 具有还原性，能发生氧化还原反应，不能大量共存，A 项错误；<br>在 FeCl<sub>3</sub> 溶液中，Fe<sup>3+</sup> 和 SCN<sup>-</sup> 会反应生成红色的 Fe(SCN)<sub>3</sub>，不能大量共存，B 项错误；<br>在 AlCl<sub>3</sub> 溶液中，HCO<sub>3</sub><sup>-</sup> 和 Al<sup>3+</sup> 会发生相互促进的水解反应生成氢氧化铝沉淀和二氧化碳，不能大量共存，C 项错误；<br>在稀盐酸中，NO<sub>3</sub><sup>-</sup>、SO<sub>4</sub><sup>2-</sup>、Na<sup>+</sup>、K<sup>+</sup> 之间不发生反应，可以大量共存，D 项正确。"
+  },
+  {
+    "code": "双练高考·专题一综合·第4题",
+    "source": "2025·天星原创｜高考基础练P012｜解析P073",
+    "question_type": 1,
+    "title": "锗化合物具有抗氧化和抗炎特性，部分含锗化合物间存在如下转化关系（如图所示），下列说法错误的是（　　）",
+    "items": [
+      ["A", "金属锗可用作半导体材料"],
+      ["B", "GeS 与发烟硝酸反应过程中，氧化剂与还原剂的物质的量之比为 10∶1"],
+      ["C", "GeO<sub>2</sub> 与 GeCl<sub>4</sub> 之间的转化为可逆反应"],
+      ["D", "COCl<sub>2</sub> 分子的空间结构为平面三角形"]
+    ],
+    "correct": "C",
+    "analyze": "【考查点】结合含锗化合物间的转化考查氧化还原反应等。<br>金属锗可用作半导体材料，A 正确；<br>GeS 与发烟硝酸反应时，+2 价 Ge 被氧化为 +4 价，-2 价 S 被氧化为 +6 价，+5 价 N 被还原为 +4 价，则氧化剂与还原剂的物质的量之比为 10∶1，B 正确；<br>可逆反应必须条件相同，GeO<sub>2</sub> 与 GeCl<sub>4</sub> 之间的转化不属于可逆反应，C 错误；<br>COCl<sub>2</sub> 分子中 C 原子价层电子对数为 3，孤电子对数为 0，COCl<sub>2</sub> 的空间结构为平面三角形（易错：成键电子对一样时空间结构才是平面正三角形），D 正确。",
+    "crop": ["p173.jpg", [0.09, 0.832, 0.485, 0.875]]
+  },
+  {
+    "code": "双练高考·专题一综合·第5题",
+    "source": "2025·湖北黄冈调研｜高考基础练P012｜解析P073",
+    "question_type": 1,
+    "title": "下列化学学科学习方法的运用或相关描述存在错误的是（　　）",
+    "items": [
+      ["A", "已知：S + Fe ==(△)== FeS｜方法：类比｜结论：S + 2Cu ==(△)== Cu<sub>2</sub>S"],
+      ["B", "已知：酸碱质子理论：酸是质子的给予体，而碱是质子的接受体｜方法：模型｜结论：H<sub>2</sub>O 既可作酸又可作碱"],
+      ["C", "已知：可发生反应：2C + SiO<sub>2</sub> ==(高温)== Si + 2CO↑｜方法：推理｜结论：还原性：C &gt; Si"],
+      ["D", "已知：BeO 可发生反应：BeO + 2H<sup>+</sup> === Be<sup>2+</sup> + H<sub>2</sub>O，BeO + H<sub>2</sub>O + 2OH<sup>-</sup> === [Be(OH)<sub>4</sub>]<sup>2-</sup>｜方法：分类｜结论：BeO 属于两性氧化物"]
+    ],
+    "correct": "C",
+    "analyze": "【考查点】物质性质等。<br>硫的氧化性较弱，将铁氧化成硫化亚铁，类比可知硫可将铜氧化为硫化亚铜，A 正确；<br>水既是质子的给予体又是质子的接受体（关键点：水既能提供 H<sup>+</sup>，也能结合 H<sup>+</sup> 形成 H<sub>3</sub>O<sup>+</sup>），所以水既可作酸又可作碱，B 正确；<br>高温下，C 与 SiO<sub>2</sub> 反应生成气态 CO，CO 能够脱离反应体系，使反应顺利进行，符合“高沸点物质制备低沸点物质”的规律，不能说明 C 的还原性强于 Si，C 错误；<br>BeO 既可以和酸反应生成 Be<sup>2+</sup> 和水，也可以和碱反应生成 [Be(OH)<sub>4</sub>]<sup>2-</sup>，故 BeO 为两性氧化物，D 正确。"
+  },
+  {
+    "code": "双练高考·专题一综合·第6题",
+    "source": "2025·安徽六校教育研究会测试｜高考基础练P012｜解析P073",
+    "question_type": 1,
+    "title": "下列离子方程式与化学事实相符的是（　　）",
+    "items": [
+      ["A", "使用含氟牙膏预防龋齿：Ca<sub>5</sub>(PO<sub>4</sub>)<sub>3</sub>OH(s) + F<sup>-</sup>(aq) ⇌ Ca<sub>5</sub>(PO<sub>4</sub>)<sub>3</sub>F(s) + OH<sup>-</sup>(aq)"],
+      ["B", "向澄清的苯酚钠溶液中通入少量 CO<sub>2</sub> 气体：2C<sub>6</sub>H<sub>5</sub>O<sup>-</sup> + H<sub>2</sub>O + CO<sub>2</sub> === 2C<sub>6</sub>H<sub>5</sub>OH + CO<sub>3</sub><sup>2-</sup>（结构简式见题图）"],
+      ["C", "乙醇钠的水溶液显强碱性：CH<sub>3</sub>CH<sub>2</sub>O<sup>-</sup> + H<sub>2</sub>O ⇌ CH<sub>3</sub>CH<sub>2</sub>OH + OH<sup>-</sup>"],
+      ["D", "用新制的氢氧化铜悬浊液检验乙醛分子中的醛基：CH<sub>3</sub>CHO + 2Cu(OH)<sub>2</sub> ==(△)== Cu<sub>2</sub>O↓ + CH<sub>3</sub>COOH + 2H<sub>2</sub>O"]
+    ],
+    "correct": "A",
+    "analyze": "【考查点】离子方程式的正误判断。<br>使用含氟牙膏可以使牙齿中易溶于酸的羟基磷灰石转化为难溶于酸的氟磷灰石，离子方程式为 Ca<sub>5</sub>(PO<sub>4</sub>)<sub>3</sub>OH(s) + F<sup>-</sup>(aq) ⇌ Ca<sub>5</sub>(PO<sub>4</sub>)<sub>3</sub>F(s) + OH<sup>-</sup>(aq)，A 项正确；<br>酸性：H<sub>2</sub>CO<sub>3</sub> &gt; 苯酚 &gt; HCO<sub>3</sub><sup>-</sup>（常考规律），向澄清的苯酚钠溶液中通入少量 CO<sub>2</sub> 气体，反应的离子方程式为 C<sub>6</sub>H<sub>5</sub>O<sup>-</sup> + H<sub>2</sub>O + CO<sub>2</sub> === C<sub>6</sub>H<sub>5</sub>OH + HCO<sub>3</sub><sup>-</sup>（结构简式见解析图），B 项错误；<br>乙醇钠的水溶液显强碱性，发生反应：CH<sub>3</sub>CH<sub>2</sub>O<sup>-</sup> + H<sub>2</sub>O === CH<sub>3</sub>CH<sub>2</sub>OH + OH<sup>-</sup>，C 项错误；<br>用新制的氢氧化铜悬浊液检验乙醛分子中的醛基需在碱性环境中进行，则 CH<sub>3</sub>CHO 最终转化为 CH<sub>3</sub>COO<sup>-</sup>（易错点），离子方程式为 CH<sub>3</sub>CHO + 2Cu(OH)<sub>2</sub> + OH<sup>-</sup> ==(△)== CH<sub>3</sub>COO<sup>-</sup> + Cu<sub>2</sub>O↓ + 3H<sub>2</sub>O，D 项错误。",
+    "crop": ["p173.jpg", [0.56, 0.742, 0.95, 0.812]],
+    "analyze_crops": [
+      ["p396.jpg", [0.49, 0.210, 0.95, 0.305]]
+    ]
+  }
+]

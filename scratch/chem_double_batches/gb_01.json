@@ -1,0 +1,501 @@
+[
+  {
+    "code": "双练高考·考点1·第1题",
+    "source": "2024·河北卷·1｜高考基础练P001｜解析P067",
+    "question_type": 1,
+    "title": "燕赵大地历史悠久，文化灿烂。对下列河北博物院馆藏文物的说法错误的是",
+    "items": [
+      ["A", "青铜铺首主要成分是铜锡合金"],
+      ["B", "透雕白玉璧主要成分是硅酸盐"],
+      ["C", "石质浮雕主要成分是碳酸钙"],
+      ["D", "青花釉里红瓷盖罐主要成分是硫酸钙"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>河北博物院部分馆藏文物的主要成分<br>青花釉里红瓷盖罐的主要材料为陶瓷，陶瓷的主要成分是硅酸盐，D 错误。",
+    "crop": ["p162.jpg", [0.06, 0.325, 0.48, 0.535]]
+  },
+  {
+    "code": "双练高考·考点1·第1-1题",
+    "source": "2025·广东惠州调研｜高考基础练P001｜解析P067",
+    "question_type": 1,
+    "title": "<b>[拓展变式 · 变素材·考查不同文物]</b> 中华民族有着深厚的艺术文化底蕴，下列主要材质不属于有机高分子材料的是",
+    "items": [
+      ["A", "宋蜡染百褶裙"],
+      ["B", "潮阳剪纸"],
+      ["C", "唐兽首玛瑙杯"],
+      ["D", "唐王右丞诗集"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>文物主要材质的分类<br>宋蜡染百褶裙的材质为丝绸，其主要成分为蛋白质，属于有机高分子材料，A 项不符合题意；潮阳剪纸的主要成分为纤维素，属于有机高分子材料，B 项不符合题意；唐兽首玛瑙杯的主要成分为二氧化硅，属于无机非金属材料，C 项符合题意；唐王右丞诗集的主要成分为纤维素，属于有机高分子材料，D 项不符合题意。",
+    "crop": ["p162.jpg", [0.055, 0.715, 0.475, 0.952]]
+  },
+  {
+    "code": "双练高考·考点1·第2题",
+    "source": "2025·豫西北教研联盟检测｜高考基础练P001｜解析P067",
+    "question_type": 1,
+    "title": "下列物质分类组合正确的是<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>选项</th><th>碱</th><th>电解质</th><th>混合物</th><th>碱性氧化物</th></tr><tr><td>A</td><td>苛性钾</td><td>乙醇</td><td>胆矾</td><td>Al<sub>2</sub>O<sub>3</sub></td></tr><tr><td>B</td><td>纯碱</td><td>小苏打</td><td>液氯</td><td>Mn<sub>2</sub>O<sub>7</sub></td></tr><tr><td>C</td><td>烧碱</td><td>H<sub>2</sub>O</td><td>Fe(OH)<sub>3</sub> 胶体</td><td>MgO</td></tr><tr><td>D</td><td>熟石灰</td><td>CaCO<sub>3</sub></td><td>水煤气</td><td>Na<sub>2</sub>O<sub>2</sub></td></tr></table>",
+    "items": [
+      ["A", "碱：苛性钾；电解质：乙醇；混合物：胆矾；碱性氧化物：Al<sub>2</sub>O<sub>3</sub>"],
+      ["B", "碱：纯碱；电解质：小苏打；混合物：液氯；碱性氧化物：Mn<sub>2</sub>O<sub>7</sub>"],
+      ["C", "碱：烧碱；电解质：H<sub>2</sub>O；混合物：Fe(OH)<sub>3</sub> 胶体；碱性氧化物：MgO"],
+      ["D", "碱：熟石灰；电解质：CaCO<sub>3</sub>；混合物：水煤气；碱性氧化物：Na<sub>2</sub>O<sub>2</sub>"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>物质分类<br>乙醇是非电解质，胆矾的化学式是 CuSO<sub>4</sub>·5H<sub>2</sub>O，属于纯净物，Al<sub>2</sub>O<sub>3</sub> 是两性氧化物，A 项错误；纯碱是碳酸钠，属于盐，液氯是单质氯的液体状态，是纯净物，Mn<sub>2</sub>O<sub>7</sub> 是酸性氧化物，B 项错误；Na<sub>2</sub>O<sub>2</sub> 是过氧化物，与水反应不仅生成氢氧化钠，还生成氧气，不属于碱性氧化物，D 项错误。<br><b>【易错警示】</b>物质的俗名及成分：纯碱 Na<sub>2</sub>CO<sub>3</sub>，烧碱 NaOH，熟石灰 Ca(OH)<sub>2</sub>，小苏打 NaHCO<sub>3</sub>，水煤气 CO、H<sub>2</sub>。"
+  },
+  {
+    "code": "双练高考·考点1·第3题",
+    "source": "2025·广东广州调研｜高考基础练P001｜解析P067",
+    "question_type": 1,
+    "title": "<b>[新情境·巴黎奥运会]</b> 在巴黎奥运会舞台上，科技与体育双向奔赴，释放更加迷人的魅力。下列说法不正确的是",
+    "items": [
+      ["A", "比赛场馆 100% 使用可再生能源供电，可减少碳排放量"],
+      ["B", "中国队领奖服采用的环保再生纤维材料为有机高分子材料"],
+      ["C", "乒乓球台可变灯光系统的控制芯片主要成分为 SiO<sub>2</sub>"],
+      ["D", "生产橡胶弹性地板的原料天然橡胶是异戊二烯的聚合物"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>以巴黎奥运会为载体考查物质的成分与分类<br>比赛场馆使用可再生能源能减少 CO<sub>2</sub> 的排放量，A 项正确；领奖服所用的环保再生纤维材料属于有机高分子材料，B 项正确；乒乓球台可变灯光系统的控制芯片主要成分为 Si，C 项错误；天然橡胶的主要成分聚异戊二烯属于天然高分子化合物，其单体为异戊二烯，D 项正确。"
+  },
+  {
+    "code": "双练高考·考点1·第4题",
+    "source": "2025·山东名校考试｜高考基础练P001｜解析P067",
+    "question_type": 1,
+    "title": "下列叙述不涉及化学变化的是",
+    "items": [
+      ["A", "胆矾失去结晶水"],
+      ["B", "石油的分馏"],
+      ["C", "铁在浓硝酸中钝化"],
+      ["D", "石墨人工转化为金刚石"]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>物质变化类型的判断<br>胆矾失去结晶水，有新物质生成，涉及化学变化，A 项不符合题意；石油的分馏是利用石油中各组分沸点不同将其分离，没有新物质生成，不涉及化学变化，B 项符合题意；铁在浓硝酸中钝化，生成致密的保护膜，阻止浓硝酸与铁接触，有新物质生成，涉及化学变化，C 项不符合题意；石墨人工转化为金刚石，碳的成键结构发生了变化，有新物质生成，涉及化学变化，D 项不符合题意。"
+  },
+  {
+    "code": "双练高考·考点1·第5题",
+    "source": "2024·甘肃卷·3｜高考基础练P002｜解析P067",
+    "question_type": 1,
+    "title": "化学与生活息息相关，下列对应关系错误的是<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>选项</th><th>物质</th><th>性质</th><th>用途</th></tr><tr><td>A</td><td>次氯酸钠</td><td>氧化性</td><td>衣物漂白</td></tr><tr><td>B</td><td>氢气</td><td>可燃性</td><td>制作燃料电池</td></tr><tr><td>C</td><td>聚乳酸</td><td>生物可降解性</td><td>制作一次性餐具</td></tr><tr><td>D</td><td>活性炭</td><td>吸附性</td><td>分解室内甲醛</td></tr></table>",
+    "items": [
+      ["A", "次氯酸钠：氧化性，用于衣物漂白"],
+      ["B", "氢气：可燃性，用于制作燃料电池"],
+      ["C", "聚乳酸：生物可降解性，用于制作一次性餐具"],
+      ["D", "活性炭：吸附性，用于分解室内甲醛"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>物质的性质与用途<br>NaClO 具有氧化性，可用于衣物漂白，A 项正确；氢气能被氧气氧化，具有可燃性，可以用于制作燃料电池，B 项正确；聚乳酸具有生物可降解性，对环境污染小，可以制作一次性餐具，C 项正确；活性炭具有吸附性，可吸附甲醛等有害气体，但无法分解甲醛，D 项错误。"
+  },
+  {
+    "code": "双练高考·考点1·第5-1题",
+    "source": "2025·贵州贵阳摸底｜高考基础练P002｜解析P067",
+    "question_type": 1,
+    "title": "<b>[拓展变式 · 变形式·表格形式变为叙述形式]</b> 物质的性质与用途密切相关。下列有关说法正确的是",
+    "items": [
+      ["A", "氢氟酸具有强酸性，可用于雕刻玻璃"],
+      ["B", "铁粉具有较强还原性，可用作食品的抗氧化剂"],
+      ["C", "明矾水解生成胶体，可用于水体的净化和消毒"],
+      ["D", "氮气性质稳定，可用作工业冶炼金属镁的保护气"]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>物质的性质与用途<br>氢氟酸为弱酸，用于雕刻玻璃时发生反应：SiO<sub>2</sub> + 4HF === SiF<sub>4</sub>↑ + 2H<sub>2</sub>O，A 项错误；铁粉具有较强还原性，能吸收空气中的氧气，可用作食品的抗氧化剂，B 项正确；明矾中的 Al<sup>3+</sup> 发生水解生成氢氧化铝胶体，能吸附水中悬浮物质，可用于水体的净化，但不能用于水体的消毒，C 项错误；氮气与 Mg 在加热时反应生成 Mg<sub>3</sub>N<sub>2</sub>，不能用作工业冶炼金属镁的保护气，D 项错误。"
+  },
+  {
+    "code": "双练高考·考点1·第6题",
+    "source": "2025·福建漳州质检｜高考基础练P002｜解析P067",
+    "question_type": 1,
+    "title": "《本草纲目》富载中医药文化和科学知识。其中记载“冬月灶中所烧薪柴之灰。令人以灰淋汁，取碱浣衣”。下列有关解释错误的是",
+    "items": [
+      ["A", "“烧薪柴”主要是纤维素等有机物的燃烧"],
+      ["B", "“薪柴之灰”可作农用肥，但不与铵态氮肥混用"],
+      ["C", "“以灰淋汁”所涉及的分离操作有溶解、分液"],
+      ["D", "“取碱浣衣”与酯的水解有关"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>以《本草纲目》为载体考查物质的性质及应用等<br>“薪柴”的主要成分为纤维素，所以“烧薪柴”主要是纤维素等有机物的燃烧，A 项正确；“薪柴之灰”的主要成分为碳酸钾，碳酸钾与铵态氮肥混合施用会因 CO<sub>3</sub><sup>2-</sup> 与 NH<sub>4</sub><sup>+</sup> 发生相互促进的水解反应而使肥效减弱，B 项正确；“以灰淋汁”所涉及的分离操作为溶解、过滤，C 项错误；“灰”的主要成分是碳酸钾，碳酸钾水解显碱性，可在洗衣过程中使衣服上的油脂水解，D 项正确。"
+  },
+  {
+    "code": "双练高考·考点1·第7题",
+    "source": "2024·贵州卷·3｜高考基础练P002｜解析P067",
+    "question_type": 1,
+    "title": "厨房中处处有化学。下列说法错误的是<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>选项</th><th>生活情境</th><th>涉及化学知识</th></tr><tr><td>A</td><td>清洗餐具时用洗洁精去除油污</td><td>洗洁精中的表面活性剂可使油污水解为水溶性物质</td></tr><tr><td>B</td><td>炒菜时不宜将油加热至冒烟</td><td>油脂在高温下容易生成对身体有害的稠环化合物</td></tr><tr><td>C</td><td>长期暴露在空气中的食盐变成了糊状</td><td>食盐中常含有容易潮解的 MgCl<sub>2</sub></td></tr><tr><td>D</td><td>久煮的鸡蛋蛋黄表面常呈灰绿色</td><td>蛋白中硫元素与蛋黄中铁元素生成的 FeS 和蛋黄混合呈灰绿色</td></tr></table>",
+    "items": [
+      ["A", "清洗餐具时用洗洁精去除油污：洗洁精中的表面活性剂可使油污水解为水溶性物质"],
+      ["B", "炒菜时不宜将油加热至冒烟：油脂在高温下容易生成对身体有害的稠环化合物"],
+      ["C", "长期暴露在空气中的食盐变成了糊状：食盐中常含有容易潮解的 MgCl<sub>2</sub>"],
+      ["D", "久煮的鸡蛋蛋黄表面常呈灰绿色：蛋白中硫元素与蛋黄中铁元素生成的 FeS 和蛋黄混合呈灰绿色"]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>以厨房为情境考查物质的性质等<br>洗洁精中的表面活性剂可将油污包裹，形成胶束，不能使油污水解，A 错误。"
+  },
+  {
+    "code": "双练高考·考点1·第8题",
+    "source": "2025·云南调研｜高考基础练P002｜解析P067",
+    "question_type": 1,
+    "title": "物质的性质决定用途。下列叙述错误的是",
+    "items": [
+      ["A", "金刚石的硬度高，用于制造“深地一号”的钻头"],
+      ["B", "硬铝密度小、强度高、耐腐蚀，常用于制造飞机的外壳"],
+      ["C", "氯化铁在溶液中易水解，用于制作手机等电子产品的印刷电路板"],
+      ["D", "<sup>131</sup><sub>53</sub>I 是 I 的一种同位素，具有放射性，可用于现代医学领域的疾病诊疗"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>物质的性质与用途<br>氯化铁具有氧化性，可与电路板中的铜发生反应：2FeCl<sub>3</sub> + Cu === 2FeCl<sub>2</sub> + CuCl<sub>2</sub>，与氯化铁在溶液中易水解无关，C 错误。"
+  },
+  {
+    "code": "双练高考·考点1·第9题",
+    "source": "2025·安徽蚌埠调研｜高考基础练P002｜解析P067",
+    "question_type": 1,
+    "title": "已知甲、乙、丙有如图所示的转化关系（部分物质和反应条件已略去，“→”表示一步反应即可实现）。下列各组物质不满足图示转化关系的是<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>选项</th><th>甲</th><th>乙</th><th>丙</th></tr><tr><td>A</td><td>Cl<sub>2</sub></td><td>NaCl</td><td>HCl</td></tr><tr><td>B</td><td>Fe(OH)<sub>3</sub></td><td>Fe<sub>2</sub>O<sub>3</sub></td><td>FeCl<sub>3</sub></td></tr><tr><td>C</td><td>Cu</td><td>CuO</td><td>Cu<sub>2</sub>O</td></tr><tr><td>D</td><td>S</td><td>Na<sub>2</sub>SO<sub>3</sub></td><td>Na<sub>2</sub>SO<sub>4</sub></td></tr></table>",
+    "items": [
+      ["A", "甲：Cl<sub>2</sub>；乙：NaCl；丙：HCl"],
+      ["B", "甲：Fe(OH)<sub>3</sub>；乙：Fe<sub>2</sub>O<sub>3</sub>；丙：FeCl<sub>3</sub>"],
+      ["C", "甲：Cu；乙：CuO；丙：Cu<sub>2</sub>O"],
+      ["D", "甲：S；乙：Na<sub>2</sub>SO<sub>3</sub>；丙：Na<sub>2</sub>SO<sub>4</sub>"]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>物质间的转化<br>A 项：Cl<sub>2</sub> 和 NaOH 反应可生成 NaCl：Cl<sub>2</sub> + 2NaOH === NaCl + NaClO + H<sub>2</sub>O，NaCl 电解可得 Cl<sub>2</sub>：2NaCl(熔融) ==<sup>通电</sup>== Cl<sub>2</sub>↑ + 2Na 或 2NaCl + 2H<sub>2</sub>O ==<sup>通电</sup>== Cl<sub>2</sub>↑ + H<sub>2</sub>↑ + 2NaOH，NaCl 与浓硫酸共热生成 HCl 气体：NaCl + H<sub>2</sub>SO<sub>4</sub>(浓) ==<sup>△</sup>== NaHSO<sub>4</sub> + HCl↑，满足图示转化关系；<br>B 项：Fe(OH)<sub>3</sub> 加热分解生成 Fe<sub>2</sub>O<sub>3</sub>：2Fe(OH)<sub>3</sub> ==<sup>△</sup>== Fe<sub>2</sub>O<sub>3</sub> + 3H<sub>2</sub>O，Fe<sub>2</sub>O<sub>3</sub> 无法直接生成 Fe(OH)<sub>3</sub>，Fe<sub>2</sub>O<sub>3</sub> 与盐酸反应生成 FeCl<sub>3</sub>：Fe<sub>2</sub>O<sub>3</sub> + 6HCl === 2FeCl<sub>3</sub> + 3H<sub>2</sub>O，不满足图示转化关系；<br>C 项：铜和氧气反应生成 CuO：2Cu + O<sub>2</sub> ==<sup>△</sup>== 2CuO，在加热条件下，氢气还原氧化铜生成 Cu：CuO + H<sub>2</sub> ==<sup>△</sup>== Cu + H<sub>2</sub>O，CuO 加热分解可生成 Cu<sub>2</sub>O：4CuO ==<sup>△</sup>== 2Cu<sub>2</sub>O + O<sub>2</sub>↑，满足图示转化关系；<br>D 项：S 与 NaOH 溶液在加热条件下反应可生成 Na<sub>2</sub>SO<sub>3</sub>：3S + 6NaOH ==<sup>△</sup>== Na<sub>2</sub>SO<sub>3</sub> + 2Na<sub>2</sub>S + 3H<sub>2</sub>O，Na<sub>2</sub>SO<sub>3</sub> 与 H<sub>2</sub>S 反应可生成 S：Na<sub>2</sub>SO<sub>3</sub> + 3H<sub>2</sub>S === Na<sub>2</sub>S + 3S↓ + 3H<sub>2</sub>O，Na<sub>2</sub>SO<sub>3</sub> 被 O<sub>2</sub> 氧化可生成 Na<sub>2</sub>SO<sub>4</sub>：2Na<sub>2</sub>SO<sub>3</sub> + O<sub>2</sub> === 2Na<sub>2</sub>SO<sub>4</sub>，满足图示转化关系。",
+    "crop": ["p163.jpg", [0.62, 0.352, 0.87, 0.386]]
+  },
+  {
+    "code": "双练高考·考点1·第10题",
+    "source": "2025·河北张家口部分学校考试改编｜高考基础练P002｜解析P067",
+    "question_type": 1,
+    "title": "实验室用 FeCl<sub>3</sub> 饱和溶液和沸水制备 Fe(OH)<sub>3</sub> 胶体，Fe(OH)<sub>3</sub> 胶团如图所示，在静电吸附作用下，胶团可以除去废水中的杂质。下列说法错误的是",
+    "items": [
+      ["A", "向沸水中滴加饱和 FeCl<sub>3</sub> 溶液制备胶体时，煮沸时间不易过长"],
+      ["B", "加入烧碱，可使 Fe(OH)<sub>3</sub> 胶粒的吸附絮凝效能提升"],
+      ["C", "可用丁达尔效应区分 FeCl<sub>3</sub> 溶液和 Fe(OH)<sub>3</sub> 胶体"],
+      ["D", "1 mol FeCl<sub>3</sub> 可以形成的胶团数目小于 <i>N</i><sub>A</sub>（设 <i>N</i><sub>A</sub> 为阿伏加德罗常数的值）"]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>分散系、胶体<br>煮沸时间过长会出现 Fe(OH)<sub>3</sub> 沉淀，故煮沸时间不易过长，A 项正确；加入烧碱后，Fe(OH)<sub>3</sub> 胶粒发生聚沉，Fe(OH)<sub>3</sub> 胶粒会生成氢氧化铁沉淀，吸附絮凝作用减弱，B 项错误；胶体中分散质粒子的直径在 1～100 nm 之间，可发生丁达尔效应，溶液中分散质粒子直径小于 1 nm，无丁达尔效应，故可用丁达尔效应区分 FeCl<sub>3</sub> 溶液和 Fe(OH)<sub>3</sub> 胶体，C 项正确；结合题图可知，1 mol FeCl<sub>3</sub> 可以形成的胶团数目小于 <i>N</i><sub>A</sub>，D 项正确。",
+    "crop": ["p163.jpg", [0.61, 0.628, 0.895, 0.778]]
+  },
+  {
+    "code": "双练高考·考点1创新·第1题",
+    "source": "2025·山东聊城检测｜高考基础练P003｜解析P068",
+    "question_type": 1,
+    "title": "<b>[新角度·酸碱电子理论]</b> 根据酸碱电子理论：凡是能给出电子对的物质都是碱，凡是能接受电子对的物质都是酸，能接受几个电子对则称几元酸。下列说法不正确的是",
+    "items": [
+      ["A", "CuCl<sub>2</sub> + 4NH<sub>3</sub> === [Cu(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup> + 2Cl<sup>-</sup>，该反应中的酸是 CuCl<sub>2</sub>"],
+      ["B", "N<sub>2</sub>H<sub>4</sub> 是二元碱"],
+      ["C", "根据 H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> + H<sub>2</sub>O ⇌ HC<sub>2</sub>O<sub>4</sub><sup>-</sup> + H<sub>3</sub>O<sup>+</sup>，则酸性：H<sub>2</sub>O &gt; HC<sub>2</sub>O<sub>4</sub><sup>-</sup>"],
+      ["D", "配合物可看成酸和碱的反应产物"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>结合酸碱电子理论考查物质分类等<br>根据酸碱电子理论，在 CuCl<sub>2</sub> + 4NH<sub>3</sub> === [Cu(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup> + 2Cl<sup>-</sup> 中，CuCl<sub>2</sub> 接受 NH<sub>3</sub> 提供的孤电子对形成配位键，CuCl<sub>2</sub> 属于酸，A 项正确；N<sub>2</sub>H<sub>4</sub> 中的两个 N 原子均含有孤电子对，1 个 N<sub>2</sub>H<sub>4</sub> 可提供 2 个孤电子对，N<sub>2</sub>H<sub>4</sub> 属于二元碱，B 项正确；根据 H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> + H<sub>2</sub>O ⇌ HC<sub>2</sub>O<sub>4</sub><sup>-</sup> + H<sub>3</sub>O<sup>+</sup> 可知，H<sub>2</sub>O 结合 H<sup>+</sup> 的能力大于 HC<sub>2</sub>O<sub>4</sub><sup>-</sup>，则碱性：H<sub>2</sub>O &gt; HC<sub>2</sub>O<sub>4</sub><sup>-</sup>，C 项错误；配合物是由成键原子或离子一方提供空轨道，另一方提供孤电子对形成的，所以根据酸碱电子理论，配合物可看成酸和碱的反应产物，D 项正确。"
+  },
+  {
+    "code": "双练高考·考点1创新·第2题",
+    "source": "2024·浙江卷1月·7｜高考基础练P003｜解析P068",
+    "question_type": 1,
+    "title": "<b>[新考法·根据材料的组成和结构变化推测其性能变化]</b> 根据材料的组成和结构变化可推测其性能变化，下列推测不合理的是<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>选项</th><th>材料</th><th>组成和结构变化</th><th>性能变化</th></tr><tr><td>A</td><td>生铁</td><td>减少含碳量</td><td>延展性增强</td></tr><tr><td>B</td><td>晶体硅</td><td>用碳原子取代部分硅原子</td><td>导电性增强</td></tr><tr><td>C</td><td>纤维素</td><td>接入带有强亲水基团的支链</td><td>吸水能力提高</td></tr><tr><td>D</td><td>顺丁橡胶</td><td>硫化使其结构由线型转变为网状</td><td>强度提高</td></tr></table>",
+    "items": [
+      ["A", "生铁：减少含碳量 → 延展性增强"],
+      ["B", "晶体硅：用碳原子取代部分硅原子 → 导电性增强"],
+      ["C", "纤维素：接入带有强亲水基团的支链 → 吸水能力提高"],
+      ["D", "顺丁橡胶：硫化使其结构由线型转变为网状 → 强度提高"]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>材料的组成和结构对性质的影响<br>生铁是铁碳合金，含碳量提高，生铁强度迅速提高，但同时生铁的延展性和可塑性下降，故减少含碳量可以使生铁具有更好的延展性和可塑性，A 项不符合题意；晶体硅是半导体，若用碳原子取代部分硅原子，部分 Si—Si 变成 C—Si，键长减小，键能增大，材料的硬度会提高，但导电性不会增加，B 项符合题意；带有强亲水基团的支链可以通过氢键与水分子结合，使纤维素吸水能力提高，C 项不符合题意；网状结构相对线型结构具有更大的强度，故硫化可使顺丁橡胶的强度提高，D 项不符合题意。"
+  },
+  {
+    "code": "双练高考·考点1创新·第3题",
+    "source": "2024·山东济南训练｜高考基础练P003｜解析P068",
+    "question_type": 1,
+    "title": "<b>[新角度·物质的两面性]</b> 物质都有两面性。下列说法错误的是",
+    "items": [
+      ["A", "稀甲醛溶液浸泡种子能消毒杀菌；浸泡蔬菜保鲜会危害人体健康"],
+      ["B", "聚氯乙烯塑料可用于油炸食品包装；随意弃置会造成“白色污染”"],
+      ["C", "亚硝酸钠是一种防腐剂和护色剂，可用作食品添加剂；摄入过量会造成中毒"],
+      ["D", "适当的碳含量可增加钢铁的硬度及耐磨性；过量的碳会导致钢铁腐蚀加剧"]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>物质的性质<br>甲醛能使蛋白质变性，因此可以使用稀甲醛溶液浸泡种子进行消毒杀菌，用稀甲醛溶液浸泡蔬菜保鲜时，甲醛会进入蔬菜中，进而危害人体健康，A 正确；聚氯乙烯热稳定性差，受热易分解出有毒的 HCl 气体，因此不能使用聚氯乙烯塑料来包装油炸食品，B 错误；亚硝酸钠是一种防腐剂和护色剂，且具有防止变质的作用，可用作食品添加剂，但亚硝酸钠具有一定毒性，摄入过量会造成中毒，C 正确；钢铁是铁碳合金，适当的碳含量可增加钢铁的硬度及耐磨性，但若碳过量，铁、碳及空气中的水蒸气会构成原电池，铁为原电池的负极，发生失电子的氧化反应，从而导致钢铁腐蚀加剧，D 正确。"
+  },
+  {
+    "code": "双练高考·考点1创新·第4题",
+    "source": "2025·河北石家庄检测｜高考基础练P003｜解析P068",
+    "question_type": 1,
+    "title": "<b>[新素材·《茶经》]</b> 《茶经》被誉为“茶叶百科全书”，是世界上最早关于茶文化的史料。下列关于《茶经》的说法错误的是",
+    "items": [
+      ["A", "“晴采之（即采茶），蒸之，捣之，拍之，焙之……”，其中涉及化学变化"],
+      ["B", "“鍑（即茶锅），以生铁为之”，其主要成分为铁碳合金"],
+      ["C", "“啜苦咽甘”，其致苦的多酚类物质儿茶素（C<sub>15</sub>H<sub>14</sub>O<sub>6</sub>）与苯酚互为同系物"],
+      ["D", "“以汤沃焉，谓之痷茶（即泡茶）”，其中涉及固液萃取"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>以《茶经》为载体考查物质变化类型、物质成分等<br>高温烘焙过程中，茶叶中的化学成分会发生显著变化，A 正确；生铁是含碳量为 2%～4.3% 的铁碳合金，B 正确；儿茶素（结构简式见下图）与苯酚所含官能团的种类和数目均不同，二者不互为同系物，C 错误；泡茶是利用水将茶叶中的可溶性物质萃取出来的过程，D 正确。",
+    "analyze_crops": [["p391.jpg", [0.315, 0.595, 0.476, 0.678]]]
+  },
+  {
+    "code": "双练高考·考点1创新·第5题",
+    "source": "2025·湖北黄冈调研｜高考基础练P003｜解析P068",
+    "question_type": 1,
+    "title": "<b>[新考法·学科融合（化学+政治）]</b> 下列叙述与对应的哲学观点不相符的是<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>选项</th><th>叙述</th><th>哲学观</th></tr><tr><td>A</td><td>常温下，铁溶于稀硫酸，不溶于浓硫酸</td><td>量变到质变</td></tr><tr><td>B</td><td>合成氨时压强越大越好，但工厂一般采用的压强为 10 MPa～30 MPa</td><td>矛盾有主次</td></tr><tr><td>C</td><td>孤立体系中，自发过程进行的方向与 Δ<i>S</i> 的关系</td><td>对立与统一</td></tr><tr><td>D</td><td>Al<sup>3+</sup> + 3HCO<sub>3</sub><sup>-</sup> === Al(OH)<sub>3</sub>↓ + 3CO<sub>2</sub>↑</td><td>相互影响</td></tr></table>",
+    "items": [
+      ["A", "常温下，铁溶于稀硫酸，不溶于浓硫酸：量变到质变"],
+      ["B", "合成氨时压强越大越好，但工厂一般采用的压强为 10 MPa～30 MPa：矛盾有主次"],
+      ["C", "孤立体系中，自发过程进行的方向与 Δ<i>S</i> 的关系：对立与统一"],
+      ["D", "Al<sup>3+</sup> + 3HCO<sub>3</sub><sup>-</sup> === Al(OH)<sub>3</sub>↓ + 3CO<sub>2</sub>↑：相互影响"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>结合哲学观考查物质性质及反应原理<br>常温下，铁溶于稀硫酸，不溶于浓硫酸，从稀硫酸到浓硫酸，硫酸浓度的量变引起化学性质的质变，A 不符合题意；工业合成氨中，生产成本的降低和平衡转化率的提升存在矛盾，选择此压强范围主要考虑经济成本，B 不符合题意；孤立体系中，自发过程朝 Δ<i>S</i> &gt; 0 的方向进行，没有体现对立性，C 符合题意；Al<sup>3+</sup> 与 HCO<sub>3</sub><sup>-</sup> 发生相互促进的水解反应，体现了二者的相互影响，D 不符合题意。"
+  },
+  {
+    "code": "双练高考·考点1创新·第6题",
+    "source": "2025·广东惠州调研｜高考基础练P003｜解析P068",
+    "question_type": 1,
+    "title": "<b>[新情境·劳动项目与化学知识]</b> “光荣属于劳动者，幸福属于劳动者。”下列劳动项目与所述的化学知识没有关联的是<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>选项</th><th>劳动项目</th><th>化学知识</th></tr><tr><td>A</td><td>食品保管员：食物冷藏存放</td><td>低温可减缓食物腐烂</td></tr><tr><td>B</td><td>化工工程师：检验氯气管道泄漏</td><td>3Cl<sub>2</sub> + 8NH<sub>3</sub> === N<sub>2</sub> + 6NH<sub>4</sub>Cl</td></tr><tr><td>C</td><td>水质检测员：用滴定法测水中 SO<sub>4</sub><sup>2-</sup> 含量</td><td>SO<sub>4</sub><sup>2-</sup> + Ba<sup>2+</sup> === BaSO<sub>4</sub>↓</td></tr><tr><td>D</td><td>医护消毒员：用“84”消毒液杀菌</td><td>NaClO 溶液显碱性</td></tr></table>",
+    "items": [
+      ["A", "食品保管员：食物冷藏存放 — 低温可减缓食物腐烂"],
+      ["B", "化工工程师：检验氯气管道泄漏 — 3Cl<sub>2</sub> + 8NH<sub>3</sub> === N<sub>2</sub> + 6NH<sub>4</sub>Cl"],
+      ["C", "水质检测员：用滴定法测水中 SO<sub>4</sub><sup>2-</sup> 含量 — SO<sub>4</sub><sup>2-</sup> + Ba<sup>2+</sup> === BaSO<sub>4</sub>↓"],
+      ["D", "医护消毒员：用“84”消毒液杀菌 — NaClO 溶液显碱性"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>劳动项目中的化学知识<br>温度降低，食物腐烂速率降低，因此食物要冷藏存放，A 项不符合题意；氨气和氯气反应产生 NH<sub>4</sub>Cl 白烟，可用浓氨水检验氯气管道是否泄漏，B 项不符合题意；Ba<sup>2+</sup> 和 SO<sub>4</sub><sup>2-</sup> 反应生成硫酸钡沉淀，通过沉淀滴定可以测定水中 SO<sub>4</sub><sup>2-</sup> 含量，C 项不符合题意；NaClO 溶液具有强氧化性，可用于杀菌消毒，D 项符合题意。"
+  },
+  {
+    "code": "双练高考·考点2·第1题",
+    "source": "2023·湖南卷·7｜高考基础练P004｜解析P068",
+    "question_type": 1,
+    "title": "取一定体积的两种试剂进行反应，改变两种试剂的滴加顺序（试剂浓度均为 0.1 mol·L<sup>-1</sup>），反应现象没有明显差别的是<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>选项</th><th>试剂①</th><th>试剂②</th></tr><tr><td>A</td><td>氨水</td><td>AgNO<sub>3</sub> 溶液</td></tr><tr><td>B</td><td>NaOH 溶液</td><td>Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> 溶液</td></tr><tr><td>C</td><td>H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> 溶液</td><td>酸性 KMnO<sub>4</sub> 溶液</td></tr><tr><td>D</td><td>KSCN 溶液</td><td>FeCl<sub>3</sub> 溶液</td></tr></table>",
+    "items": [
+      ["A", "试剂①：氨水；试剂②：AgNO<sub>3</sub> 溶液"],
+      ["B", "试剂①：NaOH 溶液；试剂②：Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> 溶液"],
+      ["C", "试剂①：H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> 溶液；试剂②：酸性 KMnO<sub>4</sub> 溶液"],
+      ["D", "试剂①：KSCN 溶液；试剂②：FeCl<sub>3</sub> 溶液"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>改变试剂滴加顺序前后的反应现象分析<br>A 项：①加入②中先产生白色沉淀，后来白色沉淀溶解；②加入①中先无明显现象，后来产生白色沉淀。<br>B 项：①加入②中先产生白色沉淀，后来白色沉淀溶解；②加入①中先无明显现象，后来产生白色沉淀。<br>C 项：①加入②中溶液紫色逐渐褪去，有气泡产生；②加入①中紫色溶液迅速褪色，有气泡产生。<br>D 项：①加入②中与②加入①中均为溶液变为红色，现象没有明显差别，D 正确。"
+  },
+  {
+    "code": "双练高考·考点2·第2题",
+    "source": "2024·重庆卷·2｜高考基础练P004｜解析P068",
+    "question_type": 1,
+    "title": "常温下，下列各组离子在指定溶液中能大量共存的是",
+    "items": [
+      ["A", "氨水中：K<sup>+</sup>、Na<sup>+</sup>、SO<sub>4</sub><sup>2-</sup>、NO<sub>3</sub><sup>-</sup>"],
+      ["B", "稀硫酸中：Na<sup>+</sup>、Ba<sup>2+</sup>、NO<sub>3</sub><sup>-</sup>、HCO<sub>3</sub><sup>-</sup>"],
+      ["C", "KMnO<sub>4</sub> 溶液中：Fe<sup>2+</sup>、H<sup>+</sup>、Cl<sup>-</sup>、Br<sup>-</sup>"],
+      ["D", "Na[Al(OH)<sub>4</sub>] 溶液中：NH<sub>4</sub><sup>+</sup>、Fe<sup>3+</sup>、Cl<sup>-</sup>、SO<sub>4</sub><sup>2-</sup>"]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>限定条件下离子共存的判断<br>氨水中 K<sup>+</sup>、Na<sup>+</sup>、SO<sub>4</sub><sup>2-</sup>、NO<sub>3</sub><sup>-</sup> 能大量共存，A 项正确；稀硫酸中 Ba<sup>2+</sup> 与 SO<sub>4</sub><sup>2-</sup> 反应生成硫酸钡沉淀，HCO<sub>3</sub><sup>-</sup> 与 H<sup>+</sup> 反应生成二氧化碳气体，不能大量共存，B 项错误；KMnO<sub>4</sub> 溶液中 H<sup>+</sup>、MnO<sub>4</sub><sup>-</sup> 可与 Fe<sup>2+</sup>、Cl<sup>-</sup>、Br<sup>-</sup> 发生氧化还原反应，不能大量共存，C 项错误；Na[Al(OH)<sub>4</sub>] 溶液中 [Al(OH)<sub>4</sub>]<sup>-</sup> 与 NH<sub>4</sub><sup>+</sup>、Fe<sup>3+</sup> 均能发生相互促进的水解反应，不能大量共存，D 项错误。"
+  },
+  {
+    "code": "双练高考·考点2·第2-1题",
+    "source": "2025·辽宁沈阳市郊联体考试｜高考基础练P004｜解析P068",
+    "question_type": 1,
+    "title": "<b>[拓展变式 · 变条件·改变限定条件]</b> 下列各组离子能大量共存，通入 NO<sub>2</sub> 后，不能大量共存的是",
+    "items": [
+      ["A", "Na<sup>+</sup>、H<sup>+</sup>、[Al(OH)<sub>4</sub>]<sup>-</sup>、NO<sub>3</sub><sup>-</sup>"],
+      ["B", "Na<sup>+</sup>、NH<sub>4</sub><sup>+</sup>、ClO<sup>-</sup>、HSO<sub>3</sub><sup>-</sup>"],
+      ["C", "Cu<sup>2+</sup>、Fe<sup>3+</sup>、SO<sub>4</sub><sup>2-</sup>、Cl<sup>-</sup>"],
+      ["D", "Fe<sup>2+</sup>、Al<sup>3+</sup>、SO<sub>4</sub><sup>2-</sup>、Cl<sup>-</sup>"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>限定条件下离子共存的判断<br>NO<sub>2</sub> 与 H<sub>2</sub>O 发生反应 3NO<sub>2</sub> + H<sub>2</sub>O === 2HNO<sub>3</sub> + NO，生成的 HNO<sub>3</sub> 具有强氧化性。<br>A 项：H<sup>+</sup>、[Al(OH)<sub>4</sub>]<sup>-</sup> 会发生反应生成 H<sub>2</sub>O 和 Al(OH)<sub>3</sub> 而不能大量共存，不符合题意；<br>B 项：ClO<sup>-</sup> 与 HSO<sub>3</sub><sup>-</sup> 会发生氧化还原反应而不能大量共存，不符合题意；<br>C 项：Cu<sup>2+</sup>、Fe<sup>3+</sup>、SO<sub>4</sub><sup>2-</sup>、Cl<sup>-</sup> 各离子不反应，能够大量共存，通入 NO<sub>2</sub> 后仍然能够大量共存，不符合题意；<br>D 项：Fe<sup>2+</sup>、Al<sup>3+</sup>、SO<sub>4</sub><sup>2-</sup>、Cl<sup>-</sup> 各离子间不反应，能够大量共存，但通入 NO<sub>2</sub> 后，Fe<sup>2+</sup> 与 HNO<sub>3</sub> 会发生氧化还原反应而不能大量共存，符合题意。"
+  },
+  {
+    "code": "双练高考·考点2·第3题",
+    "source": "2025·蓉城名校联考｜高考基础练P004｜解析P068-P069",
+    "question_type": 1,
+    "title": "制备 (NH<sub>4</sub>)<sub>2</sub>Fe(SO<sub>4</sub>)<sub>2</sub>·6H<sub>2</sub>O 实验中需对过滤出产品的母液（pH &lt; 1）进行处理。室温下，分别取母液并向其中加入指定物质，反应后溶液中主要存在的一组离子错误的是",
+    "items": [
+      ["A", "通入过量 Cl<sub>2</sub>：Fe<sup>3+</sup>、H<sup>+</sup>、NH<sub>4</sub><sup>+</sup>、Cl<sup>-</sup>、SO<sub>4</sub><sup>2-</sup>"],
+      ["B", "加入少量 NaClO 溶液：NH<sub>4</sub><sup>+</sup>、Fe<sup>2+</sup>、Fe<sup>3+</sup>、H<sup>+</sup>、SO<sub>4</sub><sup>2-</sup>、Na<sup>+</sup>、Cl<sup>-</sup>"],
+      ["C", "加入过量 NaOH 溶液：Na<sup>+</sup>、Fe<sup>2+</sup>、NH<sub>4</sub><sup>+</sup>、SO<sub>4</sub><sup>2-</sup>、OH<sup>-</sup>"],
+      ["D", "加入过量 NaClO 和 NaOH 的混合溶液：Na<sup>+</sup>、SO<sub>4</sub><sup>2-</sup>、Cl<sup>-</sup>、ClO<sup>-</sup>、OH<sup>-</sup>"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>离子反应的相关判断<br><b>【解题关键】</b>制备 (NH<sub>4</sub>)<sub>2</sub>Fe(SO<sub>4</sub>)<sub>2</sub>·6H<sub>2</sub>O 实验中过滤出产品的母液为饱和溶液，溶液中有 NH<sub>4</sub><sup>+</sup>、Fe<sup>2+</sup>、SO<sub>4</sub><sup>2-</sup>，此时溶液 pH &lt; 1，说明溶液中还有 H<sup>+</sup>。<br>通入过量 Cl<sub>2</sub>，Cl<sub>2</sub> 具有强氧化性，能将 Fe<sup>2+</sup> 全部氧化成 Fe<sup>3+</sup>，同时得到 Cl<sup>-</sup>，反应后溶液中存在 Fe<sup>3+</sup>、Cl<sup>-</sup>，H<sup>+</sup>、NH<sub>4</sub><sup>+</sup>、SO<sub>4</sub><sup>2-</sup> 未参与离子反应，仍然存在，A 项不符合题意；加入少量 NaClO 溶液，ClO<sup>-</sup> 在酸性条件下能将少量 Fe<sup>2+</sup> 氧化成 Fe<sup>3+</sup>，同时得到 Cl<sup>-</sup>，反应后溶液中存在 Fe<sup>3+</sup>、Cl<sup>-</sup>，ClO<sup>-</sup> 由于量少被反应完，溶液中不存在，NH<sub>4</sub><sup>+</sup>、SO<sub>4</sub><sup>2-</sup> 未参与离子反应，仍然存在，还存在 Na<sup>+</sup>、Fe<sup>2+</sup>、H<sup>+</sup>，B 项不符合题意；加入过量 NaOH 溶液，Fe<sup>2+</sup> 与 OH<sup>-</sup> 反应生成氢氧化亚铁沉淀，NH<sub>4</sub><sup>+</sup> 与 OH<sup>-</sup> 反应生成一水合氨，Fe<sup>2+</sup>、NH<sub>4</sub><sup>+</sup> 不存在，H<sup>+</sup> 与 OH<sup>-</sup> 反应生成 H<sub>2</sub>O，反应后溶液中主要存在的是 Na<sup>+</sup>、SO<sub>4</sub><sup>2-</sup>、OH<sup>-</sup>，C 项符合题意；加入过量 NaClO 和 NaOH 的混合溶液，ClO<sup>-</sup> 能将 Fe<sup>2+</sup> 氧化成 Fe<sup>3+</sup>，ClO<sup>-</sup> 被还原为 Cl<sup>-</sup>，H<sup>+</sup> 被中和，NH<sub>4</sub><sup>+</sup> 与 OH<sup>-</sup> 反应生成一水合氨，Fe<sup>3+</sup> 与 OH<sup>-</sup> 反应生成氢氧化铁沉淀，反应后溶液中存在 Cl<sup>-</sup>，溶液中还有过量的 ClO<sup>-</sup>、OH<sup>-</sup>，SO<sub>4</sub><sup>2-</sup> 未参与离子反应，仍然存在，还存在 Na<sup>+</sup>，D 项不符合题意。"
+  },
+  {
+    "code": "双练高考·考点2·第4题",
+    "source": "2024·广西卷·6｜高考基础练P004｜解析P069",
+    "question_type": 1,
+    "title": "化学与生活息息相关。下列离子方程式书写正确的是",
+    "items": [
+      ["A", "用 Na<sub>2</sub>CO<sub>3</sub> 溶液处理水垢中的 CaSO<sub>4</sub>：CaSO<sub>4</sub>(s) + CO<sub>3</sub><sup>2-</sup>(aq) ⇌ CaCO<sub>3</sub>(s) + SO<sub>4</sub><sup>2-</sup>(aq)"],
+      ["B", "明矾用于净水：Al<sup>3+</sup> + 3H<sub>2</sub>O ⇌ Al(OH)<sub>3</sub>↓ + 3H<sup>+</sup>"],
+      ["C", "抗酸药中的 Mg(OH)<sub>2</sub> 可治疗胃酸过多：OH<sup>-</sup> + H<sup>+</sup> === H<sub>2</sub>O"],
+      ["D", "用酸化的 KI 淀粉溶液检验加碘盐中的 IO<sub>3</sub><sup>-</sup>：IO<sub>3</sub><sup>-</sup> + I<sup>-</sup> + 2H<sup>+</sup> === I<sub>2</sub> + H<sub>2</sub>O"]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>离子方程式的正误判断<br>用 Na<sub>2</sub>CO<sub>3</sub> 溶液处理水垢中的 CaSO<sub>4</sub>，发生沉淀的转化：CaSO<sub>4</sub>(s) + CO<sub>3</sub><sup>2-</sup>(aq) ⇌ CaCO<sub>3</sub>(s) + SO<sub>4</sub><sup>2-</sup>(aq)，A 项正确；明矾用于净水，发生 Al<sup>3+</sup> 的水解，生成 Al(OH)<sub>3</sub> 胶体：Al<sup>3+</sup> + 3H<sub>2</sub>O ⇌ Al(OH)<sub>3</sub>(胶体) + 3H<sup>+</sup>，B 项错误；抗酸药中的 Mg(OH)<sub>2</sub> 可治疗胃酸过多，发生 Mg(OH)<sub>2</sub> 与盐酸的中和反应：Mg(OH)<sub>2</sub> + 2H<sup>+</sup> === Mg<sup>2+</sup> + 2H<sub>2</sub>O，C 项错误；用酸化的 KI 淀粉溶液检验加碘盐中的 IO<sub>3</sub><sup>-</sup>，发生归中反应：IO<sub>3</sub><sup>-</sup> + 5I<sup>-</sup> + 6H<sup>+</sup> === 3I<sub>2</sub> + 3H<sub>2</sub>O，D 项错误。"
+  },
+  {
+    "code": "双练高考·考点2·第4-1题",
+    "source": "2025·贵州贵阳摸底｜高考基础练P004｜解析P069",
+    "question_type": 1,
+    "title": "<b>[拓展变式 · 变反应·改变选项中的反应]</b> 下列离子方程式书写正确的是",
+    "items": [
+      ["A", "氢氧化钠溶液与醋酸反应：H<sup>+</sup> + OH<sup>-</sup> === H<sub>2</sub>O"],
+      ["B", "向 NaI 溶液中滴加 FeCl<sub>3</sub> 溶液：Fe<sup>3+</sup> + 2I<sup>-</sup> === Fe<sup>2+</sup> + I<sub>2</sub>"],
+      ["C", "泡沫灭火器灭火的原理：Al<sup>3+</sup> + 3HCO<sub>3</sub><sup>-</sup> === Al(OH)<sub>3</sub>↓ + 3CO<sub>2</sub>↑"],
+      ["D", "向 CaCl<sub>2</sub> 溶液中通入过量 CO<sub>2</sub>：Ca<sup>2+</sup> + CO<sub>2</sub> + H<sub>2</sub>O === CaCO<sub>3</sub>↓ + 2H<sup>+</sup>"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>离子方程式的正误判断<br>CH<sub>3</sub>COOH 为弱酸，在离子方程式中不拆分，故氢氧化钠溶液与醋酸反应：CH<sub>3</sub>COOH + OH<sup>-</sup> === CH<sub>3</sub>COO<sup>-</sup> + H<sub>2</sub>O，A 项错误；向 NaI 溶液中滴加 FeCl<sub>3</sub> 溶液：2Fe<sup>3+</sup> + 2I<sup>-</sup> === 2Fe<sup>2+</sup> + I<sub>2</sub>，B 项错误；泡沫灭火器灭火的原理为 Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> 和 NaHCO<sub>3</sub> 溶液发生相互促进的水解反应：Al<sup>3+</sup> + 3HCO<sub>3</sub><sup>-</sup> === Al(OH)<sub>3</sub>↓ + 3CO<sub>2</sub>↑，C 项正确；碳酸的酸性比盐酸弱，向 CaCl<sub>2</sub> 溶液中通入过量 CO<sub>2</sub> 不发生反应，D 项错误。"
+  },
+  {
+    "code": "双练高考·考点2·第5题",
+    "source": "2025·江西南昌摸底｜高考基础练P004｜解析P069",
+    "question_type": 1,
+    "title": "下列离子方程式错误的是",
+    "items": [
+      ["A", "正盐 NaH<sub>2</sub>PO<sub>2</sub> 在食品工业中作防腐剂，预测其溶液呈酸性：H<sub>2</sub>PO<sub>2</sub><sup>-</sup> ⇌ HPO<sub>2</sub><sup>2-</sup> + H<sup>+</sup>"],
+      ["B", "用惰性电极电解饱和食盐水的阴极反应：2H<sub>2</sub>O + 2e<sup>-</sup> === H<sub>2</sub>↑ + 2OH<sup>-</sup>"],
+      ["C", "把稀硫酸滴入漂白液中：ClO<sup>-</sup> + Cl<sup>-</sup> + 2H<sup>+</sup> === Cl<sub>2</sub>↑ + H<sub>2</sub>O"],
+      ["D", "硫酸铜溶液中滴入氨水至产生的沉淀恰好完全溶解时总的离子方程式：Cu<sup>2+</sup> + 4NH<sub>3</sub>·H<sub>2</sub>O === [Cu(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup> + 4H<sub>2</sub>O"]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>离子方程式的正误判断<br>NaH<sub>2</sub>PO<sub>2</sub> 为正盐（H<sub>2</sub>PO<sub>2</sub><sup>-</sup> 不能电离出 H<sup>+</sup>），故 H<sub>2</sub>PO<sub>2</sub><sup>-</sup> 发生水解反应使溶液呈碱性：H<sub>2</sub>PO<sub>2</sub><sup>-</sup> + H<sub>2</sub>O ⇌ H<sub>3</sub>PO<sub>2</sub> + OH<sup>-</sup>，A 项错误；用惰性电极电解饱和食盐水，阴极上发生还原反应，电极反应式为 2H<sub>2</sub>O + 2e<sup>-</sup> === 2OH<sup>-</sup> + H<sub>2</sub>↑，B 项正确；把稀硫酸滴入漂白液中，NaCl、NaClO 发生归中反应：ClO<sup>-</sup> + Cl<sup>-</sup> + 2H<sup>+</sup> === Cl<sub>2</sub>↑ + H<sub>2</sub>O，C 项正确；硫酸铜溶液中滴入氨水至产生的沉淀 [Cu(OH)<sub>2</sub>] 恰好完全溶解，则最终生成 [Cu(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup>，离子方程式为 Cu<sup>2+</sup> + 4NH<sub>3</sub>·H<sub>2</sub>O === [Cu(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup> + 4H<sub>2</sub>O，D 项正确。"
+  },
+  {
+    "code": "双练高考·考点2·第6题",
+    "source": "2025·吉林市模拟｜高考基础练P005｜解析P069",
+    "question_type": 1,
+    "title": "下列关于钠的化合物之间转化的离子方程式书写正确的是",
+    "items": [
+      ["A", "碱转化为两种盐：2OH<sup>-</sup> + Cl<sub>2</sub> === ClO<sup>-</sup> + Cl<sup>-</sup> + H<sub>2</sub>O"],
+      ["B", "过氧化物转化为碱：2O<sub>2</sub><sup>2-</sup> + 2H<sub>2</sub>O === 4OH<sup>-</sup> + O<sub>2</sub>↑"],
+      ["C", "盐转化为另一种盐：Na<sub>2</sub>SiO<sub>3</sub> + 2H<sup>+</sup> === H<sub>2</sub>SiO<sub>3</sub>↓ + 2Na<sup>+</sup>"],
+      ["D", "正盐转化为酸式盐：CO<sub>3</sub><sup>2-</sup> + CO<sub>2</sub> + H<sub>2</sub>O === HCO<sub>3</sub><sup>-</sup>"]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>钠的化合物之间转化的离子方程式的正误判断<br>氢氧化钠溶液能与氯气反应生成次氯酸钠、氯化钠和水，反应的离子方程式为 2OH<sup>-</sup> + Cl<sub>2</sub> === ClO<sup>-</sup> + Cl<sup>-</sup> + H<sub>2</sub>O，A 项正确；过氧化钠与水反应生成氢氧化钠和氧气，反应的离子方程式为 2Na<sub>2</sub>O<sub>2</sub> + 2H<sub>2</sub>O === 4Na<sup>+</sup> + 4OH<sup>-</sup> + O<sub>2</sub>↑（Na<sub>2</sub>O<sub>2</sub> 在离子方程式中不能拆写），B 项错误；硅酸钠溶液与稀盐酸反应生成硅酸沉淀和氯化钠，反应的离子方程式为 SiO<sub>3</sub><sup>2-</sup> + 2H<sup>+</sup> === H<sub>2</sub>SiO<sub>3</sub>↓，C 项错误；饱和碳酸钠溶液与二氧化碳反应生成碳酸氢钠沉淀（NaHCO<sub>3</sub> 溶解度小），反应的离子方程式为 2Na<sup>+</sup> + CO<sub>3</sub><sup>2-</sup> + CO<sub>2</sub> + H<sub>2</sub>O === 2NaHCO<sub>3</sub>↓，碳酸钠溶液不饱和时，与二氧化碳反应的离子方程式为 CO<sub>3</sub><sup>2-</sup> + CO<sub>2</sub> + H<sub>2</sub>O === 2HCO<sub>3</sub><sup>-</sup>，D 项错误。"
+  },
+  {
+    "code": "双练高考·考点2·第7题",
+    "source": "2025·陕西模拟考试｜高考基础练P005｜解析P069",
+    "question_type": 1,
+    "title": "下列离子方程式书写错误的是",
+    "items": [
+      ["A", "用新制氢氧化铜悬浊液检验葡萄糖：CH<sub>2</sub>OH(CHOH)<sub>4</sub>CHO + 2Cu(OH)<sub>2</sub> + OH<sup>-</sup> —<sup>△</sup>→ CH<sub>2</sub>OH(CHOH)<sub>4</sub>COO<sup>-</sup> + Cu<sub>2</sub>O↓ + 3H<sub>2</sub>O"],
+      ["B", "用 FeCl<sub>3</sub> 饱和溶液制备 Fe(OH)<sub>3</sub> 胶体：Fe<sup>3+</sup> + 3H<sub>2</sub>O ==<sup>△</sup>== Fe(OH)<sub>3</sub>(胶体) + 3H<sup>+</sup>"],
+      ["C", "用氨水清洗试管内壁的 AgCl：AgCl + 2NH<sub>3</sub>·H<sub>2</sub>O === [Ag(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup> + Cl<sup>-</sup> + 2H<sub>2</sub>O"],
+      ["D", "用 NaOH 溶液吸收尾气中的 NO<sub>2</sub>：NO<sub>2</sub> + 2OH<sup>-</sup> === NO<sub>3</sub><sup>-</sup> + H<sub>2</sub>O"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>离子方程式正误判断<br>葡萄糖分子中含有醛基，在碱性条件下与氢氧化铜反应，醛基被氧化为羧基，并生成砖红色氧化亚铜沉淀和水，A 正确；利用三氯化铁饱和溶液和沸水可制备氢氧化铁胶体，B 正确；氨水清洗氯化银，实际是 NH<sub>3</sub>·H<sub>2</sub>O 和氯化银生成配合物，C 正确；二氧化氮与氢氧化钠的反应为歧化反应，生成硝酸盐和亚硝酸盐，反应的离子方程式为 2NO<sub>2</sub> + 2OH<sup>-</sup> === NO<sub>3</sub><sup>-</sup> + NO<sub>2</sub><sup>-</sup> + H<sub>2</sub>O，D 错误。"
+  },
+  {
+    "code": "双练高考·考点2·第8题",
+    "source": "2025·广东深圳中学考试｜高考基础练P005｜解析P069",
+    "question_type": 1,
+    "title": "下列离子能大量共存，且加入相应试剂后发生反应的离子方程式书写正确的是<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>选项</th><th>离子</th><th>加入试剂</th><th>加入试剂后发生反应的离子方程式</th></tr><tr><td>A</td><td>K<sup>+</sup>、HCO<sub>3</sub><sup>-</sup>、[Al(OH)<sub>4</sub>]<sup>-</sup>、Cl<sup>-</sup></td><td>盐酸</td><td>HCO<sub>3</sub><sup>-</sup> + H<sup>+</sup> === CO<sub>2</sub>↑ + H<sub>2</sub>O</td></tr><tr><td>B</td><td>Na<sup>+</sup>、Fe<sup>2+</sup>、Br<sup>-</sup>、Mg<sup>2+</sup></td><td>氯气</td><td>2Br<sup>-</sup> + Cl<sub>2</sub> === Br<sub>2</sub> + 2Cl<sup>-</sup></td></tr><tr><td>C</td><td>NH<sub>4</sub><sup>+</sup>、Na<sup>+</sup>、SO<sub>4</sub><sup>2-</sup>、HSO<sub>3</sub><sup>-</sup></td><td>NaOH</td><td>NH<sub>4</sub><sup>+</sup> + OH<sup>-</sup> ⇌ NH<sub>3</sub>·H<sub>2</sub>O</td></tr><tr><td>D</td><td>Fe<sup>3+</sup>、Cl<sup>-</sup>、SO<sub>4</sub><sup>2-</sup>、K<sup>+</sup></td><td>铜粉</td><td>2Fe<sup>3+</sup> + Cu === 2Fe<sup>2+</sup> + Cu<sup>2+</sup></td></tr></table>",
+    "items": [
+      ["A", "K<sup>+</sup>、HCO<sub>3</sub><sup>-</sup>、[Al(OH)<sub>4</sub>]<sup>-</sup>、Cl<sup>-</sup>（加盐酸）：HCO<sub>3</sub><sup>-</sup> + H<sup>+</sup> === CO<sub>2</sub>↑ + H<sub>2</sub>O"],
+      ["B", "Na<sup>+</sup>、Fe<sup>2+</sup>、Br<sup>-</sup>、Mg<sup>2+</sup>（加氯气）：2Br<sup>-</sup> + Cl<sub>2</sub> === Br<sub>2</sub> + 2Cl<sup>-</sup>"],
+      ["C", "NH<sub>4</sub><sup>+</sup>、Na<sup>+</sup>、SO<sub>4</sub><sup>2-</sup>、HSO<sub>3</sub><sup>-</sup>（加 NaOH）：NH<sub>4</sub><sup>+</sup> + OH<sup>-</sup> ⇌ NH<sub>3</sub>·H<sub>2</sub>O"],
+      ["D", "Fe<sup>3+</sup>、Cl<sup>-</sup>、SO<sub>4</sub><sup>2-</sup>、K<sup>+</sup>（加铜粉）：2Fe<sup>3+</sup> + Cu === 2Fe<sup>2+</sup> + Cu<sup>2+</sup>"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>离子共存及加入试剂后离子方程式的正误判断<br>离子组中 HCO<sub>3</sub><sup>-</sup> 与 [Al(OH)<sub>4</sub>]<sup>-</sup> 会发生反应生成氢氧化铝沉淀和碳酸根离子，不能大量共存，A 项错误；离子组能大量共存，加入氯气后，Fe<sup>2+</sup>、Br<sup>-</sup> 均能被 Cl<sub>2</sub> 氧化，Fe<sup>2+</sup> 首先被氧化，发生反应：2Fe<sup>2+</sup> + Cl<sub>2</sub> === 2Fe<sup>3+</sup> + 2Cl<sup>-</sup>，B 项错误；离子组能大量共存，加入 NaOH 后，NH<sub>4</sub><sup>+</sup>、HSO<sub>3</sub><sup>-</sup> 均能与碱反应，HSO<sub>3</sub><sup>-</sup> 首先反应，发生反应：HSO<sub>3</sub><sup>-</sup> + OH<sup>-</sup> === SO<sub>3</sub><sup>2-</sup> + H<sub>2</sub>O，C 项错误；离子组能大量共存，加入铜粉后，Fe<sup>3+</sup> 与 Cu 发生氧化还原反应，离子方程式为 2Fe<sup>3+</sup> + Cu === 2Fe<sup>2+</sup> + Cu<sup>2+</sup>，D 项正确。"
+  },
+  {
+    "code": "双练高考·考点2·第9题",
+    "source": "2025·辽宁东北育才学校考试改编｜高考基础练P005｜解析P069",
+    "question_type": 1,
+    "title": "某有色溶液 A 中含有 H<sup>+</sup>、Na<sup>+</sup>、Fe<sup>2+</sup>、Cu<sup>2+</sup>、SO<sub>4</sub><sup>2-</sup>、Cl<sup>-</sup>、CO<sub>3</sub><sup>2-</sup> 和 HCO<sub>3</sub><sup>-</sup> 中的若干种。取该溶液进行如下实验：<br>①向溶液中滴加 Ba(OH)<sub>2</sub> 溶液，过滤，得到不溶于酸的白色沉淀和有色滤液 B；<br>②取滤液 B，先用 HNO<sub>3</sub> 酸化，再滴加 0.001 mol·L<sup>-1</sup> AgNO<sub>3</sub> 溶液，有白色沉淀生成。<br>已知：Ag<sub>2</sub>SO<sub>4</sub> 微溶于水，可溶于硝酸。下列说法不正确的是",
+    "items": [
+      ["A", "溶液 A 中一定存在 H<sup>+</sup>、SO<sub>4</sub><sup>2-</sup> 和 Cl<sup>-</sup>"],
+      ["B", "溶液 A 中不存在 CO<sub>3</sub><sup>2-</sup>、HCO<sub>3</sub><sup>-</sup> 和 Na<sup>+</sup>"],
+      ["C", "第②步中生成的白色沉淀只有 AgCl"],
+      ["D", "溶液 A 中存在 Fe<sup>2+</sup> 与 Cu<sup>2+</sup> 中的一种或两种，且可以用 NaOH 溶液来判断"]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>离子的检验与推断<br>①溶液 A 有色：一定含有 Fe<sup>2+</sup> 与 Cu<sup>2+</sup> 中的一种或两种，则与 Fe<sup>2+</sup>、Cu<sup>2+</sup> 反应的 CO<sub>3</sub><sup>2-</sup> 和 HCO<sub>3</sub><sup>-</sup> 不能大量存在；<br>②向溶液中滴加 Ba(OH)<sub>2</sub> 溶液，过滤，得到不溶于酸的白色沉淀和有色滤液 B：溶液中含有的 SO<sub>4</sub><sup>2-</sup> 与 Ba<sup>2+</sup> 结合生成不溶于酸的白色沉淀 BaSO<sub>4</sub>；还有有色滤液 B，说明有色离子（Fe<sup>2+</sup>、Cu<sup>2+</sup>）未沉淀，则溶液中含有 H<sup>+</sup>；<br>③取滤液 B，先用 HNO<sub>3</sub> 酸化，再滴加 0.001 mol·L<sup>-1</sup> AgNO<sub>3</sub> 溶液，有白色沉淀生成：溶液中一定存在 Cl<sup>-</sup>，不能确定 Na<sup>+</sup> 是否存在。<br>由以上分析可知溶液 A 中一定存在 H<sup>+</sup>、SO<sub>4</sub><sup>2-</sup> 和 Cl<sup>-</sup>，不存在 CO<sub>3</sub><sup>2-</sup> 和 HCO<sub>3</sub><sup>-</sup>，不能确定是否含有 Na<sup>+</sup>，A 正确、B 错误。结合已知信息 Ag<sub>2</sub>SO<sub>4</sub> 可溶于酸，第②步中先用硝酸酸化，再加入硝酸银溶液，不能得到 Ag<sub>2</sub>SO<sub>4</sub> 沉淀，则生成的白色沉淀只有 AgCl，C 正确。若含有 Fe<sup>2+</sup>，加入氢氧化钠溶液，先生成白色絮状沉淀，然后沉淀迅速变为灰绿色，最终变为红褐色；若含有 Cu<sup>2+</sup>，加入氢氧化钠溶液，生成蓝色沉淀，二者的现象不同，可用 NaOH 溶液判断，D 正确。"
+  },
+  {
+    "code": "双练高考·考点2·第10题",
+    "source": "2024·浙江卷1月·18｜高考基础练P005｜解析P069-P070",
+    "question_type": 5,
+    "title": "（10 分）固态化合物 Y 的组成为 MgCaFeMn(CO<sub>3</sub>)<sub>4</sub>，以 Y 为原料实现如下转化。<br>已知：NH<sub>3</sub> 与溶液 A 中金属离子均不能形成配合物。<br>请回答：<br>(1) 依据操作Ⅲ，MnCO<sub>3</sub>、CaCO<sub>3</sub> 和 MgCO<sub>3</sub> 中溶解度最大的是______。写出溶液 C 中的所有阴离子______。步骤Ⅱ中，加入 NH<sub>4</sub>Cl 的作用是______。<br>(2) 下列说法正确的是______。<br>A. 气体 D 是形成酸雨的主要成分<br>B. 固体 E 可能含有 Na<sub>2</sub>CO<sub>3</sub><br>C. Mn(OH)<sub>2</sub> 可溶于 NH<sub>4</sub>Cl 溶液<br>D. 碱性：Ca(OH)<sub>2</sub> &lt; Fe(OH)<sub>2</sub><br>(3) 酸性条件下，固体 NaBiO<sub>3</sub>（微溶于水，其还原产物为无色的 Bi<sup>3+</sup>）可氧化 Mn<sup>2+</sup> 为 MnO<sub>4</sub><sup>-</sup>。根据该反应原理，设计实验验证 Y 中含有 Mn 元素______。写出 Mn<sup>2+</sup> 转化为 MnO<sub>4</sub><sup>-</sup> 的离子方程式______。",
+    "items": [],
+    "correct": "(1) MgCO<sub>3</sub>（1 分）；CO<sub>3</sub><sup>2-</sup>、HCO<sub>3</sub><sup>-</sup>、OH<sup>-</sup>、Cl<sup>-</sup>（2 分）；控制溶液的 pH（1 分）<br>(2) BC（2 分）<br>(3) 取 Y 固体加醋酸或硝酸酸化，再加 NaBiO<sub>3</sub>，溶液变成浅红色（紫红色），证明有锰元素（2 分）；5NaBiO<sub>3</sub> + 14H<sup>+</sup> + 2Mn<sup>2+</sup> === 2MnO<sub>4</sub><sup>-</sup> + 5Bi<sup>3+</sup> + 7H<sub>2</sub>O + 5Na<sup>+</sup>（2 分）",
+    "analyze": "<b>【命题立意】</b>MgCaFeMn(CO<sub>3</sub>)<sub>4</sub> 的转化、Mn 元素的检验等。<br><b>【解题思路】</b><br>(1) 由溶液 B 中通入二氧化碳后生成 MnCO<sub>3</sub> 和 CaCO<sub>3</sub> 沉淀，结合溶解度小的物质先析出知，MgCO<sub>3</sub> 的溶解度最大；步骤Ⅰ中加入盐酸引入氯离子，步骤Ⅲ中又通入 CO<sub>2</sub> 引入碳酸根离子，溶液 C 中的物质还存在水解和电离平衡，故其中还含有碳酸氢根离子和氢氧根离子；由步骤Ⅱ中只得到 Fe(OH)<sub>2</sub> 知，步骤Ⅱ中加入的 NH<sub>4</sub>Cl 可以控制溶液 pH，防止 pH 过高生成其他氢氧化物沉淀。<br>(2) 气体 D 为 CO<sub>2</sub>，不是形成酸雨的主要成分，A 项错误；Na 与过量二氧化碳反应的化学方程式为 2CO<sub>2</sub> + 2Na ==<sup>△</sup>== Na<sub>2</sub>CO<sub>3</sub> + CO，Na 与少量二氧化碳反应的化学方程式为 CO<sub>2</sub> + 4Na ==<sup>△</sup>== 2Na<sub>2</sub>O + C，故固体 E 中可能含有 Na<sub>2</sub>CO<sub>3</sub>，B 项正确；NH<sub>4</sub>Cl 溶液呈酸性，H<sup>+</sup> 可与 Mn(OH)<sub>2</sub> 反应，故 C 项正确；Ca(OH)<sub>2</sub> 为强碱，Fe(OH)<sub>2</sub> 为弱碱，碱性：Ca(OH)<sub>2</sub> &gt; Fe(OH)<sub>2</sub>，D 项错误。<br>(3) 由酸性条件下，固体 NaBiO<sub>3</sub> 可将 Mn<sup>2+</sup> 氧化为 MnO<sub>4</sub><sup>-</sup> 知，应将 Y 酸溶后再加 NaBiO<sub>3</sub>，通过观察溶液颜色变化来证明 Y 中含有锰元素，由于 Y 酸溶后溶液中含 Ca<sup>2+</sup>，故酸溶时不能选用 H<sub>2</sub>SO<sub>4</sub>，又由于生成的 MnO<sub>4</sub><sup>-</sup> 具有氧化性，故酸溶时不能选用 HCl；根据题目信息可知，Mn<sup>2+</sup> 被氧化为 MnO<sub>4</sub><sup>-</sup>，NaBiO<sub>3</sub> 转变为 Bi<sup>3+</sup>，由得失电子守恒、原子守恒、电荷守恒可得该反应的离子方程式为 5NaBiO<sub>3</sub> + 14H<sup>+</sup> + 2Mn<sup>2+</sup> === 2MnO<sub>4</sub><sup>-</sup> + 5Bi<sup>3+</sup> + 7H<sub>2</sub>O + 5Na<sup>+</sup>。",
+    "crop": ["p166.jpg", [0.53, 0.446, 0.955, 0.535]],
+    "analyze_crops": [["p392.jpg", [0.500, 0.730, 0.945, 0.865]]]
+  },
+  {
+    "code": "双练高考·考点2创新·第1题",
+    "source": "2024·北京定位考试｜高考基础练P006｜解析P070",
+    "question_type": 1,
+    "title": "<b>[新角度·溶液的沸点高低比较]</b> 已知：单位体积的稀溶液中，溶质的分子或离子数目越多，该溶液的沸点越高。下列浓度均为 0.01 mol·L<sup>-1</sup> 的溶液的沸点由高到低依次是<br>①蔗糖溶液　②K<sub>2</sub>SO<sub>4</sub> 溶液　③NaCl 溶液　④醋酸溶液",
+    "items": [
+      ["A", "②③④①"],
+      ["B", "②④③①"],
+      ["C", "③④②①"],
+      ["D", "②③①④"]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>溶液沸点高低的比较<br>强电解质在溶液中完全电离，弱电解质在溶液中部分电离，非电解质在溶液中不电离。<br>①蔗糖为非电解质，在溶液中不电离，则 0.01 mol·L<sup>-1</sup> 的蔗糖溶液中，蔗糖分子的浓度为 0.01 mol·L<sup>-1</sup>；<br>②K<sub>2</sub>SO<sub>4</sub> 为强电解质，在溶液中完全电离，则 0.01 mol·L<sup>-1</sup> 的 K<sub>2</sub>SO<sub>4</sub> 溶液中，K<sup>+</sup> 浓度为 0.02 mol·L<sup>-1</sup>，SO<sub>4</sub><sup>2-</sup> 浓度为 0.01 mol·L<sup>-1</sup>；<br>③NaCl 为强电解质，在水溶液中完全电离，则 0.01 mol·L<sup>-1</sup> 的 NaCl 溶液中，Na<sup>+</sup> 浓度为 0.01 mol·L<sup>-1</sup>，Cl<sup>-</sup> 浓度为 0.01 mol·L<sup>-1</sup>；<br>④醋酸为弱电解质，在溶液中部分电离，则 0.01 mol·L<sup>-1</sup> 的醋酸溶液中，CH<sub>3</sub>COOH、CH<sub>3</sub>COO<sup>-</sup>、H<sup>+</sup> 浓度总和大于 0.01 mol·L<sup>-1</sup>，小于 0.02 mol·L<sup>-1</sup>。<br>单位体积的稀溶液中，溶质的分子或离子数目越多，该溶液的沸点越高，则沸点由高到低依次为②③④①，A 项正确。"
+  },
+  {
+    "code": "双练高考·考点2创新·第2题",
+    "source": "2025·湖北黄冈调研｜高考基础练P006｜解析P070",
+    "question_type": 1,
+    "title": "<b>[新形式·考查不同类型的反应方程式]</b> 化学用语可以表达化学反应过程，下列化学用语错误的是",
+    "items": [
+      ["A", "野外生氢：NaH + H<sub>2</sub>O === Na<sup>+</sup> + OH<sup>-</sup> + H<sub>2</sub>↑"],
+      ["B", "泳池消毒：Ca(ClO)<sub>2</sub> + CO<sub>2</sub> + H<sub>2</sub>O === CaCO<sub>3</sub>↓ + 2HClO"],
+      ["C", "管道疏通：2Al + 6H<sub>2</sub>O + 2OH<sup>-</sup> === 2[Al(OH)<sub>4</sub>]<sup>-</sup> + 3H<sub>2</sub>↑"],
+      ["D", "火箭升空：2N<sub>2</sub>H<sub>4</sub>(l) + 2NO<sub>2</sub>(l) === 3N<sub>2</sub>(g) + 4H<sub>2</sub>O(g)　Δ<i>H</i> = +1 134.4 kJ·mol<sup>-1</sup>"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>反应方程式的正误判断<br>NaH 具有还原性，和 H<sub>2</sub>O 发生氧化还原反应生成 H<sub>2</sub> 和 NaOH，离子方程式为 NaH + H<sub>2</sub>O === Na<sup>+</sup> + OH<sup>-</sup> + H<sub>2</sub>↑，A 正确；Ca(ClO)<sub>2</sub> 和 CO<sub>2</sub>、H<sub>2</sub>O 反应会生成 HClO，HClO 具有氧化性，可用于泳池消毒，化学方程式为 Ca(ClO)<sub>2</sub> + CO<sub>2</sub> + H<sub>2</sub>O === CaCO<sub>3</sub>↓ + 2HClO，B 正确；Al 和 NaOH 溶液反应生成 Na[Al(OH)<sub>4</sub>] 和 H<sub>2</sub>，可以用于管道疏通，离子方程式为 2Al + 6H<sub>2</sub>O + 2OH<sup>-</sup> === 2[Al(OH)<sub>4</sub>]<sup>-</sup> + 3H<sub>2</sub>↑，C 正确；火箭升空需要能量，故推进剂之间的反应是放热反应，Δ<i>H</i> &lt; 0，D 错误。"
+  },
+  {
+    "code": "双练高考·考点2创新·第3题",
+    "source": "2025·浙江Z20名校联盟联考｜高考基础练P006｜解析P070",
+    "question_type": 1,
+    "title": "<b>[新角度·涉及有机方程式]</b> 下列方程式正确的是（C、D 项方程式见下图）",
+    "items": [
+      ["A", "Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 溶液中加入稀硫酸：3S<sub>2</sub>O<sub>3</sub><sup>2-</sup> + 2H<sup>+</sup> === 4S↓ + 2SO<sub>4</sub><sup>2-</sup> + H<sub>2</sub>O"],
+      ["B", "碳酸氢钠溶液呈碱性：HCO<sub>3</sub><sup>-</sup> + H<sub>2</sub>O ⇌ CO<sub>3</sub><sup>2-</sup> + H<sub>3</sub>O<sup>+</sup>"],
+      ["C", "甘油和硝酸发生酯化反应（见上图 C 项方程式）"],
+      ["D", "在酸催化下，苯酚与甲醛反应可生成邻羟甲基苯酚（见上图 D 项方程式）"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>方程式书写与正误判断<br>Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 溶液中加入稀硫酸的反应为 S<sub>2</sub>O<sub>3</sub><sup>2-</sup> + 2H<sup>+</sup> === S↓ + SO<sub>2</sub>↑ + H<sub>2</sub>O，A 项错误；碳酸氢钠溶液呈碱性是由于 HCO<sub>3</sub><sup>-</sup> 的水解程度大于其电离程度，发生反应：HCO<sub>3</sub><sup>-</sup> + H<sub>2</sub>O ⇌ H<sub>2</sub>CO<sub>3</sub> + OH<sup>-</sup>，B 项错误；甘油和硝酸发生酯化反应的产物硝酸甘油酯的结构简式见下图，故 C 项错误；苯酚的邻、对位上的 H 较活泼，故与 HCHO 发生加成反应时可生成邻羟甲基苯酚，D 项正确。",
+    "crops": [
+      ["p167.jpg", [0.075, 0.785, 0.49, 0.955]],
+      ["p167.jpg", [0.535, 0.085, 0.955, 0.185]]
+    ],
+    "analyze_crops": [
+      ["p393.jpg", [0.236, 0.838, 0.336, 0.902]]
+    ]
+  },
+  {
+    "code": "双练高考·考点2创新·第4题",
+    "source": "2025·广东广州阶段训练｜高考基础练P006｜解析P070",
+    "question_type": 1,
+    "title": "<b>[新考法·向 H<sub>2</sub>O<sub>2</sub> 溶液中加入不同试剂]</b> 向 H<sub>2</sub>O<sub>2</sub> 溶液中加入以下试剂，反应的离子方程式正确的是<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>选项</th><th>试剂</th><th>离子方程式</th></tr><tr><td>A</td><td>通入 SO<sub>2</sub> 气体</td><td>H<sub>2</sub>O<sub>2</sub> + SO<sub>2</sub> === 2H<sup>+</sup> + SO<sub>4</sub><sup>2-</sup></td></tr><tr><td>B</td><td>滴加少量的 CuSO<sub>4</sub> 溶液</td><td>Cu<sup>2+</sup> + H<sub>2</sub>O<sub>2</sub> === Cu + O<sub>2</sub>↑ + 2H<sup>+</sup></td></tr><tr><td>C</td><td>滴加硫酸酸化的 KI 溶液</td><td>2I<sup>-</sup> + H<sub>2</sub>O<sub>2</sub> + 2H<sup>+</sup> === I<sub>2</sub> + O<sub>2</sub>↑ + 2H<sub>2</sub>O</td></tr><tr><td>D</td><td>滴加酸性 KMnO<sub>4</sub> 溶液</td><td>2MnO<sub>4</sub><sup>-</sup> + 3H<sub>2</sub>O<sub>2</sub> + 2H<sup>+</sup> === 3O<sub>2</sub>↑ + 2MnO<sub>2</sub>↓ + 4H<sub>2</sub>O</td></tr></table>",
+    "items": [
+      ["A", "通入 SO<sub>2</sub> 气体：H<sub>2</sub>O<sub>2</sub> + SO<sub>2</sub> === 2H<sup>+</sup> + SO<sub>4</sub><sup>2-</sup>"],
+      ["B", "滴加少量的 CuSO<sub>4</sub> 溶液：Cu<sup>2+</sup> + H<sub>2</sub>O<sub>2</sub> === Cu + O<sub>2</sub>↑ + 2H<sup>+</sup>"],
+      ["C", "滴加硫酸酸化的 KI 溶液：2I<sup>-</sup> + H<sub>2</sub>O<sub>2</sub> + 2H<sup>+</sup> === I<sub>2</sub> + O<sub>2</sub>↑ + 2H<sub>2</sub>O"],
+      ["D", "滴加酸性 KMnO<sub>4</sub> 溶液：2MnO<sub>4</sub><sup>-</sup> + 3H<sub>2</sub>O<sub>2</sub> + 2H<sup>+</sup> === 3O<sub>2</sub>↑ + 2MnO<sub>2</sub>↓ + 4H<sub>2</sub>O"]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>向 H<sub>2</sub>O<sub>2</sub> 溶液中加入不同试剂的离子方程式的正误判断<br>向 H<sub>2</sub>O<sub>2</sub> 溶液中通入 SO<sub>2</sub> 气体，SO<sub>2</sub> 被氧化为 SO<sub>4</sub><sup>2-</sup>，离子方程式为 H<sub>2</sub>O<sub>2</sub> + SO<sub>2</sub> === 2H<sup>+</sup> + SO<sub>4</sub><sup>2-</sup>，A 项正确；向 H<sub>2</sub>O<sub>2</sub> 溶液中滴加少量的 CuSO<sub>4</sub> 溶液，CuSO<sub>4</sub> 作催化剂，化学方程式为 2H<sub>2</sub>O<sub>2</sub> ==<sup>CuSO<sub>4</sub></sup>== O<sub>2</sub>↑ + 2H<sub>2</sub>O，B 项错误；向 H<sub>2</sub>O<sub>2</sub> 溶液中滴加硫酸酸化的 KI 溶液，I<sup>-</sup> 被氧化为 I<sub>2</sub>，H<sub>2</sub>O<sub>2</sub> 被还原为 H<sub>2</sub>O，离子方程式为 2I<sup>-</sup> + H<sub>2</sub>O<sub>2</sub> + 2H<sup>+</sup> === I<sub>2</sub> + 2H<sub>2</sub>O，C 项错误；向 H<sub>2</sub>O<sub>2</sub> 溶液中滴加酸性 KMnO<sub>4</sub> 溶液，MnO<sub>4</sub><sup>-</sup> 被还原为 Mn<sup>2+</sup>，H<sub>2</sub>O<sub>2</sub> 被氧化为 O<sub>2</sub>，离子方程式为 2MnO<sub>4</sub><sup>-</sup> + 5H<sub>2</sub>O<sub>2</sub> + 6H<sup>+</sup> === 5O<sub>2</sub>↑ + 2Mn<sup>2+</sup> + 8H<sub>2</sub>O，D 项错误。"
+  },
+  {
+    "code": "双练高考·考点2创新·第5题",
+    "source": "2025·安徽合肥部分学校考试｜高考基础练P006｜解析P070",
+    "question_type": 1,
+    "title": "<b>[新考法·不同溶液体系中化学反应先后顺序的判断]</b> 在下列不同溶液体系中化学反应先后顺序判断错误的是",
+    "items": [
+      ["A", "在含等物质的量的 FeBr<sub>2</sub>、FeI<sub>2</sub> 的溶液中缓慢通入 Cl<sub>2</sub>：I<sup>-</sup>、Fe<sup>2+</sup>、Br<sup>-</sup>"],
+      ["B", "在含 NH<sub>4</sub><sup>+</sup>、Al<sup>3+</sup>、Fe<sup>3+</sup>、H<sup>+</sup> 的溶液中逐滴加入 KOH 溶液（已知相同条件下 <i>K</i><sub>sp</sub>[Al(OH)<sub>3</sub>] &gt; <i>K</i><sub>sp</sub>[Fe(OH)<sub>3</sub>]）：H<sup>+</sup>、Fe<sup>3+</sup>、Al<sup>3+</sup>、NH<sub>4</sub><sup>+</sup>、Al(OH)<sub>3</sub>"],
+      ["C", "在含 [Al(OH)<sub>4</sub>]<sup>-</sup>、OH<sup>-</sup>、CO<sub>3</sub><sup>2-</sup> 的溶液中逐滴加入盐酸：OH<sup>-</sup>、[Al(OH)<sub>4</sub>]<sup>-</sup>、CO<sub>3</sub><sup>2-</sup>、Al(OH)<sub>3</sub>、HCO<sub>3</sub><sup>-</sup>"],
+      ["D", "在含等物质的量的 Fe<sup>2+</sup>、Ag<sup>+</sup>、Cu<sup>2+</sup>、Fe<sup>3+</sup>、H<sup>+</sup> 的溶液中加入锌粉：Ag<sup>+</sup>、Fe<sup>3+</sup>、Cu<sup>2+</sup>、H<sup>+</sup>、Fe<sup>2+</sup>"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>不同溶液体系中化学反应先后顺序的判断<br>离子的还原性：I<sup>-</sup> &gt; Fe<sup>2+</sup> &gt; Br<sup>-</sup>，还原性强的先反应，故反应先后顺序为 I<sup>-</sup>、Fe<sup>2+</sup>、Br<sup>-</sup>，A 项正确；逐滴加入 KOH 溶液，反应顺序为①H<sup>+</sup> 与 KOH 反应生成水，②Fe<sup>3+</sup> 与 KOH 反应生成 Fe(OH)<sub>3</sub> 沉淀（<i>K</i><sub>sp</sub>[Al(OH)<sub>3</sub>] &gt; <i>K</i><sub>sp</sub>[Fe(OH)<sub>3</sub>]，沉淀类型相同，<i>K</i><sub>sp</sub> 小的先沉淀），③Al<sup>3+</sup> 与 KOH 反应生成 Al(OH)<sub>3</sub> 沉淀，④NH<sub>4</sub><sup>+</sup> 与 KOH 反应生成 NH<sub>3</sub>·H<sub>2</sub>O，⑤Al(OH)<sub>3</sub> 与 KOH 反应生成 K[Al(OH)<sub>4</sub>]，B 项正确；逐滴加入盐酸，反应顺序为①OH<sup>-</sup> 与 H<sup>+</sup> 反应生成水，②[Al(OH)<sub>4</sub>]<sup>-</sup> 与 H<sup>+</sup> 反应生成 Al(OH)<sub>3</sub> 沉淀，③CO<sub>3</sub><sup>2-</sup> 与 H<sup>+</sup> 反应生成 HCO<sub>3</sub><sup>-</sup>，④HCO<sub>3</sub><sup>-</sup> 与 H<sup>+</sup> 反应生成 CO<sub>2</sub>，⑤Al(OH)<sub>3</sub> 和 H<sup>+</sup> 反应生成 Al<sup>3+</sup>（若 Al(OH)<sub>3</sub> 先与 H<sup>+</sup> 反应生成 Al<sup>3+</sup>，则 Al<sup>3+</sup> 还会与 HCO<sub>3</sub><sup>-</sup> 反应，故此过程中 HCO<sub>3</sub><sup>-</sup> 先与 H<sup>+</sup> 反应），C 项错误；氧化性：Ag<sup>+</sup> &gt; Fe<sup>3+</sup> &gt; Cu<sup>2+</sup> &gt; H<sup>+</sup> &gt; Fe<sup>2+</sup>，在含等物质的量的 Fe<sup>2+</sup>、Ag<sup>+</sup>、Cu<sup>2+</sup>、Fe<sup>3+</sup>、H<sup>+</sup> 的溶液中加入锌粉，氧化性强的先反应，反应先后顺序为 Ag<sup>+</sup>、Fe<sup>3+</sup>、Cu<sup>2+</sup>、H<sup>+</sup>、Fe<sup>2+</sup>，D 项正确。"
+  }
+]

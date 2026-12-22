@@ -1,0 +1,275 @@
+[
+  {
+    "code": "双练高考·考点7·第1题",
+    "source": "2025·江苏苏州考试改编｜高考基础练P025｜解析P079",
+    "question_type": 1,
+    "title": "阅读下列材料，完成本题：<br>地壳中铁元素含量较为丰富。工业用赤铁矿（主要含 Fe<sub>2</sub>O<sub>3</sub>）、焦炭等为原料在高温下冶炼铁，用硫铁矿（主要含 FeS<sub>2</sub>）为原料生产硫酸。铁具有还原性，能被 O<sub>2</sub>、卤素单质（X<sub>2</sub>）、H<sup>+</sup> 及不活泼金属阳离子等氧化，能与高温水蒸气反应。<br>下列说法正确的是",
+    "items": [
+      ["A", "铁合金的熔点比纯铁高"],
+      ["B", "铁的大规模冶炼在铝之后"],
+      ["C", "炼铁时由焦炭生成的 CO 作还原剂"],
+      ["D", "废旧铁制品直接填埋处理"]
+    ],
+    "correct": "C",
+    "analyze": "<b>铁相关知识的考查</b><br>铁合金的硬度比纯铁高，但熔点比纯铁熔点低，A 项错误；铝比铁活泼，铁的大规模冶炼在铝之前，B 项错误；在高温下，焦炭与氧气反应生成二氧化碳，二氧化碳被焦炭还原成一氧化碳，一氧化碳再与赤铁矿中的铁氧化物反应生成铁和二氧化碳，故炼铁时由焦炭生成的 CO 作还原剂，C 项正确；日常生活中的废旧铁制品应该回收处理，可以减少对自然资源的消耗，还能有效保护环境，D 项错误。"
+  },
+  {
+    "code": "双练高考·考点7·第2题",
+    "source": "2025·江苏苏州考试改编｜高考基础练P025｜解析P079",
+    "question_type": 1,
+    "title": "阅读下列材料，完成本题：<br>地壳中铁元素含量较为丰富。工业用赤铁矿（主要含 Fe<sub>2</sub>O<sub>3</sub>）、焦炭等为原料在高温下冶炼铁，用硫铁矿（主要含 FeS<sub>2</sub>）为原料生产硫酸。铁具有还原性，能被 O<sub>2</sub>、卤素单质（X<sub>2</sub>）、H<sup>+</sup> 及不活泼金属阳离子等氧化，能与高温水蒸气反应。<br>下列有关铁及其化合物的性质与用途不具有对应关系的是",
+    "items": [
+      ["A", "铁粉在空气中缓慢氧化，可用于制作“暖贴”"],
+      ["B", "Fe<sub>2</sub>O<sub>3</sub> 能与铝粉发生置换反应放出大量热，可用于焊接钢轨"],
+      ["C", "FeCl<sub>3</sub> 溶液具有氧化性，可用于刻蚀印刷电路铜板"],
+      ["D", "FeSO<sub>4</sub> 具有还原性，可用作补铁剂"]
+    ],
+    "correct": "D",
+    "analyze": "<b>铁及其化合物的性质与用途</b><br>“暖贴”中的铁粉遇空气放热，是铁和空气中的氧气发生氧化还原反应而放出热量，A 项不符合题意；铝热反应放出大量的热，能够使产生的铁熔化，变为液态，可用于焊接钢轨，B 项不符合题意；FeCl<sub>3</sub> 溶液具有氧化性，可以将铜氧化生成 Cu<sup>2+</sup>，C 项不符合题意；FeSO<sub>4</sub> 能溶于水产生 Fe<sup>2+</sup>，Fe<sup>2+</sup> 被人体吸收，可用作补铁剂，与其还原性无关，D 项符合题意。"
+  },
+  {
+    "code": "双练高考·考点7·第3题",
+    "source": "2025·江苏苏州考试改编｜高考基础练P025｜解析P079",
+    "question_type": 1,
+    "title": "阅读下列材料，完成本题：<br>地壳中铁元素含量较为丰富。工业用赤铁矿（主要含 Fe<sub>2</sub>O<sub>3</sub>）、焦炭等为原料在高温下冶炼铁，用硫铁矿（主要含 FeS<sub>2</sub>）为原料生产硫酸。铁具有还原性，能被 O<sub>2</sub>、卤素单质（X<sub>2</sub>）、H<sup>+</sup> 及不活泼金属阳离子等氧化，能与高温水蒸气反应。<br>铁及其化合物的转化具有重要应用。下列说法正确的是",
+    "items": [
+      ["A", "工业制硫酸涉及的物质转化：FeS<sub>2</sub> —(O<sub>2</sub>, 高温)→ SO<sub>3</sub> —(H<sub>2</sub>O)→ H<sub>2</sub>SO<sub>4</sub>"],
+      ["B", "利用高温水蒸气处理铁器的化学方程式：3Fe + 4H<sub>2</sub>O(g) ==(高温)== Fe<sub>3</sub>O<sub>4</sub> + 4H<sub>2</sub>"],
+      ["C", "用铁从硫酸铜溶液中置换出铜：2Fe + 3Cu<sup>2+</sup> == 2Fe<sup>3+</sup> + 3Cu"],
+      ["D", "实验室制溴苯涉及的物质转化（见题图）：Fe —(Br<sub>2</sub>)→ FeBr<sub>2</sub>，苯 —(Br<sub>2</sub>, FeBr<sub>2</sub>)→ 溴苯"]
+    ],
+    "correct": "B",
+    "analyze": "<b>铁及其化合物的转化</b><br>FeS<sub>2</sub> 高温下与氧气反应生成 SO<sub>2</sub>，不能一步生成 SO<sub>3</sub>，A 项错误；高温水蒸气与铁反应的化学方程式为 3Fe + 4H<sub>2</sub>O(g) ==(高温)== Fe<sub>3</sub>O<sub>4</sub> + 4H<sub>2</sub>，B 项正确；铁与硫酸铜反应生成硫酸亚铁和铜：Fe + Cu<sup>2+</sup> == Fe<sup>2+</sup> + Cu，C 项错误；铁与 Br<sub>2</sub> 反应生成 FeBr<sub>3</sub>（而非 FeBr<sub>2</sub>），苯在 FeBr<sub>3</sub> 催化下与 Br<sub>2</sub> 反应生成溴苯，D 项错误。",
+    "crop": ["p186.jpg", [0.53, 0.12, 0.955, 0.20]]
+  },
+  {
+    "code": "双练高考·考点7·第4题",
+    "source": "2025·广东六校联考｜高考基础练P025｜解析P080",
+    "question_type": 1,
+    "title": "部分含 S 或 Fe 物质的分类与相应化合价关系如图所示。下列叙述正确的是",
+    "items": [
+      ["A", "d 与 a 反应的产物中，铁元素呈 +3 价"],
+      ["B", "g 常用作涂料中的红色颜料"],
+      ["C", "含 2 mol i 的溶液最多吸收 1 mol b"],
+      ["D", "常用 d 容器盛装 c 的浓溶液，因为 d 和 c 的浓溶液不反应"]
+    ],
+    "correct": "B",
+    "analyze": "<b>部分含 S 和 Fe 物质的“价—类”二维图</b><br>【物质推断】结合 c 为酸及其对应化合价可知，c 为 H<sub>2</sub>SO<sub>4</sub>，则 a 为 S，b 为 SO<sub>2</sub>，d 为 Fe，e 为 Fe(OH)<sub>2</sub>，f 为 FeO，g 为 Fe<sub>2</sub>O<sub>3</sub>，h 为 Fe(NO<sub>3</sub>)<sub>2</sub>，i 为 Fe(NO<sub>3</sub>)<sub>3</sub>。<br>结合上述分析可知，d 为 Fe，a 为 S，反应的产物为 FeS，其中铁元素呈 +2 价，A 项错误；g 为 Fe<sub>2</sub>O<sub>3</sub>，为红棕色固体，常用作涂料中的红色颜料，B 项正确；i 为 Fe(NO<sub>3</sub>)<sub>3</sub>，b 为 SO<sub>2</sub>，含 2 mol Fe(NO<sub>3</sub>)<sub>3</sub> 的溶液中的 Fe<sup>3+</sup>、NO<sub>3</sub><sup>-</sup> 均能将 SO<sub>2</sub> 氧化为 SO<sub>4</sub><sup>2-</sup>，Fe<sup>3+</sup>→Fe<sup>2+</sup>，NO<sub>3</sub><sup>-</sup>→NO，2 mol Fe(NO<sub>3</sub>)<sub>3</sub> 含 2 mol Fe<sup>3+</sup> 和 6 mol NO<sub>3</sub><sup>-</sup>，最多可得 20 mol 电子，根据得失电子守恒可得，最多吸收 10 mol SO<sub>2</sub>，C 项错误；d 为 Fe，c 为 H<sub>2</sub>SO<sub>4</sub>，常温下，Fe 遇浓硫酸钝化（常考结论），可以用铁制容器盛装浓硫酸，钝化发生了化学反应，D 项错误。",
+    "crop": ["p186.jpg", [0.55, 0.285, 0.93, 0.45]]
+  },
+  {
+    "code": "双练高考·考点7·第5题",
+    "source": "2025·福建福州质检｜高考基础练P025｜解析P080",
+    "question_type": 1,
+    "title": "利用绿矾（FeSO<sub>4</sub>·7H<sub>2</sub>O）制备电极材料 LiFePO<sub>4</sub> 的前驱体 FePO<sub>4</sub> 的流程如图。下列说法正确的是",
+    "items": [
+      ["A", "溶解过程中 H<sub>3</sub>PO<sub>4</sub> 可抑制 Fe<sup>2+</sup> 的水解"],
+      ["B", "可以用 KSCN 溶液判断反应是否完全"],
+      ["C", "过滤需要的玻璃仪器有烧杯、玻璃棒、分液漏斗"],
+      ["D", "反应中氧化剂与还原剂的物质的量之比为 2∶1"]
+    ],
+    "correct": "A",
+    "analyze": "<b>利用绿矾制备 FePO<sub>4</sub> 的工艺流程</b><br>Fe<sup>2+</sup> 的水解反应为 Fe<sup>2+</sup> + 2H<sub>2</sub>O ⇌ Fe(OH)<sub>2</sub> + 2H<sup>+</sup>，溶解过程中加入 H<sub>3</sub>PO<sub>4</sub>，增大 <i>c</i>(H<sup>+</sup>)，可抑制 Fe<sup>2+</sup> 的水解，A 项正确；判断反应是否完全，应检验 Fe<sup>2+</sup> 是否剩余，而不是检验 Fe<sup>3+</sup> 是否生成，应用铁氰化钾溶液判断反应是否完全，B 项错误；过滤需要的玻璃仪器有烧杯、玻璃棒和漏斗，C 项错误；反应中 NaClO 作氧化剂，Fe<sup>2+</sup> 作还原剂，根据 ClO<sup>-</sup>→Cl<sup>-</sup> 得 2e<sup>-</sup>，Fe<sup>2+</sup>→Fe<sup>3+</sup> 失 e<sup>-</sup>，结合得失电子守恒可得，氧化剂与还原剂的物质的量之比为 1∶2，D 项错误。",
+    "crop": ["p186.jpg", [0.535, 0.67, 0.935, 0.765]]
+  },
+  {
+    "code": "双练高考·考点7·第6题",
+    "source": "2024·山东部分学校考试｜高考基础练P026｜解析P080",
+    "question_type": 1,
+    "title": "高铁酸钾（K<sub>2</sub>FeO<sub>4</sub>）是一种环保、高效、多功能饮用水处理剂。一种利用废铁屑制备高铁酸钾的流程如图所示。下列叙述正确的是",
+    "items": [
+      ["A", "K<sub>2</sub>FeO<sub>4</sub> 与明矾净水的原理相同"],
+      ["B", "反应Ⅰ中尾气可用饱和石灰水吸收，防止污染的同时还可制得漂白粉"],
+      ["C", "反应Ⅱ的离子方程式为 2Fe<sup>3+</sup> + 3ClO<sup>-</sup> + 5H<sub>2</sub>O == 2FeO<sub>4</sub><sup>2-</sup> + 3Cl<sup>-</sup> + 10H<sup>+</sup>"],
+      ["D", "K<sub>2</sub>FeO<sub>4</sub> 在强碱性溶液中能稳定存在，且溶解度比 Na<sub>2</sub>FeO<sub>4</sub> 小"]
+    ],
+    "correct": "D",
+    "analyze": "<b>利用废铁屑制备高铁酸钾的流程</b><br>K<sub>2</sub>FeO<sub>4</sub> 有强氧化性，因而可以杀菌消毒，当铁元素的化合价降低为 +3 后又可水解生成 Fe(OH)<sub>3</sub> 胶体，从而吸附水中的悬浮物，明矾净水是因为 Al<sup>3+</sup> 水解生成的 Al(OH)<sub>3</sub> 胶体吸附水中的悬浮物，所以二者净水的原理不完全相同，A 项错误；反应Ⅰ中尾气为 Cl<sub>2</sub>，因为 Ca(OH)<sub>2</sub> 溶解度很小，所以用饱和石灰水吸收 Cl<sub>2</sub> 不充分，不能有效防止污染，也不能制得漂白粉，B 项错误；反应Ⅱ在碱性环境下发生，离子方程式中不可能有 H<sup>+</sup>，正确的离子方程式为 2Fe<sup>3+</sup> + 3ClO<sup>-</sup> + 10OH<sup>-</sup> == 2FeO<sub>4</sub><sup>2-</sup> + 3Cl<sup>-</sup> + 5H<sub>2</sub>O，C 项错误；由制取过程知，K<sub>2</sub>FeO<sub>4</sub> 在强碱性溶液中稳定，溶解度比 Na<sub>2</sub>FeO<sub>4</sub> 小，D 项正确。",
+    "crop": ["p187.jpg", [0.08, 0.14, 0.495, 0.21]]
+  },
+  {
+    "code": "双练高考·考点7·第7题",
+    "source": "2023·浙江卷1月·16｜高考基础练P026｜解析P080",
+    "question_type": 1,
+    "title": "探究铁及其化合物的性质，下列方案设计、现象和结论都正确的是",
+    "items": [
+      ["A", "实验方案：往 FeCl<sub>2</sub> 溶液中加入 Zn 片｜现象：短时间内无明显现象｜结论：Fe<sup>2+</sup> 的氧化能力比 Zn<sup>2+</sup> 弱"],
+      ["B", "实验方案：往 Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> 溶液中滴加 KSCN 溶液，再加入少量 K<sub>2</sub>SO<sub>4</sub> 固体｜现象：溶液先变成血红色后无明显变化｜结论：Fe<sup>3+</sup> 与 SCN<sup>-</sup> 的反应不可逆"],
+      ["C", "实验方案：将食品脱氧剂样品中的还原铁粉溶于盐酸，滴加 KSCN 溶液｜现象：溶液呈浅绿色｜结论：食品脱氧剂样品中没有 +3 价铁"],
+      ["D", "实验方案：向沸水中逐滴加 5～6 滴饱和 FeCl<sub>3</sub> 溶液，持续煮沸｜现象：溶液先变成红褐色再析出沉淀｜结论：Fe<sup>3+</sup> 先水解得 Fe(OH)<sub>3</sub> 再聚集成 Fe(OH)<sub>3</sub> 沉淀"]
+    ],
+    "correct": "D",
+    "analyze": "<b>探究铁及其化合物的性质</b><br>往 FeCl<sub>2</sub> 溶液中加入 Zn 片，发生反应 Fe<sup>2+</sup> + Zn == Fe + Zn<sup>2+</sup>，Fe<sup>2+</sup> 的氧化能力比 Zn<sup>2+</sup> 的强，A 项错误；往 Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> 溶液中滴加 KSCN 溶液，发生反应 Fe<sup>3+</sup> + 3SCN<sup>-</sup> ⇌ Fe(SCN)<sub>3</sub>，溶液变血红色，再加入少量 K<sub>2</sub>SO<sub>4</sub> 固体，对平衡无影响，故不能说明 Fe<sup>3+</sup> 与 SCN<sup>-</sup> 的反应不可逆，B 项错误；若食品脱氧剂样品中有 +3 价铁，铁粉与 +3 价铁发生反应 Fe + 2Fe<sup>3+</sup> == 3Fe<sup>2+</sup>，滴加 KSCN 溶液，溶液呈浅绿色，C 项错误；向沸水中逐滴加 5～6 滴饱和 FeCl<sub>3</sub> 溶液，继续煮沸至溶液呈红褐色，得到 Fe(OH)<sub>3</sub> 胶体，持续煮沸，Fe(OH)<sub>3</sub> 胶体发生聚沉，析出红褐色沉淀，D 项正确。"
+  },
+  {
+    "code": "双练高考·考点7·第8题",
+    "source": "2025·山东潍坊调研｜高考基础练P026｜解析P080",
+    "question_type": 5,
+    "title": "（11分）Fe/Fe<sub>3</sub>O<sub>4</sub> 磁性材料在很多领域具有应用前景，其制备过程如下（部分装置如图，夹持装置已省略）。<br>Ⅰ. 称取一定质量 FeCl<sub>2</sub>·4H<sub>2</sub>O 固体，配成溶液，转移至 a 装置中；<br>Ⅱ. 向三颈烧瓶中加入 100 mL 14.0 mol·L<sup>-1</sup> KOH 溶液；<br>Ⅲ. 将 FeCl<sub>2</sub> 溶液全部滴入三颈烧瓶中，100 ℃ 下回流 3 h；<br>Ⅳ. 冷却后过滤，依次用热水和乙醇洗涤所得黑色沉淀（Fe、Fe<sub>3</sub>O<sub>4</sub>），在 40 ℃ 下干燥；<br>Ⅴ. 在管式炉内焙烧 2 h，得产品。<br>(1) 仪器 a 的名称是________；该装置缺少的仪器是________。<br>(2) 在实验开始加热之前打开止水夹，不断通入 N<sub>2</sub>，其目的是________。<br>(3) 三颈烧瓶中发生反应的离子方程式是________。<br>(4) 为保证产品性能，需使其粒径适中、结晶度良好，可采取的措施有________（填标号）。<br>A. 采用适宜的滴液速度<br>B. 用盐酸代替 KOH 溶液，抑制 Fe<sup>2+</sup> 水解<br>C. 选择适宜的焙烧温度<br>D. 减缓热水和乙醇的洗涤速度<br>(5) 步骤Ⅳ中用热水洗涤的目的为________；步骤Ⅴ中需控制的反应条件为________。",
+    "items": [],
+    "correct": "(1) 恒压滴液漏斗（1分） 温度计（1分）<br>(2) 防止装置中的氧气氧化 Fe<sup>2+</sup>（1分）<br>(3) 4Fe<sup>2+</sup> + 8OH<sup>-</sup> ==(100 ℃)== Fe↓ + Fe<sub>3</sub>O<sub>4</sub>↓ + 4H<sub>2</sub>O（2分）<br>(4) AC（2分）<br>(5) 除去黑色沉淀上附着的 FeCl<sub>2</sub>·<i>n</i>H<sub>2</sub>O（2分） 隔绝空气（2分）",
+    "analyze": "【命题立意】考查 Fe/Fe<sub>3</sub>O<sub>4</sub> 磁性材料的制备实验。<br>【解题思路】(1) 由仪器 a 的构造特点及在实验中的作用可知其名称是恒压滴液漏斗。制备过程Ⅲ需控制温度在 100 ℃，故该装置缺少温度计。<br>(2) 反应物中的 Fe<sup>2+</sup> 易被空气中的 O<sub>2</sub> 氧化，因此需不断通入 N<sub>2</sub>。<br>(3) 由过程Ⅳ可知，三颈烧瓶中的产物为 Fe 和 Fe<sub>3</sub>O<sub>4</sub>，反应物为 FeCl<sub>2</sub> 和 KOH，则离子方程式是 4Fe<sup>2+</sup> + 8OH<sup>-</sup> ==(100 ℃)== Fe↓ + Fe<sub>3</sub>O<sub>4</sub>↓ + 4H<sub>2</sub>O。<br>(4) 采用适宜的滴液速度，可使反应平缓，生成物粒径适中、结晶度良好，A 项正确；盐酸可与目标产物 Fe、Fe<sub>3</sub>O<sub>4</sub> 反应，故不能用盐酸代替 KOH 溶液，B 项错误；选择适宜的焙烧温度，可防止目标产物板结或粒径不等，C 项正确；生成物粒径、结晶度等与洗涤方式无关，D 项错误。<br>(5) 产物中含有杂质 FeCl<sub>2</sub>·<i>n</i>H<sub>2</sub>O，其在热水中的溶解度大，可用热水洗去。步骤Ⅴ是焙烧制备目标产物，其中的 Fe 及 Fe<sub>3</sub>O<sub>4</sub> 中的 +2 价铁元素均易被氧化，故焙烧时需隔绝空气。",
+    "crop": ["p187.jpg", [0.60, 0.34, 0.90, 0.495]]
+  },
+  {
+    "code": "双练高考·考点7·创新1",
+    "source": "2024·山东济南训练｜高考基础练P027｜解析P080",
+    "question_type": 2,
+    "title": "【新角度·芬顿试剂与反应机理】（双选）芬顿试剂是以 H<sub>2</sub>O<sub>2</sub> 和 Fe<sup>2+</sup> 组成的水溶液体系，具有极强的氧化能力，可用于氧化降解水体中的有机污染物。活性中间体 ·OH 产生机理如图所示。下列说法正确的是",
+    "items": [
+      ["A", "Fe<sup>3+</sup> 在 ·OH 产生的过程中作催化剂"],
+      ["B", "芬顿试剂去除有机污染物时使用温度不宜过高"],
+      ["C", "“反应1”为 H<sub>2</sub>O<sub>2</sub> + Fe<sup>2+</sup> + H<sup>+</sup> == Fe<sup>3+</sup> + ·OH + H<sub>2</sub>O"],
+      ["D", "芬顿试剂降解 1 mol 苯酚为 CO<sub>2</sub> 和 H<sub>2</sub>O，理论上消耗 7 mol 的 H<sub>2</sub>O<sub>2</sub>"]
+    ],
+    "correct": "B,C",
+    "analyze": "<b>反应机理的分析</b><br>分析题图知，Fe<sup>3+</sup> 是中间产物，Fe<sup>2+</sup> 在 ·OH 产生的过程中作催化剂，A 错误；H<sub>2</sub>O<sub>2</sub> 受热易分解，所以芬顿试剂去除有机污染物时使用温度不宜过高，B 正确；根据题图知，“反应1”为 H<sub>2</sub>O<sub>2</sub> + Fe<sup>2+</sup> + H<sup>+</sup> == Fe<sup>3+</sup> + ·OH + H<sub>2</sub>O，C 正确；苯酚（C<sub>6</sub>H<sub>5</sub>OH，可将“C<sub>6</sub>”看成一个整体，“C<sub>6</sub>”呈 -4 价）被 H<sub>2</sub>O<sub>2</sub> 氧化生成 CO<sub>2</sub> 和 H<sub>2</sub>O，H<sub>2</sub>O<sub>2</sub> 自身被还原为 H<sub>2</sub>O，根据 C 和 O 的化合价变化知，1 mol 苯酚被氧化转移 28 mol 电子，则理论上消耗 14 mol H<sub>2</sub>O<sub>2</sub>，D 错误。",
+    "crop": ["p188.jpg", [0.095, 0.205, 0.46, 0.30]]
+  },
+  {
+    "code": "双练高考·考点7·创新2",
+    "source": "2025·云南调研｜高考基础练P027｜解析P080",
+    "question_type": 5,
+    "title": "【新考法·吸光度与溶液颜色】（14分）以废铁屑（主要成分为 Fe 及少量 Fe<sub>2</sub>O<sub>3</sub>，还有油污、磷、硫等杂质）为原料制备硫酸亚铁铵晶体，生成 (NH<sub>4</sub>)<sub>2</sub>Fe(SO<sub>4</sub>)<sub>2</sub>·6H<sub>2</sub>O 的反应为 FeSO<sub>4</sub> + (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub> + 6H<sub>2</sub>O == (NH<sub>4</sub>)<sub>2</sub>Fe(SO<sub>4</sub>)<sub>2</sub>·6H<sub>2</sub>O，具体步骤如下：<br>Ⅰ. 在废铁屑中加入 Na<sub>2</sub>CO<sub>3</sub> 溶液，水浴加热。<br>Ⅱ. 洗涤废铁屑，加入过量稀 H<sub>2</sub>SO<sub>4</sub>，加热至充分反应（装置如图）。<br>Ⅲ. 趁热减压过滤，转移滤液。<br>Ⅳ. 将饱和硫酸铵溶液加入上述滤液中，加热搅拌。<br>Ⅴ. 将Ⅳ中所得溶液经一系列操作制得硫酸亚铁铵晶体。<br>(1) 仪器 a 的名称为________。<br>(2) 步骤Ⅰ中 Na<sub>2</sub>CO<sub>3</sub> 溶液的主要作用是________。<br>(3) 步骤Ⅱ中与 Fe 元素相关的反应，除 Fe + 2H<sup>+</sup> == Fe<sup>2+</sup> + H<sub>2</sub>↑ 外，还有________、________（用离子方程式表示）。<br>(4) 装置 B 的作用是________。<br>(5) 步骤Ⅴ中一系列操作指________、________、过滤、洗涤、干燥。<br>(6) 如图为硫酸亚铁铵晶体的局部结构示意图，所缺微粒 Y 的化学式为________。<br>(7) 可用 Fe<sup>3+</sup> 与 SCN<sup>-</sup> 反应生成有色配合物来检验 Fe<sup>3+</sup> 含量，配合物溶液颜色越深，吸光度越大。将质量相同的两份产品 S1 和 S2 配成体积相同的溶液，吸光度分别为 A1 和 A2（如图），则产品的纯度：S1________S2（填“＞”或“＜”）。<br>(8) 用滴定法测定产品中 (NH<sub>4</sub>)<sub>2</sub>Fe(SO<sub>4</sub>)<sub>2</sub>·6H<sub>2</sub>O 的含量，其离子方程式如下：<br>MnO<sub>4</sub><sup>-</sup> + 5Fe<sup>2+</sup> + 8H<sup>+</sup> == Mn<sup>2+</sup> + 5Fe<sup>3+</sup> + 4H<sub>2</sub>O<br>准确称取产品 1.6000 g，配成 100.00 mL 溶液。移取该溶液 25.00 mL，用 0.01000 mol·L<sup>-1</sup> 酸性 KMnO<sub>4</sub> 溶液滴定，消耗 KMnO<sub>4</sub> 溶液的体积为 20.00 mL，则产品中 (NH<sub>4</sub>)<sub>2</sub>Fe(SO<sub>4</sub>)<sub>2</sub>·6H<sub>2</sub>O 的含量为________%（已知：<i>M</i>[(NH<sub>4</sub>)<sub>2</sub>Fe(SO<sub>4</sub>)<sub>2</sub>·6H<sub>2</sub>O] = 392 g·mol<sup>-1</sup>）。",
+    "items": [],
+    "correct": "(1) 分液漏斗（1分）<br>(2) 除去油污（1分）<br>(3) Fe<sub>2</sub>O<sub>3</sub> + 6H<sup>+</sup> == 3H<sub>2</sub>O + 2Fe<sup>3+</sup>（1分） 2Fe<sup>3+</sup> + Fe == 3Fe<sup>2+</sup>（1分）<br>(4) 除去 H<sub>2</sub>S、PH<sub>3</sub> 杂质（2分）<br>(5) 蒸发浓缩（1分） 冷却结晶（1分）<br>(6) SO<sub>4</sub><sup>2-</sup>（2分）<br>(7) ＜（2分）<br>(8) 98（2分）",
+    "analyze": "【命题立意】考查以废铁屑为原料制备硫酸亚铁铵晶体的实验。<br>【解题思路】(1) 由仪器特点可知，仪器 a 为分液漏斗。<br>(2) 碳酸钠溶液呈碱性，油污在碱性条件下可水解，故碳酸钠溶液的主要作用是除去油污。<br>(3) 废铁屑中还含有 Fe<sub>2</sub>O<sub>3</sub>，Fe<sub>2</sub>O<sub>3</sub> 可与硫酸反应生成 Fe<sup>3+</sup> 和 H<sub>2</sub>O，Fe<sup>3+</sup> 可与 Fe 发生归中反应生成 Fe<sup>2+</sup>。<br>(4) 反应过程中会产生 H<sub>2</sub>S、PH<sub>3</sub> 有毒气体，硫酸铜溶液可将其吸收防止污染空气。<br>(5) 从溶液中获得晶体的操作一般为蒸发浓缩、冷却结晶、过滤、洗涤、干燥。<br>(6) 结合硫酸亚铁铵晶体的化学式和局部结构示意图可知，所缺微粒 Y 为 SO<sub>4</sub><sup>2-</sup>。<br>(7) 由图可知，产品 S1 中 Fe<sup>3+</sup> 浓度更大，则 Fe<sup>2+</sup> 的浓度低一些，产品 S1 纯度更低。<br>(8) 根据题目信息可得 5[(NH<sub>4</sub>)<sub>2</sub>Fe(SO<sub>4</sub>)<sub>2</sub>·6H<sub>2</sub>O]～5Fe<sup>2+</sup>～KMnO<sub>4</sub>，25.00 mL 溶液消耗 KMnO<sub>4</sub> 的物质的量为 0.01000 × 20.00 × 10<sup>-3</sup> mol，则样品中 (NH<sub>4</sub>)<sub>2</sub>Fe(SO<sub>4</sub>)<sub>2</sub>·6H<sub>2</sub>O 的物质的量为 (100.00 mL / 25.00 mL) × 5 × 0.01000 × 20.00 × 10<sup>-3</sup> mol = 4 × 10<sup>-3</sup> mol，质量为 4 × 10<sup>-3</sup> × 392 g = 1.568 g，含量为 (1.568 g / 1.6000 g) × 100% = 98%。",
+    "crops": [
+      ["p188.jpg", [0.14, 0.77, 0.415, 0.96]],
+      ["p188.jpg", [0.605, 0.395, 0.87, 0.49]],
+      ["p188.jpg", [0.635, 0.635, 0.84, 0.74]]
+    ]
+  },
+  {
+    "code": "双练高考·考点8·第1题",
+    "source": "2025·天星原创｜高考基础练P028｜解析P080",
+    "question_type": 1,
+    "title": "我国冶炼和使用金属的历史悠久，下图为我国大规模使用金属的时间，结合图像判断下列说法错误的是",
+    "items": [
+      ["A", "青铜器的主要成分是铜锡合金"],
+      ["B", "“曾青得铁则化为铜”涉及置换反应"],
+      ["C", "铝易用热还原法冶炼"],
+      ["D", "“金代六曲葵花鎏金银盏”是合金制品"]
+    ],
+    "correct": "C",
+    "analyze": "<b>考查传统文化中金属的相关知识</b><br>青铜器的主要成分是铜锡合金，A 正确；“曾青得铁则化为铜”，指的是单质铁与铜盐反应置换出铜（拓展：曾青一般指 CuSO<sub>4</sub> 溶液），B 正确；铝比较活泼，采用一般的还原剂很难将它从化合物中还原出来（提示：工业上常用电解法冶炼铝），C 错误；“金代六曲葵花鎏金银盏”的主要成分是金银合金，D 正确。",
+    "crop": ["p189.jpg", [0.09, 0.205, 0.485, 0.355]]
+  },
+  {
+    "code": "双练高考·考点8·第2题",
+    "source": "2024·福建卷·5｜高考基础练P028｜解析P081",
+    "question_type": 1,
+    "title": "从废线路板（主要成分为铜，含少量铅锡合金、铝、锌和铁）中提取铜的流程如下。已知“滤液2”主要含 SnO<sub>3</sub><sup>2-</sup> 和 HPbO<sub>2</sub><sup>-</sup>。下列说法正确的是",
+    "items": [
+      ["A", "“机械粉碎”将铅锡合金转变为铅和锡单质"],
+      ["B", "“酸溶”时产生 Al<sup>3+</sup>、Fe<sup>3+</sup> 和 Zn<sup>2+</sup> 离子"],
+      ["C", "“碱溶”时存在反应：Sn + 2OH<sup>-</sup> + O<sub>2</sub> == SnO<sub>3</sub><sup>2-</sup> + H<sub>2</sub>O"],
+      ["D", "“电解精炼”时，粗铜在阴极发生还原反应"]
+    ],
+    "correct": "C",
+    "analyze": "<b>从废线路板中提取铜的流程分析</b><br>“机械粉碎”是将废线路板粉碎为小颗粒，为物理变化，A 项错误；Fe 与盐酸反应生成 Fe<sup>2+</sup>，B 项错误；由“碱溶”时加入 NaOH、O<sub>2</sub>，及已知信息可知，碱性条件下，O<sub>2</sub> 氧化单质 Sn 生成 SnO<sub>3</sub><sup>2-</sup>，C 项正确；“电解精炼”时，粗铜在阳极发生氧化反应 Cu - 2e<sup>-</sup> == Cu<sup>2+</sup>，D 项错误。",
+    "crop": ["p189.jpg", [0.08, 0.515, 0.495, 0.605]]
+  },
+  {
+    "code": "双练高考·考点8·拓展变式2-1",
+    "source": "2025·湖南益阳质检｜高考基础练P028｜解析P081",
+    "question_type": 1,
+    "title": "【拓展变式·变流程：提取铜流程变为制备锌流程】锌是一种应用广泛的金属。以闪锌矿（主要成分为 ZnS，还含有 SiO<sub>2</sub> 和少量 FeS、CdS、PbS 杂质）为原料，制备金属锌的流程如图所示。<br>常温下，有关金属离子从开始沉淀到沉淀完全的 pH 范围如下，Fe<sup>3+</sup>：1.5～2.8，Zn<sup>2+</sup>：6.2～8.7，Cd<sup>2+</sup>：7.4～9.4，当离子浓度小于 1.0×10<sup>-5</sup> mol·L<sup>-1</sup> 时认为沉淀完全。下列有关说法错误的是",
+    "items": [
+      ["A", "滤渣1的主要成分为 SiO<sub>2</sub>、PbSO<sub>4</sub>"],
+      ["B", "“氧化除杂”中调节溶液的 pH 范围为 2.8 ≤ pH ＜ 7.4"],
+      ["C", "“还原除杂”中加入的 X 为锌粉，其目的是除去 Cd<sup>2+</sup>"],
+      ["D", "滤液电解时的化学方程式可表示为 2ZnSO<sub>4</sub> + 2H<sub>2</sub>O ==(通电)== 2Zn + 2H<sub>2</sub>SO<sub>4</sub> + O<sub>2</sub>↑"]
+    ],
+    "correct": "B",
+    "analyze": "<b>以闪锌矿为原料制备金属锌的流程分析</b><br>焙烧得到锌、铁、镉、铅的氧化物和二氧化硅；加入稀硫酸，二氧化硅不反应，PbO 转化为硫酸铅沉淀，故滤渣1的主要成分为 SiO<sub>2</sub>、PbSO<sub>4</sub>，A 项正确；“氧化除杂”调节溶液的 pH 的目的是使铁离子沉淀而 Zn<sup>2+</sup>、Cd<sup>2+</sup> 不沉淀，故调节的 pH 范围为 2.8 ≤ pH ＜ 6.2，B 项错误；“还原除杂”中加入的 X 为锌粉，置换出镉，除去 Cd<sup>2+</sup>，C 项正确；滤液电解时锌离子发生还原反应得到锌，化学方程式可表示为 2ZnSO<sub>4</sub> + 2H<sub>2</sub>O ==(通电)== 2Zn + 2H<sub>2</sub>SO<sub>4</sub> + O<sub>2</sub>↑，D 项正确。",
+    "crop": ["p189.jpg", [0.07, 0.87, 0.49, 0.955]]
+  },
+  {
+    "code": "双练高考·考点8·第3题",
+    "source": "2025·天星原创｜高考基础练P028｜解析P081",
+    "question_type": 1,
+    "title": "利用高钾明矾石［主要成分为 K<sub>2</sub>SO<sub>4</sub>·Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>·2Al<sub>2</sub>O<sub>3</sub>·H<sub>2</sub>O 和少量 Fe<sub>2</sub>O<sub>3</sub>］制备硫酸钾的工艺流程如下。<br>已知：通常认为溶液中离子浓度小于 10<sup>-5</sup> mol·L<sup>-1</sup> 为沉淀完全；常温下，Al(OH)<sub>3</sub> + OH<sup>-</sup> ⇌ [Al(OH)<sub>4</sub>]<sup>-</sup>　<i>K</i> = 10<sup>0.63</sup>，<i>K</i><sub>sp</sub>[Al(OH)<sub>3</sub>] = 10<sup>-33</sup>。下列说法错误的是",
+    "items": [
+      ["A", "浸渣可用于制作油漆颜料"],
+      ["B", "化合物 Y 是铝热剂的主要成分之一"],
+      ["C", "X 为 CO<sub>2</sub> 时会降低硫酸钾的纯度"],
+      ["D", "常温下，pH 为 8.37 时铝元素恰好沉淀完全"]
+    ],
+    "correct": "B",
+    "analyze": "<b>利用高钾明矾石制备硫酸钾的工艺流程分析</b><br>第一步，流程梳理，找关键步骤：高钾明矾石经粉碎后焙烧，Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> 与硫粉反应转化成氧化铝，加入 KOH 溶液发生反应 Al<sub>2</sub>O<sub>3</sub> + 2OH<sup>-</sup> + 3H<sub>2</sub>O == 2[Al(OH)<sub>4</sub>]<sup>-</sup>，浸渣为 Fe<sub>2</sub>O<sub>3</sub>，浸液中含 [Al(OH)<sub>4</sub>]<sup>-</sup>、K<sup>+</sup>、SO<sub>4</sub><sup>2-</sup>，加入 X 降低溶液 pH 使 [Al(OH)<sub>4</sub>]<sup>-</sup> 转化为 Al(OH)<sub>3</sub> 沉淀，过滤得 Al(OH)<sub>3</sub> 固体，灼烧得到的化合物 Y 为 Al<sub>2</sub>O<sub>3</sub>，滤液经蒸发结晶得到硫酸钾固体。<br>第二步，结合流程梳理，逐项分析：Fe<sub>2</sub>O<sub>3</sub> 可用于制作油漆颜料，A 正确；铝热剂成分之一是铝粉，氧化铝是铝热反应的产物，B 错误；X 为 CO<sub>2</sub> 时可能导致硫酸钾中混有碳酸盐，从产品纯度角度考虑，X 最好为 H<sub>2</sub>SO<sub>4</sub>，C 正确；调节 pH 发生的反应为 [Al(OH)<sub>4</sub>]<sup>-</sup> + H<sup>+</sup> ⇌ Al(OH)<sub>3</sub> + H<sub>2</sub>O，平衡常数 <i>K</i><sub>1</sub> = 1 / (<i>c</i>{[Al(OH)<sub>4</sub>]<sup>-</sup>}·<i>c</i>(H<sup>+</sup>)) = 1 / (<i>K</i>·<i>K</i><sub>w</sub>) = 10<sup>13.37</sup>，当 <i>c</i>{[Al(OH)<sub>4</sub>]<sup>-</sup>} = 10<sup>-5</sup> mol·L<sup>-1</sup> 时，<i>c</i>(H<sup>+</sup>) = 1 / (10<sup>-5</sup> × 10<sup>13.37</sup>) mol·L<sup>-1</sup> = 10<sup>-8.37</sup> mol·L<sup>-1</sup>，即 pH 为 8.37 时铝元素恰好沉淀完全，D 正确。",
+    "crop": ["p189.jpg", [0.57, 0.45, 0.93, 0.585]]
+  },
+  {
+    "code": "双练高考·考点8·第4题",
+    "source": "2024·山东济南摸底｜高考基础练P028～P029｜解析P081",
+    "question_type": 1,
+    "title": "盐泥是氯碱工业的废渣，主要成分为 Mg(OH)<sub>2</sub>、CaCO<sub>3</sub>（含少量的 FeO、Fe<sub>2</sub>O<sub>3</sub>、Al<sub>2</sub>O<sub>3</sub> 及 SiO<sub>2</sub>）。实验室中利用盐泥制备无水 MgSO<sub>4</sub> 的流程如下。<br>已知：硫酸钙微溶于水，溶解度随温度的升高而降低。<br>下列说法正确的是",
+    "items": [
+      ["A", "“废渣Ⅰ”的主要成分为 SiO<sub>2</sub>"],
+      ["B", "调 pH≈5 是为了促进 Al<sup>3+</sup>、Fe<sup>3+</sup>、Fe<sup>2+</sup> 水解"],
+      ["C", "步骤④分离“废渣Ⅱ”时需要趁热过滤"],
+      ["D", "步骤⑤需要加热至有大量晶体析出时才能停止加热"]
+    ],
+    "correct": "C",
+    "analyze": "<b>利用盐泥制备无水硫酸镁的流程分析</b><br>盐泥中 CaCO<sub>3</sub> 与硫酸反应生成微溶的 CaSO<sub>4</sub>，SiO<sub>2</sub> 与硫酸不反应，则“废渣Ⅰ”的主要成分为 CaSO<sub>4</sub>、SiO<sub>2</sub>，A 项错误；步骤②中加入 H<sub>2</sub>O<sub>2</sub>，将 Fe<sup>2+</sup> 氧化为 Fe<sup>3+</sup>，故步骤③中没有 Fe<sup>2+</sup>，调 pH≈5 是为了促进 Al<sup>3+</sup>、Fe<sup>3+</sup> 水解，转化为 Al(OH)<sub>3</sub>、Fe(OH)<sub>3</sub> 沉淀而除去，B 项错误；硫酸钙是微溶物，滤液Ⅰ中含有 CaSO<sub>4</sub>，根据 CaSO<sub>4</sub> 的溶解度随温度的升高而降低可知，步骤④分离“废渣Ⅱ”时趁热过滤，可以除去 CaSO<sub>4</sub>，提高产品纯度，C 项正确；步骤⑤的产物是结晶水合物，故不能加热至有大量晶体析出，应蒸发浓缩、降温结晶，D 项错误。",
+    "crop": ["p189.jpg", [0.545, 0.848, 0.968, 0.958]]
+  },
+  {
+    "code": "双练高考·考点8·第5题",
+    "source": "2025·天星原创｜高考基础练P029｜解析P081",
+    "question_type": 1,
+    "title": "某软锰矿渣中主要含 MnO<sub>2</sub> 及少量 Al<sub>2</sub>O<sub>3</sub>、SiO<sub>2</sub>，化工厂利用该矿渣制备 MnCO<sub>3</sub> 并最终得到单质锰。下列说法正确的是",
+    "items": [
+      ["A", "滤液1中溶质只有 Na[Al(OH)<sub>4</sub>]、Na<sub>2</sub>SiO<sub>3</sub>"],
+      ["B", "“还原”时主要反应的化学方程式为 SO<sub>2</sub> + MnO<sub>2</sub> == MnSO<sub>4</sub>"],
+      ["C", "NH<sub>4</sub>HCO<sub>3</sub> 中第二周期元素的第一电离能：O ＞ N ＞ C"],
+      ["D", "“沉锰”后只能采用电解法得到单质锰"]
+    ],
+    "correct": "B",
+    "analyze": "<b>利用软锰矿渣制备 MnCO<sub>3</sub> 并最终得到单质锰</b><br>“碱浸”过程中 Al<sub>2</sub>O<sub>3</sub>、SiO<sub>2</sub> 分别与 NaOH 溶液发生反应 Al<sub>2</sub>O<sub>3</sub> + 2NaOH + 3H<sub>2</sub>O == 2Na[Al(OH)<sub>4</sub>]、SiO<sub>2</sub> + 2NaOH == Na<sub>2</sub>SiO<sub>3</sub> + H<sub>2</sub>O，MnO<sub>2</sub> 与 NaOH 不反应，滤液1中溶质有 Na[Al(OH)<sub>4</sub>]、Na<sub>2</sub>SiO<sub>3</sub>、NaOH，A 错误；“碱浸”后得到的滤渣为 MnO<sub>2</sub>，“还原”时主要反应的化学方程式为 SO<sub>2</sub> + MnO<sub>2</sub> == MnSO<sub>4</sub>，B 正确；NH<sub>4</sub>HCO<sub>3</sub> 中 C、N、O 位于第二周期，同一周期元素，从左到右第一电离能呈增大的趋势，N 原子 2p 轨道为半充满的较稳定结构，其第一电离能大于 C、O，故第一电离能 N ＞ O ＞ C，C 错误；“沉锰”后将得到的 MnCO<sub>3</sub> 转化为 MnSO<sub>4</sub>，再电解 MnSO<sub>4</sub> 溶液可获得单质锰，也可将 MnCO<sub>3</sub> 进行灼烧生成 MnO，再利用铝热法还原 MnO 获得单质锰，D 错误。",
+    "crop": ["p190.jpg", [0.055, 0.35, 0.495, 0.45]]
+  },
+  {
+    "code": "双练高考·考点8·第6题",
+    "source": "2025·广东六校联考｜高考基础练P029｜解析P081～P082",
+    "question_type": 5,
+    "title": "（14分）碳酸钴是一种无机化合物，其化学式为 CoCO<sub>3</sub>。它是一种重要的钴盐，常用于电池、催化剂等领域。工业上以钴矿（主要成分是 Co<sub>2</sub>O<sub>3</sub>）为原料制取碳酸钴的工艺流程如图。<br>已知：①浸取液中含有 Al<sup>3+</sup>、Ca<sup>2+</sup>、Fe<sup>2+</sup>、Co<sup>2+</sup>、Mn<sup>2+</sup> 等阳离子；<br>②25 ℃ 时，部分阳离子以氢氧化物形式沉淀时溶液的 pH 如表：<br><table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>金属离子</th><td>Fe<sup>2+</sup></td><td>Fe<sup>3+</sup></td><td>Al<sup>3+</sup></td><td>Mn<sup>2+</sup></td></tr><tr><th>沉淀完全时的 pH</th><td>8.3</td><td>2.8</td><td>4.7</td><td>9.8</td></tr></table><br>(1) 请写出 Co<sup>3+</sup> 的价层电子排布式________。<br>(2) 浸取钴矿石前，需要浆化处理，原因是________。浸取时 SO<sub>2</sub> 发生反应的离子方程式为________。<br>(3) 萃取剂(HA)和 Co<sup>2+</sup> 能发生反应：Co<sup>2+</sup> + <i>n</i>(HA)<sub>2</sub> ⇌ CoA<sub>2</sub>·(<i>n</i>-1)(HA)<sub>2</sub> + 2H<sup>+</sup>，萃取剂对金属离子的萃取率与 pH 的关系如图所示，萃取剂使用的适宜 pH 范围是________（填字母）。向萃取液中加入________（填化学式）进行反萃取操作。<br>A. 0.5～1.0　　B. 1.5～2.5　　C. 3.0～4.0　　D. ＞4.0<br>(4) 钴被称为无机配合物之王，配合物 [CoCl(NH<sub>3</sub>)<sub>5</sub>]Cl<sub>2</sub> 的中心离子的配位数为________。[Co(NH<sub>3</sub>)<sub>6</sub>]Cl<sub>2</sub> 晶体的晶胞如图所示（已知该立方晶胞的棱长为 <i>a</i> nm，阿伏加德罗常数的值为 <i>N</i><sub>A</sub>，[Co(NH<sub>3</sub>)<sub>6</sub>]Cl<sub>2</sub> 的摩尔质量为 <i>M</i> g·mol<sup>-1</sup>）。若规定 A 点原子坐标为 (0, 0, 0)，B 点原子坐标为 (1/2, 1/2, 0)，则 C 点原子坐标为________，晶体的密度为________ g·cm<sup>-3</sup>。",
+    "items": [],
+    "correct": "(1) 3d<sup>6</sup>（2分）<br>(2) 增大与 HCl、SO<sub>2</sub> 的接触面积，提高反应速率、使反应充分进行（2分）（增大接触面积1分，加快速率或提高浸出率1分） SO<sub>2</sub> + Co<sub>2</sub>O<sub>3</sub> + 2H<sup>+</sup> == SO<sub>4</sub><sup>2-</sup> + 2Co<sup>2+</sup> + H<sub>2</sub>O（2分）（物质错0分，配平错扣1分，写化学方程式扣1分）<br>(3) B（2分） H<sub>2</sub>SO<sub>4</sub>（2分）（写名称得1分）<br>(4) 6（1分） (1/4, 3/4, 3/4)（1分） 4<i>M</i> / (<i>a</i><sup>3</sup><i>N</i><sub>A</sub>) × 10<sup>21</sup>（2分）",
+    "analyze": "【命题立意】考查以钴矿为原料制取碳酸钴的工艺流程。<br>【流程梳理】向钴矿中加入盐酸，并通入 SO<sub>2</sub>，浸出液中含有的阳离子主要为 Co<sup>2+</sup>、Fe<sup>2+</sup>、Ca<sup>2+</sup>、Mn<sup>2+</sup>、Al<sup>3+</sup> 等，该工艺流程最终得到碳酸钴，加入 NaClO<sub>3</sub> 将 Fe<sup>2+</sup> 氧化为 Fe<sup>3+</sup> 并调节溶液的 pH，可得到 Fe(OH)<sub>3</sub>、Al(OH)<sub>3</sub> 沉淀，过滤后所得滤液中主要含有 Co<sup>2+</sup>、Ca<sup>2+</sup>、Mn<sup>2+</sup>，用 NaF 溶液除去 Ca<sup>2+</sup>，过滤后，向滤液中加入萃取剂(HA)对 Co<sup>2+</sup> 进行萃取同时除去 Mn<sup>2+</sup>，分液后对有机层进行反萃取得到硫酸钴溶液，向硫酸钴溶液中加入碳酸钠溶液得到碳酸钴。<br>【解题思路】(1) Co 的原子序数为 27，其基态原子的核外电子排布式为 [Ar]3d<sup>7</sup>4s<sup>2</sup>，则 Co<sup>3+</sup> 的价层电子排布式为 3d<sup>6</sup>。<br>(2) 浸取钴矿石前，对其进行浆化处理，可以增大其与 HCl、SO<sub>2</sub> 的接触面积，提高反应速率，使反应充分进行；浸取时，Co<sub>2</sub>O<sub>3</sub> 转化为 Co<sup>2+</sup>，SO<sub>2</sub> 转化为 SO<sub>4</sub><sup>2-</sup>，发生反应的离子方程式为 SO<sub>2</sub> + Co<sub>2</sub>O<sub>3</sub> + 2H<sup>+</sup> == SO<sub>4</sub><sup>2-</sup> + 2Co<sup>2+</sup> + H<sub>2</sub>O。<br>(3) 萃取时主要杂质离子为 Mn<sup>2+</sup>，由题图知，pH 在 1.5～2.5 时 Co<sup>2+</sup> 的萃取率较高，Mn<sup>2+</sup> 的萃取率较低，因此萃取剂使用的适宜 pH 范围是 1.5～2.5。增大溶液中 H<sup>+</sup> 浓度使得萃取反应的平衡逆向移动，结合工艺流程图可知，反萃取之后得到硫酸钴溶液，则反萃取时需向萃取液中加入 H<sub>2</sub>SO<sub>4</sub>。<br>(4) 将该晶胞均分为 8 个小立方体，C 点位于上层左后方小立方体的体心，则 C 点原子坐标为 (1/4, 3/4, 3/4)。由均摊法知，该晶胞中 [Co(NH<sub>3</sub>)<sub>6</sub>]<sup>2+</sup> 位于顶点和面心，个数为 8 × 1/8 + 6 × 1/2 = 4，Cl<sup>-</sup> 位于体内，个数为 8，1 个晶胞的质量为 (4<i>M</i> / <i>N</i><sub>A</sub>) g，晶胞体积为 (<i>a</i> × 10<sup>-7</sup> cm)<sup>3</sup>，则晶体的密度为 [4<i>M</i> / (<i>a</i><sup>3</sup><i>N</i><sub>A</sub>)] × 10<sup>21</sup> g·cm<sup>-3</sup>。",
+    "crops": [
+      ["p190.jpg", [0.055, 0.73, 0.49, 0.855]],
+      ["p190.jpg", [0.55, 0.395, 0.92, 0.545]],
+      ["p190.jpg", [0.515, 0.74, 0.955, 0.865]]
+    ]
+  },
+  {
+    "code": "双练高考·考点8·创新1",
+    "source": "2024·福建卷·4｜高考基础练P030｜解析P082",
+    "question_type": 1,
+    "title": "【新考法·用 CuCl 探究 Cu(Ⅰ)、Cu(Ⅱ) 性质】用 CuCl 探究 Cu(Ⅰ)、Cu(Ⅱ) 性质，实验步骤及观察到的现象如图。<br>该过程中可能涉及的反应有：<br>① CuCl + 2NH<sub>3</sub>·H<sub>2</sub>O == [Cu(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup> + Cl<sup>-</sup> + 2H<sub>2</sub>O<br>② 2[Cu(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup> == [Cu(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup> + Cu↓<br>③ [Cu(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup> + Cu == 2[Cu(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup><br>④ 4[Cu(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup> + O<sub>2</sub> + 8NH<sub>3</sub>·H<sub>2</sub>O == 4[Cu(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup> + 4OH<sup>-</sup> + 6H<sub>2</sub>O<br>下列说法错误的是",
+    "items": [
+      ["A", "与 Cu<sup>2+</sup> 的配位能力：NH<sub>3</sub> ＜ OH<sup>-</sup>"],
+      ["B", "[Cu(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup>(aq) 无色"],
+      ["C", "氧化性：[Cu(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup> ＜ [Cu(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup>"],
+      ["D", "探究过程未发生反应②"]
+    ],
+    "correct": "A",
+    "analyze": "<b>用 CuCl 探究 Cu(Ⅰ)、Cu(Ⅱ) 性质的实验</b><br>O 的电负性大于 N，OH<sup>-</sup> 中孤电子对比 NH<sub>3</sub> 中孤电子对更靠近中心原子，不易给出孤电子对与 Cu<sup>2+</sup> 形成配位键，故与 Cu<sup>2+</sup> 的配位能力：NH<sub>3</sub> ＞ OH<sup>-</sup>，A 项错误；由 CuCl 与过量氨水反应生成无色溶液，后续加入铜粉，蓝色溶液变为无色溶液等实验现象，结合题给反应化学方程式，可知 [Cu(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup>(aq) 为无色，[Cu(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup>(aq) 为蓝色，B 项正确；由反应③ [Cu(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup> 被还原为 [Cu(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup> 可知，氧化性 [Cu(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup> ＜ [Cu(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup>，C 项正确；探究过程未出现紫红色沉淀，故探究过程未发生反应②，D 项正确。",
+    "crop": ["p191.jpg", [0.10, 0.16, 0.48, 0.265]]
+  },
+  {
+    "code": "双练高考·考点8·创新2",
+    "source": "2025·天星原创｜高考基础练P030｜解析P082",
+    "question_type": 5,
+    "title": "【新角度·以含铅烟灰为原料制备粗铟】（15分）铟(In)是一种典型的稀散金属，广泛应用于半导体、航空航天、电子光学材料等领域。以含铅烟灰［主要成分是 PbO，还含有少量 In<sub>2</sub>S<sub>3</sub>、In<sub>2</sub>O<sub>3</sub>、Zn<sub>3</sub>(AsO<sub>4</sub>)<sub>2</sub> 等物质］为原料制备粗铟的工艺流程如图所示。<br>已知：①“浸出液”中 In<sup>3+</sup> 和 Zn<sup>2+</sup> 的浓度分别为 1.0×10<sup>-4</sup> mol·L<sup>-1</sup>、1.0×10<sup>-3</sup> mol·L<sup>-1</sup>。<br>② H<sub>2</sub>A<sub>2</sub> 代表萃取剂，萃取时发生反应 In<sup>3+</sup> + 3H<sub>2</sub>A<sub>2</sub> ⇌ In(HA<sub>2</sub>)<sub>3</sub> + 3H<sup>+</sup>。<br>③ 常温下，<i>K</i><sub>sp</sub>[In(OH)<sub>3</sub>] = 1.0×10<sup>-34</sup>、<i>K</i><sub>sp</sub>[Zn(OH)<sub>2</sub>] = 1.0×10<sup>-17</sup>。<br>回答下列问题：<br>(1) In 位于元素周期表第五周期第ⅢA族，基态 In 原子的价电子排布式为________。<br>(2) In<sub>2</sub>S<sub>3</sub> 在“焙烧”时发生反应的化学方程式为________。<br>(3) “浸渣”的主要成分是________（填化学式）。“水浸”时工业上采用多级浸出焙烧渣，即将上一次的浸出液继续用于下一批焙烧渣的浸出，此方法的优点是________。<br>(4) “还原除砷”时 H<sub>3</sub>AsO<sub>4</sub> 发生反应的离子方程式为________。<br>(5) 从平衡移动的角度解释萃取前“调 pH”的目的是________。常温下，可调节 pH 的范围为________。<br>(6) “萃取”所得萃合物的结构简式如图（R— 代表 2-乙基己基），该物质中 In 的配位数为________，除配位键外还存在的化学键类型有________（填标号）。<br>A. 离子键　　B. 氢键　　C. σ键　　D. π键<br>(7) “置换”所得粗铟需要洗涤，检验是否洗涤干净的试剂是________。",
+    "items": [],
+    "correct": "(1) 5s<sup>2</sup>5p<sup>1</sup>（1分）<br>(2) In<sub>2</sub>S<sub>3</sub> + 12H<sub>2</sub>SO<sub>4</sub>(浓) ==(焙烧)== In<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + 12SO<sub>2</sub>↑ + 12H<sub>2</sub>O（2分）<br>(3) PbSO<sub>4</sub>（1分） 可以富集 In<sup>3+</sup>，增大 In<sup>3+</sup> 的浓度（或减少后续萃取剂用量，提高铟的萃取率，1分）<br>(4) 2SO<sub>2</sub> + 2H<sub>3</sub>AsO<sub>4</sub> == As<sub>2</sub>O<sub>3</sub>↓ + 4H<sup>+</sup> + 2SO<sub>4</sub><sup>2-</sup> + H<sub>2</sub>O（2分）<br>(5) 降低溶液中 H<sup>+</sup> 的浓度，防止酸性较强使萃取反应正向进行程度较小（1分） pH ＜ 4（2分）<br>(6) 3（1分） CD（2分，各1分）<br>(7) HNO<sub>3</sub>、AgNO<sub>3</sub>（2分）",
+    "analyze": "【命题立意】考查以含铅烟灰为原料制备粗铟的流程。<br>【解题思路】(1) 根据 In 在元素周期表中的位置可知，基态 In 原子的价电子排布式为 5s<sup>2</sup>5p<sup>1</sup>。<br>(2) 根据流程信息可知，In<sub>2</sub>S<sub>3</sub> 中的硫元素转变为 SO<sub>2</sub>，故反应的化学方程式为 In<sub>2</sub>S<sub>3</sub> + 12H<sub>2</sub>SO<sub>4</sub>(浓) ==(焙烧)== In<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + 12SO<sub>2</sub>↑ + 12H<sub>2</sub>O。<br>(3) 由题目信息可知“浸渣”的主要成分是 PbSO<sub>4</sub>。“水浸”时将上一次的浸出液继续用于下一批焙烧渣的浸出，此方法的优点是可以富集 In<sup>3+</sup>，增大 In<sup>3+</sup> 的浓度，减少后续萃取剂用量，提高铟的萃取率。<br>(4) 根据流程信息可知，H<sub>3</sub>AsO<sub>4</sub> 中的砷元素转变为 As<sub>2</sub>O<sub>3</sub>，由元素周期律推知 H<sub>3</sub>AsO<sub>4</sub> 是弱酸，故反应的离子方程式为 2SO<sub>2</sub> + 2H<sub>3</sub>AsO<sub>4</sub> == As<sub>2</sub>O<sub>3</sub>↓ + 4H<sup>+</sup> + 2SO<sub>4</sub><sup>2-</sup> + H<sub>2</sub>O（注意：H<sub>3</sub>AsO<sub>4</sub> 不能拆）。<br>(5) 由萃取反应平衡可知，如果溶液酸性较强，则会抑制萃取反应正向进行，故萃取前加入 CaCO<sub>3</sub>“调 pH”的目的是降低溶液中 H<sup>+</sup> 的浓度，防止酸性较强使萃取反应正向进行程度较小。“浸出液”中 In<sup>3+</sup> 和 Zn<sup>2+</sup> 的浓度分别为 1.0×10<sup>-4</sup> mol·L<sup>-1</sup>、1.0×10<sup>-3</sup> mol·L<sup>-1</sup>，Zn<sup>2+</sup> 开始沉淀时，<i>c</i>(OH<sup>-</sup>) = √(1.0×10<sup>-17</sup> / 1.0×10<sup>-3</sup>) mol·L<sup>-1</sup> = 1.0×10<sup>-7</sup> mol·L<sup>-1</sup>，pH = 7。In<sup>3+</sup> 开始沉淀时，<i>c</i>(OH<sup>-</sup>) = ∛(1.0×10<sup>-34</sup> / 1.0×10<sup>-4</sup>) mol·L<sup>-1</sup> = 1.0×10<sup>-10</sup> mol·L<sup>-1</sup>，pH = 4，故调 pH 的范围为 pH ＜ 4。<br>(6) 由萃合物的结构简式可知，萃合物中 In 的配位数为 3（易错：注意另外 3 个 In—O 键是共价键）。除配位键外还存在的化学键类型有 σ 键和 π 键，氢键不属于化学键，C、D 正确。<br>(7) 粗铟表面有 Cl<sup>-</sup>，故检验是否洗涤干净用到的试剂是 HNO<sub>3</sub>、AgNO<sub>3</sub>。",
+    "crops": [
+      ["p191.jpg", [0.09, 0.71, 0.495, 0.91]],
+      ["p191.jpg", [0.54, 0.695, 0.965, 0.905]]
+    ]
+  }
+]

@@ -1,0 +1,261 @@
+[
+  {
+    "code": "双练高考·专题十一综合·第8题",
+    "source": "2024·湖北卷·18｜高考基础练P153｜解析P157",
+    "question_type": 5,
+    "title": "学习小组为探究 Co<sup>2+</sup>、Co<sup>3+</sup> 能否催化 H<sub>2</sub>O<sub>2</sub> 的分解及相关性质，室温下进行了实验Ⅰ～Ⅳ。<br>已知：[Co(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup> 为粉红色、[Co(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup> 为蓝色、[Co(CO<sub>3</sub>)<sub>2</sub>]<sup>2-</sup> 为红色、[Co(CO<sub>3</sub>)<sub>3</sub>]<sup>3-</sup> 为墨绿色。<br>回答下列问题：<br>(1)配制 1.00 mol·L<sup>-1</sup> 的 CoSO<sub>4</sub> 溶液，需要用到下列仪器中的________（填标号）。（仪器及实验Ⅰ～Ⅲ见图1）<br>(2)实验Ⅰ表明 [Co(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup>________（填“能”或“不能”）催化 H<sub>2</sub>O<sub>2</sub> 的分解。实验Ⅱ中 HCO<sub>3</sub><sup>-</sup> 大大过量的原因是________。实验Ⅲ初步表明 [Co(CO<sub>3</sub>)<sub>3</sub>]<sup>3-</sup> 能催化 H<sub>2</sub>O<sub>2</sub> 的分解，写出 H<sub>2</sub>O<sub>2</sub> 在实验Ⅲ中所发生反应的离子方程式________、________。<br>(3)实验Ⅰ表明，反应 2[Co(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup> + H<sub>2</sub>O<sub>2</sub> + 2H<sup>+</sup> ⇌ 2[Co(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup> + 2H<sub>2</sub>O 难以正向进行，利用化学平衡移动原理分析 Co<sup>3+</sup>、Co<sup>2+</sup> 分别与 CO<sub>3</sub><sup>2-</sup> 配位后，正向反应能够进行的原因________。<br>(4)实验Ⅳ（见图2）中，A 到 B 溶液变为蓝色，并产生气体；B 到 C 溶液变为粉红色，并产生气体。从 A 到 C 所产生的气体的分子式分别为________、________。",
+    "items": [],
+    "correct": "(1)bc<br>(2)不能；吸收转化过程中产生的 H<sup>+</sup>，促使反应正向进行；2Co<sup>2+</sup> + 10HCO<sub>3</sub><sup>-</sup> + H<sub>2</sub>O<sub>2</sub> === 2[Co(CO<sub>3</sub>)<sub>3</sub>]<sup>3-</sup> + 6H<sub>2</sub>O + 4CO<sub>2</sub>↑；2H<sub>2</sub>O<sub>2</sub> ===（[Co(CO<sub>3</sub>)<sub>3</sub>]<sup>3-</sup>） 2H<sub>2</sub>O + O<sub>2</sub>↑<br>(3)Co<sup>2+</sup> 与 CO<sub>3</sub><sup>2-</sup> 配位，H<sup>+</sup> 浓度增大，平衡正向移动，Co<sup>3+</sup> 与 CO<sub>3</sub><sup>2-</sup> 配位，[Co(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup> 浓度降低，平衡正向移动<br>(4)CO<sub>2</sub>；O<sub>2</sub>",
+    "analyze": "【命题立意】探究 Co<sup>2+</sup>、Co<sup>3+</sup> 能否催化 H<sub>2</sub>O<sub>2</sub> 分解的相关实验。<br>【解题思路】(1)配制 1.00 mol·L<sup>-1</sup> 的 CoSO<sub>4</sub> 溶液需用到容量瓶，定容时用到胶头滴管，无需用到圆底烧瓶和试管，b、c 正确。<br>(2)实验Ⅰ CoSO<sub>4</sub> 溶液中 Co<sup>2+</sup> 以 [Co(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup> 的形式存在，滴加 H<sub>2</sub>O<sub>2</sub> 溶液，无明显现象，说明 [Co(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup> 不能催化 H<sub>2</sub>O<sub>2</sub> 的分解。实验Ⅱ中 HCO<sub>3</sub><sup>-</sup> 与 Co<sup>2+</sup> 结合转化为 [Co(CO<sub>3</sub>)<sub>2</sub>]<sup>2-</sup> 和 H<sup>+</sup>，过量的 HCO<sub>3</sub><sup>-</sup> 能吸收转化过程中产生的 H<sup>+</sup>，促使反应正向进行；实验Ⅲ的实验现象表明在 H<sub>2</sub>O<sub>2</sub> 作用下 Co<sup>2+</sup> 能与 HCO<sub>3</sub><sup>-</sup> 反应生成 [Co(CO<sub>3</sub>)<sub>3</sub>]<sup>3-</sup>，然后 [Co(CO<sub>3</sub>)<sub>3</sub>]<sup>3-</sup> 催化 H<sub>2</sub>O<sub>2</sub> 分解，因此 H<sub>2</sub>O<sub>2</sub> 在实验Ⅲ中所发生的反应为 2Co<sup>2+</sup> + 10HCO<sub>3</sub><sup>-</sup> + H<sub>2</sub>O<sub>2</sub> === 2[Co(CO<sub>3</sub>)<sub>3</sub>]<sup>3-</sup> + 6H<sub>2</sub>O + 4CO<sub>2</sub>↑、2H<sub>2</sub>O<sub>2</sub> ===（[Co(CO<sub>3</sub>)<sub>3</sub>]<sup>3-</sup>） 2H<sub>2</sub>O + O<sub>2</sub>↑。<br>(3)Co<sup>2+</sup> 与 CO<sub>3</sub><sup>2-</sup> 配位，H<sup>+</sup> 浓度增大，平衡正向移动，Co<sup>3+</sup> 与 CO<sub>3</sub><sup>2-</sup> 配位，[Co(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup> 浓度降低，平衡正向移动，因此反应都能正向进行。<br>(4)实验Ⅳ中，A 到 B 溶液变为蓝色，并产生气体，则 [Co(CO<sub>3</sub>)<sub>3</sub>]<sup>3-</sup> 转化为 [Co(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup>，Co 元素的化合价不变，发生非氧化还原反应，则产生气体为 CO<sub>2</sub>；B 到 C 溶液变为粉红色，并产生气体，则 [Co(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup> 转化为 [Co(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup>，Co 元素化合价降低，发生氧化还原反应，氧元素化合价升高，则产生气体为 O<sub>2</sub>。",
+    "crops": [
+      ["p314.jpg", [0.535, 0.08, 0.96, 0.365]],
+      ["p314.jpg", [0.555, 0.72, 0.935, 0.855]]
+    ]
+  },
+  {
+    "code": "双练高考·特色类型1·第1题",
+    "source": "2024·江苏卷·5｜高考基础练P154｜解析P157",
+    "question_type": 1,
+    "title": "阅读下列材料：<br>催化剂能改变化学反应速率而不改变反应的焓变，常见催化剂有金属及其氧化物、酸和碱等。催化反应广泛存在，如豆科植物固氮、石墨制金刚石、CO<sub>2</sub> 和 H<sub>2</sub> 制 CH<sub>3</sub>OCH<sub>3</sub>（二甲醚）、V<sub>2</sub>O<sub>5</sub> 催化氧化 SO<sub>2</sub> 等。催化剂有选择性，如 C<sub>2</sub>H<sub>4</sub> 与 O<sub>2</sub> 反应，用 Ag 催化生成环氧乙烷、用 CuCl<sub>2</sub>/PdCl<sub>2</sub> 催化生成 CH<sub>3</sub>CHO。催化作用能消除污染和影响环境，如汽车尾气处理、废水中 NO<sub>3</sub><sup>-</sup> 电催化生成 N<sub>2</sub>、氯自由基催化 O<sub>3</sub> 分解形成臭氧空洞。我国在石油催化领域领先世界，高效、经济、绿色是未来催化剂研究的发展方向。<br>下列说法正确的是",
+    "items": [
+      ["A", "豆科植物固氮过程中，固氮酶能提高该反应的活化能"],
+      ["B", "C<sub>2</sub>H<sub>4</sub> 与 O<sub>2</sub> 反应中，Ag 催化能提高生成 CH<sub>3</sub>CHO 的选择性"],
+      ["C", "H<sub>2</sub>O<sub>2</sub> 制 O<sub>2</sub> 反应中，MnO<sub>2</sub> 能加快化学反应速率"],
+      ["D", "SO<sub>2</sub> 与 O<sub>2</sub> 反应中，V<sub>2</sub>O<sub>5</sub> 能减小该反应的焓变"]
+    ],
+    "correct": "C",
+    "analyze": "【考点】催化剂、化学反应速率、焓变。<br>固氮酶属于催化剂，作用是降低反应的活化能，A 项错误；由题干信息知，C<sub>2</sub>H<sub>4</sub> 与 O<sub>2</sub> 在 Ag 作催化剂的条件下主要生成环氧乙烷，B 项错误；H<sub>2</sub>O<sub>2</sub> 分解生成 O<sub>2</sub>，MnO<sub>2</sub> 是该反应的催化剂，可以加快化学反应速率，C 项正确；V<sub>2</sub>O<sub>5</sub> 是 SO<sub>2</sub> 与 O<sub>2</sub> 反应生成 SO<sub>3</sub> 的催化剂，催化剂不改变反应的焓变，D 项错误。"
+  },
+  {
+    "code": "双练高考·特色类型1·第2题",
+    "source": "2024·江苏卷·6｜高考基础练P154｜解析P157",
+    "question_type": 1,
+    "title": "阅读下列材料：<br>催化剂能改变化学反应速率而不改变反应的焓变，常见催化剂有金属及其氧化物、酸和碱等。催化反应广泛存在，如豆科植物固氮、石墨制金刚石、CO<sub>2</sub> 和 H<sub>2</sub> 制 CH<sub>3</sub>OCH<sub>3</sub>（二甲醚）、V<sub>2</sub>O<sub>5</sub> 催化氧化 SO<sub>2</sub> 等。催化剂有选择性，如 C<sub>2</sub>H<sub>4</sub> 与 O<sub>2</sub> 反应，用 Ag 催化生成环氧乙烷、用 CuCl<sub>2</sub>/PdCl<sub>2</sub> 催化生成 CH<sub>3</sub>CHO。催化作用能消除污染和影响环境，如汽车尾气处理、废水中 NO<sub>3</sub><sup>-</sup> 电催化生成 N<sub>2</sub>、氯自由基催化 O<sub>3</sub> 分解形成臭氧空洞。我国在石油催化领域领先世界，高效、经济、绿色是未来催化剂研究的发展方向。<br>下列化学反应表示正确的是",
+    "items": [
+      ["A", "汽车尾气处理：2NO + 4CO ===（催化剂） N<sub>2</sub> + 4CO<sub>2</sub>"],
+      ["B", "NO<sub>3</sub><sup>-</sup> 电催化为 N<sub>2</sub> 的阳极反应：2NO<sub>3</sub><sup>-</sup> + 12H<sup>+</sup> + 10e<sup>-</sup> === N<sub>2</sub>↑ + 6H<sub>2</sub>O"],
+      ["C", "硝酸工业中 NH<sub>3</sub> 的氧化反应：4NH<sub>3</sub> + 3O<sub>2</sub> ===（催化剂、Δ） 2N<sub>2</sub> + 6H<sub>2</sub>O"],
+      ["D", "CO<sub>2</sub> 和 H<sub>2</sub> 催化制二甲醚：2CO<sub>2</sub> + 6H<sub>2</sub> →（催化剂，高温、高压） CH<sub>3</sub>OCH<sub>3</sub> + 3H<sub>2</sub>O"]
+    ],
+    "correct": "D",
+    "analyze": "【考点】方程式正误判断。<br>根据 O 原子守恒可知，A 项错误；阳极应发生失电子的反应，B 项错误；NH<sub>3</sub> 发生催化氧化反应生成 NO，该反应的化学方程式应为 4NH<sub>3</sub> + 5O<sub>2</sub> ===（催化剂、Δ） 4NO + 6H<sub>2</sub>O，C 项错误；D 项正确。"
+  },
+  {
+    "code": "双练高考·特色类型1·第3题",
+    "source": "2024·江苏卷·7｜高考基础练P154｜解析P157",
+    "question_type": 1,
+    "title": "阅读下列材料：<br>催化剂能改变化学反应速率而不改变反应的焓变，常见催化剂有金属及其氧化物、酸和碱等。催化反应广泛存在，如豆科植物固氮、石墨制金刚石、CO<sub>2</sub> 和 H<sub>2</sub> 制 CH<sub>3</sub>OCH<sub>3</sub>（二甲醚）、V<sub>2</sub>O<sub>5</sub> 催化氧化 SO<sub>2</sub> 等。催化剂有选择性，如 C<sub>2</sub>H<sub>4</sub> 与 O<sub>2</sub> 反应，用 Ag 催化生成环氧乙烷、用 CuCl<sub>2</sub>/PdCl<sub>2</sub> 催化生成 CH<sub>3</sub>CHO。催化作用能消除污染和影响环境，如汽车尾气处理、废水中 NO<sub>3</sub><sup>-</sup> 电催化生成 N<sub>2</sub>、氯自由基催化 O<sub>3</sub> 分解形成臭氧空洞。我国在石油催化领域领先世界，高效、经济、绿色是未来催化剂研究的发展方向。<br>下列有关反应描述正确的是",
+    "items": [
+      ["A", "CH<sub>3</sub>CH<sub>2</sub>OH 催化氧化为 CH<sub>3</sub>CHO，CH<sub>3</sub>CH<sub>2</sub>OH 断裂 C—O 键"],
+      ["B", "氟氯烃破坏臭氧层，氟氯烃产生的氯自由基改变 O<sub>3</sub> 分解的历程"],
+      ["C", "丁烷催化裂化为乙烷和乙烯，丁烷断裂 σ 键和 π 键"],
+      ["D", "石墨转化为金刚石，碳原子轨道的杂化类型由 sp<sup>3</sup> 转变为 sp<sup>2</sup>"]
+    ],
+    "correct": "B",
+    "analyze": "【考点】化学键、杂化类型。<br>CH<sub>3</sub>CH<sub>2</sub>OH 转化为 CH<sub>3</sub>CHO 的过程中，断裂 C—H、O—H 键，形成 C=O 键，无 C—O 键断裂，A 项错误；由材料可知，氯自由基对 O<sub>3</sub> 分解起催化作用，改变 O<sub>3</sub> 分解的历程，B 项正确；丁烷中不存在 π 键，C 项错误；石墨中碳原子为 sp<sup>2</sup> 杂化，金刚石中碳原子为 sp<sup>3</sup> 杂化，故 D 项错误。"
+  },
+  {
+    "code": "双练高考·特色类型1·第4题",
+    "source": "2025·安徽六校教育研究会测试｜高考基础练P154｜解析P157",
+    "question_type": 1,
+    "title": "阅读下列材料：<br>2024 年 6 月 2 日，嫦娥六号着陆器和上升器组合体成功着陆月球背面。通过钻具钻取和机械臂表取两种方式实现人类首次月背采样。钻取所用的钻杆由碳化硅颗粒增强铝基复合材料制造，取芯管由轻质铝合金材料制造。嫦娥六号共采回月球样品 1 935.3 g。表取完成后，用玄武岩拉丝复合材料制作的“石头版”五星红旗成功展开。采样过程中，鹊桥二号中继星予以通信支持，探测器也经受住了月背的极端气温考验。月背挖土可以说是我国一场先进技术和先进材料的盛宴。<br>已知：运载嫦娥六号的长征五号火箭及上升器都使用液态氧和液态氢作燃料。玄武岩的主要成分是二氧化硅、氧化铝、氧化铁、氧化钙、氧化镁等，其中二氧化硅含量最多。<br>下列关于材料的说法错误的是",
+    "items": [
+      ["A", "被用作空间站太阳能电池板材料的硅、锗、镓都属于半导体材料"],
+      ["B", "火箭发动机喷口使用的材料必须能承受长时间的高温灼烧"],
+      ["C", "返回舱在落地之前要打开降落伞以减缓撞击，降落伞绳使用的材料属于再生纤维"],
+      ["D", "酚醛树脂可作为宇宙飞船外壳的烧蚀材料"]
+    ],
+    "correct": "C",
+    "analyze": "【考点】材料与用途。<br>硅、锗、镓在元素周期表中位于金属元素和非金属元素分界线附近，均为半导体材料，A 项正确；火箭发动机喷口使用的材料必须能承受长时间的高温灼烧，B 项正确；降落伞绳使用的材料属于合成纤维，C 项错误；网状结构的酚醛树脂具有热固性，受热不能熔化，可作为宇宙飞船外壳的烧蚀材料，D 项正确。"
+  },
+  {
+    "code": "双练高考·特色类型1·第5题",
+    "source": "2025·安徽六校教育研究会测试｜高考基础练P154-P155｜解析P158",
+    "question_type": 1,
+    "title": "阅读下列材料：<br>2024 年 6 月 2 日，嫦娥六号着陆器和上升器组合体成功着陆月球背面。通过钻具钻取和机械臂表取两种方式实现人类首次月背采样。钻取所用的钻杆由碳化硅颗粒增强铝基复合材料制造，取芯管由轻质铝合金材料制造。嫦娥六号共采回月球样品 1 935.3 g。表取完成后，用玄武岩拉丝复合材料制作的“石头版”五星红旗成功展开。采样过程中，鹊桥二号中继星予以通信支持，探测器也经受住了月背的极端气温考验。月背挖土可以说是我国一场先进技术和先进材料的盛宴。<br>已知：运载嫦娥六号的长征五号火箭及上升器都使用液态氧和液态氢作燃料。玄武岩的主要成分是二氧化硅、氧化铝、氧化铁、氧化钙、氧化镁等，其中二氧化硅含量最多。<br>下列关于物质结构和性质的叙述错误的是",
+    "items": [
+      ["A", "碳化硅硬度很大，在原子排列与金刚石相似的晶体中，最小的环为六边形，碳和硅原子的配位数都是 4"],
+      ["B", "氢气的热值[单位质量（或体积）的燃料完全燃烧时所放出的热量]很大，用 H<sub>2</sub> 和 O<sub>2</sub> 作燃料能为火箭提供更大的运载能力"],
+      ["C", "金属铝为面心立方晶体，其晶胞参数为 <i>a</i> nm，设 <i>N</i><sub>A</sub> 为阿伏加德罗常数的值，则铝晶体的摩尔体积为 [(<i>a</i> × 10<sup>-7</sup>)<sup>3</sup> · <i>N</i><sub>A</sub>] cm<sup>3</sup>·mol<sup>-1</sup>"],
+      ["D", "“石头版”的国旗能够耐受高真空、高低温循环、强剂量紫外辐照等极端环境条件"]
+    ],
+    "correct": "C",
+    "analyze": "【考点】物质结构与性质。<br>金属铝为面心立方晶体，铝原子位于晶胞的顶点和面心处，由均摊法知，1 个晶胞含有 Al 的个数为 8 × (1/8) + 6 × (1/2) = 4，则铝晶体的摩尔体积为 [(<i>a</i> × 10<sup>-7</sup> cm)<sup>3</sup> / 4] × <i>N</i><sub>A</sub> mol<sup>-1</sup> = [(<i>a</i> × 10<sup>-7</sup>)<sup>3</sup> · <i>N</i><sub>A</sub> / 4] cm<sup>3</sup>·mol<sup>-1</sup>，C 项错误。"
+  },
+  {
+    "code": "双练高考·特色类型1·第6题",
+    "source": "2025·湖北黄冈调研｜高考基础练P155｜解析P158",
+    "question_type": 1,
+    "title": "阅读下列材料：<br>短周期主族元素 X、Y、Z 原子序数逐渐增大，X 和 Y 位于同一周期，X 和 Z 位于同一主族。包含这三种元素的化合物（用 M<sup>+</sup>R<sup>-</sup> 表示）如图，其中 M<sup>+</sup> 中的五元环形成了类似苯环的大 π 键结构。<br>下列说法错误的是",
+    "items": [
+      ["A", "基态 X 的未成对电子的电子云轮廓图为哑铃形"],
+      ["B", "Y 是电负性最大的元素"],
+      ["C", "Z 的最高价氧化物可干燥 X 的简单氢化物"],
+      ["D", "酸性：HXO<sub>3</sub> &gt; H<sub>3</sub>ZO<sub>4</sub>"]
+    ],
+    "correct": "C",
+    "analyze": "【考点】电子云轮廓图、电负性、酸性等。<br>【元素辨析】短周期主族元素 X、Y、Z 原子序数逐渐增大，X 和 Y 位于同一周期，X 和 Z 位于同一主族，由图像可知，X 形成 3 个共价键，Z 形成 6 个共价键且形成的阴离子带 1 个单位的负电荷，则 Z 为 P、X 为 N；Y 形成 1 个共价键，且 Y 的原子序数大于 N，则 Y 为 F。<br>基态 N 原子的未成对电子位于 2p 轨道，其电子云轮廓图为哑铃形，A 项正确；短周期主族元素从左往右，电负性逐渐增大，同主族元素从上往下，电负性逐渐减小，则电负性：F &gt; N &gt; P，B 项正确；P 的最高价氧化物 P<sub>2</sub>O<sub>5</sub> 是酸性氧化物，不能干燥碱性的 NH<sub>3</sub>，C 项错误；N 的非金属性强于 P，故其最高价氧化物对应水化物的酸性更强，D 项正确。",
+    "crop": ["p316.jpg", [0.27, 0.18, 0.49, 0.27]]
+  },
+  {
+    "code": "双练高考·特色类型1·第7题",
+    "source": "2025·湖北黄冈调研｜高考基础练P155｜解析P158",
+    "question_type": 1,
+    "title": "阅读下列材料：<br>短周期主族元素 X、Y、Z 原子序数逐渐增大，X 和 Y 位于同一周期，X 和 Z 位于同一主族。包含这三种元素的化合物（用 M<sup>+</sup>R<sup>-</sup> 表示）如图 1，其中 M<sup>+</sup> 中的五元环形成了类似苯环的大 π 键结构。<br>根据 M<sup>+</sup>R<sup>-</sup> 的结构作出分析和预测，下列说法错误的是（B 项中的空间结构模型见图 2）",
+    "items": [
+      ["A", "M<sup>+</sup>R<sup>-</sup> 在室温或稍高于室温时为液体"],
+      ["B", "R<sup>-</sup> 的空间结构模型如图 2 所示"],
+      ["C", "M<sup>+</sup> 中两个 X 的杂化类型相同"],
+      ["D", "M<sup>+</sup> 环上的 π 电子数为 4"]
+    ],
+    "correct": "D",
+    "analyze": "【考点】空间结构、杂化类型等。<br>M<sup>+</sup>R<sup>-</sup> 的阴、阳离子半径较大、所带电荷数较少，形成的离子键较弱，故 M<sup>+</sup>R<sup>-</sup> 的熔点较低，在室温或稍高于室温时为液体，A 项正确；PF<sub>6</sub><sup>-</sup> 的中心 P 原子的价层电子对数为 6，空间结构模型是正八面体形，B 项正确；结合 M<sup>+</sup> 中的五元环形成了类似苯环的大 π 键结构可知，该五元环为平面结构（解题技法：类比法），故 N 都为 sp<sup>2</sup> 杂化，C 项正确；M<sup>+</sup> 中环形成了类似苯环的大 π 键结构，故 M<sup>+</sup> 环上的 π 电子数为 6，D 项错误。",
+    "crops": [
+      ["p316.jpg", [0.27, 0.18, 0.49, 0.27]],
+      ["p316.jpg", [0.07, 0.48, 0.37, 0.545]]
+    ]
+  },
+  {
+    "code": "双练高考·特色类型1·第8题",
+    "source": "2024·河北卷·13｜高考基础练P155｜解析P158",
+    "question_type": 1,
+    "title": "阅读以下材料：<br>我国科技工作者设计了如图所示的可充电 Mg-CO<sub>2</sub> 电池，以 Mg(TFSI)<sub>2</sub> 为电解质，电解液中加入 1,3-丙二胺(PDA)以捕获 CO<sub>2</sub>，使放电时 CO<sub>2</sub> 还原产物为 MgC<sub>2</sub>O<sub>4</sub>。该设计克服了 MgCO<sub>3</sub> 导电性差和释放 CO<sub>2</sub> 能力差的障碍，同时改善了 Mg<sup>2+</sup> 的溶剂化环境，提高了电池充放电循环性能。<br>下列说法错误的是",
+    "items": [
+      ["A", "放电时，电池总反应为 2CO<sub>2</sub> + Mg === MgC<sub>2</sub>O<sub>4</sub>"],
+      ["B", "充电时，多孔碳纳米管电极与电源正极连接"],
+      ["C", "充电时，电子由 Mg 电极流向阳极，Mg<sup>2+</sup> 向阴极迁移"],
+      ["D", "放电时，每转移 1 mol 电子，理论上可转化 1 mol CO<sub>2</sub>"]
+    ],
+    "correct": "C",
+    "analyze": "【考点】可充电 Mg-CO<sub>2</sub> 电池的工作原理。<br>【原理分析】由题图知，该电池放电时 CO<sub>2</sub> 转化为 MgC<sub>2</sub>O<sub>4</sub>，C 得电子化合价降低，则多孔碳纳米管电极作正极，故 Mg 电极作负极，Mg 失电子转化为 Mg<sup>2+</sup>。<br>由上述分析知，放电时，电池的总反应为 2CO<sub>2</sub> + Mg ⇌ MgC<sub>2</sub>O<sub>4</sub>，A 项正确；充电时多孔碳纳米管电极作阳极，与电源正极相连，B 项正确；充电时，Mg 电极作阴极，电子由阳极经外电路流向 Mg 电极，C 项错误；放电时，CO<sub>2</sub> 中 C 由 +4 价降为 +3 价，故转移 1 mol 电子时，理论上转化 1 mol CO<sub>2</sub>，D 项正确。",
+    "crop": ["p316.jpg", [0.10, 0.78, 0.42, 0.89]]
+  },
+  {
+    "code": "双练高考·特色类型1·第9题",
+    "source": "2024·河北卷·14｜高考基础练P155｜解析P158",
+    "question_type": 1,
+    "title": "阅读以下材料：<br>我国科技工作者设计了可充电 Mg-CO<sub>2</sub> 电池，以 Mg(TFSI)<sub>2</sub> 为电解质，电解液中加入 1,3-丙二胺(PDA)以捕获 CO<sub>2</sub>，使放电时 CO<sub>2</sub> 还原产物为 MgC<sub>2</sub>O<sub>4</sub>。<br>对上述电池放电时 CO<sub>2</sub> 的捕获和转化过程开展了进一步研究，电极上 CO<sub>2</sub> 转化的三种可能反应路径及相对能量变化如图 1、图 2（* 表示吸附态）。下列说法错误的是（A、B 两项中的结构式及反应式详见图 3）",
+    "items": [
+      ["A", "PDA 捕获 CO<sub>2</sub> 的反应为 H<sub>2</sub>N(CH<sub>2</sub>)<sub>3</sub>NH<sub>2</sub> + CO<sub>2</sub> → H<sub>2</sub>N(CH<sub>2</sub>)<sub>3</sub>NHCOOH（详见图 3）"],
+      ["B", "路径 2 是优先路径，速控步骤反应式为 *CO<sub>2</sub><sup>•-</sup> + H<sub>2</sub>N(CH<sub>2</sub>)<sub>3</sub>NHCOOH + e<sup>-</sup> → *C<sub>2</sub>O<sub>4</sub><sup>2-</sup> + H<sub>2</sub>N(CH<sub>2</sub>)<sub>3</sub>NH<sub>2</sub>（详见图 3）"],
+      ["C", "路径 1、3 经历不同的反应步骤但产物相同；路径 2、3 起始物相同但产物不同"],
+      ["D", "三个路径速控步骤均涉及 *CO<sub>2</sub><sup>•-</sup> 转化，路径 2、3 的速控步骤均伴有 PDA 再生"]
+    ],
+    "correct": "D",
+    "analyze": "【考点】反应历程及相对能量变化分析。<br>由路径 2 可知，PDA 捕获 CO<sub>2</sub> 生成 H<sub>2</sub>N(CH<sub>2</sub>)<sub>3</sub>NHCOOH，A 项正确；由题给信息可知，路径 2 为优先路径，由能量变化图可知，路径 2 中 *CO<sub>2</sub><sup>•-</sup> 转化为 *C<sub>2</sub>O<sub>4</sub><sup>2-</sup> 的活化能最大，是速控步骤，反应式为 *CO<sub>2</sub><sup>•-</sup> + H<sub>2</sub>N(CH<sub>2</sub>)<sub>3</sub>NHCOOH + e<sup>-</sup> → *C<sub>2</sub>O<sub>4</sub><sup>2-</sup> + H<sub>2</sub>N(CH<sub>2</sub>)<sub>3</sub>NH<sub>2</sub>，B 项正确；由题图中路径 1 和路径 3 的物质转化关系可知，二者经历的步骤不同，但产物均为 *MgCO<sub>3</sub>，路径 2、3 的起始物均为 *CO<sub>2</sub> 和 *H<sub>2</sub>N(CH<sub>2</sub>)<sub>3</sub>NHCOOH，但路径 2 的产物为 *MgC<sub>2</sub>O<sub>4</sub>，路径 3 的产物为 *MgCO<sub>3</sub>，C 项正确；反应历程中活化能最大的步骤为速控步骤，由反应历程图结合反应路径图可知，路径 1 中，*CO<sub>2</sub><sup>•-</sup> + *CO<sub>2</sub> + e<sup>-</sup> → *CO<sub>3</sub><sup>2-</sup> + *CO 的活化能最大，该步骤为速控步骤，路径 2 中的速控步骤为 *CO<sub>2</sub><sup>•-</sup> + H<sub>2</sub>N(CH<sub>2</sub>)<sub>3</sub>NHCOOH + e<sup>-</sup> → PDA + *C<sub>2</sub>O<sub>4</sub><sup>2-</sup>，路径 3 中的速控步骤为 *CO<sub>2</sub><sup>•-</sup> + e<sup>-</sup> → *CO + *CO<sub>3</sub><sup>2-</sup>，三个路径的速控步骤均涉及 *CO<sub>2</sub><sup>•-</sup> 的转化，路径 2 的速控步骤有 PDA 的再生，路径 3 的速控步骤没有 PDA 的再生，D 项错误。",
+    "crops": [
+      ["p316.jpg", [0.55, 0.20, 0.93, 0.415]],
+      ["p316.jpg", [0.57, 0.418, 0.915, 0.61]],
+      ["p316.jpg", [0.53, 0.635, 0.955, 0.875]]
+    ]
+  },
+  {
+    "code": "双练高考·特色类型2·第1题",
+    "source": "2024·广西卷·12｜高考基础练P156｜解析P158",
+    "question_type": 1,
+    "title": "【跨模块融合·物质转化流程+阿伏加德罗常数】实验小组用如下流程探究含氮化合物的转化。<i>N</i><sub>A</sub> 为阿伏加德罗常数的值，下列说法正确的是",
+    "items": [
+      ["A", "“反应 1”中，每消耗 0.1 mol NH<sub>4</sub>Cl，在 25 ℃、101 kPa 下得到 2.24 L NH<sub>3</sub>"],
+      ["B", "“反应 2”中，每生成 0.1 mol NO，转移电子数为 0.5<i>N</i><sub>A</sub>"],
+      ["C", "在密闭容器中进行“反应 3”，0.1 mol NO 充分反应后体系中有 0.1<i>N</i><sub>A</sub> 个 NO<sub>2</sub>"],
+      ["D", "“反应 4”中，为使 0.1 mol NO<sub>2</sub> 完全转化成 HNO<sub>3</sub>，至少需要 0.02<i>N</i><sub>A</sub> 个 O<sub>2</sub>"]
+    ],
+    "correct": "B",
+    "analyze": "【考点】以含氮化合物的转化为载体考查阿伏加德罗常数的应用。<br>“反应 1”为 2NH<sub>4</sub>Cl + Ca(OH)<sub>2</sub> ===（Δ） CaCl<sub>2</sub> + 2NH<sub>3</sub>↑ + 2H<sub>2</sub>O，故每消耗 0.1 mol NH<sub>4</sub>Cl，在标准状况(0 ℃、101 kPa)下得到 2.24 L NH<sub>3</sub>，A 项错误；“反应 2”为 4NH<sub>3</sub> + 5O<sub>2</sub> ===（催化剂、Δ） 4NO + 6H<sub>2</sub>O，每生成 0.1 mol NO，转移电子数为 0.5<i>N</i><sub>A</sub>，B 项正确；“反应 3”为 2NO + O<sub>2</sub> === 2NO<sub>2</sub>，但体系中存在平衡 2NO<sub>2</sub> ⇌ N<sub>2</sub>O<sub>4</sub>，故 0.1 mol NO 充分反应后体系中 NO<sub>2</sub> 数目小于 0.1<i>N</i><sub>A</sub>，C 项错误；“反应 4”为 4NO<sub>2</sub> + O<sub>2</sub> + 2H<sub>2</sub>O === 4HNO<sub>3</sub>，使 0.1 mol NO<sub>2</sub> 完全转化成 HNO<sub>3</sub>，至少需要 0.025<i>N</i><sub>A</sub> 个 O<sub>2</sub>，D 项错误。",
+    "crop": ["p317.jpg", [0.09, 0.190, 0.48, 0.245]]
+  },
+  {
+    "code": "双练高考·特色类型2·第2题",
+    "source": "2025·天星原创｜高考基础练P156｜解析P158",
+    "question_type": 1,
+    "title": "【跨学科融合·化学+生物】2024 年诺贝尔化学奖授予在蛋白质设计和蛋白质结构预测领域作出贡献的科学家。如图所示为蛋白质的一级、二级、三级、四级结构，下列说法不正确的是",
+    "items": [
+      ["A", "蛋白质一级结构是氨基酸通过肽键有规律地连接形成多肽链"],
+      ["B", "蛋白质二级结构是多肽链上的碱基通过氢键作用形成的特定的空间结构，常见形式有 α-螺旋和 β-折叠"],
+      ["C", "蛋白质三级结构是在二级结构的基础上，由同一条多肽链中的氨基酸残基之间形成氢键等相互作用使多肽链进一步折叠卷曲形成"],
+      ["D", "蛋白质四级结构是由一条具有特定三级结构的多肽链通过非共价键结合形成多聚体"]
+    ],
+    "correct": "D",
+    "analyze": "【考点】蛋白质的四种结构。<br>由题图分析可知，蛋白质的形成过程为氨基酸脱水缩合形成多肽链（一级结构）、多肽链盘绕或折叠形成特定的空间结构（二级结构）、二级结构进一步盘曲折叠形成更复杂的空间结构（三级结构）、多个具有特定三级结构的多肽链通过非共价键相互作用（如氢键等）排列组装，形成蛋白质的四级结构，综上所述，D 项错误。",
+    "crop": ["p317.jpg", [0.075, 0.56, 0.505, 0.642]]
+  },
+  {
+    "code": "双练高考·特色类型2·第3题",
+    "source": "2025·豫西北教研联盟检测｜高考基础练P156｜解析P158-P159",
+    "question_type": 1,
+    "title": "【跨模块融合·反应机理+结构】科学家发现酞菁钴(CoPc)与碳纳米管(CNT)复合(CoPc/CNT)电催化 CO<sub>2</sub> 可转化为 CH<sub>3</sub>OH，机理路径如图所示。下列说法正确的是",
+    "items": [
+      ["A", "CO<sub>2</sub> 和 CH<sub>3</sub>OH 分子中的碳原子均为 sp<sup>3</sup> 杂化"],
+      ["B", "CoPc/CNT 作为催化剂参与反应，反应过程中 Co 的化合价没有发生变化"],
+      ["C", "过程的总反应为 CO<sub>2</sub> + 6e<sup>-</sup> + 5H<sub>2</sub>O === 6OH<sup>-</sup> + CH<sub>3</sub>OH"],
+      ["D", "电催化过程中涉及极性键与非极性键的断裂与生成"]
+    ],
+    "correct": "C",
+    "analyze": "【考点】反应机理分析。<br>CO<sub>2</sub> 分子中的碳原子为 sp 杂化（原书印刷为 sp<sup>2</sup>，以碳原子价层电子对数为 2、直线形结构计应为 sp 杂化），CH<sub>3</sub>OH 分子中的碳原子为 sp<sup>3</sup> 杂化，A 项错误；[Co]—CH<sub>2</sub>OH 转化为 CoPc 以及 CoPc 转化为 [Co]—CO<sub>2</sub><sup>-</sup> 的过程中均存在 Co 化合价的变化，B 项错误；由 CO<sub>2</sub> 转化为 CH<sub>3</sub>OH 的机理路径图可知，总反应为 CO<sub>2</sub> + 6e<sup>-</sup> + 5H<sub>2</sub>O === 6OH<sup>-</sup> + CH<sub>3</sub>OH，C 项正确；该电催化过程中只涉及极性键（如 Co—C 键、O—H 键、C=O 键、C—H 键、C—O 键等）的断裂与生成，D 项错误。",
+    "crop": ["p317.jpg", [0.535, 0.165, 0.965, 0.40]]
+  },
+  {
+    "code": "双练高考·特色类型2·第4题",
+    "source": "2025·天星原创｜高考基础练P156-P157｜解析P159",
+    "question_type": 1,
+    "title": "【跨学科融合·化学+数学】常温下，在 Fe(NO<sub>3</sub>)<sub>3</sub>、Pb(NO<sub>3</sub>)<sub>2</sub> 和 HN<sub>3</sub> 的混合溶液中滴加 NaOH 溶液，pM 随溶液 pH 的变化关系如图所示。已知：pM = -lg <i>c</i>(M)，<i>c</i>(M) 代表 <i>c</i>(Fe<sup>3+</sup>)、<i>c</i>(Pb<sup>2+</sup>) 或 <i>c</i>(N<sub>3</sub><sup>-</sup>)/<i>c</i>(HN<sub>3</sub>)。下列说法错误的是",
+    "items": [
+      ["A", "曲线 X 代表 HN<sub>3</sub>，曲线 Y 代表 Fe(OH)<sub>3</sub>"],
+      ["B", "<i>K</i><sub>sp</sub>[Pb(OH)<sub>2</sub>] = 10<sup>-15</sup>"],
+      ["C", "滴定 HN<sub>3</sub> 溶液至 Q 点时，对应溶液中 <i>c</i>(N<sub>3</sub><sup>-</sup>) &gt; <i>c</i>(Na<sup>+</sup>)"],
+      ["D", "Fe(OH)<sub>3</sub> 固体易溶于 HN<sub>3</sub> 溶液"]
+    ],
+    "correct": "D",
+    "analyze": "【考点】Fe(NO<sub>3</sub>)<sub>3</sub>、Pb(NO<sub>3</sub>)<sub>2</sub> 和 HN<sub>3</sub> 的混合溶液中滴加 NaOH 溶液的图像分析。<br>【突破口】<i>K</i><sub>sp</sub>[Pb(OH)<sub>2</sub>] = <i>c</i>(Pb<sup>2+</sup>)·<i>c</i><sup>2</sup>(OH<sup>-</sup>)，则 -lg <i>K</i><sub>sp</sub>[Pb(OH)<sub>2</sub>] = pPb + 2pOH = pPb + 28 - 2pH；同理，-lg <i>K</i><sub>sp</sub>[Fe(OH)<sub>3</sub>] = pFe + 3pOH = pFe + 42 - 3pH，结合曲线 Y、曲线 Z 的斜率可知，曲线 Y、曲线 Z 分别代表 Fe(OH)<sub>3</sub>、Pb(OH)<sub>2</sub>，故曲线 X 代表 HN<sub>3</sub>，A 项正确。<br>将 (6.5, 0) 代入 -lg <i>K</i><sub>sp</sub>[Pb(OH)<sub>2</sub>] = pPb + 28 - 2pH，可得 <i>K</i><sub>sp</sub>[Pb(OH)<sub>2</sub>] = 10<sup>-15</sup>，B 项正确。<br>p[<i>c</i>(N<sub>3</sub><sup>-</sup>)/<i>c</i>(HN<sub>3</sub>)] = -lg[<i>c</i>(N<sub>3</sub><sup>-</sup>)/<i>c</i>(HN<sub>3</sub>)] = -lg[<i>K</i><sub>a</sub>(HN<sub>3</sub>)/<i>c</i>(H<sup>+</sup>)] = -pH - lg <i>K</i><sub>a</sub>(HN<sub>3</sub>)，将 (4.6, 0) 代入可得 <i>K</i><sub>a</sub>(HN<sub>3</sub>) = 10<sup>-4.6</sup>，则 HN<sub>3</sub> 为弱酸，滴定 HN<sub>3</sub> 溶液至 Q 点时，溶液的 pH 小于 7，<i>c</i>(H<sup>+</sup>) &gt; <i>c</i>(OH<sup>-</sup>)，此时溶液中存在电荷守恒 <i>c</i>(H<sup>+</sup>) + <i>c</i>(Na<sup>+</sup>) = <i>c</i>(OH<sup>-</sup>) + <i>c</i>(N<sub>3</sub><sup>-</sup>)，故 <i>c</i>(N<sub>3</sub><sup>-</sup>) &gt; <i>c</i>(Na<sup>+</sup>)，C 项正确。<br>将 (1.5, 0) 代入 -lg <i>K</i><sub>sp</sub>[Fe(OH)<sub>3</sub>] = pFe + 42 - 3pH，可得 <i>K</i><sub>sp</sub>[Fe(OH)<sub>3</sub>] = 10<sup>-37.5</sup>，反应 Fe(OH)<sub>3</sub> + 3HN<sub>3</sub> ⇌ Fe<sup>3+</sup> + 3N<sub>3</sub><sup>-</sup> + 3H<sub>2</sub>O 的平衡常数 <i>K</i> = [<i>c</i><sup>3</sup>(N<sub>3</sub><sup>-</sup>)·<i>c</i>(Fe<sup>3+</sup>)] / <i>c</i><sup>3</sup>(HN<sub>3</sub>) = {<i>K</i><sub>sp</sub>[Fe(OH)<sub>3</sub>]·<i>K</i><sub>a</sub><sup>3</sup>(HN<sub>3</sub>)} / <i>K</i><sub>w</sub><sup>3</sup> = 10<sup>-9.3</sup> &lt; 10<sup>-5</sup>，则 Fe(OH)<sub>3</sub> 固体难溶于 HN<sub>3</sub> 溶液，D 项错误。",
+    "crop": ["p317.jpg", [0.59, 0.745, 0.91, 0.90]]
+  },
+  {
+    "code": "双练高考·特色类型2·第5题",
+    "source": "2025·豫西北教研联盟检测｜高考基础练P157｜解析P159",
+    "question_type": 1,
+    "title": "【跨学科融合·化学+物理】我国科学家开发了一种质子交换膜(PEM)系统，可在 γ-Pb 催化剂（源自废铅酸电池）上将二氧化碳还原为甲酸（其电解原理如图 1 所示），同时减少碳酸盐沉淀的生成，有望高效实现 CO<sub>2</sub> 向甲酸的转化，CO<sub>2</sub> 转化过程中的 pH 与电极电势关系如图 2 所示。下列有关说法错误的是",
+    "items": [
+      ["A", "多孔层可以增大气体与催化剂的接触面积，有利于反应"],
+      ["B", "外电路每通过 1 mol 电子，有 1 mol 的 H<sup>+</sup> 自右侧经过质子交换膜到左侧"],
+      ["C", "在 pH = 2 的条件下，可发生反应 CO<sub>2</sub> + 2e<sup>-</sup> + 2H<sup>+</sup> === HCOOH"],
+      ["D", "pH = 12 时，可生成碳酸盐沉淀，不利于甲酸的生成"]
+    ],
+    "correct": "B",
+    "analyze": "【考点】电化学法将二氧化碳还原为甲酸的工作原理分析。<br>多孔层表面积大，能增大反应物气体与催化剂的接触面积，从而有利于加快反应速率，A 项正确；质子作为阳离子，在电解池装置中，由阳极区（左侧）移向阴极区（右侧），即由左侧移向右侧，B 项错误；pH = 2 为酸性环境，故阴极发生电极反应 CO<sub>2</sub> + 2e<sup>-</sup> + 2H<sup>+</sup> === HCOOH，C 项正确；由图 2 可知，pH = 12 的碱性环境中，CO<sub>2</sub> 更多的转化为 CO<sub>3</sub><sup>2-</sup>，生成碳酸盐沉淀，作为竞争反应，不利于甲酸的生成，D 项正确。",
+    "crops": [
+      ["p318.jpg", [0.14, 0.32, 0.39, 0.525]],
+      ["p318.jpg", [0.08, 0.525, 0.46, 0.745]]
+    ]
+  },
+  {
+    "code": "双练高考·特色类型2·第6题",
+    "source": "2024·福建卷·11｜高考基础练P157-P158｜解析P159-P160",
+    "question_type": 5,
+    "title": "【跨模块融合·无机工艺流程+结构】锂云母的主要成分为 K(Li<sub>1.5</sub>Al<sub>1.5</sub>)(AlSi<sub>3</sub>O<sub>10</sub>)(OH)<sub><i>x</i></sub>F<sub>2-<i>x</i></sub>，实验室探索一种碱浸分解锂云母制备 LiOH 的工艺流程如下（见图 1）：<br>(1)“高压浸出”中：<br>①“滤渣 1”中卤化物 Y 为________（填化学式）。<br>②一定条件下，元素浸出率与 CaO 用量的关系如图 2，为提高锂浸出率，CaO 最佳用量为________ g。（保留小数点后一位）<br>③精矿颗粒尺寸对锂浸出率的主要影响如下：<br>ⅰ. 尺寸越小，颗粒总表面积越大，有利于反应液接触<br>ⅱ. 尺寸越小，颗粒聚集趋势越大，不利于反应液渗入<br>一定条件下，颗粒尺寸与锂浸出率关系如下：在区域Ⅰ（颗粒尺寸 &lt; 100 μm）内，颗粒尺寸由 100 μm 减小至约 25 μm 时，锂浸出率由约 86% 缓慢降至约 82%；颗粒尺寸大于 100 μm 时，锂浸出率随尺寸增大急剧下降（250 μm 时降至约 40%）。区域Ⅰ中，锂浸出率随颗粒尺寸减小而降低的原因是________。<br>(2)“沉锂”生成磷酸锂的化学方程式为________。<br>(3)“沉淀转化”反应 2Li<sub>3</sub>PO<sub>4</sub>(s) + 3Ca(OH)<sub>2</sub>(aq) ⇌ 6LiOH(aq) + Ca<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub>(s) 的平衡常数 <i>K</i> = ________。（列出计算式）<br>已知：25 ℃ 时，<i>K</i><sub>sp</sub>(Li<sub>3</sub>PO<sub>4</sub>) = <i>m</i>，<i>K</i><sub>sp</sub>[Ca<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub>] = <i>n</i>。<br>(4)“操作 Z”为加热、趁热过滤和________；趁热过滤的主要目的是________。（LiOH 分解温度约为 1000 ℃）<br>(5)LiOH 的晶胞结构如图 3 所示。<br>①晶体中与一个 O 紧邻的 Li 有________个。<br>②一个 Li 与所有紧邻 O 形成的空间结构为________。<br>③晶体中微粒间作用力有________。（填标号）<br>a. 氢键　b. 离子键　c. 金属键　d. 范德华力　e. 极性共价键　f. 非极性共价键",
+    "items": [],
+    "correct": "(1)①CaF<sub>2</sub>　②4.5（4.4 或 4.6 也给分）　③该条件下ⅱ的影响程度大于ⅰ的影响程度<br>(2)3LiOH + H<sub>3</sub>PO<sub>4</sub> === Li<sub>3</sub>PO<sub>4</sub>↓ + 3H<sub>2</sub>O<br>(3)<i>m</i><sup>2</sup>/<i>n</i><br>(4)蒸发结晶；除去 Ca(OH)<sub>2</sub> 杂质<br>(5)①4　②四面体形（“四面体”“变形四面体”均可）　③bde",
+    "analyze": "【命题立意】考查碱浸分解锂云母制备 LiOH 的工艺流程。<br>【解题思路】(1)①锂云母的主要成分中含 F，则 Y 为氟化物，锂云母成分中的 Si、Al 转化为铝硅酸盐，而 KF、NaF 溶于水，则 Y 是 CaF<sub>2</sub>。<br>②由元素浸出率与 CaO 用量的关系图中的曲线变化规律可知，CaO 用量约为 4.5 g 时，Li 的浸出率最高。<br>③ⅰ中描述颗粒尺寸越小，则颗粒总表面积越大，浸出率越高，即浸出率随着颗粒尺寸减小而升高，ⅱ中描述颗粒尺寸越小，聚集趋势越大，浸出率越低，即浸出率随着颗粒尺寸减小而降低，故区域Ⅰ中锂浸出率随颗粒尺寸减小而降低的原因为ⅱ的影响大于ⅰ。<br>(2)“净化”后滤液中主要含 LiOH，则加入 H<sub>3</sub>PO<sub>4</sub> 后 LiOH 与 H<sub>3</sub>PO<sub>4</sub> 发生中和反应生成 Li<sub>3</sub>PO<sub>4</sub>、H<sub>2</sub>O，故“沉锂”生成磷酸锂的化学方程式为 3LiOH + H<sub>3</sub>PO<sub>4</sub> === Li<sub>3</sub>PO<sub>4</sub>↓ + 3H<sub>2</sub>O。<br>(3)2Li<sub>3</sub>PO<sub>4</sub>(s) + 3Ca(OH)<sub>2</sub>(aq) ⇌ Ca<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub>(s) + 6LiOH(aq) 的平衡常数 <i>K</i> = [<i>c</i><sup>6</sup>(Li<sup>+</sup>)·<i>c</i><sup>6</sup>(OH<sup>-</sup>)] / [<i>c</i><sup>3</sup>(Ca<sup>2+</sup>)·<i>c</i><sup>6</sup>(OH<sup>-</sup>)] = <i>c</i><sup>6</sup>(Li<sup>+</sup>) / <i>c</i><sup>3</sup>(Ca<sup>2+</sup>) = [<i>c</i><sup>6</sup>(Li<sup>+</sup>)·<i>c</i><sup>2</sup>(PO<sub>4</sub><sup>3-</sup>)] / [<i>c</i><sup>3</sup>(Ca<sup>2+</sup>)·<i>c</i><sup>2</sup>(PO<sub>4</sub><sup>3-</sup>)] = <i>K</i><sub>sp</sub><sup>2</sup>(Li<sub>3</sub>PO<sub>4</sub>) / <i>K</i><sub>sp</sub>[Ca<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub>] = <i>m</i><sup>2</sup>/<i>n</i>。<br>(4)“滤液 2”中含 Ca(OH)<sub>2</sub> 杂质，“操作 Z”的目的是得到固体 LiOH，Ca(OH)<sub>2</sub> 的溶解度随温度的升高而减小，故对“滤液 2”进行加热、趁热过滤，以除去其中的杂质 Ca(OH)<sub>2</sub>，然后对所得滤液再进行蒸发结晶，得到 LiOH 晶体。<br>(5)①由“<i>x</i> 轴方向投影图”结合图示晶胞结构图可知，O 位于晶胞的 4 个侧面，则与 O 紧邻的 Li 除该晶胞中的 3 个外，还有 1 个 Li 在另外 1 个晶胞的面上，故晶体中与一个 O 紧邻的 Li 有 4 个。<br>②结合上述分析，以上下 2 个晶胞连接面上的 Li 为体心，其连接的 4 个 O 形成四面体形结构（类比法：类似于甲烷）。<br>③LiOH 为离子晶体，Li<sup>+</sup> 与 OH<sup>-</sup> 之间为离子键，O—H 键为极性共价键，LiOH 晶体的层间存在范德华力，故 b、d、e 正确。",
+    "crops": [
+      ["p318.jpg", [0.535, 0.165, 0.945, 0.278]],
+      ["p318.jpg", [0.60, 0.422, 0.875, 0.592]],
+      ["p319.jpg", [0.11, 0.295, 0.47, 0.438]]
+    ]
+  },
+  {
+    "code": "双练高考·特色类型2·第7题",
+    "source": "2025·湖北黄冈调研｜高考基础练P158｜解析P160",
+    "question_type": 5,
+    "title": "【跨模块融合·有机+结构】不同空腔尺寸的瓜环[<i>n</i>](<i>n</i> = 1, 2, 3……)可以通过形成超分子从气体或溶液中识别不同分子并选择性吸附。瓜环[7]的一种合成路线如图 1。<br>(1)用电石制取的 A 通常有一股臭味，需用________溶液洗气除去。<br>(2)B 的名称为________。<br>(3)A 在催化剂作用下发生聚合反应，可得到制备________（填标号）的材料。<br>a. 塑料王　b. 导电塑料　c. 橡胶　d. 电玉<br>(4)上述流程中涉及的反应类型有________（填标号）。<br>a. 加成反应　b. 消去反应　c. 酯化反应　d. 加聚反应<br>(5)瓜环[7]的分子结构如图 2 所示。下列关于瓜环[7]的说法错误的是________（填标号）。<br>a. 含有的官能团是羰基和氨基<br>b. 可以用红外光谱法测算其聚合度<br>c. 由 N 生成 1 mol 瓜环[7]同时生成 14 mol H<sub>2</sub>O<br>d. 其分子识别能力与空腔尺寸有关<br>(6)B→C 反应的化学方程式为________。实际生产中，氨的使用量远远超过理论比例，以减少副反应的发生。副反应产物中，满足核磁共振氢谱有两组峰且峰面积之比为 1∶1 的是________（任写一种即可）。<br>(7)C + M → N 过程中会有一种副产物（结构见图 3）生成，可以通过适当升温来降低其含量，提高 N 的产率。试从结构角度分析其原因：________。",
+    "items": [],
+    "correct": "(1)CuSO<sub>4</sub> 或硫酸铜<br>(2)1,1,2,2-四溴乙烷<br>(3)b<br>(4)a<br>(5)ab<br>(6)CHBr<sub>2</sub>—CHBr<sub>2</sub> + 8NH<sub>3</sub> → CH(NH<sub>2</sub>)<sub>2</sub>—CH(NH<sub>2</sub>)<sub>2</sub> + 4NH<sub>4</sub>Br；副产物结构简式见解析附图（任填一种）<br>(7)四元环张力大，不如五元环稳定，温度较高时不易形成",
+    "analyze": "【命题立意】考查超分子、有机物的命名、有机反应类型等。<br>【解题思路】(1)利用电石制乙炔中常有杂质 H<sub>2</sub>S 和 PH<sub>3</sub> 生成，可通入 CuSO<sub>4</sub> 溶液中除去杂质。<br>(2)根据有机物的命名规则，CHBr<sub>2</sub>—CHBr<sub>2</sub> 的名称为 1,1,2,2-四溴乙烷。<br>(3)乙炔在催化剂作用下发生聚合反应可得到聚乙炔，聚乙炔经溴或碘掺杂之后导电性会提高到金属水平，故可用于制备导电塑料。<br>(4)由分析知，A→B 发生加成反应，B→C 发生取代反应，C + M → N 发生取代反应，N→瓜环[7]发生缩聚反应。<br>(5)瓜环[7]中的官能团为酰胺基，a 错误；红外光谱可以用于检测有机化合物的官能团、化学键等信息，但不能确定具体数目，不能测算聚合度，b 错误；7N + 14HCHO →（催化剂） 瓜环[7] + 14H<sub>2</sub>O，故由 N 生成 1 mol 瓜环[7]同时生成 14 mol H<sub>2</sub>O，c 正确；由题干信息可知，不同空腔尺寸的瓜环[<i>n</i>](<i>n</i> = 1, 2, 3……)可以通过形成超分子从气体或溶液中识别不同分子并选择性吸附，其分子识别能力与空腔尺寸有关，d 正确。<br>(6)CHBr<sub>2</sub>—CHBr<sub>2</sub> 与 NH<sub>3</sub> 反应生成 CH(NH<sub>2</sub>)<sub>2</sub>—CH(NH<sub>2</sub>)<sub>2</sub> 为取代反应，其化学方程式为 CHBr<sub>2</sub>—CHBr<sub>2</sub> + 8NH<sub>3</sub> → CH(NH<sub>2</sub>)<sub>2</sub>—CH(NH<sub>2</sub>)<sub>2</sub> + 4NH<sub>4</sub>Br。卤代烃中的卤素原子被氨基取代，副产物中核磁共振氢谱有两组峰且峰面积之比为 1∶1，说明其结构对称，可能的副产物详见解析附图。<br>(7)四元环的张力较大，其结构不稳定，加热容易发生开环反应。",
+    "crops": [
+      ["p319.jpg", [0.095, 0.71, 0.495, 0.935]],
+      ["p319.jpg", [0.605, 0.372, 0.895, 0.51]],
+      ["p319.jpg", [0.555, 0.79, 0.745, 0.88]]
+    ],
+    "analyze_crops": [
+      ["p483.jpg", [0.04, 0.325, 0.495, 0.473]]
+    ]
+  }
+]

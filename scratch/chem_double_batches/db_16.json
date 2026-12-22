@@ -1,0 +1,228 @@
+[
+  {
+    "code": "双练教材·知识点67·第1题",
+    "source": "2023 北京卷·3｜教材基础练P091｜解析P041",
+    "question_type": 1,
+    "title": "下列过程与水解反应无关的是（　）",
+    "items": [
+      ["A", "热的纯碱溶液去除油脂"],
+      ["B", "重油在高温、高压和催化剂作用下转化为小分子烃"],
+      ["C", "蛋白质在酶的作用下转化为氨基酸"],
+      ["D", "向沸水中滴入饱和 FeCl<sub>3</sub> 溶液制备 Fe(OH)<sub>3</sub> 胶体"]
+    ],
+    "correct": "B",
+    "analyze": "纯碱溶液因碳酸根离子的水解显碱性，且加热促进水解，油脂在碱性条件下会发生水解反应，生成易溶于水的高级脂肪酸盐和甘油，故可用热的纯碱溶液去除油脂，A 不符合题意；重油在高温、高压和催化剂作用下生成小分子烃的反应为裂化或裂解反应，B 符合题意；蛋白质在酶的作用下发生水解反应生成氨基酸，C 不符合题意；向沸水中滴加饱和氯化铁溶液，Fe<sup>3+</sup> 发生水解反应生成 Fe(OH)<sub>3</sub> 胶体，D 不符合题意。"
+  },
+  {
+    "code": "双练教材·知识点67·第2题",
+    "source": "2023 天津卷·10｜教材基础练P091｜解析P041",
+    "question_type": 1,
+    "title": "在浓度为 0.1 mol·L<sup>-1</sup> 的 NaH<sub>2</sub>PO<sub>4</sub> 溶液中，下列说法正确的是（　）",
+    "items": [
+      ["A", "溶液中浓度最大的离子是 H<sub>2</sub>PO<sub>4</sub><sup>-</sup>"],
+      ["B", "<i>c</i>(H<sub>3</sub>PO<sub>4</sub>) + <i>c</i>(H<sub>2</sub>PO<sub>4</sub><sup>-</sup>) + <i>c</i>(HPO<sub>4</sub><sup>2-</sup>) + <i>c</i>(PO<sub>4</sub><sup>3-</sup>) = 0.1 mol·L<sup>-1</sup>"],
+      ["C", "<i>c</i>(Na<sup>+</sup>) + <i>c</i>(H<sup>+</sup>) = <i>c</i>(H<sub>2</sub>PO<sub>4</sub><sup>-</sup>) + 2<i>c</i>(HPO<sub>4</sub><sup>2-</sup>) + 3<i>c</i>(PO<sub>4</sub><sup>3-</sup>)"],
+      ["D", "磷酸第二步电离平衡的平衡常数表达式为 <i>K</i><sub>a2</sub> = <i>c</i>(H<sub>2</sub>PO<sub>4</sub><sup>-</sup>) / [<i>c</i>(H<sup>+</sup>)·<i>c</i>(HPO<sub>4</sub><sup>2-</sup>)]"]
+    ],
+    "correct": "B",
+    "analyze": "NaH<sub>2</sub>PO<sub>4</sub> 在水溶液中完全电离生成等量的 Na<sup>+</sup> 和 H<sub>2</sub>PO<sub>4</sub><sup>-</sup>，但 H<sub>2</sub>PO<sub>4</sub><sup>-</sup> 会发生电离和水解，故溶液中浓度最大的离子是 Na<sup>+</sup>，A 错误；NaH<sub>2</sub>PO<sub>4</sub> 溶液中存在物料守恒：<i>c</i>(Na<sup>+</sup>) = <i>c</i>(H<sub>2</sub>PO<sub>4</sub><sup>-</sup>) + <i>c</i>(PO<sub>4</sub><sup>3-</sup>) + <i>c</i>(HPO<sub>4</sub><sup>2-</sup>) + <i>c</i>(H<sub>3</sub>PO<sub>4</sub>) = 0.1 mol·L<sup>-1</sup>，B 正确；NaH<sub>2</sub>PO<sub>4</sub> 溶液中存在电荷守恒：<i>c</i>(Na<sup>+</sup>) + <i>c</i>(H<sup>+</sup>) = <i>c</i>(OH<sup>-</sup>) + <i>c</i>(H<sub>2</sub>PO<sub>4</sub><sup>-</sup>) + 2<i>c</i>(HPO<sub>4</sub><sup>2-</sup>) + 3<i>c</i>(PO<sub>4</sub><sup>3-</sup>)，C 错误；磷酸第二步电离的方程式为 H<sub>2</sub>PO<sub>4</sub><sup>-</sup> ⇌ HPO<sub>4</sub><sup>2-</sup> + H<sup>+</sup>，则其平衡常数表达式为 <i>K</i><sub>a2</sub> = [<i>c</i>(H<sup>+</sup>)·<i>c</i>(HPO<sub>4</sub><sup>2-</sup>)] / <i>c</i>(H<sub>2</sub>PO<sub>4</sub><sup>-</sup>)，D 错误。"
+  },
+  {
+    "code": "双练教材·知识点67·第3题",
+    "source": "链接人教版选择性必修1 P74｜教材基础练P091｜解析P041",
+    "question_type": 1,
+    "title": "常温下，用 0.100 0 mol·L<sup>-1</sup> 的盐酸分别滴定 20.00 mL 浓度均为 0.100 0 mol·L<sup>-1</sup> 的三种一元弱酸的钠盐（NaX、NaY、NaZ）溶液，滴定曲线如图所示。下列判断错误的是（　）",
+    "items": [
+      ["A", "该 NaX 溶液中：<i>c</i>(Na<sup>+</sup>) > <i>c</i>(X<sup>-</sup>) > <i>c</i>(OH<sup>-</sup>) > <i>c</i>(H<sup>+</sup>)"],
+      ["B", "三种一元弱酸的电离常数：<i>K</i><sub>a</sub>(HX) > <i>K</i><sub>a</sub>(HY) > <i>K</i><sub>a</sub>(HZ)"],
+      ["C", "当 pH = 7 时，三种溶液中：<i>c</i>(X<sup>-</sup>) = <i>c</i>(Y<sup>-</sup>) = <i>c</i>(Z<sup>-</sup>)"],
+      ["D", "分别滴加 20.00 mL 盐酸后，再将三种溶液混合：<i>c</i>(X<sup>-</sup>) + <i>c</i>(Y<sup>-</sup>) + <i>c</i>(Z<sup>-</sup>) = <i>c</i>(H<sup>+</sup>) - <i>c</i>(OH<sup>-</sup>)"]
+    ],
+    "correct": "C",
+    "analyze": "NaX 溶液因 X<sup>-</sup> 水解显碱性，则 <i>c</i>(OH<sup>-</sup>) > <i>c</i>(H<sup>+</sup>)，<i>c</i>(Na<sup>+</sup>) > <i>c</i>(X<sup>-</sup>)，因为水解较微弱，所以有 <i>c</i>(Na<sup>+</sup>) > <i>c</i>(X<sup>-</sup>) > <i>c</i>(OH<sup>-</sup>) > <i>c</i>(H<sup>+</sup>)，A 项正确；由图可知，未加盐酸时，等浓度的三种盐溶液的 pH：NaZ > NaY > NaX，则酸性 HZ < HY < HX，故 <i>K</i><sub>a</sub>(HX) > <i>K</i><sub>a</sub>(HY) > <i>K</i><sub>a</sub>(HZ)，B 项正确；pH = 7 时，NaX、NaY、NaZ 三种溶液中所加盐酸体积依次增大，则溶液中 Na<sup>+</sup> 浓度依次减小，Cl<sup>-</sup> 浓度不同，又三种溶液中均有 <i>c</i>(H<sup>+</sup>) = <i>c</i>(OH<sup>-</sup>)，结合电荷守恒知 <i>c</i>(Na<sup>+</sup>) = <i>c</i>(Cl<sup>-</sup>) + <i>c</i>(X<sup>-</sup>)，<i>c</i>(Na<sup>+</sup>) = <i>c</i>(Cl<sup>-</sup>) + <i>c</i>(Y<sup>-</sup>)，<i>c</i>(Na<sup>+</sup>) = <i>c</i>(Cl<sup>-</sup>) + <i>c</i>(Z<sup>-</sup>)，则溶液中 X<sup>-</sup>、Y<sup>-</sup>、Z<sup>-</sup> 浓度不相等，C 项错误；分别加入 20.00 mL 盐酸后，三种溶液中均有 <i>c</i>(Na<sup>+</sup>) = <i>c</i>(Cl<sup>-</sup>)，将三种溶液混合后溶液中存在电荷守恒关系 <i>c</i>(Na<sup>+</sup>) + <i>c</i>(H<sup>+</sup>) = <i>c</i>(X<sup>-</sup>) + <i>c</i>(Y<sup>-</sup>) + <i>c</i>(Z<sup>-</sup>) + <i>c</i>(Cl<sup>-</sup>) + <i>c</i>(OH<sup>-</sup>)，可得 <i>c</i>(X<sup>-</sup>) + <i>c</i>(Y<sup>-</sup>) + <i>c</i>(Z<sup>-</sup>) = <i>c</i>(H<sup>+</sup>) - <i>c</i>(OH<sup>-</sup>)，D 项正确。",
+    "crop": ["p100.jpg", [0.745, 0.295, 0.945, 0.415]]
+  },
+  {
+    "code": "双练教材·知识点67·第4题",
+    "source": "链接鲁科版选择性必修1 P116｜教材基础练P091｜解析P041",
+    "question_type": 1,
+    "title": "常温下，现有 0.1 mol·L<sup>-1</sup> 的 NH<sub>4</sub>HCO<sub>3</sub> 溶液，pH = 7.8。已知含氮或含碳各微粒的分布分数（平衡时某种微粒的浓度占各种微粒浓度之和的分数）与 pH 的关系如图所示，下列说法错误的是（　）",
+    "items": [
+      ["A", "常温下，<i>K</i><sub>b</sub>(NH<sub>3</sub>·H<sub>2</sub>O) > <i>K</i><sub>a1</sub>(H<sub>2</sub>CO<sub>3</sub>)"],
+      ["B", "向 pH = 7.8 的上述溶液中逐滴滴加 NaOH 溶液时，NH<sub>4</sub><sup>+</sup> 和 HCO<sub>3</sub><sup>-</sup> 的浓度都逐渐减小"],
+      ["C", "NH<sub>4</sub>HCO<sub>3</sub> 溶液中存在下列守恒关系：<i>c</i>(NH<sub>4</sub><sup>+</sup>) + <i>c</i>(NH<sub>3</sub>·H<sub>2</sub>O) = <i>c</i>(HCO<sub>3</sub><sup>-</sup>) + <i>c</i>(CO<sub>3</sub><sup>2-</sup>) + <i>c</i>(H<sub>2</sub>CO<sub>3</sub>)"],
+      ["D", "当溶液的 pH = 9 时，溶液中存在下列关系：<i>c</i>(HCO<sub>3</sub><sup>-</sup>) > <i>c</i>(NH<sub>4</sub><sup>+</sup>) > <i>c</i>(NH<sub>3</sub>·H<sub>2</sub>O) > <i>c</i>(H<sub>2</sub>CO<sub>3</sub>)"]
+    ],
+    "correct": "B",
+    "analyze": "常温下 0.1 mol·L<sup>-1</sup> NH<sub>4</sub>HCO<sub>3</sub> 溶液的 pH = 7.8，呈碱性，说明碳酸氢根离子的水解程度大于铵根离子的水解程度，故 <i>K</i><sub>h</sub>(HCO<sub>3</sub><sup>-</sup>) > <i>K</i><sub>h</sub>(NH<sub>4</sub><sup>+</sup>)，则 <i>K</i><sub>w</sub> / <i>K</i><sub>h</sub>(HCO<sub>3</sub><sup>-</sup>) < <i>K</i><sub>w</sub> / <i>K</i><sub>h</sub>(NH<sub>4</sub><sup>+</sup>)，即 <i>K</i><sub>b</sub>(NH<sub>3</sub>·H<sub>2</sub>O) > <i>K</i><sub>a1</sub>(H<sub>2</sub>CO<sub>3</sub>)，A 正确；逐滴滴加氢氧化钠溶液时溶液的 pH 逐渐增大，由图可知，pH > 7.8 时，NH<sub>4</sub><sup>+</sup> 的浓度逐渐减小，HCO<sub>3</sub><sup>-</sup> 的浓度先增大后减小，B 错误；由物料守恒知，<i>c</i>(NH<sub>4</sub><sup>+</sup>) + <i>c</i>(NH<sub>3</sub>·H<sub>2</sub>O) = <i>c</i>(HCO<sub>3</sub><sup>-</sup>) + <i>c</i>(CO<sub>3</sub><sup>2-</sup>) + <i>c</i>(H<sub>2</sub>CO<sub>3</sub>)，C 正确；由图可知，当 pH = 9 时，<i>c</i>(HCO<sub>3</sub><sup>-</sup>) > <i>c</i>(NH<sub>4</sub><sup>+</sup>) > <i>c</i>(NH<sub>3</sub>·H<sub>2</sub>O) > <i>c</i>(H<sub>2</sub>CO<sub>3</sub>)，D 正确。",
+    "crop": ["p100.jpg", [0.515, 0.648, 0.955, 0.742]]
+  },
+  {
+    "code": "双练教材·知识点68·第1题",
+    "source": "链接人教版选择性必修1 P83｜教材基础练P092｜解析P041",
+    "question_type": 1,
+    "title": "某小组研究沉淀的生成、溶解与转化，进行如下实验，下列说法错误的是（　）",
+    "items": [
+      ["A", "当实验Ⅰ中 <i>c</i>(Mg<sup>2+</sup>)·<i>c</i><sup>2</sup>(OH<sup>-</sup>) = <i>K</i><sub>sp</sub>[Mg(OH)<sub>2</sub>] 时，立即观察到白色沉淀"],
+      ["B", "为达成实验目的，实验Ⅰ必须确保 NaOH 不过量"],
+      ["C", "实验Ⅱ中 NH<sub>4</sub><sup>+</sup> 促进平衡 Mg(OH)<sub>2</sub>(s) ⇌ Mg<sup>2+</sup>(aq) + 2OH<sup>-</sup>(aq) 正向移动"],
+      ["D", "实验Ⅲ中白色沉淀逐渐转变为红褐色，说明 Fe(OH)<sub>3</sub> 的溶解度更小"]
+    ],
+    "correct": "A",
+    "analyze": "当实验Ⅰ中 <i>c</i>(Mg<sup>2+</sup>)·<i>c</i><sup>2</sup>(OH<sup>-</sup>) = <i>K</i><sub>sp</sub>[Mg(OH)<sub>2</sub>] 时，所得溶液为饱和氢氧化镁溶液，不能立即观察到白色沉淀，A 项错误；若氢氧化钠溶液过量，过量的氢氧化钠会与铵根离子、铁离子反应，不能达到研究沉淀的溶解与转化的目的，所以为达到实验目的，实验Ⅰ必须确保氢氧化钠溶液不过量，B 项正确；实验Ⅱ中铵根离子会与氢氧根离子反应，使氢氧化镁的沉淀溶解平衡正向移动，C 项正确；实验Ⅲ中白色沉淀逐渐转变为红褐色，说明氢氧化镁沉淀逐渐转化为氢氧化铁沉淀，氢氧化铁的溶解度小于氢氧化镁的溶解度，D 项正确。",
+    "crop": ["p101.jpg", [0.068, 0.422, 0.495, 0.525]]
+  },
+  {
+    "code": "双练教材·知识点68·第2题",
+    "source": "链接苏教版选择性必修1 P121｜教材基础练P092｜解析P041",
+    "question_type": 1,
+    "title": "硫化镉（CdS）是一种难溶于水的黄色颜料，其在水中的沉淀溶解平衡曲线如图所示。已知：CdS 的溶解度随温度升高而增大。下列说法错误的是（　）",
+    "items": [
+      ["A", "图中 <i>a</i> 和 <i>b</i> 能分别表示 <i>T</i><sub>1</sub>、<i>T</i><sub>2</sub> 温度下 CdS 在水中的溶解能力"],
+      ["B", "图中各点对应的 <i>K</i><sub>sp</sub> 的关系为 <i>K</i><sub>sp</sub>(m) = <i>K</i><sub>sp</sub>(n) = <i>K</i><sub>sp</sub>(p) < <i>K</i><sub>sp</sub>(q)"],
+      ["C", "温度升高时，q 点沿 qp 线向 p 点方向移动"],
+      ["D", "向 m 点对应的溶液中加入少量 Na<sub>2</sub>S 固体，m 点沿 mpn 线向 p 点方向移动"]
+    ],
+    "correct": "C",
+    "analyze": "p、q 两点分别表示 <i>T</i><sub>1</sub>、<i>T</i><sub>2</sub> 温度下的饱和 CdS 溶液，两溶液中均存在 <i>c</i>(Cd<sup>2+</sup>) = <i>c</i>(S<sup>2-</sup>)，则 <i>a</i>、<i>b</i> 能分别表示 <i>T</i><sub>1</sub>、<i>T</i><sub>2</sub> 温度下 CdS 在水中的溶解能力，A 项正确。题图中 m、n、p 三点在一条曲线上，三点对应的温度相等，所以 <i>K</i><sub>sp</sub>(m) = <i>K</i><sub>sp</sub>(n) = <i>K</i><sub>sp</sub>(p)，<i>a</i> < <i>b</i>，则 q 点时 CdS 的 <i>K</i><sub>sp</sub> 大，所以各点对应的 <i>K</i><sub>sp</sub> 的关系为 <i>K</i><sub>sp</sub>(m) = <i>K</i><sub>sp</sub>(n) = <i>K</i><sub>sp</sub>(p) < <i>K</i><sub>sp</sub>(q)，B 项正确。温度升高时，CdS 的溶解度增大，<i>c</i>(Cd<sup>2+</sup>) 和 <i>c</i>(S<sup>2-</sup>) 均增大，所以 q 点沿 pq 线向右上方移动，C 项错误。向 m 点对应的溶液中加入少量 Na<sub>2</sub>S 固体，温度不变，溶液仍为该温度下的饱和溶液，所以 <i>c</i>(S<sup>2-</sup>) 增大，<i>c</i>(Cd<sup>2+</sup>) 减小，m 点可沿 mpn 线向 p 点方向移动，D 项正确。",
+    "crop": ["p101.jpg", [0.228, 0.722, 0.495, 0.865]]
+  },
+  {
+    "code": "双练教材·知识点68·第3题",
+    "source": "2024 黑吉辽卷·15｜教材基础练P092｜解析P041",
+    "question_type": 1,
+    "title": "25 ℃下，AgCl、AgBr 和 Ag<sub>2</sub>CrO<sub>4</sub> 的沉淀溶解平衡曲线如图所示。某实验小组以 K<sub>2</sub>CrO<sub>4</sub> 为指示剂，用 AgNO<sub>3</sub> 标准溶液分别滴定含 Cl<sup>-</sup> 水样、含 Br<sup>-</sup> 水样。<br>已知：①Ag<sub>2</sub>CrO<sub>4</sub> 为砖红色沉淀；<br>②相同条件下 AgCl 溶解度大于 AgBr；<br>③25 ℃时，p<i>K</i><sub>a1</sub>(H<sub>2</sub>CrO<sub>4</sub>) = 0.7，p<i>K</i><sub>a2</sub>(H<sub>2</sub>CrO<sub>4</sub>) = 6.5。<br>下列说法错误的是（　）",
+    "items": [
+      ["A", "曲线②为 AgCl 沉淀溶解平衡曲线"],
+      ["B", "反应 Ag<sub>2</sub>CrO<sub>4</sub> + H<sup>+</sup> ⇌ 2Ag<sup>+</sup> + HCrO<sub>4</sub><sup>-</sup> 的平衡常数 <i>K</i> = 10<sup>-5.2</sup>"],
+      ["C", "滴定 Cl<sup>-</sup> 时，理论上混合液中指示剂浓度不宜超过 10<sup>-2.0</sup> mol·L<sup>-1</sup>"],
+      ["D", "滴定 Br<sup>-</sup> 达终点时，溶液中 <i>c</i>(Br<sup>-</sup>) / <i>c</i>(CrO<sub>4</sub><sup>2-</sup>) = 10<sup>-0.5</sup>"]
+    ],
+    "correct": "D",
+    "analyze": "AgCl、AgBr 的阴、阳离子个数比相同，则曲线的斜率相同，结合已知②溶解度：AgCl > AgBr，可确定③表示 AgBr，②表示 AgCl，则①表示 Ag<sub>2</sub>CrO<sub>4</sub>。结合 (6.1, 6.1) 可计算出 <i>K</i><sub>sp</sub>(AgBr) = 10<sup>-6.1</sup> × 10<sup>-6.1</sup> = 10<sup>-12.2</sup>，由 (2.0, 7.7) 可计算出 <i>K</i><sub>sp</sub>(Ag<sub>2</sub>CrO<sub>4</sub>) = (10<sup>-2.0</sup>)<sup>2</sup> × 10<sup>-7.7</sup> = 10<sup>-11.7</sup>，<i>K</i><sub>sp</sub>(AgCl) = 10<sup>-2.0</sup> × 10<sup>-7.7</sup> = 10<sup>-9.7</sup>。<br>由以上分析可知，曲线②表示 AgCl 沉淀溶解平衡曲线，A 正确；该反应的平衡常数 <i>K</i> = [<i>c</i><sup>2</sup>(Ag<sup>+</sup>) × <i>c</i>(HCrO<sub>4</sub><sup>-</sup>)] / <i>c</i>(H<sup>+</sup>) = [<i>c</i><sup>2</sup>(Ag<sup>+</sup>) × <i>c</i>(HCrO<sub>4</sub><sup>-</sup>) × <i>c</i>(CrO<sub>4</sub><sup>2-</sup>)] / [<i>c</i>(H<sup>+</sup>) × <i>c</i>(CrO<sub>4</sub><sup>2-</sup>)] = <i>K</i><sub>sp</sub>(Ag<sub>2</sub>CrO<sub>4</sub>) / <i>K</i><sub>a2</sub>(H<sub>2</sub>CrO<sub>4</sub>) = 10<sup>-11.7</sup> / 10<sup>-6.5</sup> = 10<sup>-5.2</sup>，B 正确；Cl<sup>-</sup> 沉淀完全时，CrO<sub>4</sub><sup>2-</sup> 才能开始沉淀，当离子浓度小于 10<sup>-5</sup> mol·L<sup>-1</sup> 时可视为沉淀完全，当 Cl<sup>-</sup> 沉淀完全时，溶液中 <i>c</i>(Ag<sup>+</sup>) = 10<sup>-4.7</sup> mol·L<sup>-1</sup>，由 <i>K</i><sub>sp</sub>(Ag<sub>2</sub>CrO<sub>4</sub>) = 10<sup>-11.7</sup> 可知，生成 Ag<sub>2</sub>CrO<sub>4</sub> 沉淀时 <i>c</i>(CrO<sub>4</sub><sup>2-</sup>) = 10<sup>-11.7</sup> / (10<sup>-4.7</sup>)<sup>2</sup> mol·L<sup>-1</sup> = 10<sup>-0.3</sup> × 10<sup>-2.0</sup> mol·L<sup>-1</sup> < 10<sup>-2.0</sup> mol·L<sup>-1</sup>，故滴定 Cl<sup>-</sup> 时，理论上混合液中指示剂浓度不宜超过 10<sup>-2.0</sup> mol·L<sup>-1</sup>，C 正确；滴定 Br<sup>-</sup> 达终点时，溶液中同时存在 AgBr、Ag<sub>2</sub>CrO<sub>4</sub> 沉淀，则溶液中 <i>c</i>(Br<sup>-</sup>) / <i>c</i>(CrO<sub>4</sub><sup>2-</sup>) = [<i>K</i><sub>sp</sub>(AgBr)·<i>c</i>(Ag<sup>+</sup>)] / <i>K</i><sub>sp</sub>(Ag<sub>2</sub>CrO<sub>4</sub>) = 10<sup>-0.5</sup><i>c</i>(Ag<sup>+</sup>)，D 错误。",
+    "crop": ["p101.jpg", [0.535, 0.638, 0.955, 0.755]]
+  },
+  {
+    "code": "双练教材·知识点69·第1题",
+    "source": "2024 安徽卷·13｜教材基础练P093｜解析P042",
+    "question_type": 1,
+    "title": "环境保护工程师研究利用 Na<sub>2</sub>S、FeS 和 H<sub>2</sub>S 处理水样中的 Cd<sup>2+</sup>。<br>已知 25 ℃时，H<sub>2</sub>S 饱和溶液浓度约为 0.1 mol·L<sup>-1</sup>，<i>K</i><sub>a1</sub>(H<sub>2</sub>S) = 10<sup>-6.97</sup>，<i>K</i><sub>a2</sub>(H<sub>2</sub>S) = 10<sup>-12.90</sup>，<i>K</i><sub>sp</sub>(FeS) = 10<sup>-17.20</sup>，<i>K</i><sub>sp</sub>(CdS) = 10<sup>-26.10</sup>。下列说法错误的是（　）",
+    "items": [
+      ["A", "Na<sub>2</sub>S 溶液中：<i>c</i>(H<sup>+</sup>) + <i>c</i>(Na<sup>+</sup>) = <i>c</i>(OH<sup>-</sup>) + <i>c</i>(HS<sup>-</sup>) + 2<i>c</i>(S<sup>2-</sup>)"],
+      ["B", "0.01 mol·L<sup>-1</sup> Na<sub>2</sub>S 溶液中：<i>c</i>(Na<sup>+</sup>) > <i>c</i>(S<sup>2-</sup>) > <i>c</i>(OH<sup>-</sup>) > <i>c</i>(HS<sup>-</sup>)"],
+      ["C", "向 <i>c</i>(Cd<sup>2+</sup>) = 0.01 mol·L<sup>-1</sup> 的溶液中加入 FeS，可使 <i>c</i>(Cd<sup>2+</sup>) < 10<sup>-8</sup> mol·L<sup>-1</sup>"],
+      ["D", "向 <i>c</i>(Cd<sup>2+</sup>) = 0.01 mol·L<sup>-1</sup> 的溶液中通入 H<sub>2</sub>S 气体至饱和，所得溶液中：<i>c</i>(H<sup>+</sup>) > <i>c</i>(Cd<sup>2+</sup>)"]
+    ],
+    "correct": "B",
+    "analyze": "Na<sub>2</sub>S 溶液中存在电荷守恒：<i>c</i>(Na<sup>+</sup>) + <i>c</i>(H<sup>+</sup>) = <i>c</i>(OH<sup>-</sup>) + <i>c</i>(HS<sup>-</sup>) + 2<i>c</i>(S<sup>2-</sup>)，A 项正确。Na<sub>2</sub>S 溶液中存在水解平衡：S<sup>2-</sup> + H<sub>2</sub>O ⇌ HS<sup>-</sup> + OH<sup>-</sup>，HS<sup>-</sup> + H<sub>2</sub>O ⇌ H<sub>2</sub>S + OH<sup>-</sup>，且第一步水解程度远大于第二步水解程度，<i>K</i><sub>h</sub>(S<sup>2-</sup>) = [<i>c</i>(OH<sup>-</sup>)·<i>c</i>(HS<sup>-</sup>)] / <i>c</i>(S<sup>2-</sup>) = <i>K</i><sub>w</sub> / <i>K</i><sub>a2</sub>(H<sub>2</sub>S) = (1.0 × 10<sup>-14</sup>) / 10<sup>-12.90</sup> = 10<sup>-1.10</sup>，先只考虑 S<sup>2-</sup> 的第一步水解，设某时刻（非平衡）Na<sub>2</sub>S 溶液中 S<sup>2-</sup> 水解程度恰好为 50%，则 <i>c</i>(S<sup>2-</sup>) = 0.01 × (1 - 50%) mol·L<sup>-1</sup> = 0.005 mol·L<sup>-1</sup>，<i>c</i>(OH<sup>-</sup>) = <i>c</i>(HS<sup>-</sup>) = 0.01 × 50% mol·L<sup>-1</sup> = 0.005 mol·L<sup>-1</sup>，此时 <i>Q</i> = [<i>c</i>(HS<sup>-</sup>)·<i>c</i>(OH<sup>-</sup>)] / <i>c</i>(S<sup>2-</sup>) = (0.005 × 0.005) / 0.005 = 0.005 < 10<sup>-1.10</sup> = <i>K</i><sub>h</sub>，则平衡会继续向右移动，因此平衡时 S<sup>2-</sup> 的水解程度会超过 50%，即 <i>c</i>(OH<sup>-</sup>) = <i>c</i>(HS<sup>-</sup>) > <i>c</i>(S<sup>2-</sup>)。再考虑 S<sup>2-</sup> 的第二步水解 HS<sup>-</sup> + H<sub>2</sub>O ⇌ H<sub>2</sub>S + OH<sup>-</sup>，HS<sup>-</sup> 被消耗，OH<sup>-</sup> 增加，再加上 H<sub>2</sub>O 额外电离出的 OH<sup>-</sup>，最终溶液中 <i>c</i>(OH<sup>-</sup>) > <i>c</i>(HS<sup>-</sup>) > <i>c</i>(S<sup>2-</sup>)，B 项错误。<br>由题给条件可知，<i>K</i><sub>sp</sub>(FeS) > <i>K</i><sub>sp</sub>(CdS)，向 <i>c</i>(Cd<sup>2+</sup>) = 0.01 mol·L<sup>-1</sup> 的溶液中加入 FeS，发生沉淀转化：Cd<sup>2+</sup> + FeS ⇌ CdS + Fe<sup>2+</sup>，该反应的平衡常数 <i>K</i> = <i>c</i>(Fe<sup>2+</sup>) / <i>c</i>(Cd<sup>2+</sup>) = <i>K</i><sub>sp</sub>(FeS) / <i>K</i><sub>sp</sub>(CdS) = 10<sup>-17.20</sup> / 10<sup>-26.10</sup> = 10<sup>8.90</sup> > 10<sup>5</sup>，反应能进行完全，最后所得溶液为 CdS 的饱和溶液，则溶液中 <i>c</i>(Cd<sup>2+</sup>) = √<i>K</i><sub>sp</sub>(CdS) = 10<sup>-13.05</sup> mol·L<sup>-1</sup> < 10<sup>-8</sup> mol·L<sup>-1</sup>，故 C 项正确。<br>向 <i>c</i>(Cd<sup>2+</sup>) = 0.01 mol·L<sup>-1</sup> 的溶液中通入 H<sub>2</sub>S 气体至饱和，发生反应：Cd<sup>2+</sup> + H<sub>2</sub>S ⇌ CdS + 2H<sup>+</sup>，该反应的平衡常数 <i>K</i> = <i>c</i><sup>2</sup>(H<sup>+</sup>) / [<i>c</i>(Cd<sup>2+</sup>)·<i>c</i>(H<sub>2</sub>S)] = [<i>K</i><sub>a1</sub>(H<sub>2</sub>S)·<i>K</i><sub>a2</sub>(H<sub>2</sub>S)] / <i>K</i><sub>sp</sub>(CdS) = (10<sup>-6.97</sup> × 10<sup>-12.90</sup>) / 10<sup>-26.10</sup> = 10<sup>6.23</sup> > 10<sup>5</sup>，反应能进行完全，所得溶液中 <i>c</i>(H<sup>+</sup>) = 0.02 mol·L<sup>-1</sup>，此时溶液中 H<sub>2</sub>S 达到饱和，<i>c</i>(H<sub>2</sub>S) = 0.1 mol·L<sup>-1</sup>，代入 <i>K</i> = <i>c</i><sup>2</sup>(H<sup>+</sup>) / [<i>c</i>(Cd<sup>2+</sup>)·<i>c</i>(H<sub>2</sub>S)] = 0.02<sup>2</sup> / [<i>c</i>(Cd<sup>2+</sup>) × 0.1] = 10<sup>6.23</sup>，解得 <i>c</i>(Cd<sup>2+</sup>) = 4 × 10<sup>-9.23</sup> mol·L<sup>-1</sup> < <i>c</i>(H<sup>+</sup>)，D 项正确。"
+  },
+  {
+    "code": "双练教材·知识点69·第2题",
+    "source": "2023 湖南卷·9｜教材基础练P093｜解析P042-P043",
+    "question_type": 1,
+    "title": "处理某铜冶金污水（含 Cu<sup>2+</sup>、Fe<sup>3+</sup>、Zn<sup>2+</sup>、Al<sup>3+</sup>）的部分流程如下：<br>已知：①溶液中金属离子开始沉淀和完全沉淀的 pH 如下表所示：<table border=\"1\" style=\"border-collapse:collapse;margin:6px 0;text-align:center;\"><tr><th>物质</th><th>Fe(OH)<sub>3</sub></th><th>Cu(OH)<sub>2</sub></th><th>Zn(OH)<sub>2</sub></th><th>Al(OH)<sub>3</sub></th></tr><tr><td>开始沉淀 pH</td><td>1.9</td><td>4.2</td><td>6.2</td><td>3.5</td></tr><tr><td>完全沉淀 pH</td><td>3.2</td><td>6.7</td><td>8.2</td><td>4.6</td></tr></table>②<i>K</i><sub>sp</sub>(CuS) = 6.4 × 10<sup>-36</sup>，<i>K</i><sub>sp</sub>(ZnS) = 1.6 × 10<sup>-24</sup>。<br>下列说法错误的是（　）",
+    "items": [
+      ["A", "“沉渣Ⅰ”中含有 Fe(OH)<sub>3</sub> 和 Al(OH)<sub>3</sub>"],
+      ["B", "Na<sub>2</sub>S 溶液呈碱性，其主要原因是 S<sup>2-</sup> + H<sub>2</sub>O ⇌ HS<sup>-</sup> + OH<sup>-</sup>"],
+      ["C", "“沉淀池Ⅱ”中，当 Cu<sup>2+</sup> 和 Zn<sup>2+</sup> 完全沉淀时，溶液中 <i>c</i>(Cu<sup>2+</sup>) / <i>c</i>(Zn<sup>2+</sup>) = 4.0 × 10<sup>-12</sup>"],
+      ["D", "“出水”经阴离子交换树脂软化处理后，可用作工业冷却循环用水"]
+    ],
+    "correct": "D",
+    "analyze": "结合已知①表中数据可知，“沉渣Ⅰ”中含有 Fe(OH)<sub>3</sub> 和 Al(OH)<sub>3</sub>，A 项正确；Na<sub>2</sub>S 溶液因 S<sup>2-</sup> 水解而呈碱性，B 项正确；“沉淀池Ⅱ”中，当 Cu<sup>2+</sup> 和 Zn<sup>2+</sup> 完全沉淀时，溶液中 <i>c</i>(Cu<sup>2+</sup>) / <i>c</i>(Zn<sup>2+</sup>) = [<i>c</i>(Cu<sup>2+</sup>)<i>c</i>(S<sup>2-</sup>)] / [<i>c</i>(Zn<sup>2+</sup>)<i>c</i>(S<sup>2-</sup>)] = <i>K</i><sub>sp</sub>(CuS) / <i>K</i><sub>sp</sub>(ZnS) = (6.4 × 10<sup>-36</sup>) / (1.6 × 10<sup>-24</sup>) = 4.0 × 10<sup>-12</sup>，C 项正确；“出水”中除含有阴离子外，还含有大量的 Na<sup>+</sup>、Ca<sup>2+</sup> 等，故只经阴离子交换树脂软化处理后，不可用作工业冷却循环用水，D 项错误。",
+    "crop": ["p102.jpg", [0.052, 0.778, 0.492, 0.843]]
+  },
+  {
+    "code": "双练教材·知识点69·第3题",
+    "source": "2022 湖南卷·10｜教材基础练P093｜解析P043",
+    "question_type": 1,
+    "title": "室温时，用 0.100 mol·L<sup>-1</sup> 的标准 AgNO<sub>3</sub> 溶液滴定 15.00 mL 浓度相等的 Cl<sup>-</sup>、Br<sup>-</sup> 和 I<sup>-</sup> 混合溶液，通过电位滴定法获得 lg <i>c</i>(Ag<sup>+</sup>) 与 <i>V</i>(AgNO<sub>3</sub>) 的关系曲线如图所示（忽略沉淀对离子的吸附作用。若溶液中离子浓度小于 1.0 × 10<sup>-5</sup> mol·L<sup>-1</sup> 时，认为该离子沉淀完全。<i>K</i><sub>sp</sub>(AgCl) = 1.8 × 10<sup>-10</sup>，<i>K</i><sub>sp</sub>(AgBr) = 5.4 × 10<sup>-13</sup>，<i>K</i><sub>sp</sub>(AgI) = 8.5 × 10<sup>-17</sup>）。下列说法正确的是（　）",
+    "items": [
+      ["A", "a 点：有白色沉淀生成"],
+      ["B", "原溶液中 I<sup>-</sup> 的浓度为 0.100 mol·L<sup>-1</sup>"],
+      ["C", "当 Br<sup>-</sup> 沉淀完全时，已经有部分 Cl<sup>-</sup> 沉淀"],
+      ["D", "b 点：<i>c</i>(Cl<sup>-</sup>) > <i>c</i>(Br<sup>-</sup>) > <i>c</i>(I<sup>-</sup>) > <i>c</i>(Ag<sup>+</sup>)"]
+    ],
+    "correct": "C",
+    "analyze": "三种卤化银组成形式相同，<i>K</i><sub>sp</sub> 小的物质先形成沉淀，故 a 点时形成的是黄色的 AgI 沉淀，A 项错误；由图知，当消耗 4.5 mL AgNO<sub>3</sub> 溶液时，溶液中 I<sup>-</sup>、Br<sup>-</sup>、Cl<sup>-</sup> 均沉淀完全，由于三种卤素离子浓度相同，故每种离子完全沉淀时均消耗 1.5 mL AgNO<sub>3</sub> 溶液，则 0.100 mol·L<sup>-1</sup> × 1.5 mL = <i>c</i>(I<sup>-</sup>) × 15 mL，解得 <i>c</i>(I<sup>-</sup>) = 0.01 mol·L<sup>-1</sup>，B 项错误；当 Br<sup>-</sup> 恰好沉淀完全时，溶液体积为 18 mL，溶液中 <i>c</i>(Ag<sup>+</sup>) = <i>K</i><sub>sp</sub>(AgBr) / (1 × 10<sup>-5</sup> mol·L<sup>-1</sup>) = 5.4 × 10<sup>-8</sup> mol·L<sup>-1</sup>，此时 <i>Q</i>(AgCl) = <i>c</i>(Ag<sup>+</sup>)·<i>c</i>(Cl<sup>-</sup>) = 5.4 × 10<sup>-8</sup> × (15 × 0.01 / 18) = 4.5 × 10<sup>-10</sup> > <i>K</i><sub>sp</sub>(AgCl)，故此时有部分 Cl<sup>-</sup> 形成了沉淀，C 项正确；b 点时溶液中 I<sup>-</sup>、Br<sup>-</sup>、Cl<sup>-</sup> 均沉淀完全，AgNO<sub>3</sub> 过量，<i>c</i>(Ag<sup>+</sup>) 最大，D 项错误。",
+    "crop": ["p102.jpg", [0.765, 0.608, 0.948, 0.722]]
+  },
+  {
+    "code": "双练教材·拓展练9·第1题",
+    "source": "2024 安徽卷·16｜教材基础练P094-P095｜解析P043",
+    "question_type": 5,
+    "title": "（可能用到的相对原子质量：Fe—56）<br>测定铁矿石中铁含量的传统方法是 SnCl<sub>2</sub> - HgCl<sub>2</sub> - K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 滴定法。研究小组用该方法测定质量为 <i>a</i> g 的某赤铁矿试样中的铁含量。<br>【配制溶液】<br>①<i>c</i> mol·L<sup>-1</sup> K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 标准溶液。<br>②SnCl<sub>2</sub> 溶液：称取 6 g SnCl<sub>2</sub>·2H<sub>2</sub>O 溶于 20 mL 浓盐酸，加水至 100 mL，加入少量锡粒。<br>【测定含量】按图所示（加热装置略去）操作步骤进行实验。<br>已知：氯化铁受热易升华；室温时 HgCl<sub>2</sub> 可将 Sn<sup>2+</sup> 氧化为 Sn<sup>4+</sup>，难以氧化 Fe<sup>2+</sup>；Cr<sub>2</sub>O<sub>7</sub><sup>2-</sup> 可被 Fe<sup>2+</sup> 还原为 Cr<sup>3+</sup>。<br>回答下列问题：<br>（1）下列仪器（见下方仪器图）在本实验中必须用到的有<u>　　　　　　</u>（填名称）。<br>（2）结合离子方程式解释配制 SnCl<sub>2</sub> 溶液时加入锡粒的原因：<u>　　　　　　　　　　</u>。<br>（3）步骤Ⅰ中“微热”的原因是<u>　　　　　　　　　　</u>。<br>（4）步骤Ⅲ中，若未“立即滴定”，则会导致测定的铁含量<u>　　　　</u>（填“偏大”“偏小”或“不变”）。<br>（5）若消耗 <i>c</i> mol·L<sup>-1</sup> K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 标准溶液 <i>V</i> mL，则 <i>a</i> g 试样中 Fe 的质量分数为<u>　　　　</u>（用含 <i>a</i>、<i>c</i>、<i>V</i> 的代数式表示）。<br>（6）SnCl<sub>2</sub> - TiCl<sub>3</sub> - KMnO<sub>4</sub> 滴定法也可测定铁的含量，其主要原理是利用 SnCl<sub>2</sub> 和 TiCl<sub>3</sub> 将铁矿石试样中 Fe<sup>3+</sup> 还原为 Fe<sup>2+</sup>，再用 KMnO<sub>4</sub> 标准溶液滴定。<br>①从环保角度分析，该方法相比于 SnCl<sub>2</sub> - HgCl<sub>2</sub> - K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 滴定法的优点是<u>　　　　　　　　　　</u>。<br>②为探究 KMnO<sub>4</sub> 溶液滴定时，Cl<sup>-</sup> 在不同酸度下对 Fe<sup>2+</sup> 测定结果的影响，分别向下列溶液中加入 1 滴 0.1 mol·L<sup>-1</sup> KMnO<sub>4</sub> 溶液，现象如表：<table border=\"1\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th></th><th>溶液</th><th>现象</th></tr><tr><td>空白实验</td><td>2 mL 0.3 mol·L<sup>-1</sup> NaCl 溶液 + 0.5 mL 试剂 X</td><td>紫红色不褪去</td></tr><tr><td>实验ⅰ</td><td>2 mL 0.3 mol·L<sup>-1</sup> NaCl 溶液 + 0.5 mL 0.1 mol·L<sup>-1</sup> 硫酸</td><td>紫红色不褪去</td></tr><tr><td>实验ⅱ</td><td>2 mL 0.3 mol·L<sup>-1</sup> NaCl 溶液 + 0.5 mL 6 mol·L<sup>-1</sup> 硫酸</td><td>紫红色明显变浅</td></tr></table>表中试剂 X 为<u>　　　　</u>；根据该实验可得出的结论是<u>　　　　　　　　　　</u>。",
+    "items": [],
+    "correct": "（1）容量瓶、量筒<br>（2）Sn<sup>2+</sup> 易被空气氧化为 Sn<sup>4+</sup>：2Sn<sup>2+</sup> + O<sub>2</sub> + 4H<sup>+</sup> ═ 2Sn<sup>4+</sup> + 2H<sub>2</sub>O，加入 Sn，发生反应 Sn<sup>4+</sup> + Sn ═ 2Sn<sup>2+</sup>，从而防止 Sn<sup>2+</sup> 被氧化<br>（3）加快赤铁矿试样的溶解<br>（4）偏小<br>（5）33.6<i>cV</i>/<i>a</i> %<br>（6）①不存在重金属汞、铬的污染　②H<sub>2</sub>O；溶液酸度过高时，Cl<sup>-</sup> 对 Fe<sup>2+</sup> 的测定会有影响，酸度较低时 Cl<sup>-</sup> 对 Fe<sup>2+</sup> 的测定基本无影响",
+    "analyze": "【命题意图】考查赤铁矿试样中铁含量的测定。<br>【解题思路】（1）实验中配制 K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 标准溶液时需用到容量瓶和量筒，量取浓盐酸也要用到量筒，K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 标准溶液和 SnCl<sub>2</sub> 溶液均需盛放在酸式滴定管中，但图中给的是碱式滴定管。<br>（2）Sn<sup>2+</sup> 易被空气氧化为 Sn<sup>4+</sup>，配制 SnCl<sub>2</sub> 溶液时加入少量锡粒，发生反应 Sn + Sn<sup>4+</sup> ═ 2Sn<sup>2+</sup>，Sn<sup>4+</sup> 被还原为 Sn<sup>2+</sup>，从而防止 Sn<sup>2+</sup> 被氧化。<br>（3）步骤Ⅰ中试样和浓盐酸反应时适当加热可加快反应速率。<br>（4）步骤Ⅲ中，若未“立即滴定”，会导致部分 Fe<sup>2+</sup> 被空气中的 O<sub>2</sub> 氧化，则滴定时消耗 K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 标准溶液的体积偏小，从而导致测定的铁含量偏小。<br>（5）根据滴定时发生反应：6Fe<sup>2+</sup> + Cr<sub>2</sub>O<sub>7</sub><sup>2-</sup> + 14H<sup>+</sup> ═ 6Fe<sup>3+</sup> + 2Cr<sup>3+</sup> + 7H<sub>2</sub>O 和消耗 <i>V</i> mL 的 K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 标准溶液可计算出铁矿石中铁的含量为 (6 × 56<i>cV</i> × 10<sup>-3</sup> / <i>a</i>) × 100% = 33.6<i>cV</i>/<i>a</i> %。<br>（6）①从环保角度看，SnCl<sub>2</sub> - TiCl<sub>3</sub> - KMnO<sub>4</sub> 滴定法不存在重金属汞、铬的污染。②为了做对照实验，实验ⅰ、ⅱ逐渐增大硫酸的浓度，空白实验为不加硫酸的对照组，为保持溶液总体积不变，且不引入其他离子，则试剂 X 应为 H<sub>2</sub>O。结合实验ⅰ、ⅱ来看，当硫酸的浓度为 0.1 mol·L<sup>-1</sup> 时 KMnO<sub>4</sub> 溶液的紫红色不褪去，说明 Cl<sup>-</sup> 与 KMnO<sub>4</sub> 未反应，当硫酸的浓度增至 6 mol·L<sup>-1</sup> 时 KMnO<sub>4</sub> 溶液的紫红色明显变浅，说明此时 KMnO<sub>4</sub> 将溶液中 Cl<sup>-</sup> 氧化为 Cl<sub>2</sub>，则溶液酸度过高时 Cl<sup>-</sup> 对 Fe<sup>2+</sup> 的测定会有影响。",
+    "crops": [
+      ["p103.jpg", [0.060, 0.590, 0.502, 0.740]],
+      ["p103.jpg", [0.088, 0.870, 0.485, 0.955]]
+    ]
+  },
+  {
+    "code": "双练教材·拓展练9·第2题",
+    "source": "链接人教版选择性必修1 P90｜教材基础练P095｜解析P043",
+    "question_type": 5,
+    "title": "某小组实验测定“Ag<sup>+</sup> + Fe<sup>2+</sup> ⇌ Fe<sup>3+</sup> + Ag↓”的平衡常数。<br>（1）实验Ⅰ。将 0.010 0 mol·L<sup>-1</sup> Ag<sub>2</sub>SO<sub>4</sub> 溶液和 0.040 0 mol·L<sup>-1</sup> FeSO<sub>4</sub> 溶液（pH = 1）等体积混合，产生灰黑色沉淀，溶液呈黄色。<br>实验Ⅱ。一定温度下，待实验Ⅰ中反应达到平衡状态时，取 <i>v</i> mL 上层清液，用 <i>c</i><sub>1</sub> mol·L<sup>-1</sup> KSCN 标准溶液滴定 Ag<sup>+</sup>，至出现稳定的浅红色时消耗 KSCN 标准溶液 <i>v</i><sub>1</sub> mL。<br>资料：Ag<sup>+</sup> + SCN<sup>-</sup> ⇌ AgSCN↓（白色） <i>K</i> = 10<sup>12</sup><br>Fe<sup>3+</sup> + SCN<sup>-</sup> ⇌ FeSCN<sup>2+</sup>（红色） <i>K</i> = 10<sup>2.3</sup><br>①滴定过程中 Fe<sup>3+</sup> 的作用是<u>　　　　　　</u>。<br>②测得平衡常数 <i>K</i> = <u>　　　　　　</u>。<br>（2）思考问题<br>取实验Ⅰ的浊液测定 <i>c</i>(Ag<sup>+</sup>)，会使所测 <i>K</i> 值<u>　　　　</u>（填“偏高”“偏低”或“不受影响”）。",
+    "items": [],
+    "correct": "（1）①指示剂　②(0.01 - <i>c</i><sub>1</sub><i>v</i><sub>1</sub>/<i>v</i>) / [(<i>c</i><sub>1</sub><i>v</i><sub>1</sub>/<i>v</i>) × (0.01 + <i>c</i><sub>1</sub><i>v</i><sub>1</sub>/<i>v</i>)]<br>（2）偏低",
+    "analyze": "【命题意图】KSCN 溶液滴定 Ag<sup>+</sup> 的实验分析。<br>【解题思路】（1）①根据已知信息可知，当溶液中 Ag<sup>+</sup> 完全反应后，Fe<sup>3+</sup> 才能发生反应并呈现出特殊颜色，故 Fe<sup>3+</sup> 起指示剂作用。<br>②根据滴定实验可得上层清液中 <i>c</i>(Ag<sup>+</sup>) = (<i>c</i><sub>1</sub><i>v</i><sub>1</sub>/<i>v</i>) mol·L<sup>-1</sup>，则与 Fe<sup>2+</sup> 反应的 Ag<sup>+</sup> 为 (0.01 - <i>c</i><sub>1</sub><i>v</i><sub>1</sub>/<i>v</i>) mol·L<sup>-1</sup>，根据方程式可知，参与反应的 Fe<sup>2+</sup> 与生成的 Fe<sup>3+</sup> 均为 (0.01 - <i>c</i><sub>1</sub><i>v</i><sub>1</sub>/<i>v</i>) mol·L<sup>-1</sup>，则剩余的 Fe<sup>2+</sup> 为 (0.01 + <i>c</i><sub>1</sub><i>v</i><sub>1</sub>/<i>v</i>) mol·L<sup>-1</sup>，故该反应的平衡常数 <i>K</i> = <i>c</i>(Fe<sup>3+</sup>) / [<i>c</i>(Ag<sup>+</sup>)·<i>c</i>(Fe<sup>2+</sup>)] = (0.01 - <i>c</i><sub>1</sub><i>v</i><sub>1</sub>/<i>v</i>) / [(<i>c</i><sub>1</sub><i>v</i><sub>1</sub>/<i>v</i>) × (0.01 + <i>c</i><sub>1</sub><i>v</i><sub>1</sub>/<i>v</i>)]。<br>（2）若取实验Ⅰ所得浊液测定 Ag<sup>+</sup> 浓度，则 Ag<sup>+</sup> 与 SCN<sup>-</sup> 反应导致 Fe<sup>2+</sup> + Ag<sup>+</sup> ⇌ Fe<sup>3+</sup> + Ag↓ 平衡逆向移动，测得的平衡体系中 <i>c</i>(Ag<sup>+</sup>) 偏大，即 <i>c</i><sub>1</sub><i>v</i><sub>1</sub>/<i>v</i> 偏大，故测得的 <i>K</i> 值将偏低。"
+  },
+  {
+    "code": "双练教材·拓展练9·第3题",
+    "source": "2024 江西卷·17｜教材基础练P095｜解析P043",
+    "question_type": 5,
+    "title": "（可能用到的相对原子质量：Ni—59）<br>一种可用于温度传感的红色配合物 Z，其制备实验步骤及传感原理如图（反应物均按化学计量数之比进行投料）：<br>Ⅰ.将 Ni(NO<sub>3</sub>)<sub>2</sub>·6H<sub>2</sub>O 和去离子水加入圆底烧瓶中，搅拌至完全溶解，再依次加入乙酰丙酮（HY）、无水 Na<sub>2</sub>CO<sub>3</sub> 和 <i>N</i>,<i>N</i>,<i>N'</i>-三甲基乙二胺（X）溶液，继续搅拌 5 min；<br>Ⅱ.加入 NaB(C<sub>6</sub>H<sub>5</sub>)<sub>4</sub> 溶液，立即生成红色沉淀，室温下继续反应 35 min；<br>Ⅲ.减压过滤，用去离子水洗涤 3 次，烘干，重结晶，得到配合物 Z；<br>Ⅳ.室温下，将适量 Z 溶于丙酮（L），温度降至 15 ℃，溶液经混合色逐渐转为蓝绿色，得到配合物 W 的溶液。<br>回答下列问题：<br>（1）已知配合物 Z 中 Ni、N 和 O 五个原子共平面，Ni<sup>2+</sup> 的杂化方式<u>　　　　</u>（填“是”或“不是”）sp<sup>3</sup>。<br>（2）步骤Ⅰ中，加入 Na<sub>2</sub>CO<sub>3</sub> 的目的是<u>　　　　　　　　　　</u>。<br>（3）步骤Ⅱ中，为避免沉淀包裹反应物共沉，可采取的操作是<u>　　　　　　　　</u>。<br>（4）步骤Ⅲ中，洗涤去除的无机盐产物是<u>　　　　</u>。<br>（5）采用 EDTA 配位滴定法测定 Ni 的含量。实验步骤如下：<br>ⅰ.准确称取 <i>m</i> g 的配合物 Z；<br>ⅱ.加入稀硝酸使样品完全消解，再加入去离子水，用 20% 醋酸钠溶液调节 pH 至 4~5；<br>ⅲ.以 PAN 为指示剂，用 <i>c</i> mol·L<sup>-1</sup> EDTA 标准溶液滴定，平行测定三次，平均消耗 EDTA 体积 <i>V</i> mL。<br>已知：EDTA 与 Ni<sup>2+</sup> 化学计量数之比为 1∶1。<br>①除了滴定管外，上述测定实验步骤中，使用的仪器（见下方仪器图）有<u>　　　　</u>（填标号）。<br>②Ni 的质量百分含量为<u>　　　　</u>%。<br>（6）利用上述配合物的变色原理（温差约 10 ℃时，颜色有明显变化），设计一种实用温度传感装置：<u>　　　　　　　　　　</u>。",
+    "items": [],
+    "correct": "（1）不是（答“否”也给分）<br>（2）提供碱性环境（答除去/消耗 H<sup>+</sup>，除去 HNO<sub>3</sub>，使 pH 升高/增大得满分；答调节 pH，中和，提供弱碱环境，除去其他酸如 HCl 得一半；答维持 pH 不给分）<br>（3）剧烈搅拌（答搅拌即可得分；答振荡不给分）<br>（4）NaNO<sub>3</sub> 或硝酸钠<br>（5）①bcd　②5.9<i>cV</i>/<i>m</i>（答 59<i>cV</i>/(10<i>m</i>) 或 59 × 10<sup>-3</sup> × 100<i>cV</i> / <i>m</i> 均得分，有百分号不给分）<br>（6）具有温度指示功能的水杯，水杯外壁涂有配合物 W（含少量丙酮）并以透明材料密封，附有比色卡。水温可通过所示颜色与比色卡对比大致判断，从而确定是否适合饮用（合理即可）",
+    "analyze": "【命题意图】配合物的制备及 Ni 的质量百分含量的测定实验。<br>【解题思路】（1）配合物 Z 中 Ni、N 和 O 五个原子共平面，若 Ni<sup>2+</sup> 为 sp<sup>3</sup> 杂化，则存在四面体结构，故 Ni<sup>2+</sup> 的杂化方式不是 sp<sup>3</sup>。<br>（2）步骤Ⅰ中 X、Ni<sup>2+</sup> 与乙酰丙酮（HY）反应生成配阳离子和 H<sup>+</sup>（结构式见题干反应原理图），加入 Na<sub>2</sub>CO<sub>3</sub> 可消耗 H<sup>+</sup>，促使反应正向进行。<br>（3）步骤Ⅱ中，为避免沉淀包裹反应物共沉，可剧烈搅拌。<br>（4）步骤Ⅱ中配阳离子和 NO<sub>3</sub><sup>-</sup> 与 NaB(C<sub>6</sub>H<sub>5</sub>)<sub>4</sub> 反应生成红色沉淀 Z 和 NaNO<sub>3</sub>，故步骤Ⅲ中洗涤去除的无机盐产物为 NaNO<sub>3</sub>。<br>（5）①准确称取 <i>m</i> g 的配合物 Z 需要用到天平，加入去离子水需要用到洗瓶，用 <i>c</i> mol·L<sup>-1</sup> EDTA 标准溶液滴定需要用到滴定管和锥形瓶。②<i>n</i>(Ni) = <i>n</i>(EDTA) = <i>c</i> mol·L<sup>-1</sup> × <i>V</i> × 10<sup>-3</sup> L = <i>cV</i> × 10<sup>-3</sup> mol，则 Ni 的质量百分含量为 (<i>cV</i> × 10<sup>-3</sup> mol × 59 g·mol<sup>-1</sup> ÷ <i>m</i> g) × 100% = 5.9<i>cV</i>/<i>m</i> %。<br>（6）可结合配合物颜色随温度变化的原理设计温度传感装置。",
+    "crops": [
+      ["p104.jpg", [0.036, 0.802, 0.498, 0.960]],
+      ["p104.jpg", [0.515, 0.720, 0.955, 0.828]]
+    ]
+  },
+  {
+    "code": "双练教材·拓展练10·第1题",
+    "source": "链接苏教版选择性必修1 P106｜教材基础练P096｜解析P043-P044",
+    "question_type": 1,
+    "title": "一定条件下，通过下列实验探究盐类水解的应用。<table border=\"1\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>实验</th><th>实验操作和现象</th></tr><tr><td style=\"text-align:center;\">1</td><td>向 40 mL 沸水中滴加几滴 FeCl<sub>3</sub> 饱和溶液，继续煮沸，得到红褐色液体，停止加热</td></tr><tr><td style=\"text-align:center;\">2</td><td>向 5 mL 略浑浊的泥水中加入 2 mL 明矾饱和溶液，静置，产生絮状沉淀，溶液变澄清</td></tr><tr><td style=\"text-align:center;\">3</td><td>将 20 mL Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> 饱和溶液与 30 mL NaHCO<sub>3</sub> 饱和溶液混合，剧烈反应产生大量气体</td></tr><tr><td style=\"text-align:center;\">4</td><td>向 5 mL Na<sub>2</sub>CO<sub>3</sub> 饱和溶液中滴入 3 滴植物油，煮沸，倒出液体后试管内壁上无油珠残留</td></tr></table>下列有关说法错误的是（　）",
+    "items": [
+      ["A", "实验 1 中红褐色液体在激光笔照射下会产生光亮的“通路”"],
+      ["B", "实验 2 中明矾电离出的 Al<sup>3+</sup> 吸附了水中的悬浮物而产生絮状沉淀"],
+      ["C", "实验 3 发生反应：Al<sup>3+</sup> + 3HCO<sub>3</sub><sup>-</sup> ═ Al(OH)<sub>3</sub>↓ + 3CO<sub>2</sub>↑，是泡沫灭火器的原理"],
+      ["D", "实验 4 中 CO<sub>3</sub><sup>2-</sup> 发生水解反应：CO<sub>3</sub><sup>2-</sup> + H<sub>2</sub>O ⇌ HCO<sub>3</sub><sup>-</sup> + OH<sup>-</sup>，使溶液呈碱性"]
+    ],
+    "correct": "B",
+    "analyze": "实验 1 中红褐色液体为 Fe(OH)<sub>3</sub> 胶体，胶体具有丁达尔效应，在激光笔照射下会产生光亮的“通路”，A 项正确；明矾作净水剂是因为明矾电离出的 Al<sup>3+</sup> 水解生成的 Al(OH)<sub>3</sub> 胶体具有很强的吸附能力，可以吸附水中的悬浮物而产生絮状沉淀，B 项错误；泡沫灭火器的原理是 Al<sup>3+</sup> 和 HCO<sub>3</sub><sup>-</sup> 在水溶液中发生相互促进的水解反应产生大量 CO<sub>2</sub> 气体，离子方程式为 Al<sup>3+</sup> + 3HCO<sub>3</sub><sup>-</sup> ═ Al(OH)<sub>3</sub>↓ + 3CO<sub>2</sub>↑，C 项正确；Na<sub>2</sub>CO<sub>3</sub> 属于强碱弱酸盐，CO<sub>3</sub><sup>2-</sup> 发生水解反应：CO<sub>3</sub><sup>2-</sup> + H<sub>2</sub>O ⇌ HCO<sub>3</sub><sup>-</sup> + OH<sup>-</sup>，使溶液呈碱性，油污在碱性条件下水解，D 项正确。"
+  },
+  {
+    "code": "双练教材·拓展练10·第2题",
+    "source": "人教版选择性必修1 P78 第10题变式｜教材基础练P096｜解析P044",
+    "question_type": 1,
+    "title": "从饱和 AlCl<sub>3</sub> 溶液中制备无水 AlCl<sub>3</sub> 固体，某小组设计方案如图所示。下列说法错误的是（　）",
+    "items": [
+      ["A", "步骤Ⅰ通入 HCl 的作用是抑制 AlCl<sub>3</sub> 水解并有利于 AlCl<sub>3</sub>·6H<sub>2</sub>O 结晶"],
+      ["B", "步骤Ⅱ洗涤用的洗涤剂是水"],
+      ["C", "步骤Ⅲ可采用减压干燥或低温干燥"],
+      ["D", "步骤Ⅳ试剂 SOCl<sub>2</sub> 与水反应的产物之一可使品红溶液褪色"]
+    ],
+    "correct": "B",
+    "analyze": "步骤Ⅰ通入 HCl，使得溶液中 H<sup>+</sup>、Cl<sup>-</sup> 浓度增大，能抑制 AlCl<sub>3</sub> 水解并有利于 AlCl<sub>3</sub>·6H<sub>2</sub>O 结晶，A 项正确；AlCl<sub>3</sub>·6H<sub>2</sub>O 易溶于水，为了减少晶体溶解损失，应该使用浓盐酸洗涤，B 项错误；AlCl<sub>3</sub>·6H<sub>2</sub>O 在较高温度下易失去结晶水，步骤Ⅲ可采用减压干燥或低温干燥，C 项正确；SOCl<sub>2</sub> 与水反应会生成 HCl 和二氧化硫气体，二氧化硫具有漂白性，可使品红溶液褪色，D 项正确。",
+    "crop": ["p105.jpg", [0.575, 0.340, 0.940, 0.432]]
+  },
+  {
+    "code": "双练教材·拓展练10·第3题",
+    "source": "链接人教版选择性必修1 P77｜教材基础练P096｜解析P044",
+    "question_type": 1,
+    "title": "二氧化钛（TiO<sub>2</sub>）是一种重要的工业原料，某学习小组由酸性含钛废液（含 TiO<sup>2+</sup>、Fe<sup>2+</sup>、Fe<sup>3+</sup>、SO<sub>4</sub><sup>2-</sup>）制备 TiO<sub>2</sub> 的主要流程如下。已知 H<sub>2</sub>TiO<sub>3</sub> 不溶于水和硫酸。下列说法正确的是（　）",
+    "items": [
+      ["A", "加入铁粉时可以加热，且温度越高越好"],
+      ["B", "“结晶”的操作是：蒸发结晶，趁热过滤"],
+      ["C", "“洗涤”时先将沉淀转移至烧杯中再加入洗涤剂"],
+      ["D", "该方法中 H<sub>2</sub>SO<sub>4</sub> 可以循环使用"]
+    ],
+    "correct": "D",
+    "analyze": "加热可以提高反应速率，但升温会促进 TiO<sup>2+</sup> 水解，造成钛元素损失，故不是温度越高越好，A 项错误；温度越高，FeSO<sub>4</sub> 的溶解度越大，且升温会促进 TiO<sup>2+</sup> 水解造成钛元素损失，故“结晶”时应采用冷却结晶，B 项错误；“洗涤”时应先将沉淀转移至漏斗中再加入洗涤剂，C 项错误；水解所得滤液中含有 H<sub>2</sub>SO<sub>4</sub>，洗涤时需要稀硫酸，所以该方法中硫酸可以循环使用，D 项正确。",
+    "crop": ["p105.jpg", [0.528, 0.700, 0.975, 0.865]]
+  }
+]

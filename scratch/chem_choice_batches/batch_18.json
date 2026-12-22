@@ -1,0 +1,209 @@
+[
+  {
+    "code": "进阶训练11·第14题",
+    "source": "2025·河南安阳模拟｜书本P113｜深度解析P78",
+    "title": "常温下，向1 mol·L<sup>-1</sup> Na<sub>2</sub>C<sub>2</sub>O<sub>4</sub>溶液中通入HCl调节溶液的pH（忽略溶液体积变化），溶液中所有含碳微粒的物质的量分数与pH的变化关系如图所示。下列说法错误的是",
+    "items": [
+      ["A", "曲线Ⅰ表示H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>的物质的量分数与pH的变化关系"],
+      ["B", "<i>K</i><sub>a1</sub>(H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>)的数量级为10<sup>-2</sup>"],
+      ["C", "M点对应溶液pH为4.2"],
+      ["D", "向pH=4的溶液中通入HCl，主要发生的反应为HC<sub>2</sub>O<sub>4</sub><sup>-</sup>+H<sup>+</sup>=H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>"]
+    ],
+    "correct": "D",
+    "analyze": "【第一步 判断曲线归属】向Na<sub>2</sub>C<sub>2</sub>O<sub>4</sub>溶液中通入HCl调节溶液的pH，随着HCl的通入，pH逐渐减小，由“酸多H多”可知，曲线Ⅰ、Ⅱ、Ⅲ分别表示H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>、HC<sub>2</sub>O<sub>4</sub><sup>-</sup>、C<sub>2</sub>O<sub>4</sub><sup>2-</sup>的物质的量分数与pH的变化关系，A正确。<br>【第二步 分析峰点、交点】<br>【交点1】<i>c</i>(H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>)=<i>c</i>(HC<sub>2</sub>O<sub>4</sub><sup>-</sup>)，则<i>K</i><sub>a1</sub>(H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>)=<i>c</i>(HC<sub>2</sub>O<sub>4</sub><sup>-</sup>)·<i>c</i>(H<sup>+</sup>)/<i>c</i>(H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>)=10<sup>-1.2</sup>，其数量级为10<sup>-2</sup>，B正确。<br>【交点3】<i>c</i>(H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>)=<i>c</i>(C<sub>2</sub>O<sub>4</sub><sup>2-</sup>)，<i>K</i><sub>a1</sub>(H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>)·<i>K</i><sub>a2</sub>(H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>)=<i>c</i><sup>2</sup>(H<sup>+</sup>)·<i>c</i>(C<sub>2</sub>O<sub>4</sub><sup>2-</sup>)/<i>c</i>(H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>)=(10<sup>-2.7</sup>)<sup>2</sup>=10<sup>-5.4</sup>，则<i>K</i><sub>a2</sub>(H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>)=10<sup>-4.2</sup>。<br>【交点2】<i>c</i>(HC<sub>2</sub>O<sub>4</sub><sup>-</sup>)=<i>c</i>(C<sub>2</sub>O<sub>4</sub><sup>2-</sup>)，<i>K</i><sub>a2</sub>(H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>)=<i>c</i>(C<sub>2</sub>O<sub>4</sub><sup>2-</sup>)·<i>c</i>(H<sup>+</sup>)/<i>c</i>(HC<sub>2</sub>O<sub>4</sub><sup>-</sup>)=10<sup>-4.2</sup>，则<i>c</i>(H<sup>+</sup>)=10<sup>-4.2</sup> mol·L<sup>-1</sup>，即M点对应溶液pH为4.2，C正确。<br>【作辅助线】pH=4时，溶液中含碳微粒主要为HC<sub>2</sub>O<sub>4</sub><sup>-</sup>、C<sub>2</sub>O<sub>4</sub><sup>2-</sup>，则向该溶液中通入HCl，主要发生的反应为C<sub>2</sub>O<sub>4</sub><sup>2-</sup>+H<sup>+</sup>=HC<sub>2</sub>O<sub>4</sub><sup>-</sup>，D错误。<br><b>【速解】</b>过程推理法！向pH=4的溶液中通入HCl，溶液pH减小，由题图可知，pH=4时，再减小pH，<i>c</i>(HC<sub>2</sub>O<sub>4</sub><sup>-</sup>)逐渐增大，<i>c</i>(C<sub>2</sub>O<sub>4</sub><sup>2-</sup>)逐渐减小，即主要发生反应C<sub>2</sub>O<sub>4</sub><sup>2-</sup>+H<sup>+</sup>=HC<sub>2</sub>O<sub>4</sub><sup>-</sup>，D错误。",
+    "crop": ["p106.jpg", [0.270, 0.695, 0.585, 0.840]]
+  },
+  {
+    "code": "进阶训练12·第1题",
+    "source": "2025·湖南长沙模拟改编｜书本P114｜深度解析P78",
+    "title": "化学与生活密切相关。下列说法错误的是",
+    "items": [
+      ["A", "花生油能使酸性高锰酸钾溶液褪色"],
+      ["B", "甲醛、苯、放射性稀有气体氡(Rn)都是室内空气污染物"],
+      ["C", "缓释药物可以减少每天吃药的次数，方便人们使用药物"],
+      ["D", "磨豆浆用的大豆富含蛋白质，豆浆煮沸后蛋白质变成了氨基酸"]
+    ],
+    "correct": "D",
+    "analyze": "花生油是不饱和油脂，含有不饱和键，能使酸性高锰酸钾溶液褪色，A正确。甲醛、苯、放射性稀有气体氡(Rn)都对人体健康有害，都是室内空气污染物，B正确。缓释药物可使药物有效成分缓慢释放，从而可以减少摄入次数，方便使用，C正确。豆浆煮沸后蛋白质会变性失活，不会变成氨基酸，D错误。<br><b>【速解】</b>使蛋白质变性的物理方法：加热（高温）、紫外线和放射线、超声波、振荡、搅拌等，D错误。"
+  },
+  {
+    "code": "进阶训练12·第2题",
+    "source": "2025·江苏南京模拟｜书本P114｜深度解析P78",
+    "title": "下列说法正确的是",
+    "items": [
+      ["A", "Co位于元素周期表的ds区"],
+      ["B", "NO<sub>2</sub><sup>-</sup>和NO<sub>3</sub><sup>-</sup>中N原子均采取sp<sup>2</sup>杂化"],
+      ["C", "1 mol [Co(NO<sub>2</sub>)<sub>6</sub>]<sup>3-</sup>中含有12 mol σ键"],
+      ["D", "灼烧时火焰呈现紫色的物质一定是钾盐"]
+    ],
+    "correct": "B",
+    "analyze": "Co的价层电子排布式为3d<sup>7</sup>4s<sup>2</sup>，位于元素周期表的d区，A错误。NO<sub>2</sub><sup>-</sup>中心原子N的价层电子对数为2+(1/2)×(6-2×2)=3，采取sp<sup>2</sup>杂化，NO<sub>3</sub><sup>-</sup>中心原子N的价层电子对数为3+(1/2)×(6-3×2)=3，采取sp<sup>2</sup>杂化，B正确。[Co(NO<sub>2</sub>)<sub>6</sub>]<sup>3-</sup>中的Co<sup>3+</sup>和NO<sub>2</sub><sup>-</sup>之间形成6个配位键，1个NO<sub>2</sub><sup>-</sup>中存在2个N—O键，则1 mol [Co(NO<sub>2</sub>)<sub>6</sub>]<sup>3-</sup>中含有18 mol σ键，C错误。灼烧时火焰呈现紫色的物质可能是钾盐，也可能是钾的其他化合物，D错误。<br><b>【速解】</b>套用定义！配位键的形成是成键原子一方提供孤电子对，另一方提供空轨道所形成的特殊的共价键，C错误。焰色试验检验的是元素的性质，而不是单质或某种化合物的性质，D错误。"
+  },
+  {
+    "code": "进阶训练12·第3题",
+    "source": "高考溯源题｜书本P114｜深度解析P78",
+    "title": "某工厂利用含SO<sub>2</sub>的硫酸厂烟气处理含Na<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>的废水，在脱硫的同时制备Cr<sub>2</sub>O<sub>3</sub>，具体流程如图所示。<i>N</i><sub>A</sub>表示阿伏加德罗常数的值，下列说法正确的是（可能用到的相对原子质量：O—16 S—32）",
+    "items": [
+      ["A", "1 L 0.1 mol·L<sup>-1</sup> Na<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>的废水中，O原子的数目为0.7<i>N</i><sub>A</sub>"],
+      ["B", "6.4 g <sup>34</sup>SO<sub>2</sub>中含有的质子数为3.2<i>N</i><sub>A</sub>"],
+      ["C", "1 mol SO<sub>2</sub>中σ键的数目为2<i>N</i><sub>A</sub>"],
+      ["D", "每处理0.1 mol Cr<sub>2</sub>O<sub>7</sub><sup>2-</sup>，消耗0.2 mol SO<sub>2</sub>"]
+    ],
+    "correct": "C",
+    "analyze": "链接2024年广西卷T12 以工艺流程图为载体考查<i>N</i><sub>A</sub>。废水中Na<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>和H<sub>2</sub>O中均含有氧原子，故废水中氧原子的数目大于0.7<i>N</i><sub>A</sub>，A项错误。<sup>34</sup>SO<sub>2</sub>中<sup>34</sup>S与<sup>32</sup>S的质子数相同，<sup>34</sup>SO<sub>2</sub>的相对分子质量大于64，则6.4 g <sup>34</sup>SO<sub>2</sub>的物质的量小于0.1 mol，其中含有的质子数小于3.2<i>N</i><sub>A</sub>，B项错误。一个二氧化硫分子中含有两个σ键，<i>N</i>=<i>nN</i><sub>A</sub>，则1 mol SO<sub>2</sub>中含有σ键的数目为2<i>N</i><sub>A</sub>，C项正确。由题图可知，吸收塔中Cr<sub>2</sub>O<sub>7</sub><sup>2-</sup>与SO<sub>2</sub>发生氧化还原反应，铬元素由+6价降为+3价，硫元素由+4价升高为+6价（SO<sub>2</sub>被氧化为SO<sub>4</sub><sup>2-</sup>），根据得失电子守恒可得关系式：Cr<sub>2</sub>O<sub>7</sub><sup>2-</sup>～6e<sup>-</sup>～3SO<sub>2</sub>，则每处理0.1 mol Cr<sub>2</sub>O<sub>7</sub><sup>2-</sup>，消耗0.3 mol SO<sub>2</sub>，D项错误。<br><b>【巧解】</b>口诀法！根据“溶剂水中有微粒”可知，求废水中氧原子的数目需要考虑水中氧原子的数目，A项错误。",
+    "crop": ["p107.jpg", [0.330, 0.573, 0.865, 0.642]]
+  },
+  {
+    "code": "进阶训练12·第4题",
+    "source": "教材溯源题｜书本P114｜深度解析P79",
+    "title": "下列实验中的仪器（装置）、药品选择或操作正确且能达到实验目的的是（各选项装置见附图）",
+    "items": [
+      ["A", "在铁片上镀铜"],
+      ["B", "利用乙醇的消去反应制取乙烯"],
+      ["C", "实验室制取并收集NH<sub>3</sub>"],
+      ["D", "为装有酸性KMnO<sub>4</sub>溶液的滴定管排气泡"]
+    ],
+    "correct": "A",
+    "analyze": "链接人教版必修第二册 P15“图5-13”。在铁片上镀铜，铁作阴极，与电源负极相连，铜作阳极，与电源正极相连，A项符合题意。利用乙醇的消去反应制取乙烯，要求液体温度迅速上升至170 ℃，需要测量的是反应物的温度，则温度计需要插入液面以下，B项不符合题意。NH<sub>4</sub>Cl固体受热分解生成NH<sub>3</sub>和HCl气体，但是NH<sub>3</sub>和HCl气体在试管口能重新反应生成NH<sub>4</sub>Cl，无法收集到纯净的NH<sub>3</sub>，C项不符合题意。酸性KMnO<sub>4</sub>溶液具有强氧化性，会腐蚀橡胶管，不能装在碱式滴定管中，D项不符合题意。<br><b>【巧解】</b>套用结论！具有氧化性的溶液（如酸性KMnO<sub>4</sub>溶液、K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>溶液等）或酸性溶液应盛装在酸式滴定管中，D项不符合题意。<br><b>【易错警示】</b>在浓硫酸、170 ℃条件下，乙醇分子内脱水，发生消去反应生成乙烯；在浓硫酸、140 ℃条件下，乙醇分子间脱水，发生取代反应生成乙醚。",
+    "crop": ["p107.jpg", [0.252, 0.778, 0.942, 0.938]]
+  },
+  {
+    "code": "进阶训练12·第5题",
+    "source": "教材溯源题｜书本P115｜深度解析P79",
+    "title": "研究发现，在牙膏中添加氟化物能起到预防龋齿的作用，这是因为氟离子能与牙齿表面的釉质层{主要成分是羟基磷灰石[Ca<sub>5</sub>(PO<sub>4</sub>)<sub>3</sub>OH]}发生反应生成氟磷灰石：Ca<sub>5</sub>(PO<sub>4</sub>)<sub>3</sub>OH(s)+F<sup>-</sup>(aq)⇌Ca<sub>5</sub>(PO<sub>4</sub>)<sub>3</sub>F(s)+OH<sup>-</sup>(aq)，下列说法正确的是",
+    "items": [
+      ["A", "该反应的平衡常数表达式为<i>K</i>=<i>c</i>(OH<sup>-</sup>)/<i>c</i>(F<sup>-</sup>)"],
+      ["B", "Ca<sub>5</sub>(PO<sub>4</sub>)<sub>3</sub>F中只存在离子键"],
+      ["C", "羟基磷灰石可与有机酸产生的H<sup>+</sup>发生反应：Ca<sub>5</sub>(PO<sub>4</sub>)<sub>3</sub>OH+4H<sup>+</sup>=5Ca<sup>2+</sup>+HPO<sub>4</sub><sup>2-</sup>+3H<sub>2</sub>O"],
+      ["D", "羟基磷灰石的溶解速率等于氟磷灰石的生成速率时，反应达到平衡状态"]
+    ],
+    "correct": "A",
+    "analyze": "链接人教版选择性必修1 P85“科学·技术·社会”。羟基磷灰石和氟磷灰石的状态均为固体，则该反应的平衡常数表达式为<i>K</i>=<i>c</i>(OH<sup>-</sup>)/<i>c</i>(F<sup>-</sup>)，A正确。磷酸根离子内存在共价键，则Ca<sub>5</sub>(PO<sub>4</sub>)<sub>3</sub>F中既存在离子键，又存在共价键，B错误。羟基磷灰石可与有机酸产生的H<sup>+</sup>发生反应：Ca<sub>5</sub>(PO<sub>4</sub>)<sub>3</sub>OH+4H<sup>+</sup>=5Ca<sup>2+</sup>+3HPO<sub>4</sub><sup>2-</sup>+H<sub>2</sub>O，C错误。羟基磷灰石的溶解速率、氟磷灰石的生成速率均是正反应速率，因此羟基磷灰石的溶解速率等于氟磷灰石的生成速率时，不能说明反应达到平衡状态，D错误。<br><b>【巧解】</b>C项，离子方程式中电荷不守恒，错误。<br><b>【易错警示】</b>用不同物质的反应速率来判断反应达到平衡状态时需满足方向相反和符合化学计量数之比。"
+  },
+  {
+    "code": "进阶训练12·第6题",
+    "source": "高考溯源题｜书本P115｜深度解析P79",
+    "title": "吡啶的结构与苯相似，用途广泛。利用吡啶合成2-乙醇吡啶的方法如图所示。下列说法错误的是",
+    "items": [
+      ["A", "吡啶分子中氮原子采用sp<sup>2</sup>杂化"],
+      ["B", "2-甲基吡啶与苯胺互为同分异构体"],
+      ["C", "2-乙醇吡啶的分子式为C<sub>7</sub>H<sub>8</sub>ON"],
+      ["D", "反应②为加成反应"]
+    ],
+    "correct": "C",
+    "analyze": "链接2023年江苏卷T9 以合成路线为载体考查有机物的结构与性质。吡啶的结构与苯相似，吡啶分子中有1个大Π键，吡啶分子中氮原子最外层有5个电子，则吡啶分子中的氮原子形成两个σ键，还有一对孤电子对，所以吡啶分子中氮原子采用sp<sup>2</sup>杂化，A项正确。根据结构式计算，2-甲基吡啶不饱和度为4，且原子种类、数目与苯胺相同，则2-甲基吡啶与苯胺互为同分异构体，B项正确。2-乙醇吡啶不饱和度为4，而C<sub>7</sub>H<sub>8</sub>ON的不饱和度为7+1-(8-1)/2=4.5，不饱和度不相等，则分子式错误，C项错误。反应②的反应原理是HCHO分子中碳氧双键断裂，2-甲基吡啶分子中侧链甲基上的碳氢键断裂，两者发生加成反应生成2-乙醇吡啶，D项正确。<br><b>【速解】</b>奇偶判定法！分子中只有C、H、N或C、H、O、N时，若N的数目为偶数，则H的数目一定也为偶数；若N的数目为奇数，则H的数目也为奇数。选项分子式中N的数目为奇数，则H的数目应为奇数，可直接判断C项错误。",
+    "crop": ["p108.jpg", [0.260, 0.378, 0.590, 0.453]]
+  },
+  {
+    "code": "进阶训练12·第7题",
+    "source": "新形式·结合反应机理循环图考查元素推断｜试题调研原创｜书本P115｜深度解析P79",
+    "title": "R、Y、G、X为原子半径依次增大的四种短周期元素，Y与G同周期，X与Y同主族。甲、乙、丙、丁、戊是由这四种元素组成的化合物，其转化关系如图所示。下列说法正确的是",
+    "items": [
+      ["A", "Y与其他三种元素均能形成至少两种二元化合物"],
+      ["B", "最高价氧化物对应水化物的酸性：G&gt;X"],
+      ["C", "将丁的浓溶液滴入乙中会发生放热反应"],
+      ["D", "①与②、③与④的反应类型分别相同"]
+    ],
+    "correct": "A",
+    "analyze": "R、Y、G、X为原子半径依次增大的四种短周期元素，由丁中X形成6个共价键可知，X为S；X与Y同主族，则Y为O；Y与G同周期，且由甲、丙、戊中G形成4个共价键可知，G为C，又由题图可知R形成1个共价键，丁的化学式为R<sub>2</sub>SO<sub>4</sub>，且四种元素中R的原子半径最小，则R为H（R不可能为F，因为F无正价）。O与H可形成H<sub>2</sub>O和H<sub>2</sub>O<sub>2</sub>、O与C可形成CO和CO<sub>2</sub>、O与S可形成SO<sub>2</sub>和SO<sub>3</sub>，A正确。非金属性C&lt;S，则最高价氧化物对应水化物的酸性H<sub>2</sub>CO<sub>3</sub>&lt;H<sub>2</sub>SO<sub>4</sub>，B错误。将浓H<sub>2</sub>SO<sub>4</sub>滴入水中放热，但未发生化学反应，C错误。①与②的反应类型相同，均为加成反应；③与④的反应类型不同，③为消去反应，④为取代反应，D错误。<br><b>【速解】</b>结合常识！硫酸为强酸，碳酸为弱酸，明显B错误。吸热反应和放热反应一定是化学变化，放（吸）热变化既可能是物理变化也可能是化学变化，浓硫酸与水不反应，是物理变化，C错误。",
+    "crop": ["p108.jpg", [0.498, 0.592, 0.770, 0.752]]
+  },
+  {
+    "code": "进阶训练12·第8题",
+    "source": "2025·河南南阳一中检测｜书本P115-P116｜深度解析P79",
+    "title": "某种钴盐晶体的立方晶胞结构如图所示，已知晶胞参数为<i>a</i> nm，A点的原子坐标参数为(0, 0, 0)，B点的原子坐标参数为(1/2, 0, 1/2)。下列说法错误的是",
+    "items": [
+      ["A", "C点的原子坐标参数为(1/2, 1/2, 1/2)"],
+      ["B", "Ti<sup>4+</sup>与O<sup>2-</sup>之间的最短距离为(√3/2)<i>a</i> nm"],
+      ["C", "Co<sup>2+</sup>的配位数为6"],
+      ["D", "该晶体的体积为<i>a</i><sup>3</sup>×10<sup>-21</sup> cm<sup>3</sup>"]
+    ],
+    "correct": "B",
+    "analyze": "C点处于晶胞体心，则C点原子坐标参数为(1/2, 1/2, 1/2)，A正确。根据晶胞结构可知，Ti<sup>4+</sup>与O<sup>2-</sup>之间的最短距离为面对角线的一半，由于晶胞参数为<i>a</i> nm，所以Ti<sup>4+</sup>与O<sup>2-</sup>之间的最短距离为(√2/2)<i>a</i> nm，B错误。根据晶胞结构可知，Co<sup>2+</sup>位于立方体体心，氧离子位于立方体6个面的面心，Co<sup>2+</sup>周围距离相等且最近的O<sup>2-</sup>数目为6，Co<sup>2+</sup>的配位数为6，C正确。晶胞参数为<i>a</i> nm，晶胞为立方体，该晶胞的体积为<i>a</i><sup>3</sup>×10<sup>-21</sup> cm<sup>3</sup>，D正确。",
+    "crop": ["p108.jpg", [0.455, 0.835, 0.768, 0.922]]
+  },
+  {
+    "code": "进阶训练12·第9题",
+    "source": "高考溯源题｜书本P116｜深度解析P79",
+    "title": "苏轼咏橘“香雾噀人惊半破，清泉流齿怯初尝”。某实验小组设计提取橘皮精油（主要成分为柠檬烯，沸点为176.0 ℃）的实验流程如图1所示。下列说法错误的是",
+    "items": [
+      ["A", "利用如图2所示装置对橘皮进行反复蒸馏、萃取可提高产率"],
+      ["B", "有机试剂X可选用丙酮，分液时两相溶液依次从下口放出"],
+      ["C", "无水硫酸钠的作用是除去有机层中的水"],
+      ["D", "蒸馏所得柠檬烯的结构，可用X射线衍射实验进行进一步确定"]
+    ],
+    "correct": "B",
+    "analyze": "题图2为索氏提取器，可进行连续萃取，能够对橘皮进行反复蒸馏、萃取提高产率，A项正确。用分液漏斗分液时，下层液体从下口放出，上层液体从上口倒出，B项错误。无水硫酸钠具有吸水性，可除去有机层中的水，C项正确。用X射线衍射实验可进一步确定柠檬烯的结构，D项正确。",
+    "crop": ["p109.jpg", [0.290, 0.190, 0.900, 0.326]]
+  },
+  {
+    "code": "进阶训练12·第10题",
+    "source": "2025·河南信阳模拟｜书本P116｜深度解析P79-P80",
+    "title": "铝系金属复合材料能有效还原去除水体中的硝酸盐污染。在Al/Cu二元金属复合材料基础上引入Pd形成三元金属复合材料，其去除水体中硝酸盐的机理如图所示。下列说法正确的是",
+    "items": [
+      ["A", "该机理的实质是原电池原理，Cu作负极"],
+      ["B", "在Pd表面，NO<sub>2</sub><sup>-</sup>(ads)转化为N<sub>2</sub>的反应中，氧化剂与还原剂的物质的量之比为3∶1"],
+      ["C", "NO<sub>2</sub><sup>-</sup>(ads)转化为NH<sub>3</sub>(ads)的离子方程式为NO<sub>2</sub><sup>-</sup>(ads)+2Al+7H<sup>+</sup>=NH<sub>3</sub>(ads)+2Al<sup>3+</sup>+2H<sub>2</sub>O"],
+      ["D", "该方法可彻底消除水体中氮元素造成的“水华”现象"]
+    ],
+    "correct": "C",
+    "analyze": "由题干图示信息可知，该机理的实质是原电池原理，Al比Cu活泼且Al失去电子发生氧化反应，故Al作负极，Cu作正极，A错误。在Pd表面，NO<sub>2</sub><sup>-</sup>(ads)转化为N<sub>2</sub>，该反应的离子方程式为2NO<sub>2</sub><sup>-</sup>(ads)+6H(ads)+2H<sup>+</sup>=N<sub>2</sub>↑+4H<sub>2</sub>O，反应中NO<sub>2</sub><sup>-</sup>(ads)为氧化剂，H(ads)是还原剂，故氧化剂与还原剂的物质的量之比为1∶3，B错误。NO<sub>2</sub><sup>-</sup>(ads)转化为NH<sub>3</sub>(ads)，即NO<sub>2</sub><sup>-</sup>(ads)中N得到Al失去的电子转化为NH<sub>3</sub>，Al失去电子转化为Al<sup>3+</sup>，该反应的离子方程式为NO<sub>2</sub><sup>-</sup>(ads)+2Al+7H<sup>+</sup>=NH<sub>3</sub>(ads)+2Al<sup>3+</sup>+2H<sub>2</sub>O，C正确。该方法并不能将水体中硝酸盐全部转化为N<sub>2</sub>，还有部分氮元素转化为NH<sub>4</sub><sup>+</sup>留在水体中，故不能彻底消除水体中氮元素造成的“水华”现象，D错误。<br><b>【巧解】</b>当选项中出现过于肯定的语气或过于肯定的词语，如“一定”“仅”“只”等，该选项往往是错误选项。D项中的“彻底”过于肯定，由于还有部分氮元素以其他形式存在，故不能完全消除，错误。",
+    "crop": ["p109.jpg", [0.662, 0.502, 0.942, 0.635]]
+  },
+  {
+    "code": "进阶训练12·第11题",
+    "source": "新素材·新型Zn—MnO2同槽电解池｜试题调研原创｜书本P116｜深度解析P80",
+    "title": "锌电积是湿法炼锌工艺的关键环节之一，新型Zn—MnO<sub>2</sub>同槽电解的装置如图所示（电解液为ZnSO<sub>4</sub>和MnSO<sub>4</sub>的混合溶液）。下列说法正确的是",
+    "items": [
+      ["A", "Al片应与电源正极相连"],
+      ["B", "电流流向：电源负极→Al片→电解液→Pb—Ag合金→电源正极"],
+      ["C", "电解时，可以通过调节溶液pH等方式减少析氢、吸氧等副反应的发生"],
+      ["D", "Pb—Ag合金上发生的电极反应为Mn<sup>2+</sup>+2H<sub>2</sub>O+2e<sup>-</sup>=MnO<sub>2</sub>+4H<sup>+</sup>"]
+    ],
+    "correct": "C",
+    "analyze": "Mn<sup>2+</sup>→MnO<sub>2</sub>，失电子，发生氧化反应，Pb—Ag合金为阳极，其电极反应式为Mn<sup>2+</sup>-2e<sup>-</sup>+2H<sub>2</sub>O=MnO<sub>2</sub>+4H<sup>+</sup>，D错误。Zn<sup>2+</sup>→Zn，得电子，发生还原反应Zn<sup>2+</sup>+2e<sup>-</sup>=Zn，则Al片为阴极，连接电源的负极，A错误。内电路中离子定向移动形成电流，电流从电源正极流出，回到电源负极，即电流流向为电源正极→Pb—Ag合金→电解液→Al片→电源负极，B错误。通过调节溶液pH可以改变离子的放电顺序，能减少析氢、吸氧等副反应的发生，C正确。<br><b>【巧解】</b>由题干信息可知湿法炼锌工艺由Zn<sup>2+</sup>得到Zn，则Al片上发生得电子的还原反应，故Pb—Ag合金上发生失电子的氧化反应，D错误。",
+    "crop": ["p109.jpg", [0.612, 0.752, 0.942, 0.916]]
+  },
+  {
+    "code": "进阶训练12·第12题",
+    "source": "2025·山东青岛模拟｜书本P117｜深度解析P80",
+    "title": "某小组以铬铁矿粉[主要成分是Fe(CrO<sub>2</sub>)<sub>2</sub>，含少量Al<sub>2</sub>O<sub>3</sub>、SiO<sub>2</sub>等杂质]为主要原料制备Cr<sub>2</sub>O<sub>3</sub>的流程如图所示。已知：pH为8时SiO<sub>3</sub><sup>2-</sup>完全转化为硅酸沉淀，<i>K</i><sub>sp</sub>[Al(OH)<sub>3</sub>]=1.0×10<sup>-33</sup>，溶液中离子浓度小于1.0×10<sup>-5</sup> mol·L<sup>-1</sup>时认为沉淀完全。下列说法错误的是",
+    "items": [
+      ["A", "“焙烧”过程中氧化剂和还原剂的物质的量之比为7∶4"],
+      ["B", "“操作2”所得“滤渣”成分为Al(OH)<sub>3</sub>和H<sub>2</sub>SiO<sub>3</sub>"],
+      ["C", "“调pH1”时，要调节溶液pH的最小值约为4.7"],
+      ["D", "“操作1”到“操作4”，均需使用烧杯、漏斗和玻璃棒"]
+    ],
+    "correct": "D",
+    "analyze": "在“焙烧”时发生的氧化还原反应为4Fe(CrO<sub>2</sub>)<sub>2</sub>+8Na<sub>2</sub>CO<sub>3</sub>+7O<sub>2</sub>=（高温）8Na<sub>2</sub>CrO<sub>4</sub>+2Fe<sub>2</sub>O<sub>3</sub>+8CO<sub>2</sub>，在反应中O<sub>2</sub>作氧化剂，Fe(CrO<sub>2</sub>)<sub>2</sub>作还原剂，二者物质的量之比为7∶4，A正确。“焙烧”过程中，Na<sub>2</sub>CO<sub>3</sub>与Al<sub>2</sub>O<sub>3</sub>、SiO<sub>2</sub>反应生成NaAlO<sub>2</sub>和Na<sub>2</sub>SiO<sub>3</sub>，“调pH1”时加入稀硫酸生成Al(OH)<sub>3</sub>沉淀和H<sub>2</sub>SiO<sub>3</sub>沉淀，故“滤渣”成分为Al(OH)<sub>3</sub>和H<sub>2</sub>SiO<sub>3</sub>，B正确。加入稀硫酸“调pH1”时，所得“滤渣”成分为Al(OH)<sub>3</sub>和H<sub>2</sub>SiO<sub>3</sub>，pH为8时SiO<sub>3</sub><sup>2-</sup>完全转化为硅酸沉淀，要使Al<sup>3+</sup>沉淀完全，则<i>c</i>(Al<sup>3+</sup>)&lt;1.0×10<sup>-5</sup> mol·L<sup>-1</sup>，溶液中<i>c</i>(OH<sup>-</sup>)=∛(1.0×10<sup>-33</sup>/1.0×10<sup>-5</sup>) mol·L<sup>-1</sup>=10<sup>-28/3</sup> mol·L<sup>-1</sup>，pOH≈9.3，则pH=4.7，故“调pH1”时，要调节溶液pH的最小值为4.7，C正确。“操作1”到“操作3”为过滤，“操作4”为灼烧，“操作4”不需要用到烧杯和漏斗，D错误。",
+    "crop": ["p110.jpg", [0.088, 0.118, 0.772, 0.184]]
+  },
+  {
+    "code": "进阶训练12·第13题",
+    "source": "2025·江苏连云港模拟改编｜书本P117｜深度解析P80",
+    "title": "CH<sub>4</sub>与CO<sub>2</sub>重整生成H<sub>2</sub>和CO的过程中主要发生下列反应：CH<sub>4</sub>(g)+CO<sub>2</sub>(g)⇌2H<sub>2</sub>(g)+2CO(g) Δ<i>H</i>=+247.1 kJ·mol<sup>-1</sup>；H<sub>2</sub>(g)+CO<sub>2</sub>(g)⇌H<sub>2</sub>O(g)+CO(g) Δ<i>H</i>=+41.2 kJ·mol<sup>-1</sup>。在恒压、起始投料<i>n</i>(CH<sub>4</sub>)∶<i>n</i>(CO<sub>2</sub>)=1∶1的条件下，CH<sub>4</sub>和CO<sub>2</sub>的平衡转化率随温度变化的曲线如图所示。下列有关说法正确的是",
+    "items": [
+      ["A", "升高温度、增大压强均有利于提高CH<sub>4</sub>的平衡转化率"],
+      ["B", "曲线A表示CO<sub>2</sub>的平衡转化率随温度的变化"],
+      ["C", "相同条件下，改用高效催化剂能使曲线A和曲线B重叠"],
+      ["D", "在恒压、800 K、<i>n</i><sub>起始</sub>(CH<sub>4</sub>)∶<i>n</i><sub>起始</sub>(CO<sub>2</sub>)=1∶1条件下，反应至CH<sub>4</sub>的转化率达到X点对应的值，改变除温度外的特定条件继续反应，CH<sub>4</sub>的转化率不能达到Y点对应的值"]
+    ],
+    "correct": "B",
+    "analyze": "甲烷和二氧化碳的反应是气体分子数增大的吸热反应，升高温度，平衡正向移动，甲烷的平衡转化率增大；增大压强，平衡逆向移动，甲烷的平衡转化率减小，A错误。由题意可知，在起始投料<i>n</i>(CH<sub>4</sub>)∶<i>n</i>(CO<sub>2</sub>)=1∶1的条件下，若只发生反应：CH<sub>4</sub>(g)+CO<sub>2</sub>(g)⇌2H<sub>2</sub>(g)+2CO(g)，则CH<sub>4</sub>与CO<sub>2</sub>的平衡转化率相等，但体系中还存在反应H<sub>2</sub>(g)+CO<sub>2</sub>(g)⇌H<sub>2</sub>O(g)+CO(g)，也会消耗CO<sub>2</sub>，则相同温度下，CO<sub>2</sub>的平衡转化率更大，对应曲线A，B正确。使用高效催化剂，只能提高反应速率，不能使平衡发生移动，C错误。在恒压、800 K、起始投料<i>n</i>(CH<sub>4</sub>)∶<i>n</i>(CO<sub>2</sub>)=1∶1的条件下，反应至CH<sub>4</sub>的转化率达到X点对应的值，要使其达到Y点对应的值，则需提高甲烷的转化率，即使平衡正向移动。若温度不变，通过增大容器的容积或分离出生成物可以使CH<sub>4</sub>的转化率达到Y点对应的值，D错误。<br><b>【速解】</b>加入的CH<sub>4</sub>与CO<sub>2</sub>的物质的量相等时，同时发生题给两个反应，CO<sub>2</sub>的消耗大于CH<sub>4</sub>的消耗量，则CO<sub>2</sub>的平衡转化率大于CH<sub>4</sub>的，因此曲线A表示CO<sub>2</sub>的平衡转化率随温度的变化，B正确。<br><b>【易错警示】</b>催化剂的使用对正、逆反应速率的影响是相同的，不会引起平衡移动。",
+    "crop": ["p110.jpg", [0.525, 0.460, 0.768, 0.646]]
+  },
+  {
+    "code": "进阶训练12·第14题",
+    "source": "试题调研原创｜书本P117｜深度解析P80",
+    "title": "常温下，Ni(OH)<sub>2</sub>、NiCO<sub>3</sub>、NiC<sub>2</sub>O<sub>4</sub>的沉淀溶解平衡曲线如图所示，其中X代表CO<sub>3</sub><sup>2-</sup>、C<sub>2</sub>O<sub>4</sub><sup>2-</sup>或OH<sup>-</sup>。已知NiC<sub>2</sub>O<sub>4</sub>的溶解度小于NiCO<sub>3</sub>的，下列说法正确的是",
+    "items": [
+      ["A", "常温下，pH=8时Ni(OH)<sub>2</sub>的溶解度为(10<sup>-6</sup>/2) mol·L<sup>-1</sup>"],
+      ["B", "b点是NiC<sub>2</sub>O<sub>4</sub>的过饱和溶液，静置后可通过析出沉淀到达a点"],
+      ["C", "常温下，NiCO<sub>3</sub>(s)+C<sub>2</sub>O<sub>4</sub><sup>2-</sup>(aq)⇌NiC<sub>2</sub>O<sub>4</sub>(s)+CO<sub>3</sub><sup>2-</sup>(aq)的平衡常数<i>K</i>=10<sup>-1.6</sup>"],
+      ["D", "向浓度均为0.1 mol·L<sup>-1</sup>的NaOH、Na<sub>2</sub>C<sub>2</sub>O<sub>4</sub>混合溶液中滴加NiCl<sub>2</sub>溶液，先产生Ni(OH)<sub>2</sub>沉淀"]
+    ],
+    "correct": "D",
+    "analyze": "【突破口】曲线Ⅰ、Ⅱ平行，说明是同类型的NiCO<sub>3</sub>或NiC<sub>2</sub>O<sub>4</sub>，由NiC<sub>2</sub>O<sub>4</sub>的溶解度比NiCO<sub>3</sub>的小，可知曲线Ⅰ代表NiCO<sub>3</sub>，曲线Ⅱ代表NiC<sub>2</sub>O<sub>4</sub>，曲线Ⅲ代表Ni(OH)<sub>2</sub>。<i>K</i><sub>sp</sub>[Ni(OH)<sub>2</sub>]=<i>c</i>(Ni<sup>2+</sup>)·<i>c</i><sup>2</sup>(OH<sup>-</sup>)=1.0×10<sup>-5</sup>×(1.0×10<sup>-4.8</sup>)<sup>2</sup>=1.0×10<sup>-14.6</sup>，当pH=8时，溶液中<i>c</i>(OH<sup>-</sup>)=1.0×10<sup>-6</sup> mol·L<sup>-1</sup>，则<i>c</i>(Ni<sup>2+</sup>)=<i>K</i><sub>sp</sub>[Ni(OH)<sub>2</sub>]/<i>c</i><sup>2</sup>(OH<sup>-</sup>)=1.0×10<sup>-2.6</sup> mol·L<sup>-1</sup>，故pH=8时，Ni(OH)<sub>2</sub>的溶解度为1.0×10<sup>-2.6</sup> mol·L<sup>-1</sup>，A错误。b点在曲线Ⅱ的下方，是NiC<sub>2</sub>O<sub>4</sub>的过饱和溶液，静置后会析出沉淀，但Ni<sup>2+</sup>和C<sub>2</sub>O<sub>4</sub><sup>2-</sup>浓度均减小，不会到达a点，B错误。NiCO<sub>3</sub>(s)+C<sub>2</sub>O<sub>4</sub><sup>2-</sup>(aq)⇌NiC<sub>2</sub>O<sub>4</sub>(s)+CO<sub>3</sub><sup>2-</sup>(aq)的平衡常数<i>K</i>=<i>K</i><sub>sp</sub>(NiCO<sub>3</sub>)/<i>K</i><sub>sp</sub>(NiC<sub>2</sub>O<sub>4</sub>)=(1.0×10<sup>-5.0</sup>×1.0×10<sup>-2.8</sup>)/(1.0×10<sup>-4.4</sup>×1.0×10<sup>-5.0</sup>)=1.0×10<sup>1.6</sup>，C错误。向浓度均为0.1 mol·L<sup>-1</sup>的NaOH、Na<sub>2</sub>C<sub>2</sub>O<sub>4</sub>混合溶液中滴加NiCl<sub>2</sub>溶液，由前面已计算得到的<i>K</i><sub>sp</sub>[Ni(OH)<sub>2</sub>]和<i>K</i><sub>sp</sub>(NiC<sub>2</sub>O<sub>4</sub>)可知，产生沉淀所需Ni<sup>2+</sup>的最低浓度分别为1.0×10<sup>-12.6</sup> mol·L<sup>-1</sup>、1.0×10<sup>-8.4</sup> mol·L<sup>-1</sup>，故先产生Ni(OH)<sub>2</sub>沉淀，D正确。",
+    "crop": ["p110.jpg", [0.525, 0.735, 0.768, 0.850]]
+  }
+]

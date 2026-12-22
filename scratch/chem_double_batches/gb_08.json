@@ -1,0 +1,737 @@
+[
+  {
+    "code": "双练高考·考点11·第6题",
+    "source": "2024·湖南卷·7｜高考基础练P043｜解析P089",
+    "question_type": 1,
+    "title": "某学生按图示方法进行实验，观察到以下实验现象：<br>①铜丝表面缓慢放出气泡，锥形瓶内气体呈红棕色；<br>②铜丝表面气泡释放速度逐渐加快，气体颜色逐渐变深；<br>③一段时间后气体颜色逐渐变浅，至几乎无色；<br>④锥形瓶中液面下降，长颈漏斗中液面上升，最终铜丝与液面脱离接触，反应停止。<br>下列说法正确的是（　　）",
+    "items": [
+      [
+        "A",
+        "开始阶段铜丝表面气泡释放速度缓慢，原因是铜丝在稀 HNO<sub>3</sub> 中表面钝化"
+      ],
+      [
+        "B",
+        "锥形瓶内出现了红棕色气体，表明铜和稀 HNO<sub>3</sub> 反应生成了 NO<sub>2</sub>"
+      ],
+      [
+        "C",
+        "红棕色逐渐变浅的主要原因是 3NO<sub>2</sub> + H<sub>2</sub>O === 2HNO<sub>3</sub> + NO"
+      ],
+      [
+        "D",
+        "铜丝与液面脱离接触，反应停止，原因是硝酸消耗完全"
+      ]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>铜和稀硝酸的反应。<br>铜丝在稀硝酸中表面不钝化，A 项错误；锥形瓶内出现了红棕色气体，是因为铜和稀硝酸反应生成 NO，NO 与锥形瓶内空气中氧气反应生成 NO<sub>2</sub>，B 项错误；红棕色气体颜色逐渐变浅是因为 NO<sub>2</sub> 与水发生反应：3NO<sub>2</sub> + H<sub>2</sub>O === 2HNO<sub>3</sub> + NO，C 项正确；铜丝与液面脱离接触，反应停止的原因是锥形瓶内空气中氧气被完全消耗，铜和硝酸反应生成 NO，导致锥形瓶内压强增大，锥形瓶内液面下降，D 项错误。",
+    "crop": [
+      "p204.jpg",
+      [
+        0.2969,
+        0.1837,
+        0.4781,
+        0.2831
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点11·第7题",
+    "source": "2024·湖南长沙考试｜高考基础练P043｜解析P089",
+    "question_type": 1,
+    "title": "某学术期刊上发表的一篇研究论文称在金星大气中探测到了只属于磷化氢（PH<sub>3</sub>）的特征光谱。磷化氢是一种无色、剧毒、易燃的强还原性气体，制备的流程如图所示。<br>下列说法正确的是（　　）",
+    "items": [
+      [
+        "A",
+        "通过晶体的 X 射线衍射实验获得 P<sub>4</sub> 分子中 P—P—P 键的键角为 109°28′"
+      ],
+      [
+        "B",
+        "1 mol P<sub>4</sub> 与足量浓 NaOH 溶液反应，氧化剂和还原剂的物质的量之比为 1∶3"
+      ],
+      [
+        "C",
+        "次磷酸的分子式为 H<sub>3</sub>PO<sub>2</sub>，属于三元弱酸"
+      ],
+      [
+        "D",
+        "含 Ca<sub>3</sub>P<sub>2</sub> 等杂质的电石制得的乙炔中混有 PH<sub>3</sub>，可用高锰酸钾除去乙炔中的 PH<sub>3</sub>"
+      ]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>磷化氢的制备流程。<br>P<sub>4</sub> 分子的结构为正四面体形，P—P—P 键的键角为 60°，A 项错误；P<sub>4</sub> 与足量浓 NaOH 溶液发生反应：P<sub>4</sub> + 3NaOH + 3H<sub>2</sub>O ===(Δ) PH<sub>3</sub>↑ + 3NaH<sub>2</sub>PO<sub>2</sub>，转化为 PH<sub>3</sub> 的 P<sub>4</sub> 作氧化剂，转化为 NaH<sub>2</sub>PO<sub>2</sub> 的 P<sub>4</sub> 作还原剂，则氧化剂和还原剂的物质的量之比为 1∶3，B 项正确；P<sub>4</sub> 与足量浓 NaOH 溶液反应生成 NaH<sub>2</sub>PO<sub>2</sub>，则 NaH<sub>2</sub>PO<sub>2</sub> 为正盐，H<sub>3</sub>PO<sub>2</sub> 为一元弱酸，C 项错误；乙炔、PH<sub>3</sub> 均能被高锰酸钾氧化，除去乙炔中的 PH<sub>3</sub> 可用硫酸铜溶液，D 项错误。<br><b>【知识总结】乙炔中 H<sub>2</sub>S、PH<sub>3</sub> 的去除原理：</b>实验室利用电石和饱和食盐水制备的乙炔中常含有 H<sub>2</sub>S、PH<sub>3</sub> 等杂质，利用硫酸铜溶液除去杂质的原理：CuSO<sub>4</sub> + H<sub>2</sub>S === CuS↓ + H<sub>2</sub>SO<sub>4</sub>、24CuSO<sub>4</sub> + 11PH<sub>3</sub> + 12H<sub>2</sub>O === 8Cu<sub>3</sub>P↓ + 3H<sub>3</sub>PO<sub>4</sub> + 24H<sub>2</sub>SO<sub>4</sub>。",
+    "crop": [
+      "p204.jpg",
+      [
+        0.0625,
+        0.618,
+        0.4938,
+        0.6893
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点11·第8题",
+    "source": "2024·北京卷·16｜高考基础练P043｜解析P090",
+    "question_type": 5,
+    "title": "（10分）HNO<sub>3</sub> 是一种重要的工业原料。可采用不同的氮源制备 HNO<sub>3</sub>。<br>（1）方法一：早期以硝石（含 NaNO<sub>3</sub>）为氮源制备 HNO<sub>3</sub>，反应的化学方程式为 H<sub>2</sub>SO<sub>4</sub>（浓） + NaNO<sub>3</sub> === NaHSO<sub>4</sub> + HNO<sub>3</sub>↑。该反应利用了浓硫酸的性质是酸性和______。<br>（2）方法二：以 NH<sub>3</sub> 为氮源催化氧化制备 HNO<sub>3</sub>，反应原理分三步进行（如图 1）。<br>①第Ⅰ步反应的化学方程式为______。<br>②针对第Ⅱ步反应进行研究：在容积可变的密闭容器中，充入 2<i>n</i> mol NO 和 <i>n</i> mol O<sub>2</sub> 进行反应。在不同压强下（<i>p</i><sub>1</sub>、<i>p</i><sub>2</sub>），反应达到平衡时，测得 NO 转化率随温度的变化如图 2 所示。解释 y 点的容器容积小于 x 点的容器容积的原因______。<br>（3）方法三：研究表明可以用电解法以 N<sub>2</sub> 为氮源直接制备 HNO<sub>3</sub>，其原理示意图如图 3。<br>①电极 a 表面生成 NO<sub>3</sub><sup>-</sup> 的电极反应式：______。<br>②研究发现：N<sub>2</sub> 转化可能的途径为 N<sub>2</sub> —(ⅰ)→ NO —(ⅱ)→ NO<sub>3</sub><sup>-</sup>。电极 a 表面还发生 ⅲ. H<sub>2</sub>O → O<sub>2</sub>。ⅲ 的存在，有利于途径 ⅱ，原因是______。<br>（4）人工固氮是高能耗的过程，结合 N<sub>2</sub> 分子结构解释原因______。<br>方法三为 N<sub>2</sub> 的直接利用提供了一种新的思路。",
+    "items": [],
+    "correct": "（除标明外，每空2分）<br>（1）难挥发性（1分）<br>（2）① 4NH<sub>3</sub> + 5O<sub>2</sub> ===(催化剂, Δ) 4NO + 6H<sub>2</sub>O（1分）；② x、y 点 NO 转化率相同，<i>p</i><sub>1</sub> &gt; <i>p</i><sub>2</sub>，压强对容器容积的影响大于温度的影响<br>（3）① N<sub>2</sub> - 10e<sup>-</sup> + 6H<sub>2</sub>O === 2NO<sub>3</sub><sup>-</sup> + 12H<sup>+</sup>；② O<sub>2</sub> 将 NO 氧化成 NO<sub>2</sub>，NO<sub>2</sub> 更易转化成 NO<sub>3</sub><sup>-</sup><br>（4）N<sub>2</sub> 中存在氮氮三键，键能高，断裂时需要较大的能量",
+    "analyze": "<b>【命题意图】</b>用不同的氮源制备 HNO<sub>3</sub>。<br><b>【解题思路】</b><br>（1）该反应为复分解反应，生成的 HNO<sub>3</sub> 为气体，能促进反应正向进行，浓硫酸体现了酸性和难挥发性。<br>（2）①第Ⅰ步反应为氨气催化氧化生成 NO 的反应，化学方程式为 4NH<sub>3</sub> + 5O<sub>2</sub> ===(催化剂, Δ) 4NO + 6H<sub>2</sub>O。<br>②第Ⅱ步反应为 2NO + O<sub>2</sub> ⇌ 2NO<sub>2</sub>，该反应为气体分子数减小的反应，其他条件不变，增大压强，平衡正向移动，NO 的平衡转化率增大，故 <i>p</i><sub>1</sub> &gt; <i>p</i><sub>2</sub>，x、y 点 NO 的转化率相同，则 <i>n</i>(NO) 相同，y 点的温度和压强均高于 x 点，结合 <i>V</i> = <i>nRT</i>/<i>p</i> 知，y 点的容器容积小于 x 点的容器容积，说明压强对容器容积的影响大于温度对容器容积的影响。<br>（3）①电极 a 上 N<sub>2</sub> 转化为 NO<sub>3</sub><sup>-</sup>，氮元素化合价升高，发生失电子的氧化反应，结合电解制备的是 HNO<sub>3</sub> 知，电极 a 的电极反应式为 N<sub>2</sub> - 10e<sup>-</sup> + 6H<sub>2</sub>O === 2NO<sub>3</sub><sup>-</sup> + 12H<sup>+</sup>。<br>②反应 ⅲ 生成的 O<sub>2</sub> 能将 NO 氧化成 NO<sub>2</sub>，NO<sub>2</sub> 更易转化成 NO<sub>3</sub><sup>-</sup>，故 ⅲ 的存在有利于途径 ⅱ。<br>（4）N<sub>2</sub> 中存在氮氮三键，键能高，断裂时需要较大的能量，故人工固氮是高能耗的过程。",
+    "crops": [
+      [
+        "p204.jpg",
+        [
+          0.5406,
+          0.1383,
+          0.9375,
+          0.1923
+        ]
+      ],
+      [
+        "p204.jpg",
+        [
+          0.7281,
+          0.1945,
+          0.9437,
+          0.3436
+        ]
+      ],
+      [
+        "p204.jpg",
+        [
+          0.6094,
+          0.497,
+          0.8781,
+          0.6979
+        ]
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点11·创新1",
+    "source": "2024·北京海淀区练习｜高考基础练P044｜解析P090",
+    "question_type": 1,
+    "title": "【新情境·基于锂元素的电化学过程合成氨】近年来，有研究团队提出基于锂元素的电化学过程合成氨的方法，主要流程如下：<br>下列说法不正确的是（　　）",
+    "items": [
+      [
+        "A",
+        "Ⅰ中，Li 在电解池的阳极产生"
+      ],
+      [
+        "B",
+        "Ⅰ中有 O<sub>2</sub>、H<sub>2</sub>O 生成"
+      ],
+      [
+        "C",
+        "Ⅱ中，N<sub>2</sub> 作氧化剂"
+      ],
+      [
+        "D",
+        "该方法中，LiOH 可循环利用"
+      ]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>基于锂元素的电化学过程合成氨。<br>由题给流程图可知，反应Ⅰ为高温下电解熔融氢氧化锂，锂离子在阴极得电子，发生还原反应，生成金属锂，故 A 错误；反应Ⅰ中氢氧根离子在阳极失电子发生氧化反应，生成氧气和水，故 B 正确；由图可知，反应Ⅱ为一定条件下金属锂与氮气反应生成氮化锂，反应中氮元素的化合价降低，被还原，故氮气作反应的氧化剂，C 正确；反应Ⅲ为氮化锂发生水解，根据元素守恒可知，Li<sub>3</sub>N 水解生成氢氧化锂和氨气，该方法中，氢氧化锂可以循环使用，D 正确。",
+    "crop": [
+      "p205.jpg",
+      [
+        0.0969,
+        0.1858,
+        0.4875,
+        0.2334
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点11·创新2",
+    "source": "2025·广西名校联考改编｜高考基础练P044｜解析P090",
+    "question_type": 5,
+    "title": "（13分）【新角度·将氨的制备与性质探究及尾气处理进行一体化创新设计】本实验将氨的制备与性质探究及尾气处理综合在一起进行一体化创新设计，实验装置如图 1 所示，实验中使用氢氧化钠固体与浓氨水在常温下反应快速制备少量氨，省时高效。<br>（1）紫甘蓝溶液的变色范围如表所示，本实验改进了氨的喷泉实验，运用自制紫甘蓝溶液替代常规的水加无色酚酞溶液，使“喷泉”的颜色由常规的______色变得绚丽多彩。<br><table border=\"1\" cellspacing=\"0\" cellpadding=\"4\"><tr><th>pH</th><th>1</th><th>2～3</th><th>4～6</th><th>7～9</th><th>10</th><th>11</th><th>12～14</th></tr><tr><td>紫甘蓝溶液颜色变化</td><td>深红</td><td>紫红</td><td>浅紫</td><td>蓝</td><td>青</td><td>绿</td><td>黄</td></tr></table><br>（2）本实验用水与无水乙醇以体积比 1∶1 混合而成的乙醇溶液作尾气吸收试剂，与常规的吸收试剂如水或稀硫酸相比，其优点为______。<br>（3）制备 NH<sub>3</sub> 的实验步骤<br>①检查装置气密性。如图 1 所示连接好装置，打开开关______（填“1”或“2”，下同），关闭开关______，使整个装置密闭。记录大、小注射器活塞的初始位置，缓慢向下拉大注射器活塞一段距离，松开大注射器活塞，观察，若大、小注射器活塞均回到原来的位置，则说明装置气密性良好。②装入试剂，准备实验。<br>（4）用如图 2 所示装置制备氨气并探究氨气的还原性，仪器接口的连接顺序为______，装置 B 的作用为______，实验开始前应先通一段时间的 N<sub>2</sub>，其目的是______。<br>（5）反应结束后装置 C 中的氧化铜完全反应生成红色固体，为了探究红色固体的成分，进行实验：取 15.6 g 红色固体于烧杯中，加入足量稀硫酸，充分搅拌、静置、过滤、洗涤、干燥、称重，得固体 9.6 g。已知 Cu<sub>2</sub>O 为红色固体，在酸性溶液中不稳定：Cu<sub>2</sub>O + H<sub>2</sub>SO<sub>4</sub> === Cu + CuSO<sub>4</sub> + H<sub>2</sub>O。则红色固体的成分及对应的物质的量为______。",
+    "items": [],
+    "correct": "（除标明外，每空2分）<br>（1）红（1分）<br>（2）充分吸收氨气，有效防止倒吸，不用增加常规的防倒吸装置<br>（3）1（1分）；2（1分）<br>（4）adecbf（或 aedcbf）；作安全瓶，防倒吸；排尽装置内的空气<br>（5）0.075 mol Cu<sub>2</sub>O、0.075 mol Cu",
+    "analyze": "<b>【命题意图】</b>考查氨的制备与性质探究及尾气处理。<br><b>【解题思路】</b><br>（1）运用常规的水加无色酚酞溶液进行 NH<sub>3</sub> 的喷泉实验时，“喷泉”颜色为红色。<br>（2）用水与无水乙醇以体积比 1∶1 混合而成的乙醇溶液来处理尾气，不仅可以充分吸收氨气，还能有效防止倒吸，不用增加常规的防倒吸装置。（注：氨气不溶于乙醇，水与无水乙醇以体积比 1∶1 混合，可降低氨气的溶解性，起到防倒吸的作用。）<br>（3）检查装置气密性：如图 1 所示连接好装置，打开开关 1，关闭开关 2，使整个装置密闭。<br>（4）装置 A 为氨气的制取、干燥装置，干燥的氨气通过装置 C，探究氨气的还原性，多余的氨气用装置 D 进行尾气处理，为了防倒吸，装置 C、D 之间要增加装置 B 用作安全瓶，故仪器接口连接顺序为 adecbf（或 aedcbf）；为了避免装置内的空气干扰实验，实验开始前，先通一段时间的 N<sub>2</sub>，将装置内的空气排尽。<br>（5）由已知信息可知，Cu<sub>2</sub>O + H<sub>2</sub>SO<sub>4</sub> === Cu + CuSO<sub>4</sub> + H<sub>2</sub>O，故最后得到的 9.6 g 固体为 Cu，每 1 mol Cu<sub>2</sub>O 转化为 Cu，固体质量减少 80 g，现反应前后固体总质量减少 15.6 g - 9.6 g = 6 g，说明有 0.075 mol Cu<sub>2</sub>O，则 15.6 g 红色固体中 Cu 的质量为 15.6 g - 0.075 mol × 144 g·mol<sup>-1</sup> = 4.8 g，4.8 g Cu 的物质的量为 4.8 g / (64 g·mol<sup>-1</sup>) = 0.075 mol，因此红色固体中有 0.075 mol Cu<sub>2</sub>O 和 0.075 mol Cu。",
+    "crops": [
+      [
+        "p205.jpg",
+        [
+          0.062,
+          0.495,
+          0.512,
+          0.732
+        ]
+      ],
+      [
+        "p205.jpg",
+        [
+          0.5656,
+          0.4516,
+          0.9156,
+          0.7692
+        ]
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点12·第1题",
+    "source": "2022·广东卷·3｜高考基础练P045｜解析P090",
+    "question_type": 1,
+    "title": "广东一直是我国对外交流的重要窗口，馆藏文物是其历史见证。下列文物主要由硅酸盐制成的是（　　）",
+    "items": [
+      [
+        "A",
+        "南宋鎏金饰品"
+      ],
+      [
+        "B",
+        "蒜头纹银盒"
+      ],
+      [
+        "C",
+        "广彩瓷咖啡杯"
+      ],
+      [
+        "D",
+        "铜镀金钟座"
+      ]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>文物与硅酸盐。<br>鎏金饰品属于金属材料，A 项错误；蒜头纹银盒的主要成分是银，B 项错误；瓷质咖啡杯的主要成分是陶瓷，属于硅酸盐材料，C 项正确；铜镀金钟座的主要成分是合金，D 项错误。",
+    "crop": [
+      "p206.jpg",
+      [
+        0.075,
+        0.2053,
+        0.4813,
+        0.3047
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点12·拓展变式1-1",
+    "source": "2025·广东六校联考改编｜高考基础练P045｜解析P090",
+    "question_type": 1,
+    "title": "【变设问·由考查硅酸盐变为考查无机非金属材料】中华民族文明源远流长，下列文物的主要成分属于无机非金属材料的是（　　）",
+    "items": [
+      [
+        "A",
+        "北宋木雕罗汉像"
+      ],
+      [
+        "B",
+        "银鎏金山水纹扇"
+      ],
+      [
+        "C",
+        "西汉 T 形帛画"
+      ],
+      [
+        "D",
+        "青玉交龙纽玉玺"
+      ]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>文物与无机非金属材料。<br>北宋木雕罗汉像由木材制成，主要成分是纤维素，属于天然有机高分子材料，A 项错误；银鎏金山水纹扇的主要成分为银和金，属于金属材料，B 项错误；帛是一种丝织品，则西汉 T 形帛画的主要成分为蛋白质，属于天然有机高分子材料，C 项错误；青玉交龙纽玉玺的主要成分为硅酸盐，属于无机非金属材料，D 项正确。",
+    "crop": [
+      "p206.jpg",
+      [
+        0.0625,
+        0.4127,
+        0.4781,
+        0.5229
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点12·第2题",
+    "source": "2025·福建福州质检｜高考基础练P045｜解析P090",
+    "question_type": 1,
+    "title": "福建舰拥有世界上最先进的雷达系统，其雷达射频微波器件所用的碳化硅材料能实现电信号的可控改变。下列关于碳化硅的说法错误的是（　　）",
+    "items": [
+      [
+        "A",
+        "C 原子的杂化类型为 sp<sup>3</sup>"
+      ],
+      [
+        "B",
+        "属于高分子化合物"
+      ],
+      [
+        "C",
+        "熔点高、硬度大"
+      ],
+      [
+        "D",
+        "属于半导体材料"
+      ]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>碳化硅的性质等。<br>碳化硅为共价晶体，其结构与金刚石的结构相似，1 个碳原子与 4 个硅原子形成 4 个 σ 键，无孤电子对，杂化轨道数为 4，则碳原子的杂化类型为 sp<sup>3</sup>，A 项正确；碳化硅为无机化合物，不属于高分子化合物，B 项错误；碳化硅为共价晶体，熔点高、硬度大，C 项正确；碳化硅能实现电信号的可控改变，属于半导体材料，D 项正确。"
+  },
+  {
+    "code": "双练高考·考点12·第3题",
+    "source": "2025·安徽亳州摸底｜高考基础练P045｜解析P090",
+    "question_type": 1,
+    "title": "在研究金刚石和石墨的基础上，我国科学家首次成功精准合成了 C<sub>10</sub> 和 C<sub>14</sub>，其有望发展成为新型半导体材料。下列有关说法正确的是（　　）",
+    "items": [
+      [
+        "A",
+        "金刚石和石墨互为同素异形体，C<sub>10</sub> 和 C<sub>14</sub> 互为同位素"
+      ],
+      [
+        "B",
+        "等质量 C<sub>10</sub> 和 C<sub>14</sub> 的混合物中含电子数为 6<i>N</i><sub>A</sub>"
+      ],
+      [
+        "C",
+        "金刚石、C<sub>10</sub> 和 C<sub>14</sub> 均为共价晶体"
+      ],
+      [
+        "D",
+        "等物质的量的金刚石和石墨中，碳碳键数目之比为 4∶3"
+      ]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>金刚石、石墨、C<sub>10</sub> 和 C<sub>14</sub> 的结构。<br>同素异形体是指由同种元素组成的不同单质，同位素是指质子数相同而中子数不同的同一元素的不同原子，金刚石、石墨、C<sub>10</sub> 和 C<sub>14</sub> 为碳元素的不同单质，互为同素异形体，A 项错误；没有明确具体的质量，无法确定等质量的 C<sub>10</sub> 和 C<sub>14</sub> 的混合物中的电子数，B 项错误；金刚石为共价晶体，C<sub>10</sub> 和 C<sub>14</sub> 为分子晶体，C 项错误；金刚石中每个碳原子形成 4 个碳碳键，每个碳碳键被 2 个碳原子共用，所以平均每个碳原子形成 2 个碳碳键，石墨中每个碳原子形成 3 个碳碳键，每个碳碳键被 2 个碳原子共用，所以平均每个碳原子形成 1.5 个碳碳键，等物质的量的金刚石和石墨中，碳碳键数目之比为 4∶3，D 项正确。",
+    "crop": [
+      "p206.jpg",
+      [
+        0.1531,
+        0.78,
+        0.4062,
+        0.9615
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点12·第4题",
+    "source": "2025·贵州部分学校考试｜高考基础练P045｜解析P090",
+    "question_type": 1,
+    "title": "改良锌还原法制备高纯硅的流程如图。下列说法错误的是（　　）",
+    "items": [
+      [
+        "A",
+        "粗硅的制备反应为 SiO<sub>2</sub> + 2C ===(1 800～2 000 ℃) Si + 2CO↑"
+      ],
+      [
+        "B",
+        "“氯化”时，粗硅磨成粉可以增大接触面积，加快反应速率"
+      ],
+      [
+        "C",
+        "“还原”时，氧化剂和还原剂的物质的量之比为 2∶1"
+      ],
+      [
+        "D",
+        "SiO<sub>2</sub> 晶体和硅晶体的晶体类型相同"
+      ]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>改良锌还原法制备高纯硅的流程。<br><b>【流程分析】</b>粗硅“氯化”过程中生成 SiCl<sub>4</sub>，“精馏”后得到高纯度 SiCl<sub>4</sub>，加入锌将 SiCl<sub>4</sub>“还原”为 Si，同时生成 ZnCl<sub>2</sub>，“电解”后得到的金属锌和氯气可以在流程中循环使用。<br>SiO<sub>2</sub> 和 C 在高温下反应生成 Si 和 CO，粗硅制备反应的化学方程式为 SiO<sub>2</sub> + 2C ===(1 800～2 000 ℃) Si + 2CO↑，A 正确；粗硅磨成粉可以增大接触面积，加快反应速率，B 正确；“还原”时，反应的化学方程式为 SiCl<sub>4</sub> + 2Zn ===(高温) 2ZnCl<sub>2</sub> + Si，氧化剂是 SiCl<sub>4</sub>，还原剂是 Zn，二者的物质的量之比为 1∶2，C 错误；SiO<sub>2</sub> 和 Si 都是共价晶体，晶体类型相同，D 正确。",
+    "crop": [
+      "p206.jpg",
+      [
+        0.5531,
+        0.3695,
+        0.9313,
+        0.4602
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点12·第5题",
+    "source": "2023·山东卷·18｜高考基础练P045-P046｜解析P090-P091",
+    "question_type": 5,
+    "title": "（12分）三氯甲硅烷（SiHCl<sub>3</sub>）是制取高纯硅的重要原料，常温下为无色液体，沸点为 31.8 ℃，熔点为 -126.5 ℃，易水解。实验室根据反应 Si + 3HCl ===(Δ) SiHCl<sub>3</sub> + H<sub>2</sub>，利用如下装置制备 SiHCl<sub>3</sub> 粗品（加热及夹持装置略）。回答下列问题：（可能用到的相对原子质量：H—1　O—16　Si—28　Cl—35.5）<br>（1）制备 SiHCl<sub>3</sub> 时进行操作：（ⅰ）……；（ⅱ）将盛有硅粉的瓷舟置于管式炉中；（ⅲ）通入 HCl，一段时间后接通冷凝装置，加热开始反应。操作（ⅰ）为______；判断制备反应结束的实验现象是______。图示装置存在的两处缺陷是______。<br>（2）已知电负性 Cl &gt; H &gt; Si，SiHCl<sub>3</sub> 在浓 NaOH 溶液中发生反应的化学方程式为______。<br>（3）采用如下方法测定溶有少量 HCl 的 SiHCl<sub>3</sub> 纯度。<br><i>m</i><sub>1</sub> g 样品经水解、干燥等预处理过程得硅酸水合物后，进行如下实验操作：①______，②______（填操作名称），③称量等操作，测得所得固体氧化物质量为 <i>m</i><sub>2</sub> g，从下列仪器中选出①、②中需使用的仪器，依次为______（填标号）。测得样品纯度为______（用含 <i>m</i><sub>1</sub>、<i>m</i><sub>2</sub> 的代数式表示）。",
+    "items": [],
+    "correct": "（1）连接装置，检查气密性（1分）；冷凝管下端无液体滴下（1分）；缺少处理 H<sub>2</sub> 的装置，C 和 D 之间没有干燥装置（2分）<br>（2）SiHCl<sub>3</sub> + 5NaOH === Na<sub>2</sub>SiO<sub>3</sub> + H<sub>2</sub>↑ + 3NaCl + 2H<sub>2</sub>O（2分）<br>（3）煅烧（1分）；冷却（1分）；AC（2分）；135.5<i>m</i><sub>2</sub> / (60<i>m</i><sub>1</sub>) × 100%（2分）",
+    "analyze": "<b>【命题意图】</b>制备 SiHCl<sub>3</sub> 粗品并测定纯度。<br><b>【解题思路】</b><br>（1）利用 Si 和 HCl（气体）的反应制备 SiHCl<sub>3</sub>，有气体参与反应，故实验前要检查装置气密性，操作（ⅰ）为检查装置气密性。制备反应结束时，Si 完全反应，SiHCl<sub>3</sub>（常温下为无色液体）不再增加，则实验现象是冷凝管下端无液体滴下。装置 C 收集 SiHCl<sub>3</sub>，因产品易水解，故 C 和 D 之间需要连接干燥装置以防 D 中的水蒸气进入 C；同时尾气中含有可燃性气体 H<sub>2</sub>，缺少处理 H<sub>2</sub> 的装置。<br>（2）已知电负性 Cl &gt; H &gt; Si，则 SiHCl<sub>3</sub> 中 Cl、H 为 -1 价，Si 为 +4 价，SiHCl<sub>3</sub> 在浓 NaOH 溶液中反应生成 Na<sub>2</sub>SiO<sub>3</sub>、H<sub>2</sub>、NaCl（-1 价 H 具有强还原性，易被氧化为 H<sub>2</sub>，而非生成 H<sub>2</sub>O），配平化学方程式为 SiHCl<sub>3</sub> + 5NaOH === Na<sub>2</sub>SiO<sub>3</sub> + H<sub>2</sub>↑ + 3NaCl + 2H<sub>2</sub>O。<br>（3）由后续操作可知，SiHCl<sub>3</sub> 水解得到的硅酸水合物要先在坩埚中煅烧（得到 SiO<sub>2</sub>），然后在干燥器中冷却，使用的仪器分别为 A、C。根据原子守恒可得关系式 SiHCl<sub>3</sub> ～ SiO<sub>2</sub>，则 <i>m</i><sub>1</sub> g 样品中 SiHCl<sub>3</sub> 的质量为 <i>m</i><sub>2</sub> g × 135.5 / 60，故样品纯度为 <i>m</i><sub>2</sub> g × (135.5 / 60) ÷ <i>m</i><sub>1</sub> g × 100% = 135.5<i>m</i><sub>2</sub> / (60<i>m</i><sub>1</sub>) × 100%。",
+    "crops": [
+      [
+        "p206.jpg",
+        [
+          0.575,
+          0.8016,
+          0.9313,
+          0.9594
+        ]
+      ],
+      [
+        "p207.jpg",
+        [
+          0.548,
+          0.236,
+          0.956,
+          0.335
+        ]
+      ]
+    ],
+    "analyze_crops": [
+      [
+        "p414.jpg",
+        [
+          0.054,
+          0.092,
+          0.482,
+          0.224
+        ]
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点12·创新1",
+    "source": "2025·湖北武汉部分学校调研｜高考基础练P046｜解析P091",
+    "question_type": 1,
+    "title": "【新情境·巴黎奥运会】中国制造走进了充满科技与浪漫的巴黎奥运会。下列属于新型无机非金属材料的是（　　）",
+    "items": [
+      [
+        "A",
+        "足球内胆中植入的芯片"
+      ],
+      [
+        "B",
+        "乒乓球比赛用球所采用的 ABS 树脂"
+      ],
+      [
+        "C",
+        "“PARIS 2024”手环所采用的硅橡胶"
+      ],
+      [
+        "D",
+        "我国运动员领奖服所利用的再生纤维"
+      ]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>新型无机非金属材料。<br>芯片的主要成分为 Si，属于新型无机非金属材料，A 项正确；ABS 树脂属于有机高分子材料，B 项错误；硅橡胶属于有机高分子材料，C 项错误；我国运动员领奖服所利用的再生纤维属于有机高分子材料，D 项错误。"
+  },
+  {
+    "code": "双练高考·考点12·创新2",
+    "source": "2022·江苏卷·5｜高考基础练P046｜解析P091",
+    "question_type": 1,
+    "title": "【新考法·模块融合】阅读下列材料，回答问题：<br>周期表中ⅣA 族元素及其化合物应用广泛。甲烷具有较大的燃烧热（890.3 kJ·mol<sup>-1</sup>），是常见燃料；Si、Ge 是重要的半导体材料，硅晶体表面 SiO<sub>2</sub> 能与氢氟酸（HF，弱酸）反应生成 H<sub>2</sub>SiF<sub>6</sub>（H<sub>2</sub>SiF<sub>6</sub> 在水中完全电离为 H<sup>+</sup> 和 SiF<sub>6</sub><sup>2-</sup>）；1885 年德国化学家将硫化锗（GeS<sub>2</sub>）与 H<sub>2</sub> 共热制得了门捷列夫预言的类硅——锗；我国古代就掌握了青铜（铜-锡合金）的冶炼、加工技术，制造出许多精美的青铜器；Pb、PbO<sub>2</sub> 是铅蓄电池的电极材料，不同铅化合物一般具有不同颜色，历史上曾广泛用作颜料。<br>下列说法正确的是（　　）",
+    "items": [
+      [
+        "A",
+        "金刚石与石墨烯中的 C—C—C 夹角都为 120°"
+      ],
+      [
+        "B",
+        "SiH<sub>4</sub>、SiCl<sub>4</sub> 都是由极性键构成的非极性分子"
+      ],
+      [
+        "C",
+        "锗原子（<sub>32</sub>Ge）基态核外电子排布式为 4s<sup>2</sup>4p<sup>2</sup>"
+      ],
+      [
+        "D",
+        "ⅣA 族元素单质的晶体类型相同"
+      ]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>ⅣA 族元素及其化合物的结构。<br>A 项，金刚石中 C 原子为 sp<sup>3</sup> 杂化，键角为 109°28′，石墨烯中 C 原子为 sp<sup>2</sup> 杂化，键角为 120°，错误；B 项，Si—H、Si—Cl 均为极性键，SiH<sub>4</sub>、SiCl<sub>4</sub> 都是正四面体结构，正、负电中心重合，均属于非极性分子，正确；C 项，<sub>32</sub>Ge 基态核外电子排布式为 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup>3d<sup>10</sup>4s<sup>2</sup>4p<sup>2</sup>，错误；D 项，金刚石和晶体硅为共价晶体，石墨为混合型晶体，锗、锡、铅为金属晶体，错误。"
+  },
+  {
+    "code": "双练高考·考点12·创新3",
+    "source": "2022·江苏卷·6｜高考基础练P046｜解析P091",
+    "question_type": 1,
+    "title": "【新考法·模块融合】阅读下列材料，回答问题：<br>周期表中ⅣA 族元素及其化合物应用广泛。甲烷具有较大的燃烧热（890.3 kJ·mol<sup>-1</sup>），是常见燃料；Si、Ge 是重要的半导体材料，硅晶体表面 SiO<sub>2</sub> 能与氢氟酸（HF，弱酸）反应生成 H<sub>2</sub>SiF<sub>6</sub>（H<sub>2</sub>SiF<sub>6</sub> 在水中完全电离为 H<sup>+</sup> 和 SiF<sub>6</sub><sup>2-</sup>）；1885 年德国化学家将硫化锗（GeS<sub>2</sub>）与 H<sub>2</sub> 共热制得了门捷列夫预言的类硅——锗；我国古代就掌握了青铜（铜-锡合金）的冶炼、加工技术，制造出许多精美的青铜器；Pb、PbO<sub>2</sub> 是铅蓄电池的电极材料，不同铅化合物一般具有不同颜色，历史上曾广泛用作颜料。<br>下列化学反应表示正确的是（　　）",
+    "items": [
+      [
+        "A",
+        "SiO<sub>2</sub> 与 HF 溶液反应：SiO<sub>2</sub> + 6HF === 2H<sup>+</sup> + SiF<sub>6</sub><sup>2-</sup> + 2H<sub>2</sub>O"
+      ],
+      [
+        "B",
+        "高温下 H<sub>2</sub> 还原 GeS<sub>2</sub>：GeS<sub>2</sub> + H<sub>2</sub> === Ge + 2H<sub>2</sub>S"
+      ],
+      [
+        "C",
+        "铅蓄电池放电时的正极反应：Pb - 2e<sup>-</sup> + SO<sub>4</sub><sup>2-</sup> === PbSO<sub>4</sub>"
+      ],
+      [
+        "D",
+        "甲烷的燃烧：CH<sub>4</sub>(g) + 2O<sub>2</sub>(g) === CO<sub>2</sub>(g) + 2H<sub>2</sub>O(g)　Δ<i>H</i> = 890.3 kJ·mol<sup>-1</sup>"
+      ]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>ⅣA 族元素及其化合物有关的反应方程式的正误判断。<br>B 项，H 原子不守恒，错误；C 项，铅蓄电池放电时正极 PbO<sub>2</sub> 得到电子与 SO<sub>4</sub><sup>2-</sup> 结合生成 PbSO<sub>4</sub>，错误；D 项，燃烧为放热反应，Δ<i>H</i> &lt; 0，且反应应生成 H<sub>2</sub>O(l)，错误。A 项正确。"
+  },
+  {
+    "code": "双练高考·考点12·创新4",
+    "source": "2022·江苏卷·7｜高考基础练P046｜解析P091",
+    "question_type": 1,
+    "title": "【新考法·模块融合】阅读下列材料，回答问题：<br>周期表中ⅣA 族元素及其化合物应用广泛。甲烷具有较大的燃烧热（890.3 kJ·mol<sup>-1</sup>），是常见燃料；Si、Ge 是重要的半导体材料，硅晶体表面 SiO<sub>2</sub> 能与氢氟酸（HF，弱酸）反应生成 H<sub>2</sub>SiF<sub>6</sub>（H<sub>2</sub>SiF<sub>6</sub> 在水中完全电离为 H<sup>+</sup> 和 SiF<sub>6</sub><sup>2-</sup>）；1885 年德国化学家将硫化锗（GeS<sub>2</sub>）与 H<sub>2</sub> 共热制得了门捷列夫预言的类硅——锗；我国古代就掌握了青铜（铜-锡合金）的冶炼、加工技术，制造出许多精美的青铜器；Pb、PbO<sub>2</sub> 是铅蓄电池的电极材料，不同铅化合物一般具有不同颜色，历史上曾广泛用作颜料。<br>下列物质性质与用途具有对应关系的是（　　）",
+    "items": [
+      [
+        "A",
+        "石墨能导电，可用作润滑剂"
+      ],
+      [
+        "B",
+        "单晶硅熔点高，可用作半导体材料"
+      ],
+      [
+        "C",
+        "青铜比纯铜熔点低、硬度大，古代用青铜铸剑"
+      ],
+      [
+        "D",
+        "含铅化合物颜色丰富，可用作电极材料"
+      ]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>ⅣA 族元素及其化合物的性质与用途。<br>A 项，石墨可作润滑剂是因为石墨为层状结构，其层间容易发生相对滑动，与导电性无关，错误；B 项，硅可用作半导体材料是因为其具有导电性，但导电率不及金属，错误；D 项，铅、氧化铅具有导电性，故可用作电极材料，与含铅化合物颜色丰富无关，错误。C 项正确。"
+  },
+  {
+    "code": "双练高考·专题四综合·第1题",
+    "source": "2023·广东卷·12｜高考基础练P047｜解析P091",
+    "question_type": 1,
+    "title": "下列陈述Ⅰ与陈述Ⅱ均正确，且具有因果关系的是（　　）<br><table border=\"1\" cellspacing=\"0\" cellpadding=\"4\"><tr><th>选项</th><th>陈述Ⅰ</th><th>陈述Ⅱ</th></tr><tr><td>A</td><td>将浓硫酸加入蔗糖中形成多孔炭</td><td>浓硫酸具有氧化性和脱水性</td></tr><tr><td>B</td><td>装有 NO<sub>2</sub> 的密闭烧瓶冷却后颜色变浅</td><td>NO<sub>2</sub> 转化为 N<sub>2</sub>O<sub>4</sub> 的反应吸热</td></tr><tr><td>C</td><td>久置空气中的漂白粉遇盐酸产生 CO<sub>2</sub></td><td>漂白粉的有效成分是 CaCO<sub>3</sub></td></tr><tr><td>D</td><td>1 mol·L<sup>-1</sup> NaCl 溶液导电性比同浓度醋酸强</td><td>NaCl 溶液的 pH 比醋酸的高</td></tr></table>",
+    "items": [
+      [
+        "A",
+        "见表格 A 项"
+      ],
+      [
+        "B",
+        "见表格 B 项"
+      ],
+      [
+        "C",
+        "见表格 C 项"
+      ],
+      [
+        "D",
+        "见表格 D 项"
+      ]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>非金属及其化合物的性质等。<br>浓硫酸具有强氧化性和脱水性，将浓硫酸加入蔗糖中，浓硫酸将蔗糖中的氢和氧以水的形式脱去，同时生成 C，浓硫酸与 C 反应生成二氧化碳和二氧化硫，形成多孔炭，陈述Ⅰ与陈述Ⅱ均正确，且具有因果关系，A 项正确；NO<sub>2</sub> 转化为 N<sub>2</sub>O<sub>4</sub> 为放热反应，冷却后平衡正向移动，二氧化氮浓度减小，颜色变浅，陈述Ⅰ正确，陈述Ⅱ错误，B 项错误；漂白粉的有效成分为 Ca(ClO)<sub>2</sub>，易与空气中的二氧化碳、水反应生成碳酸钙，碳酸钙可与盐酸反应生成二氧化碳气体，故陈述Ⅰ正确，陈述Ⅱ错误，C 项错误；溶液的导电性与离子所带电荷数和离子浓度有关，溶液中离子所带电荷数越大、浓度越大，溶液导电性越强，NaCl 为强电解质，完全电离，醋酸为弱电解质，部分电离，同浓度的氯化钠溶液和醋酸溶液，氯化钠溶液中离子浓度大，导电性强，陈述Ⅰ与陈述Ⅱ不具有因果关系，D 项错误。"
+  },
+  {
+    "code": "双练高考·专题四综合·第2题",
+    "source": "2025·云南调研｜高考基础练P047｜解析P091",
+    "question_type": 1,
+    "title": "下列物质转化不能实现的是（　　）",
+    "items": [
+      [
+        "A",
+        "SiO<sub>2</sub>(s) —(C, 高温)→ (粗)Si(s) —(HCl, 高温)→ SiHCl<sub>3</sub>(g) —(H<sub>2</sub>, 高温)→ 高纯 Si(s)"
+      ],
+      [
+        "B",
+        "NaCl(aq) —(NH<sub>3</sub>, CO<sub>2</sub>)→ NaHCO<sub>3</sub>(s) —(Δ)→ Na<sub>2</sub>CO<sub>3</sub>(s)"
+      ],
+      [
+        "C",
+        "CaCO<sub>3</sub>(s) —(高温)→ CaO(s) —(H<sub>2</sub>O)→ Ca(OH)<sub>2</sub>(aq) —(Cl<sub>2</sub>)→ Ca(ClO)<sub>2</sub>(aq)"
+      ],
+      [
+        "D",
+        "N<sub>2</sub>(g) —(H<sub>2</sub>, 高温、高压、催化剂)→ NH<sub>3</sub>(g) —(O<sub>2</sub>, 催化剂、Δ)→ NO(g) —(H<sub>2</sub>O)→ HNO<sub>3</sub>(aq)"
+      ]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>物质性质与转化。<br>NO 难溶于水，也不与水反应，不能得到 HNO<sub>3</sub>，D 错误。"
+  },
+  {
+    "code": "双练高考·专题四综合·第3题",
+    "source": "2025·安徽六校教育研究会测试｜高考基础练P047｜解析P091",
+    "question_type": 1,
+    "title": "类比推理是化学常用的思维方法。下列推理正确的是（　　）",
+    "items": [
+      [
+        "A",
+        "干冰（CO<sub>2</sub>）是分子晶体，推测 SiO<sub>2</sub> 也是分子晶体"
+      ],
+      [
+        "B",
+        "NaCl 与浓 H<sub>2</sub>SO<sub>4</sub> 共热可制取 HCl 气体，推测 CaF<sub>2</sub> 与浓 H<sub>2</sub>SO<sub>4</sub> 共热也可制取 HF 气体"
+      ],
+      [
+        "C",
+        "Na<sub>2</sub>O<sub>2</sub> 与 CO<sub>2</sub> 反应生成 Na<sub>2</sub>CO<sub>3</sub> 与 O<sub>2</sub>，推测 Na<sub>2</sub>O<sub>2</sub> 与 SO<sub>2</sub> 反应主要生成 Na<sub>2</sub>SO<sub>3</sub> 与 O<sub>2</sub>"
+      ],
+      [
+        "D",
+        "铝盐溶液中滴入过量氨水发生反应：Al<sup>3+</sup> + 3NH<sub>3</sub>·H<sub>2</sub>O === Al(OH)<sub>3</sub>↓ + 3NH<sub>4</sub><sup>+</sup>，推测向 CuSO<sub>4</sub> 溶液中滴入过量氨水：Cu<sup>2+</sup> + 2NH<sub>3</sub>·H<sub>2</sub>O === Cu(OH)<sub>2</sub>↓ + 2NH<sub>4</sub><sup>+</sup>"
+      ]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>物质结构和性质。<br>SiO<sub>2</sub> 是共价晶体，A 项错误；NaCl 与浓 H<sub>2</sub>SO<sub>4</sub> 共热，利用难挥发性酸制备易挥发性酸（常考规律）可制取 HCl 气体，同理 CaF<sub>2</sub> 与浓 H<sub>2</sub>SO<sub>4</sub> 共热也可制取 HF 气体，B 项正确；Na<sub>2</sub>O<sub>2</sub> 与 SO<sub>2</sub> 反应生成 Na<sub>2</sub>SO<sub>4</sub> 和 O<sub>2</sub>，C 项错误；向 CuSO<sub>4</sub> 溶液中滴入过量氨水，发生反应：Cu<sup>2+</sup> + 4NH<sub>3</sub>·H<sub>2</sub>O === [Cu(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup> + 4H<sub>2</sub>O，D 项错误。"
+  },
+  {
+    "code": "双练高考·专题四综合·第4题",
+    "source": "2025·江西部分学校联考｜高考基础练P047｜解析P091",
+    "question_type": 1,
+    "title": "阅读下列材料，回答问题：<br>氨气是人工固氮的产物，金属 Na 溶解于液氨（NH<sub>3</sub>）中形成氨合钠离子 [Na<sup>+</sup>(NH<sub>3</sub>)<sub><i>x</i></sub>] 和氨合电子 [e<sup>-</sup>(NH<sub>3</sub>)<sub><i>x</i></sub>]。NH<sub>3</sub> 在强碱条件下能被 NaClO 氧化生成 N<sub>2</sub>H<sub>4</sub>，肼（N<sub>2</sub>H<sub>4</sub>）的燃烧热 Δ<i>H</i> 为 -624 kJ·mol<sup>-1</sup>。N<sub>2</sub>H<sub>4</sub> 可被 NaClO 继续氧化生成 N<sub>2</sub>，也可被 HNO<sub>2</sub> 氧化生成 HN<sub>3</sub>，HN<sub>3</sub> 是一种弱酸，酸性与醋酸相当。<br>下列关于 NH<sub>3</sub> 的相关实验能达到实验目的的是（　　）",
+    "items": [
+      [
+        "A",
+        "验证 NH<sub>3</sub> 易溶于水且溶液呈碱性（见图 A）"
+      ],
+      [
+        "B",
+        "制取并收集 NH<sub>3</sub>（见图 B）"
+      ],
+      [
+        "C",
+        "干燥 NH<sub>3</sub>（见图 C）"
+      ],
+      [
+        "D",
+        "NH<sub>3</sub> 的尾气吸收（见图 D）"
+      ]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>实验装置分析。<br>NH<sub>3</sub> 易溶于水，且水溶液呈碱性，可以观察到红色的喷泉，A 能达到实验目的；制取 NH<sub>3</sub> 应该用 NH<sub>4</sub>Cl 固体与 Ca(OH)<sub>2</sub> 固体共热，B 不能达到实验目的；NH<sub>3</sub> 会与 P<sub>2</sub>O<sub>5</sub>（酸性干燥剂）反应，C 不能达到实验目的；NH<sub>3</sub> 会和浓硫酸反应，将 NH<sub>3</sub> 直接用导管通入浓硫酸中，达不到防倒吸的目的，D 不能达到实验目的。",
+    "crop": [
+      "p208.jpg",
+      [
+        0.5406,
+        0.4689,
+        0.9531,
+        0.7844
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·专题四综合·第5题",
+    "source": "2025·江西部分学校联考｜高考基础练P047｜解析P091",
+    "question_type": 1,
+    "title": "阅读下列材料，回答问题：<br>氨气是人工固氮的产物，金属 Na 溶解于液氨（NH<sub>3</sub>）中形成氨合钠离子 [Na<sup>+</sup>(NH<sub>3</sub>)<sub><i>x</i></sub>] 和氨合电子 [e<sup>-</sup>(NH<sub>3</sub>)<sub><i>x</i></sub>]。NH<sub>3</sub> 在强碱条件下能被 NaClO 氧化生成 N<sub>2</sub>H<sub>4</sub>，肼（N<sub>2</sub>H<sub>4</sub>）的燃烧热 Δ<i>H</i> 为 -624 kJ·mol<sup>-1</sup>。N<sub>2</sub>H<sub>4</sub> 可被 NaClO 继续氧化生成 N<sub>2</sub>，也可被 HNO<sub>2</sub> 氧化生成 HN<sub>3</sub>，HN<sub>3</sub> 是一种弱酸，酸性与醋酸相当。<br>下列相关说法正确的是（　　）",
+    "items": [
+      [
+        "A",
+        "液氨与氨水均属于电解质"
+      ],
+      [
+        "B",
+        "金属 Na 溶于液氨与 NaCl 溶于水原理相同"
+      ],
+      [
+        "C",
+        "NH<sub>3</sub> 与 HCl 气体反应生成 NH<sub>4</sub>Cl 也属于氮的固定"
+      ],
+      [
+        "D",
+        "制备 NaHCO<sub>3</sub> 时，应先向饱和 NaCl 溶液中通入 NH<sub>3</sub>"
+      ]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>物质性质。<br>液氨属于非电解质，氨水属于混合物，A 错误；金属 Na 溶于液氨，Na 失去了电子，NaCl 溶于水无电子转移，B 错误；氮的固定是氮单质转化为化合物，NH<sub>3</sub> 与 HCl 气体反应不属于氮的固定，C 错误；NH<sub>3</sub> 溶于水使溶液显碱性，先通入 NH<sub>3</sub> 有利于二氧化碳的吸收，D 正确。"
+  },
+  {
+    "code": "双练高考·专题四综合·第6题",
+    "source": "2025·江西部分学校联考｜高考基础练P048｜解析P091",
+    "question_type": 1,
+    "title": "阅读下列材料，回答问题：<br>氨气是人工固氮的产物，金属 Na 溶解于液氨（NH<sub>3</sub>）中形成氨合钠离子 [Na<sup>+</sup>(NH<sub>3</sub>)<sub><i>x</i></sub>] 和氨合电子 [e<sup>-</sup>(NH<sub>3</sub>)<sub><i>x</i></sub>]。NH<sub>3</sub> 在强碱条件下能被 NaClO 氧化生成 N<sub>2</sub>H<sub>4</sub>，肼（N<sub>2</sub>H<sub>4</sub>）的燃烧热 Δ<i>H</i> 为 -624 kJ·mol<sup>-1</sup>。N<sub>2</sub>H<sub>4</sub> 可被 NaClO 继续氧化生成 N<sub>2</sub>，也可被 HNO<sub>2</sub> 氧化生成 HN<sub>3</sub>，HN<sub>3</sub> 是一种弱酸，酸性与醋酸相当。<br>下列反应原理或方程式错误的是（　　）",
+    "items": [
+      [
+        "A",
+        "NH<sub>3</sub> 与 NaClO 反应制备 N<sub>2</sub>H<sub>4</sub>：2NH<sub>3</sub> + ClO<sup>-</sup> === N<sub>2</sub>H<sub>4</sub> + H<sub>2</sub>O + Cl<sup>-</sup>"
+      ],
+      [
+        "B",
+        "N<sub>2</sub>H<sub>4</sub>(l) 燃烧的热化学方程式：N<sub>2</sub>H<sub>4</sub>(l) + O<sub>2</sub>(g) === N<sub>2</sub>(g) + 2H<sub>2</sub>O(l)　Δ<i>H</i> = -624 kJ·mol<sup>-1</sup>"
+      ],
+      [
+        "C",
+        "N<sub>2</sub>H<sub>4</sub> 与 HNO<sub>2</sub> 反应制备 HN<sub>3</sub>：N<sub>2</sub>H<sub>4</sub> + HNO<sub>2</sub> === HN<sub>3</sub> + 2H<sub>2</sub>O"
+      ],
+      [
+        "D",
+        "CO<sub>2</sub> 通入 NaN<sub>3</sub> 溶液中：CO<sub>2</sub> + H<sub>2</sub>O + NaN<sub>3</sub> === HN<sub>3</sub> + NaHCO<sub>3</sub>"
+      ]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>方程式的正误判断。<br>NaClO 具有氧化性，可以与氨气发生氧化还原反应制取 N<sub>2</sub>H<sub>4</sub>，离子方程式为 2NH<sub>3</sub> + ClO<sup>-</sup> === N<sub>2</sub>H<sub>4</sub> + H<sub>2</sub>O + Cl<sup>-</sup>，A 正确；肼（N<sub>2</sub>H<sub>4</sub>）的燃烧热 Δ<i>H</i> 为 -624 kJ·mol<sup>-1</sup>，故 N<sub>2</sub>H<sub>4</sub>(l) 燃烧的热化学方程式为 N<sub>2</sub>H<sub>4</sub>(l) + O<sub>2</sub>(g) === N<sub>2</sub>(g) + 2H<sub>2</sub>O(l)　Δ<i>H</i> = -624 kJ·mol<sup>-1</sup>，B 正确；由题目信息可知 N<sub>2</sub>H<sub>4</sub> 可以被 HNO<sub>2</sub> 氧化生成 HN<sub>3</sub>，反应的化学方程式为 N<sub>2</sub>H<sub>4</sub> + HNO<sub>2</sub> === HN<sub>3</sub> + 2H<sub>2</sub>O，C 正确；HN<sub>3</sub> 的酸性与醋酸相当，强于碳酸，根据“强酸制取弱酸”的原则可知，CO<sub>2</sub> 不与 NaN<sub>3</sub> 溶液反应，D 错误。"
+  },
+  {
+    "code": "双练高考·专题四综合·第7题",
+    "source": "2024·湖南卷·11｜高考基础练P048｜解析P091-P092",
+    "question_type": 1,
+    "title": "中和法生产 Na<sub>2</sub>HPO<sub>4</sub>·12H<sub>2</sub>O 的工艺流程如图：<br>已知：① H<sub>3</sub>PO<sub>4</sub> 的电离常数：<i>K</i><sub>1</sub> = 6.9 × 10<sup>-3</sup>，<i>K</i><sub>2</sub> = 6.2 × 10<sup>-8</sup>，<i>K</i><sub>3</sub> = 4.8 × 10<sup>-13</sup>。<br>② Na<sub>2</sub>HPO<sub>4</sub>·12H<sub>2</sub>O 易风化。<br>下列说法错误的是（　　）",
+    "items": [
+      [
+        "A",
+        "“中和”工序若在铁质容器中进行，应先加入 Na<sub>2</sub>CO<sub>3</sub> 溶液"
+      ],
+      [
+        "B",
+        "“调 pH”工序中 X 为 NaOH 或 H<sub>3</sub>PO<sub>4</sub>"
+      ],
+      [
+        "C",
+        "“结晶”工序中溶液显酸性"
+      ],
+      [
+        "D",
+        "“干燥”工序需在低温下进行"
+      ]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>生产 Na<sub>2</sub>HPO<sub>4</sub>·12H<sub>2</sub>O 的流程分析。<br>“中和”工序加入试剂为磷酸和碳酸钠，酸性与铁质容器反应，故先加入碳酸钠溶液，A 项正确；需根据“中和”后混合液的酸碱性，进行“调 pH”工序，若酸性较强，则加碱调节，若碱性较强，则加酸调节，结合目标产物为 Na<sub>2</sub>HPO<sub>4</sub>·12H<sub>2</sub>O 可知，X 为 NaOH 或磷酸，B 项正确；HPO<sub>4</sub><sup>2-</sup> 的水解常数 <i>K</i><sub>h</sub>(HPO<sub>4</sub><sup>2-</sup>) = <i>K</i><sub>w</sub> / <i>K</i><sub>2</sub>(H<sub>3</sub>PO<sub>4</sub>) ≈ 1.6 × 10<sup>-7</sup> &gt; <i>K</i><sub>3</sub>(H<sub>3</sub>PO<sub>4</sub>)，故“结晶”工序中溶液显碱性，C 项错误；Na<sub>2</sub>HPO<sub>4</sub>·12H<sub>2</sub>O 中含有结晶水，易风化分解，故“干燥”工序需在低温下进行，D 项正确。",
+    "crop": [
+      "p209.jpg",
+      [
+        0.0875,
+        0.3479,
+        0.4813,
+        0.4257
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·专题四综合·第8题",
+    "source": "2025·山西运城调研｜高考基础练P048｜解析P092",
+    "question_type": 1,
+    "title": "某同学按图示装置进行实验，欲使瓶中少量固体粉末最终消失并得到澄清溶液。下列物质组合不符合要求的是（　　）<br><table border=\"1\" cellspacing=\"0\" cellpadding=\"4\"><tr><th>选项</th><th>气体</th><th>液体</th><th>固体粉末</th></tr><tr><td>A</td><td>CO<sub>2</sub></td><td>饱和 Na<sub>2</sub>CO<sub>3</sub> 溶液</td><td>CaCO<sub>3</sub></td></tr><tr><td>B</td><td>Cl<sub>2</sub></td><td>FeCl<sub>2</sub> 溶液</td><td>Fe</td></tr><tr><td>C</td><td>HCl</td><td>Cu(NO<sub>3</sub>)<sub>2</sub> 溶液</td><td>Cu</td></tr><tr><td>D</td><td>NH<sub>3</sub></td><td>H<sub>2</sub>O</td><td>AgCl</td></tr></table>",
+    "items": [
+      [
+        "A",
+        "见表格 A 项"
+      ],
+      [
+        "B",
+        "见表格 B 项"
+      ],
+      [
+        "C",
+        "见表格 C 项"
+      ],
+      [
+        "D",
+        "见表格 D 项"
+      ]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>气体有关的实验。<br>含 CaCO<sub>3</sub> 的饱和 Na<sub>2</sub>CO<sub>3</sub> 溶液中通入 CO<sub>2</sub> 气体发生反应 CO<sub>2</sub> + Na<sub>2</sub>CO<sub>3</sub> + H<sub>2</sub>O === 2NaHCO<sub>3</sub>↓、CaCO<sub>3</sub> + H<sub>2</sub>O + CO<sub>2</sub> === Ca(HCO<sub>3</sub>)<sub>2</sub>，由于在相同温度下 NaHCO<sub>3</sub> 的溶解度小于 Na<sub>2</sub>CO<sub>3</sub>，最终瓶中仍有白色晶体析出，不会得到澄清溶液，A 项符合题意；通入 Cl<sub>2</sub>，发生反应 Cl<sub>2</sub> + 2FeCl<sub>2</sub> === 2FeCl<sub>3</sub>、2FeCl<sub>3</sub> + Fe === 3FeCl<sub>2</sub>，最终 Fe 消失得到澄清溶液，B 项不符合题意；通入 HCl，NO<sub>3</sub><sup>-</sup> 在酸性条件下表现强氧化性，发生反应 3Cu + 8H<sup>+</sup> + 2NO<sub>3</sub><sup>-</sup> === 3Cu<sup>2+</sup> + 2NO↑ + 4H<sub>2</sub>O，最终 Cu 消失得到澄清溶液，C 项不符合题意；AgCl 在水中存在溶解平衡 AgCl(s) ⇌ Ag<sup>+</sup>(aq) + Cl<sup>-</sup>(aq)，通入 NH<sub>3</sub> 后，Ag<sup>+</sup> 与 NH<sub>3</sub> 结合成 [Ag(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup>，使溶解平衡正向移动，最终 AgCl 消失得到澄清溶液，D 项不符合题意。",
+    "crop": [
+      "p209.jpg",
+      [
+        0.1781,
+        0.7433,
+        0.4,
+        0.8211
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·专题四综合·第9题",
+    "source": "2025·安徽六校教育研究会测试｜高考基础练P048-P049｜解析P092",
+    "question_type": 5,
+    "title": "（14分）电镀产品在生活中非常普遍。氰化物与某些金属离子（如金、银、锌、铜等）形成的配合物的稳定常数（<i>K</i><sub>f</sub>）很大，在电镀过程中释放金属离子的速度均匀，所得镀层的表面光洁度和牢固度具有不可比拟的优势，其缺点是电镀废液中含有剧毒的氰化物，可以用 H<sub>2</sub>O<sub>2</sub> 溶液、次氯酸钠、过硫酸钠（Na<sub>2</sub>S<sub>2</sub>O<sub>8</sub>）等进行无害化处理。（可能用到的相对原子质量：C—12　N—14　Na—23）<br>Ⅰ.（1）配体 CN<sup>-</sup> 中的配位原子是______（填元素符号）。<br>（2）NaCN 经 H<sub>2</sub>O<sub>2</sub> 溶液处理后，产生一种酸式盐和一种能使湿润的红色石蕊试纸变蓝的气体，该反应的化学方程式是______。<br>Ⅱ. 工业制备过硫酸钠的反应原理如下。<br>主反应：(NH<sub>4</sub>)<sub>2</sub>S<sub>2</sub>O<sub>8</sub> + 2NaOH ===(55 ℃) Na<sub>2</sub>S<sub>2</sub>O<sub>8</sub> + 2NH<sub>3</sub>↑ + 2H<sub>2</sub>O<br>副反应：2NH<sub>3</sub> + 3Na<sub>2</sub>S<sub>2</sub>O<sub>8</sub> + 6NaOH ===(90 ℃) 6Na<sub>2</sub>SO<sub>4</sub> + N<sub>2</sub> + 6H<sub>2</sub>O<br>某化学小组根据上述原理设计出在实验室制备过硫酸钠的方案（装置图如图），并用过硫酸钠溶液处理含氰化钠的废水。<br>实验一：实验室通过如图所示装置制备 Na<sub>2</sub>S<sub>2</sub>O<sub>8</sub>。<br>（3）装置 a 中反应产生的气体需要持续通入装置 c 的原因是______。<br>（4）制备反应结束后控制活塞 K<sub>1</sub>、K<sub>2</sub> 的操作是______。<br>（5）上述装置中还需补充的实验仪器或装置有______（填标号）。<br>A. 温度计　B. 尾气处理装置　C. 水浴加热装置　D. 环形搅拌棒<br>实验二：测定用过硫酸钠溶液处理后的废水中氰化钠的含量。<br>已知：①废水中氰化钠的最高排放标准为 0.50 mg·L<sup>-1</sup>；<br>② Ag<sup>+</sup> + 2CN<sup>-</sup> ⇌ [Ag(CN)<sub>2</sub>]<sup>-</sup>，<i>K</i><sub>f</sub> = <i>c</i>{[Ag(CN)<sub>2</sub>]<sup>-</sup>} / [<i>c</i>(Ag<sup>+</sup>)·<i>c</i><sup>2</sup>(CN<sup>-</sup>)] = 1.3 × 10<sup>21</sup>；<br>③ <i>K</i><sub>sp</sub>(AgI) = 8.5 × 10<sup>-17</sup>。<br>操作如下：取 1 L 处理后的 NaCN 废水，浓缩为 10.00 mL，后置于锥形瓶中，滴加少量 KI 溶液，用 1.0 × 10<sup>-3</sup> mol·L<sup>-1</sup> 的 AgNO<sub>3</sub> 标准溶液滴定，消耗 AgNO<sub>3</sub> 标准溶液的平均体积为 4.80 mL。<br>（6）结合有关数据，列式计算反应 AgI + 2CN<sup>-</sup> ⇌ [Ag(CN)<sub>2</sub>]<sup>-</sup> + I<sup>-</sup> 的平衡常数 <i>K</i> 并由此说明 KI 在滴定中的作用______。<br>（7）处理后的废水中氰化钠的质量浓度为______ mg·L<sup>-1</sup>（保留两位小数）。",
+    "items": [],
+    "correct": "（除标明外，每空2分）<br>（1）C（1分）<br>（2）NaCN + H<sub>2</sub>O<sub>2</sub> + H<sub>2</sub>O === NaHCO<sub>3</sub> + NH<sub>3</sub>↑<br>（3）将主反应产生的氨气及时排出，防止发生副反应（答“防止倒吸”得1分）<br>（4）关闭 K<sub>2</sub>，然后打开 K<sub>1</sub>（先后顺序可以颠倒）<br>（5）AC（错一个扣1分，扣完为止）<br>（6）<i>K</i> = <i>c</i>{[Ag(CN)<sub>2</sub>]<sup>-</sup>}·<i>c</i>(I<sup>-</sup>) / <i>c</i><sup>2</sup>(CN<sup>-</sup>) = <i>K</i><sub>f</sub> × <i>K</i><sub>sp</sub>(AgI) ≈ 1.1 × 10<sup>5</sup> &gt; 10<sup>5</sup>，说明在 CN<sup>-</sup> 与 Ag<sup>+</sup> 没有反应完全时，I<sup>-</sup> 不能与 Ag<sup>+</sup> 反应（或“I<sup>-</sup> 滞后于 CN<sup>-</sup> 与 Ag<sup>+</sup> 反应”“只有在 CN<sup>-</sup> 完全消耗后，I<sup>-</sup> 才能与 Ag<sup>+</sup> 反应”等，合理表述即可），KI 在滴定中起指示剂作用（3分）<br>（7）0.47",
+    "analyze": "<b>【命题意图】</b>氰化物的处理及过硫酸钠的制备实验。<br><b>【解题思路】</b><br>（1）C 的电负性小于 N，配体 CN<sup>-</sup> 中 C 更容易提供孤电子对，故配位原子是 C。<br>（2）NaCN 用 H<sub>2</sub>O<sub>2</sub> 溶液处理后，产生一种酸式盐和一种能使湿润的红色石蕊试纸变蓝的气体，即反应生成了 NaHCO<sub>3</sub> 和 NH<sub>3</sub>，化学方程式为 NaCN + H<sub>2</sub>O<sub>2</sub> + H<sub>2</sub>O === NaHCO<sub>3</sub> + NH<sub>3</sub>↑。<br>（3）装置 a 中反应产生 O<sub>2</sub>，将三颈烧瓶中产生的 NH<sub>3</sub> 及时排出，减少副反应的发生。<br>（4）制备反应结束后，停止通入氧气，并平衡装置压强，关闭活塞 K<sub>2</sub>，然后打开活塞 K<sub>1</sub>。<br>（5）制备反应需要在 55 ℃ 的条件下进行，90 ℃ 时发生副反应，需控制温度不能超过 90 ℃，故需要补充温度计、水浴加热装置，选 AC。<br>（6）反应 AgI + 2CN<sup>-</sup> ⇌ [Ag(CN)<sub>2</sub>]<sup>-</sup> + I<sup>-</sup> 的平衡常数 <i>K</i> = <i>c</i>{[Ag(CN)<sub>2</sub>]<sup>-</sup>}·<i>c</i>(I<sup>-</sup>) / <i>c</i><sup>2</sup>(CN<sup>-</sup>) = [<i>c</i>{[Ag(CN)<sub>2</sub>]<sup>-</sup>}·<i>c</i>(I<sup>-</sup>)·<i>c</i>(Ag<sup>+</sup>)] / [<i>c</i><sup>2</sup>(CN<sup>-</sup>)·<i>c</i>(Ag<sup>+</sup>)] = <i>K</i><sub>f</sub> × <i>K</i><sub>sp</sub>(AgI) = 1.3 × 10<sup>21</sup> × 8.5 × 10<sup>-17</sup> ≈ 1.1 × 10<sup>5</sup> &gt; 10<sup>5</sup>，说明在 CN<sup>-</sup> 与 Ag<sup>+</sup> 没有反应完全时，I<sup>-</sup> 不能与 Ag<sup>+</sup> 反应（或“I<sup>-</sup> 滞后于 CN<sup>-</sup> 与 Ag<sup>+</sup> 反应”“只有在 CN<sup>-</sup> 完全消耗后，I<sup>-</sup> 才能与 Ag<sup>+</sup> 反应”等），KI 在滴定中起指示剂的作用，当滴入最后半滴硝酸银标准溶液时，溶液中出现黄色沉淀，且半分钟内沉淀不消失，说明此时已经达到滴定终点。<br>（7）消耗 AgNO<sub>3</sub> 的物质的量为 1.0 × 10<sup>-3</sup> mol·L<sup>-1</sup> × 4.80 × 10<sup>-3</sup> L = 4.80 × 10<sup>-6</sup> mol，根据关系式 Ag<sup>+</sup> ～ 2CN<sup>-</sup> 可得，处理后的 10.00 mL 废水中氰化钠的质量为 4.80 × 10<sup>-6</sup> mol × 2 × 49 g·mol<sup>-1</sup> ≈ 4.7 × 10<sup>-4</sup> g = 0.47 mg，处理后的废水中氰化钠的质量浓度为 0.47 mg / 1 L = 0.47 mg·L<sup>-1</sup>。",
+    "crop": [
+      "p209.jpg",
+      [
+        0.57,
+        0.656,
+        0.935,
+        0.835
+      ]
+    ]
+  }
+]

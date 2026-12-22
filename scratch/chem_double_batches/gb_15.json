@@ -1,0 +1,237 @@
+[
+  {
+    "code": "双练高考·热考题型9·第4题",
+    "source": "2025·贵州贵阳摸底｜高考基础练P085｜解析P112-P113",
+    "question_type": 5,
+    "title": "（13分）乙烯（CH<sub>2</sub>==CH<sub>2</sub>）是重要的工业原料，随着我国碳达峰、碳中和目标的确定，利用二氧化碳制乙烯：2CO<sub>2</sub>(g) + 6H<sub>2</sub>(g) ⇌ CH<sub>2</sub>==CH<sub>2</sub>(g) + 4H<sub>2</sub>O(g) &nbsp; Δ<i>H</i> &lt; 0 的合成工艺备受关注。<br>（1）下列措施一定有利于提高该反应中 CO<sub>2</sub> 的平衡转化率的是________（填序号）。<br>a. 使用高效催化剂并增大催化剂的表面积<br>b. 增大 <i>n</i>(H<sub>2</sub>)/<i>n</i>(CO<sub>2</sub>) 投料比<br>c. 恒容下向反应器中通入惰性气体<br>d. 反应器中降温处理<br>（2）在 0.1 MPa 下，将 4 mol CO<sub>2</sub> 和 12 mol H<sub>2</sub> 充入 2 L 恒容密闭容器中发生反应 2CO<sub>2</sub>(g) + 6H<sub>2</sub>(g) ⇌ CH<sub>2</sub>==CH<sub>2</sub>(g) + 4H<sub>2</sub>O(g) &nbsp; Δ<i>H</i> &lt; 0，测得不同温度下该反应达到平衡时四种气态物质的物质的量如图所示（见附图 1）。<br>①曲线 a 表示的物质为________（填化学式）。<br>②<i>T</i><sub>1</sub> K 时，反应经过 10 min 达到平衡，则 10 min 内 <i>v</i>(H<sub>2</sub>) = ________。<br>③列出 <i>T</i><sub>1</sub> K 时该反应平衡常数的计算式 <i>K</i> = ________。<br>（3）若该体系中发生的反应如下：<br>主反应Ⅰ &nbsp; 2CO<sub>2</sub>(g) + 6H<sub>2</sub>(g) ⇌ CH<sub>2</sub>==CH<sub>2</sub>(g) + 4H<sub>2</sub>O(g) &nbsp; Δ<i>H</i> &lt; 0<br>副反应Ⅱ &nbsp; CO<sub>2</sub>(g) + H<sub>2</sub>(g) ⇌ CO(g) + H<sub>2</sub>O(g) &nbsp; Δ<i>H</i> &gt; 0<br>副反应Ⅲ &nbsp; ……<br>不同条件下 CO<sub>2</sub> 的平衡转化率如图所示（见附图 2）：<br>①400 ℃ 时，压强 <i>p</i><sub>1</sub>、<i>p</i><sub>2</sub>、<i>p</i><sub>3</sub> 由大到小的顺序是________。<br>②从热力学视角出发，为提高 M 点 CH<sub>2</sub>==CH<sub>2</sub> 的选择性，可调控的最优条件为________（填序号），原因是________、________。<br>a. 温度 320～400 ℃ &nbsp;&nbsp; b. 温度 850～950 ℃ &nbsp;&nbsp; c. 压强 <i>p</i><sub>1</sub>～<i>p</i><sub>2</sub> &nbsp;&nbsp; d. 压强 <i>p</i><sub>2</sub>～<i>p</i><sub>3</sub>",
+    "items": [],
+    "correct": "（1）bd（2分）<br>（2）①H<sub>2</sub>O（1分） &nbsp; ②0.3 mol·L<sup>-1</sup>·min<sup>-1</sup>（2分） &nbsp; ③(2<sup>4</sup> × 0.5) / (3<sup>6</sup> × 1<sup>2</sup>)（2分）<br>（3）①<i>p</i><sub>3</sub> &gt; <i>p</i><sub>2</sub> &gt; <i>p</i><sub>1</sub>（2分） &nbsp; ②ad（2分）；在 M 点将温度降低，促使主反应平衡正向移动，增加乙烯的选择性（1分）；在 M 点将压强增大，促使主反应平衡正向移动，增加乙烯的选择性（1分）",
+    "analyze": "<b>【命题意图】</b>考查化学反应速率计算、化学平衡图像分析、平衡常数计算等。<br><b>【解题思路】</b>（1）使用高效催化剂并增大催化剂的表面积，平衡不移动，CO<sub>2</sub> 的平衡转化率不变，a 错误；增大 <i>n</i>(H<sub>2</sub>)/<i>n</i>(CO<sub>2</sub>) 投料比，平衡正向移动，CO<sub>2</sub> 的平衡转化率增大，b 正确；恒容下向反应器中通入惰性气体，各反应物浓度不变，平衡不移动，CO<sub>2</sub> 的平衡转化率不变，c 错误；该反应为放热反应，反应器中降温处理，平衡正向移动，CO<sub>2</sub> 的平衡转化率增大，d 正确。<br>（2）①该反应为放热反应，升温，平衡逆向移动，物质的量减少的为生成物，增加的为反应物，因投料比 <i>n</i>(CO<sub>2</sub>)∶<i>n</i>(H<sub>2</sub>) = 1∶3 且容器容积恒定，故曲线 b 表示 CO<sub>2</sub>，生成物乙烯和水蒸气的物质的量之比为 1∶4，则曲线 a 表示 H<sub>2</sub>O，曲线 c 表示乙烯。<br>②<i>T</i><sub>1</sub> K 时，反应经过 10 min 达到平衡，H<sub>2</sub> 的物质的量为 6 mol，则 <i>v</i>(H<sub>2</sub>) = [(12 - 6) / (2 × 10)] mol·L<sup>-1</sup>·min<sup>-1</sup> = 0.3 mol·L<sup>-1</sup>·min<sup>-1</sup>。<br>③由题给信息知，起始时 CO<sub>2</sub> 浓度为 2 mol·L<sup>-1</sup>，H<sub>2</sub> 的浓度为 6 mol·L<sup>-1</sup>，<i>T</i><sub>1</sub> K 时该反应达平衡时 H<sub>2</sub> 为 6 mol，浓度为 3 mol·L<sup>-1</sup>，列三段式：<br>2CO<sub>2</sub>(g) + 6H<sub>2</sub>(g) ⇌ CH<sub>2</sub>==CH<sub>2</sub>(g) + 4H<sub>2</sub>O(g)<br>起始浓度/(mol·L<sup>-1</sup>)：2 &nbsp; 6 &nbsp; 0 &nbsp; 0<br>变化浓度/(mol·L<sup>-1</sup>)：1 &nbsp; 3 &nbsp; 0.5 &nbsp; 2<br>平衡浓度/(mol·L<sup>-1</sup>)：1 &nbsp; 3 &nbsp; 0.5 &nbsp; 2<br>该反应的平衡常数计算式 <i>K</i> = (2<sup>4</sup> × 0.5) / (3<sup>6</sup> × 1<sup>2</sup>)。<br>（3）①主反应Ⅰ为气体分子数减小的反应，副反应Ⅱ为气体分子数不变的反应，400 ℃ 时，增大压强，主反应Ⅰ平衡正向移动，副反应Ⅱ平衡不移动，CO<sub>2</sub> 的平衡转化率增大，则 <i>p</i><sub>3</sub> &gt; <i>p</i><sub>2</sub> &gt; <i>p</i><sub>1</sub>。<br>②从热力学视角出发，为提高 M 点 CH<sub>2</sub>==CH<sub>2</sub> 的选择性，由于主反应Ⅰ为气体分子数减小的放热反应，低温、高压有利于平衡正向移动，则可调控的最优条件为 a. 温度 320～400 ℃、d. 压强 <i>p</i><sub>2</sub>～<i>p</i><sub>3</sub>。",
+    "crops": [
+      ["p246.jpg", [0.595, 0.098, 0.895, 0.260]],
+      ["p246.jpg", [0.580, 0.562, 0.905, 0.722]]
+    ]
+  },
+  {
+    "code": "双练高考·专题七综合·第1题",
+    "source": "2025·福建福州质检｜高考基础练P086｜解析P113",
+    "question_type": 1,
+    "title": "25 ℃ 时，Cl<sub>2</sub> + H<sub>2</sub> ⇌ 2HCl &nbsp; <i>K</i><sub>1</sub> = 2.57×10<sup>33</sup><br>Br<sub>2</sub> + H<sub>2</sub> ⇌ 2HBr &nbsp; <i>K</i><sub>2</sub> = 1.91×10<sup>19</sup><br>Cl<sub>2</sub> + 2HBr ⇌ 2HCl + Br<sub>2</sub> &nbsp; <i>K</i><sub>3</sub><br>下列有关说法正确的是",
+    "items": [
+      ["A", "HBr 的电子式为 H∶Br"],
+      ["B", "增加氯气浓度，可使 <i>K</i><sub>3</sub> 增大"],
+      ["C", "反应平衡常数关系为 <i>K</i><sub>3</sub> = <i>K</i><sub>1</sub> × <i>K</i><sub>2</sub>"],
+      ["D", "相同条件下，Cl<sub>2</sub> 与 H<sub>2</sub> 反应进行程度较 Br<sub>2</sub> 与 H<sub>2</sub> 的大"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>化学平衡常数等<br>HBr 为共价化合物，电子式中 Br 原子最外层应有 8 个电子（除共用电子对外还有 3 对孤电子对），A 项错误；平衡常数只与温度有关，增加氯气浓度，<i>K</i><sub>3</sub> 不变，B 项错误；根据盖斯定律，由第一个反应 - 第二个反应可得第三个反应，则 <i>K</i><sub>3</sub> = <i>K</i><sub>1</sub>/<i>K</i><sub>2</sub>，C 项错误；Cl<sub>2</sub> 与 H<sub>2</sub> 反应的平衡常数大于 Br<sub>2</sub> 与 H<sub>2</sub> 反应的平衡常数，则相同条件下，Cl<sub>2</sub> 与 H<sub>2</sub> 反应进行程度较 Br<sub>2</sub> 与 H<sub>2</sub> 的大，D 项正确。<br><b>【技巧点拨】</b>根据盖斯定律进行计算时，反应相加减，焓变相加减，平衡常数相乘除。"
+  },
+  {
+    "code": "双练高考·专题七综合·第2题",
+    "source": "2025·广东六校联考｜高考基础练P086｜解析P113",
+    "question_type": 1,
+    "title": "在体积为 1 L 的恒容密闭容器中充入 1 mol CO<sub>2</sub> 和 3 mol H<sub>2</sub>，一定条件下发生反应：CO<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ CH<sub>3</sub>OH(g) + H<sub>2</sub>O(g)。测得 CO<sub>2</sub> 和 CH<sub>3</sub>OH 的浓度随时间变化如图所示。下列说法正确的是",
+    "items": [
+      ["A", "第 9 min 时 <i>v</i><sub>逆</sub>(CH<sub>3</sub>OH) 大于第 3 min 时 <i>v</i><sub>正</sub>(CH<sub>3</sub>OH)"],
+      ["B", "混合气体的密度不再变化时，反应达到平衡状态"],
+      ["C", "平衡时 CO<sub>2</sub> 的转化率为 75%"],
+      ["D", "平衡后充入惰性气体，平衡正向移动"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>以 CO<sub>2</sub> 和 H<sub>2</sub> 合成 CH<sub>3</sub>OH 为载体考查化学反应速率和化学平衡<br>反应达平衡前 <i>v</i><sub>正</sub> &gt; <i>v</i><sub>逆</sub>，结合图像可知，反应在第 10 min 时达到平衡，则第 9 min 时 <i>v</i><sub>逆</sub>(CH<sub>3</sub>OH) &lt; <i>v</i><sub>正</sub>(CH<sub>3</sub>OH)，随着反应进行，反应物浓度减小，<i>v</i><sub>正</sub>(CH<sub>3</sub>OH) 逐渐减小，则第 9 min 时 <i>v</i><sub>正</sub>(CH<sub>3</sub>OH) 小于第 3 min 时 <i>v</i><sub>正</sub>(CH<sub>3</sub>OH)，故第 9 min 时 <i>v</i><sub>逆</sub>(CH<sub>3</sub>OH) 小于第 3 min 时 <i>v</i><sub>正</sub>(CH<sub>3</sub>OH)，A 项错误；反应体系全为气体，气体质量始终不变，容器容积不变，则混合气体密度始终不变，故混合气体的密度不再变化时，不能说明反应达到平衡，B 项错误；平衡时 CO<sub>2</sub> 的物质的量为 0.25 mol，则平衡时 CO<sub>2</sub> 的转化率为 [(1 mol - 0.25 mol) / 1 mol] × 100% = 75%，C 项正确；恒容条件下，反应达平衡后充入惰性气体，各物质的浓度不变，平衡不移动，D 项错误。",
+    "crop": ["p247.jpg", [0.155, 0.428, 0.425, 0.565]]
+  },
+  {
+    "code": "双练高考·专题七综合·第3题",
+    "source": "2024·浙江卷6月·11｜高考基础练P086｜解析P113",
+    "question_type": 1,
+    "title": "二氧化碳氧化乙烷制备乙烯，主要发生如下两个反应：<br>Ⅰ. C<sub>2</sub>H<sub>6</sub>(g) + CO<sub>2</sub>(g) ⇌ C<sub>2</sub>H<sub>4</sub>(g) + CO(g) + H<sub>2</sub>O(g) &nbsp; Δ<i>H</i><sub>1</sub> &gt; 0<br>Ⅱ. C<sub>2</sub>H<sub>6</sub>(g) + 2CO<sub>2</sub>(g) ⇌ 4CO(g) + 3H<sub>2</sub>(g) &nbsp; Δ<i>H</i><sub>2</sub> &gt; 0<br>向容积为 10 L 的密闭容器中投入 2 mol C<sub>2</sub>H<sub>6</sub> 和 3 mol CO<sub>2</sub>，不同温度下，测得 5 min 时（反应均未平衡）的相关数据如表。<br><table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;text-align:center;\"><tr><th>温度/℃</th><td>400</td><td>500</td><td>600</td></tr><tr><th>乙烷转化率/%</th><td>2.2</td><td>9.0</td><td>17.8</td></tr><tr><th>乙烯选择性/%</th><td>92.6</td><td>80.0</td><td>61.8</td></tr></table>注：乙烯选择性 = (转化为乙烯的乙烷的物质的量 / 转化的乙烷的总物质的量) × 100%<br>下列说法不正确的是",
+    "items": [
+      ["A", "反应活化能：Ⅰ &lt; Ⅱ"],
+      ["B", "500 ℃ 时，0～5 min 反应Ⅰ的平均速率为 <i>v</i>(C<sub>2</sub>H<sub>4</sub>) = 2.88×10<sup>-3</sup> mol·L<sup>-1</sup>·min<sup>-1</sup>"],
+      ["C", "其他条件不变，平衡后及时移除 H<sub>2</sub>O(g)，可提高乙烯的产率"],
+      ["D", "其他条件不变，增大投料比 [<i>n</i>(C<sub>2</sub>H<sub>6</sub>)/<i>n</i>(CO<sub>2</sub>)] 投料，平衡后可提高乙烷转化率"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>以制备乙烯为载体考查活化能、反应速率计算、平衡移动<br>因为相同温度下，乙烯的选择性高于 CO 的选择性，故生成乙烯的反应速率快，活化能小，A 正确；500 ℃ 时 Δ<i>n</i>(C<sub>2</sub>H<sub>4</sub>) = 9.0% × 80.0% × 2 mol = 0.144 mol，<i>v</i>(C<sub>2</sub>H<sub>4</sub>) = 0.144 mol / (10 L × 5 min) = 2.88×10<sup>-3</sup> mol·L<sup>-1</sup>·min<sup>-1</sup>，B 正确；平衡后及时移除 H<sub>2</sub>O(g)，促进反应Ⅰ平衡正向移动，能提高乙烯的产率，C 正确；增大投料比 [<i>n</i>(C<sub>2</sub>H<sub>6</sub>)/<i>n</i>(CO<sub>2</sub>)] 时，相当于增大 C<sub>2</sub>H<sub>6</sub> 的量，乙烷的平衡转化率降低，而 CO<sub>2</sub> 的平衡转化率升高，D 错误。"
+  },
+  {
+    "code": "双练高考·专题七综合·第4题",
+    "source": "2024·江苏卷·13｜高考基础练P086｜解析P113",
+    "question_type": 1,
+    "title": "二氧化碳加氢制甲醇过程中的主要反应（忽略其他副反应）为：<br>①CO<sub>2</sub>(g) + H<sub>2</sub>(g) === CO(g) + H<sub>2</sub>O(g) &nbsp; Δ<i>H</i><sub>1</sub> = +41.2 kJ·mol<sup>-1</sup><br>②CO(g) + 2H<sub>2</sub>(g) === CH<sub>3</sub>OH(g) &nbsp; Δ<i>H</i><sub>2</sub><br>225 ℃、8×10<sup>6</sup> Pa 下，将一定比例 CO<sub>2</sub>、H<sub>2</sub> 混合气匀速通过装有催化剂的绝热反应管。装置及 <i>L</i><sub>1</sub>、<i>L</i><sub>2</sub>、<i>L</i><sub>3</sub>…位点处（相邻位点距离相同）的气体温度、CO 和 CH<sub>3</sub>OH 的体积分数如图所示。下列说法正确的是",
+    "items": [
+      ["A", "<i>L</i><sub>4</sub> 处与 <i>L</i><sub>5</sub> 处反应①的平衡常数 <i>K</i> 相等"],
+      ["B", "反应②的焓变 Δ<i>H</i><sub>2</sub> &gt; 0"],
+      ["C", "<i>L</i><sub>6</sub> 处的 H<sub>2</sub>O 的体积分数大于 <i>L</i><sub>5</sub> 处"],
+      ["D", "混合气从起始到通过 <i>L</i><sub>1</sub> 处，CO 的生成速率小于 CH<sub>3</sub>OH 的生成速率"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>双纵轴图像的分析等<br>图中白圈标记的曲线代表气体温度，<i>L</i><sub>4</sub> 处与 <i>L</i><sub>5</sub> 处对应的温度不同，平衡常数只与温度有关，故 <i>L</i><sub>4</sub> 处与 <i>L</i><sub>5</sub> 处反应①的平衡常数不同，A 错误；由图可知，随着气体在绝热反应管中前进，气体温度不断升高，说明有热量放出，而反应① Δ<i>H</i><sub>1</sub> &gt; 0，故反应② Δ<i>H</i><sub>2</sub> &lt; 0，B 错误；从 <i>L</i><sub>5</sub> 到 <i>L</i><sub>6</sub>，甲醇的体积分数逐渐增加，说明反应②在向右进行，反应②消耗 CO，而 CO 体积分数没有明显变化，说明反应①也在向右进行，反应①为气体分子数不变的反应，其向右进行时，<i>n</i>(H<sub>2</sub>O) 增大，反应②为气体分子数减小的反应，且没有 H<sub>2</sub>O 的消耗与生成，故 <i>n</i><sub>总</sub> 减小而 <i>n</i>(H<sub>2</sub>O) 增加，即 H<sub>2</sub>O 的体积分数会增大，故 <i>L</i><sub>6</sub> 处的 H<sub>2</sub>O 的体积分数大于 <i>L</i><sub>5</sub> 处，C 正确；<i>L</i><sub>1</sub> 处，CO 的体积分数大于 CH<sub>3</sub>OH，说明生成的 CO 的物质的量大于 CH<sub>3</sub>OH，两者反应时间相同，说明 CO 的生成速率大于 CH<sub>3</sub>OH 的生成速率，D 错误。",
+    "crops": [
+      ["p247.jpg", [0.560, 0.578, 0.900, 0.658]],
+      ["p247.jpg", [0.555, 0.660, 0.940, 0.838]]
+    ]
+  },
+  {
+    "code": "双练高考·专题七综合·第5题",
+    "source": "2025·山东潍坊调研｜高考基础练P087｜解析P113",
+    "question_type": 5,
+    "title": "（12分）环氧丙醇（GLD）常用作树脂改性剂，在液相有机体系中，可通过碳酸二甲酯（DMC，(CH<sub>3</sub>O)<sub>2</sub>CO）和丙三醇（GL，HOCH<sub>2</sub>CH(OH)CH<sub>2</sub>OH）制得，体系中同时存在如下反应（GC 为碳酸甘油酯）：<br>反应Ⅰ：DMC(l) + GL(l) ⇌ GC(l) + 2CH<sub>3</sub>OH(l) &nbsp; Δ<i>H</i><sub>1</sub> &lt; 0<br>反应Ⅱ：GC(l) ⇌ GLD(l) + CO<sub>2</sub>(g) &nbsp; Δ<i>H</i><sub>2</sub> &gt; 0<br>反应Ⅲ：DMC(l) + GL(l) ⇌ GLD(l) + 2CH<sub>3</sub>OH(l) + CO<sub>2</sub>(g) &nbsp; Δ<i>H</i><sub>3</sub> &lt; 0<br>已知：①在敞口容器中 CO<sub>2</sub> 的分压为 40 Pa；<br>②对于物质状态不同的多相反应，如在溶剂 E(l) 中发生的反应 A(l) + B(g) ⇌ D(l)，其平衡常数表达式可表示为 <i>K</i> = <i>x</i>(D) / [<i>x</i>(A)·<i>p</i>(B)] [<i>p</i> 为气体分压，<i>x</i> 为液相体系中物质的摩尔分数：<i>x</i>(A) + <i>x</i>(D) + <i>x</i>(E) = 1]。<br>（1）反应Ⅰ、Ⅱ、Ⅲ的 Δ<i>H</i> 随温度 <i>T</i> 的变化如图甲（见附图 1）所示，表示反应Ⅱ的 Δ<i>H</i> 随温度 <i>T</i> 的变化曲线为________（填“a”“b”或“c”），<i>T</i><sub>3</sub> ℃ 下 b 曲线上 M 点的纵坐标值为________。<br>（2）<i>T</i><sub>3</sub> ℃ 时，反应达平衡后再注入惰性溶剂 CCl<sub>4</sub> 稀释，<i>W</i> 表示体系中加入 CCl<sub>4</sub> 的物质的量与反应物总物质的量的比值。实验测定 <i>W</i> 不同时，DMC 的平衡转化率随温度的变化关系如图乙（见附图 2）所示。<i>W</i> 由大到小的顺序是________；在不同催化剂下，反应相同时间 DMC 的转化率随温度变化的关系如图丙（见附图 3），图中 a、b、c、d 四点，可能是图乙测绘时选取的点是________。<br>（3）<i>T</i><sub>3</sub> ℃ 时，向敞口容器中加入 1.0 mol CCl<sub>4</sub>、1.0 mol DMC 和 1.0 mol GL，发生上述反应，达平衡时，测得 <i>x</i>(GLD) = 10%，反应Ⅱ的平衡常数 <i>K</i><sub>2</sub> = 40 Pa，此时 GLD 的物质的量为________ mol，反应Ⅲ的平衡常数 <i>K</i><sub>3</sub> = ________ Pa。",
+    "items": [],
+    "correct": "（每空2分）<br>（1）a；-2.92<br>（2）<i>W</i><sub>1</sub> &gt; <i>W</i><sub>2</sub> &gt; <i>W</i><sub>3</sub>；b、d<br>（3）0.375；144",
+    "analyze": "<b>【命题意图】</b>考查平衡图像分析、平衡常数计算等。<br><b>【解题思路】</b>（1）对比反应Ⅰ、Ⅱ、Ⅲ的物质转化关系，可得反应Ⅰ + 反应Ⅱ = 反应Ⅲ，由盖斯定律可知，Δ<i>H</i><sub>2</sub> = Δ<i>H</i><sub>3</sub> - Δ<i>H</i><sub>1</sub>，又 Δ<i>H</i><sub>1</sub> &lt; 0、Δ<i>H</i><sub>2</sub> &gt; 0，则由 <i>T</i><sub>2</sub> ℃ 时曲线 a、b、c 对应的数据关系可知，a 代表反应Ⅱ的 Δ<i>H</i> 随温度的变化曲线，b 代表反应Ⅲ的 Δ<i>H</i> 随温度的变化曲线，c 代表反应Ⅰ的 Δ<i>H</i> 随温度的变化曲线，则 <i>T</i><sub>3</sub> ℃ 下 b 曲线上 M 点的纵坐标值为 8.88 + (-11.80) = -2.92。<br>（2）<i>T</i><sub>3</sub> ℃ 时，反应达平衡后再注入惰性溶剂 CCl<sub>4</sub> 稀释，反应物和生成物的浓度均降低，平衡向总物质的量增大的方向（正反应方向）移动，反应物的平衡转化率增大，则越稀释，转化率越大，故 <i>W</i><sub>1</sub> &gt; <i>W</i><sub>2</sub> &gt; <i>W</i><sub>3</sub>。反应Ⅲ为放热反应，升温反应物转化率降低，而温度较低时，反应物转化率升高是因为反应未达到平衡状态，即 a、c 两点反应未达到平衡状态，b、d 两点达到平衡状态，而图乙为 DMC 的平衡转化率随温度的变化关系图，故图乙测绘时选取的点可能是 b、d。<br>（3）由已知②可知反应Ⅱ的平衡常数 <i>K</i><sub>2</sub> = <i>p</i>(CO<sub>2</sub>) × [<i>x</i>(GLD)/<i>x</i>(GC)] = 40 Pa，敞口容器中 <i>p</i>(CO<sub>2</sub>) = 40 Pa，平衡时 <i>x</i>(GLD) = 10%，故 <i>x</i>(GC) = 10%。设反应Ⅰ达到平衡时转化 <i>a</i> mol DMC，反应Ⅱ达到平衡时转化 <i>b</i> mol GC，由此列关系式：<br>反应Ⅰ &nbsp; DMC(l) + GL(l) ⇌ GC(l) + 2CH<sub>3</sub>OH(l)<br>起始量/mol：1 &nbsp; 1 &nbsp; 0 &nbsp; 0<br>转化量/mol：<i>a</i> &nbsp; <i>a</i> &nbsp; <i>a</i> &nbsp; 2<i>a</i><br>反应Ⅱ &nbsp; GC(l) ⇌ GLD(l) + CO<sub>2</sub>(g)<br>转化量/mol：<i>b</i> &nbsp; <i>b</i> &nbsp; <i>b</i><br>平衡量/mol：<i>a</i> - <i>b</i> &nbsp; <i>b</i> &nbsp; <i>b</i><br>体系中液体的总物质的量为 [(1 - <i>a</i>) + (1 - <i>a</i>) + (<i>a</i> - <i>b</i>) + 2<i>a</i> + <i>b</i> + 1] mol = (3 + <i>a</i>) mol（易错点：容易漏加 1 mol CCl<sub>4</sub>），因 <i>x</i>(GLD) = <i>x</i>(GC) = 10%，则 <i>a</i> - <i>b</i> = <i>b</i>，即 <i>a</i> = 2<i>b</i>，则 <i>b</i> / (3 + 2<i>b</i>) = 10%，解得 <i>b</i> = 0.375，即 GLD 的物质的量为 0.375 mol。液体总物质的量为 3.75 mol，<i>x</i>(DMC) = <i>x</i>(GL) = (0.25/3.75) × 100%，<i>x</i>(CH<sub>3</sub>OH) = (1.5/3.75) × 100%，则反应Ⅲ的平衡常数 <i>K</i><sub>3</sub> = [<i>p</i>(CO<sub>2</sub>)·<i>x</i><sup>2</sup>(CH<sub>3</sub>OH)·<i>x</i>(GLD)] / [<i>x</i>(DMC)·<i>x</i>(GL)] = 144 Pa。",
+    "crops": [
+      ["p248.jpg", [0.105, 0.748, 0.435, 0.918]],
+      ["p248.jpg", [0.708, 0.054, 0.950, 0.198]],
+      ["p248.jpg", [0.592, 0.275, 0.880, 0.415]]
+    ]
+  },
+  {
+    "code": "双练高考·专题七综合·第6题",
+    "source": "2025·江西南昌摸底｜高考基础练P087-P088｜解析P113-P114",
+    "question_type": 5,
+    "title": "（14分）异丁烯是一种重要的有机化工原料，广泛用于合成橡胶等精细化学品，可通过甲基叔丁基醚裂解制得，相关反应如下。<br>反应Ⅰ：CH<sub>3</sub>OC(CH<sub>3</sub>)<sub>3</sub>(g) ⇌ CH<sub>2</sub>==C(CH<sub>3</sub>)<sub>2</sub>(g) + CH<sub>3</sub>OH(g) &nbsp; Δ<i>H</i><sub>1</sub>；<br>反应Ⅱ：2CH<sub>3</sub>OH(g) ⇌ CH<sub>3</sub>OCH<sub>3</sub>(g) + H<sub>2</sub>O(g) &nbsp; Δ<i>H</i><sub>2</sub>。<br>（1）已知 CH<sub>3</sub>OC(CH<sub>3</sub>)<sub>3</sub>(g)、CH<sub>2</sub>==C(CH<sub>3</sub>)<sub>2</sub>(g)、CH<sub>3</sub>OH(g) 的相对能量分别为 -58.2 kJ·mol<sup>-1</sup>、159.5 kJ·mol<sup>-1</sup>、-150.6 kJ·mol<sup>-1</sup>，则 Δ<i>H</i><sub>1</sub> = ________ kJ·mol<sup>-1</sup>。<br>（2）关于甲基叔丁基醚裂解制异丁烯，下列说法正确的是________（填标号）。<br>A. 升高温度能提高甲基叔丁基醚的转化速率<br>B. 反应Ⅰ在低温条件下能正向自发进行<br>C. 使用催化剂，可以提高甲基叔丁基醚的转化率<br>D. 恒压下，通入 N<sub>2</sub> 能提高异丁烯的平衡产率<br>（3）反应Ⅰ和反应Ⅱ的 lg <i>K</i> 随温度（<i>T</i>）的变化关系如图甲（见附图 1），升高温度后反应Ⅰ和反应Ⅱ的化学平衡常数变化量分别为 Δ<i>K</i><sub>1</sub> 和 Δ<i>K</i><sub>2</sub>，则 |Δ<i>K</i><sub>1</sub>/Δ<i>K</i><sub>2</sub>| ________ 1（填“&gt;”“&lt;”或“=”）。<br>（4）在异丁烯中引入水蒸气，一定条件下会发生如下两个反应。<br>反应Ⅲ：CH<sub>2</sub>==C(CH<sub>3</sub>)<sub>2</sub>(g) + H<sub>2</sub>O(g) ⇌ (CH<sub>3</sub>)<sub>3</sub>COH(g)（主反应）<br>反应Ⅳ：2CH<sub>2</sub>==C(CH<sub>3</sub>)<sub>2</sub>(g) ⇌ (CH<sub>3</sub>)<sub>3</sub>CCH==C(CH<sub>3</sub>)<sub>2</sub>(g)（副反应）<br>分别在不同压强下，以不同 <i>n</i><sub>水</sub>∶<i>n</i><sub>异丁烯</sub> 投料，测定异丁烯的平衡转化率随温度升高的变化关系，所得结果如图乙、丙（见附图 2、附图 3）所示。<br>①两图反应时的压强分别为 100 kPa 和 200 kPa，压强为 100 kPa 的是图________（填“乙”或“丙”）。<br>②图中 <i>n</i><sub>水</sub>∶<i>n</i><sub>异丁烯</sub> 由大到小的顺序为________（填序号）。<br>③图丙中，b 点时，H<sub>2</sub>O 的物质的量分数为 0.5，则 H<sub>2</sub>O 的转化率为________；该温度时，反应Ⅲ的平衡常数 <i>K</i><sub>p</sub> = ________ kPa<sup>-1</sup>。",
+    "items": [],
+    "correct": "（每空2分）<br>（1）+67.1<br>（2）AD<br>（3）&gt;<br>（4）①乙 &nbsp; ②A &gt; B &gt; C &nbsp; ③20%；0.005（或 5×10<sup>-3</sup>）",
+    "analyze": "<b>【命题意图】</b>考查反应热计算、化学平衡图像分析、化学平衡移动原理、化学平衡常数计算。<br><b>【解题思路】</b>（1）根据 Δ<i>H</i> = 生成物总能量 - 反应物总能量，知 Δ<i>H</i><sub>1</sub> = (159.5 kJ·mol<sup>-1</sup> - 150.6 kJ·mol<sup>-1</sup>) - (-58.2 kJ·mol<sup>-1</sup>) = +67.1 kJ·mol<sup>-1</sup>。<br>（2）升高温度，反应速率加快，可以提高甲基叔丁基醚的转化速率，A 项正确；反应Ⅰ的 Δ<i>H</i> &gt; 0、Δ<i>S</i> &gt; 0，高温条件下 Δ<i>H</i> - <i>T</i>Δ<i>S</i> &lt; 0，反应正向自发进行，B 项错误；催化剂不影响平衡移动，不能提高甲基叔丁基醚的转化率，C 项错误；恒压下通入 N<sub>2</sub>，反应向气体分子数增大的方向进行，即反应Ⅰ的平衡正向移动，可以提高异丁烯的平衡产率，D 项正确。<br>（3）Δ<i>H</i><sub>1</sub> = +67.1 kJ·mol<sup>-1</sup>，升高温度，反应Ⅰ的平衡正向移动，平衡常数增大，则上升的曲线代表反应Ⅰ的 lg <i>K</i> 随温度的变化关系，下降的曲线代表反应Ⅱ的 lg <i>K</i> 随温度的变化关系，结合图像，升高温度，反应Ⅱ的平衡常数减小，由题图知，升高温度，反应Ⅰ的平衡常数增大的幅度大于反应Ⅱ的平衡常数减小的幅度，则 |Δ<i>K</i><sub>1</sub>/Δ<i>K</i><sub>2</sub>| &gt; 1。<br>（4）①温度不变时，增大压强，主反应和副反应的平衡均正向移动，异丁烯的平衡转化率均增大，故压强为 100 kPa 的是图乙，压强为 200 kPa 的是图丙。<br>②温度和压强不变时，增大 <i>n</i><sub>水</sub>∶<i>n</i><sub>异丁烯</sub>，主反应的平衡正向移动，异丁烯的平衡转化率增大，则 <i>n</i><sub>水</sub>∶<i>n</i><sub>异丁烯</sub> 由大到小的顺序为 A &gt; B &gt; C。<br>③图丙中，b 点对应投料 <i>n</i><sub>水</sub>∶<i>n</i><sub>异丁烯</sub> = 1∶1，压强为 200 kPa，异丁烯的平衡转化率为 60%，H<sub>2</sub>O 的物质的量分数为 0.5，设起始时水、异丁烯均为 1 mol，反应Ⅲ转化了 <i>x</i> mol 异丁烯，反应Ⅳ转化了 <i>y</i> mol 异丁烯，由此列关系式：<br>反应Ⅲ &nbsp; CH<sub>2</sub>==C(CH<sub>3</sub>)<sub>2</sub> + H<sub>2</sub>O ⇌ (CH<sub>3</sub>)<sub>3</sub>COH（起始量/mol：1、1、0；转化量/mol：<i>x</i>、<i>x</i>、<i>x</i>）<br>反应Ⅳ &nbsp; 2CH<sub>2</sub>==C(CH<sub>3</sub>)<sub>2</sub> ⇌ (CH<sub>3</sub>)<sub>3</sub>CCH==C(CH<sub>3</sub>)<sub>2</sub>（转化量/mol：<i>y</i>、0.5<i>y</i>；平衡量/mol：0.4、0.5<i>y</i>）<br>则 1 - (<i>x</i> + <i>y</i>) = 0.4，平衡时气体总物质的量为 (0.4 + 1 - <i>x</i> + <i>x</i> + 0.5<i>y</i>) mol = (1.4 + 0.5<i>y</i>) mol，H<sub>2</sub>O 的物质的量分数为 (1 - <i>x</i>) / (1.4 + 0.5<i>y</i>) = 0.5，解得 <i>x</i> = 0.2，<i>y</i> = 0.4，H<sub>2</sub>O 的转化率为 (0.2 mol / 1 mol) × 100% = 20%，反应Ⅲ的平衡常数 <i>K</i><sub>p</sub> = [200 × (0.2/1.6)] / [200 × (0.4/1.6) × 200 × (0.8/1.6)] kPa<sup>-1</sup> = 0.005 kPa<sup>-1</sup>。",
+    "crops": [
+      ["p249.jpg", [0.115, 0.048, 0.460, 0.238]],
+      ["p249.jpg", [0.125, 0.438, 0.455, 0.625]],
+      ["p249.jpg", [0.125, 0.626, 0.455, 0.818]]
+    ]
+  },
+  {
+    "code": "双练高考·专题七综合·第7题",
+    "source": "2024·山东卷·20｜高考基础练P088｜解析P114",
+    "question_type": 5,
+    "title": "（12分）水煤气是 H<sub>2</sub> 的主要来源，研究 CaO 对 C - H<sub>2</sub>O 体系制 H<sub>2</sub> 的影响，涉及主要反应如下：<br>C(s) + H<sub>2</sub>O(g) ⇌ CO(g) + H<sub>2</sub>(g)（Ⅰ） &nbsp; Δ<i>H</i><sub>1</sub> &gt; 0<br>CO(g) + H<sub>2</sub>O(g) ⇌ CO<sub>2</sub>(g) + H<sub>2</sub>(g)（Ⅱ） &nbsp; Δ<i>H</i><sub>2</sub> &lt; 0<br>CaO(s) + CO<sub>2</sub>(g) ⇌ CaCO<sub>3</sub>(s)（Ⅲ） &nbsp; Δ<i>H</i><sub>3</sub> &lt; 0<br>回答下列问题：<br>（1）C(s) + CaO(s) + 2H<sub>2</sub>O(g) ⇌ CaCO<sub>3</sub>(s) + 2H<sub>2</sub>(g) 的焓变 Δ<i>H</i> = ________（用代数式表示）。<br>（2）压力 <i>p</i> 下，C - H<sub>2</sub>O - CaO 体系达平衡后，图示温度范围内 C(s) 已完全反应，CaCO<sub>3</sub>(s) 在 <i>T</i><sub>1</sub> 温度时完全分解。气相中 CO、CO<sub>2</sub> 和 H<sub>2</sub> 摩尔分数随温度的变化关系如图所示，则 a 线对应物种为________（填化学式）。当温度高于 <i>T</i><sub>1</sub> 时，随温度升高 c 线对应物种摩尔分数逐渐降低的原因是________。<br>（3）压力 <i>p</i> 下、温度为 <i>T</i><sub>0</sub> 时，图示三种气体的摩尔分数分别为 0.50、0.15、0.05，则反应 CO(g) + H<sub>2</sub>O(g) ⇌ CO<sub>2</sub>(g) + H<sub>2</sub>(g) 的平衡常数 <i>K</i><sub>p</sub> = ________；此时气体总物质的量为 4.0 mol，则 CaCO<sub>3</sub>(s) 的物质的量为________ mol；若向平衡体系中通入少量 CO<sub>2</sub>(g)，重新达平衡后，分压 <i>p</i>(CO<sub>2</sub>) 将________（填“增大”“减小”或“不变”），<i>p</i>(CO) 将________（填“增大”“减小”或“不变”）。",
+    "items": [],
+    "correct": "（除标明外，每空2分）<br>（1）Δ<i>H</i><sub>1</sub> + Δ<i>H</i><sub>2</sub> + Δ<i>H</i><sub>3</sub>（1分）<br>（2）H<sub>2</sub>；反应Ⅱ为放热反应，升高温度，平衡逆向移动<br>（3）5/9（1分）；0.5；不变；不变",
+    "analyze": "<b>【命题意图】</b>考查焓变、平衡图像分析、平衡常数计算等。<br><b>【解题思路】</b>（1）根据盖斯定律，由Ⅰ + Ⅱ + Ⅲ得目标反应，则 Δ<i>H</i> = Δ<i>H</i><sub>1</sub> + Δ<i>H</i><sub>2</sub> + Δ<i>H</i><sub>3</sub>。<br>（2）根据图示温度范围内 C 已完全反应，当温度为 <i>T</i><sub>1</sub> 时，CaCO<sub>3</sub> 完全分解，知温度低于 <i>T</i><sub>1</sub> 时，体系中存在反应Ⅱ和Ⅲ，反应Ⅱ和Ⅲ均是放热反应，升高温度，平衡均逆向移动，则体系中 CO 的摩尔分数增大，H<sub>2</sub> 的摩尔分数减小；温度高于 <i>T</i><sub>1</sub> 时，体系中只存在反应Ⅱ，该反应为放热反应，升高温度，平衡逆向移动，故 <i>T</i><sub>1</sub> 后 H<sub>2</sub>、CO<sub>2</sub> 的摩尔分数均减小，CO 的摩尔分数增大，故 a 表示 H<sub>2</sub>，b 表示 CO，c 表示 CO<sub>2</sub>。<br>（3）由上述分析知，<i>T</i><sub>0</sub> 时体系中存在反应Ⅱ、Ⅲ，体系中的气体有 CO、H<sub>2</sub>O、H<sub>2</sub>、CO<sub>2</sub>，由题图知，此时 CO、H<sub>2</sub>、CO<sub>2</sub> 的摩尔分数分别为 0.15、0.50、0.05，则 H<sub>2</sub>O 的摩尔分数为 1 - 0.50 - 0.15 - 0.05 = 0.30，故该反应的平衡常数 <i>K</i><sub>p</sub> = (0.50<i>p</i> × 0.05<i>p</i>) / (0.15<i>p</i> × 0.30<i>p</i>) = 5/9。根据气体总物质的量为 4.0 mol 知，平衡时 <i>n</i>(CO) = 0.15 × 4.0 mol = 0.6 mol，<i>n</i>(H<sub>2</sub>) = 0.50 × 4.0 mol = 2 mol，<i>n</i>(CO<sub>2</sub>) = 0.05 × 4.0 mol = 0.2 mol，在图示温度范围内，C 已完全反应，设起始加入 <i>x</i> mol C、<i>y</i> mol H<sub>2</sub>O，反应Ⅱ中转化的 CO 为 <i>a</i> mol，反应Ⅲ中转化的 CO<sub>2</sub> 为 <i>b</i> mol，则存在：<br>C(s) + H<sub>2</sub>O(g) ⇌ CO(g) + H<sub>2</sub>(g)（起始量/mol：<i>x</i>、<i>y</i>、0、0；转化量/mol：<i>x</i>、<i>x</i>、<i>x</i>、<i>x</i>）<br>CO(g) + H<sub>2</sub>O(g) ⇌ CO<sub>2</sub>(g) + H<sub>2</sub>(g)（转化量/mol：<i>a</i>、<i>a</i>、<i>a</i>、<i>a</i>）<br>CaO(s) + CO<sub>2</sub>(g) ⇌ CaCO<sub>3</sub>(s)（转化量/mol：<i>b</i>、<i>b</i>）<br>平衡时，<i>n</i>(CO) = (<i>x</i> - <i>a</i>) mol，<i>n</i>(H<sub>2</sub>) = (<i>x</i> + <i>a</i>) mol，<i>n</i>(CO<sub>2</sub>) = (<i>a</i> - <i>b</i>) mol，则 <i>x</i> - <i>a</i> = 0.6，<i>x</i> + <i>a</i> = 2，<i>a</i> - <i>b</i> = 0.2，联立解得 <i>x</i> = 1.3，<i>a</i> = 0.7，<i>b</i> = 0.5，即 <i>n</i>(CaCO<sub>3</sub>) = 0.5 mol。根据反应Ⅲ的平衡常数 <i>K</i><sub>p</sub> = 1/<i>p</i>(CO<sub>2</sub>) 及平衡常数只与温度有关知，重新平衡时，体系中 <i>p</i>(CO<sub>2</sub>) 不变。温度不变，平衡常数不变，根据 <i>p</i><sup>2</sup>(H<sub>2</sub>)/<i>p</i><sup>2</sup>(H<sub>2</sub>O) = <i>K</i><sub>1</sub>·<i>K</i><sub>2</sub>·<i>K</i><sub>3</sub>、<i>K</i><sub>2</sub> = <i>p</i>(H<sub>2</sub>) / [<i>K</i><sub>3</sub>·<i>p</i>(CO)·<i>p</i>(H<sub>2</sub>O)] 知，<i>p</i>(CO) 也保持不变。",
+    "crop": ["p249.jpg", [0.578, 0.560, 0.930, 0.732]]
+  },
+  {
+    "code": "双练高考·考点22·第1题",
+    "source": "2025·贵州六校联考｜高考基础练P089｜解析P114",
+    "question_type": 1,
+    "title": "以下能说明 H<sub>2</sub>A 在水溶液中电离情况为 H<sub>2</sub>A === H<sup>+</sup> + HA<sup>-</sup>、HA<sup>-</sup> ⇌ H<sup>+</sup> + A<sup>2-</sup> 的是",
+    "items": [
+      ["A", "0.05 mol·L<sup>-1</sup> H<sub>2</sub>A 溶液 pH = 1"],
+      ["B", "NaHA 溶液中无 H<sub>2</sub>A 分子"],
+      ["C", "Na<sub>2</sub>A 溶液中 <i>c</i>(OH<sup>-</sup>) = <i>c</i>(H<sup>+</sup>) + <i>c</i>(HA<sup>-</sup>)"],
+      ["D", "NaHA 溶液呈酸性"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>H<sub>2</sub>A 在水溶液中电离情况的判断<br><b>【解题关键】</b>根据 H<sub>2</sub>A 在水溶液中电离情况为 H<sub>2</sub>A === H<sup>+</sup> + HA<sup>-</sup>、HA<sup>-</sup> ⇌ H<sup>+</sup> + A<sup>2-</sup> 可知，第一步全部电离，第二步部分电离。<br>常温下，若 0.05 mol·L<sup>-1</sup> H<sub>2</sub>A 溶液第一步完全电离，则第一步电离出的 H<sup>+</sup> 浓度为 0.05 mol·L<sup>-1</sup>，若第二步只能部分电离出 H<sup>+</sup>，则溶液中 H<sup>+</sup> 总浓度小于 0.1 mol·L<sup>-1</sup>，溶液的 pH 大于 1，A 项错误；若 NaHA 溶液中无 H<sub>2</sub>A 分子，说明 HA<sup>-</sup> 不会发生水解，但无法说明 HA<sup>-</sup> 的电离情况，B 项错误；Na<sub>2</sub>A 溶液中，当存在 A<sup>2-</sup> + H<sub>2</sub>O ⇌ HA<sup>-</sup> + OH<sup>-</sup>，不存在 HA<sup>-</sup> + H<sub>2</sub>O ⇌ H<sub>2</sub>A + OH<sup>-</sup> 时，根据质子守恒可得 <i>c</i>(OH<sup>-</sup>) = <i>c</i>(H<sup>+</sup>) + <i>c</i>(HA<sup>-</sup>)，说明 H<sub>2</sub>A 第一步完全电离，第二步部分电离，C 项正确；NaHA 溶液呈酸性，若 HA<sup>-</sup> 只存在电离，则溶液为酸性，若既有 HA<sup>-</sup> 电离又有 HA<sup>-</sup> 水解，且电离程度大于水解程度，则溶液也为酸性，无法说明 H<sub>2</sub>A 的电离情况，D 项错误。"
+  },
+  {
+    "code": "双练高考·考点22·第2题",
+    "source": "2025·重庆联考｜高考基础练P089｜解析P114",
+    "question_type": 1,
+    "title": "乳酸是一种重要的化工原料，可用于制备聚乳酸（PLA）生物可降解性塑料。已知常温下，乳酸的电离常数 <i>K</i><sub>a</sub> = 1.4×10<sup>-4</sup>。下列有关说法正确的是",
+    "items": [
+      ["A", "乳酸稀溶液加少量水稀释的过程中，溶液中 <i>c</i>(OH<sup>-</sup>) 减小"],
+      ["B", "在乳酸稀溶液中滴加少量盐酸，乳酸的电离平衡逆向移动，<i>c</i>(H<sup>+</sup>) 变小"],
+      ["C", "恒温下，在乳酸稀溶液中滴加少量 NaOH 溶液，乳酸的电离常数 <i>K</i><sub>a</sub> &gt; 1.4×10<sup>-4</sup>"],
+      ["D", "常温下，体积为 10 mL pH = 3 的醋酸溶液和乳酸溶液分别加水稀释至 1 000 mL，若稀释后溶液的 pH：醋酸 &lt; 乳酸，则电离常数：醋酸 &lt; 乳酸"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>乳酸的电离平衡<br>常温下，乳酸在水溶液中存在电离平衡，生成 H<sup>+</sup>，加水稀释，<i>c</i>(H<sup>+</sup>) 减小，则 <i>c</i>(OH<sup>-</sup>) 增大，A 项错误；在乳酸稀溶液中滴加少量盐酸，<i>c</i>(H<sup>+</sup>) 增大，乳酸的电离平衡逆向移动，B 项错误；温度不变，电离常数不变，C 项错误；弱酸越弱，<i>K</i><sub>a</sub> 越小，相同 pH 的酸的浓度越大，稀释相同倍数后，越弱的酸溶液电离出的 H<sup>+</sup> 越多，pH 越小，D 项正确。<br><b>【技巧点拨】</b>对 D 项可采用“熟悉物质类比法”分析，如采用盐酸和醋酸，后者电离平衡常数小，等体积、等 pH 的盐酸和醋酸，后者浓度大，稀释相同倍数后，前者 pH 大。"
+  },
+  {
+    "code": "双练高考·考点22·第3题",
+    "source": "2025·安徽江南十校检测｜高考基础练P089｜解析P114",
+    "question_type": 1,
+    "title": "已知：25 ℃ 时有关弱酸的电离平衡常数如表所示。<br><table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;text-align:center;\"><tr><th>弱酸</th><th>氢氟酸(HF)</th><th>碳酸(H<sub>2</sub>CO<sub>3</sub>)</th><th>草酸(H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>)</th></tr><tr><th>电离平衡常数</th><td>6.8×10<sup>-4</sup></td><td><i>K</i><sub>a1</sub> = 4.2×10<sup>-7</sup><br><i>K</i><sub>a2</sub> = 5.6×10<sup>-11</sup></td><td><i>K</i><sub>a1</sub> = 5.6×10<sup>-2</sup><br><i>K</i><sub>a2</sub> = 5.4×10<sup>-5</sup></td></tr></table>则下列有关说法错误的是",
+    "items": [
+      ["A", "0.1 mol·L<sup>-1</sup> NaHC<sub>2</sub>O<sub>4</sub> 溶液 pH &lt; 7"],
+      ["B", "物质的量浓度相同时，溶液的 pH 由小到大的顺序为 NaHC<sub>2</sub>O<sub>4</sub>、NaF、Na<sub>2</sub>CO<sub>3</sub>"],
+      ["C", "用 NaOH 溶液滴定一定量的 H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> 溶液至呈中性时，溶液中 <i>c</i>(HC<sub>2</sub>O<sub>4</sub><sup>-</sup>) &gt; <i>c</i>(C<sub>2</sub>O<sub>4</sub><sup>2-</sup>)"],
+      ["D", "pH = 9 的 Na<sub>2</sub>CO<sub>3</sub> 溶液中 <i>c</i>(HCO<sub>3</sub><sup>-</sup>) &gt; <i>c</i>(CO<sub>3</sub><sup>2-</sup>)"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>弱酸电离平衡常数的应用<br>A(√)：NaHC<sub>2</sub>O<sub>4</sub> 的水解平衡常数 <i>K</i><sub>h</sub>(NaHC<sub>2</sub>O<sub>4</sub>) = [<i>c</i>(OH<sup>-</sup>)·<i>c</i>(H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>)] / <i>c</i>(HC<sub>2</sub>O<sub>4</sub><sup>-</sup>) = <i>K</i><sub>w</sub> / <i>K</i><sub>a1</sub>(H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>) = (1×10<sup>-14</sup>) / (5.6×10<sup>-2</sup>) ≈ 1.79×10<sup>-13</sup> &lt; <i>K</i><sub>a2</sub>(H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>)，HC<sub>2</sub>O<sub>4</sub><sup>-</sup> 的电离程度大于水解程度，则溶液 pH &lt; 7。<br>B(√)：NaHC<sub>2</sub>O<sub>4</sub> 溶液呈酸性，pH &lt; 7，NaF、Na<sub>2</sub>CO<sub>3</sub> 水解呈碱性，<i>K</i><sub>a2</sub>(H<sub>2</sub>CO<sub>3</sub>) &lt; <i>K</i><sub>a1</sub>(HF)，Na<sub>2</sub>CO<sub>3</sub> 水解程度比 NaF 大，则 Na<sub>2</sub>CO<sub>3</sub> 碱性更强，故物质的量浓度相同时，溶液的 pH 由小到大的顺序为 NaHC<sub>2</sub>O<sub>4</sub>、NaF、Na<sub>2</sub>CO<sub>3</sub>。<br>C(×)：当溶液呈中性时，<i>c</i>(H<sup>+</sup>) = 10<sup>-7</sup> mol·L<sup>-1</sup>，<i>c</i>(C<sub>2</sub>O<sub>4</sub><sup>2-</sup>)/<i>c</i>(HC<sub>2</sub>O<sub>4</sub><sup>-</sup>) = <i>K</i><sub>a2</sub>(H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>)/<i>c</i>(H<sup>+</sup>) = 5.4×10<sup>2</sup>，故 <i>c</i>(HC<sub>2</sub>O<sub>4</sub><sup>-</sup>) &lt; <i>c</i>(C<sub>2</sub>O<sub>4</sub><sup>2-</sup>)。<br>D(√)：当 pH = 9 时，<i>c</i>(H<sup>+</sup>) = 10<sup>-9</sup> mol·L<sup>-1</sup>，<i>K</i><sub>a2</sub> = [<i>c</i>(CO<sub>3</sub><sup>2-</sup>)·<i>c</i>(H<sup>+</sup>)] / <i>c</i>(HCO<sub>3</sub><sup>-</sup>) = 5.6×10<sup>-11</sup>，则 <i>c</i>(CO<sub>3</sub><sup>2-</sup>)/<i>c</i>(HCO<sub>3</sub><sup>-</sup>) = 5.6×10<sup>-2</sup>，故 <i>c</i>(HCO<sub>3</sub><sup>-</sup>) &gt; <i>c</i>(CO<sub>3</sub><sup>2-</sup>)。"
+  },
+  {
+    "code": "双练高考·考点22·第4题",
+    "source": "2024·新课标卷·13｜高考基础练P089｜解析P115",
+    "question_type": 1,
+    "title": "常温下 CH<sub>2</sub>ClCOOH 和 CHCl<sub>2</sub>COOH 的两种溶液中，分布系数 <i>δ</i> 与 pH 的变化关系如图所示。[比如：<i>δ</i>(CH<sub>2</sub>ClCOO<sup>-</sup>) = <i>c</i>(CH<sub>2</sub>ClCOO<sup>-</sup>) / (<i>c</i>(CH<sub>2</sub>ClCOOH) + <i>c</i>(CH<sub>2</sub>ClCOO<sup>-</sup>))]<br>下列叙述正确的是",
+    "items": [
+      ["A", "曲线 M 表示 <i>δ</i>(CHCl<sub>2</sub>COO<sup>-</sup>)～pH 的变化关系"],
+      ["B", "若酸的初始浓度为 0.10 mol·L<sup>-1</sup>，则 a 点对应的溶液中有 <i>c</i>(H<sup>+</sup>) = <i>c</i>(CHCl<sub>2</sub>COO<sup>-</sup>) + <i>c</i>(OH<sup>-</sup>)"],
+      ["C", "CH<sub>2</sub>ClCOOH 的电离常数 <i>K</i><sub>a</sub> = 10<sup>-1.3</sup>"],
+      ["D", "pH = 2.08 时，电离度 <i>α</i>(CH<sub>2</sub>ClCOOH) / 电离度 <i>α</i>(CHCl<sub>2</sub>COOH) = 0.15 / 0.85"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>CH<sub>2</sub>ClCOOH 和 CHCl<sub>2</sub>COOH 两种溶液的分布分数图像分析<br>Cl 为弱吸电子基，则 CH<sub>2</sub>ClCOOH 的酸性弱于 CHCl<sub>2</sub>COOH，故 <i>K</i><sub>a</sub>(CH<sub>2</sub>ClCOOH) &lt; <i>K</i><sub>a</sub>(CHCl<sub>2</sub>COOH)。调 pH 时，CHCl<sub>2</sub>COOH 溶液中 CHCl<sub>2</sub>COOH 分布系数减小的趋势快，CHCl<sub>2</sub>COO<sup>-</sup> 分布系数增大的趋势快，CH<sub>2</sub>ClCOOH 溶液中 CH<sub>2</sub>ClCOOH 分布系数减小的趋势缓慢，CH<sub>2</sub>ClCOO<sup>-</sup> 分布系数增大的趋势缓慢，故曲线 M 表示 <i>δ</i>(CH<sub>2</sub>ClCOO<sup>-</sup>)～pH 的变化关系，A 错误；<i>K</i><sub>a</sub>(CH<sub>2</sub>ClCOOH) = [<i>c</i>(CH<sub>2</sub>ClCOO<sup>-</sup>)·<i>c</i>(H<sup>+</sup>)] / <i>c</i>(CH<sub>2</sub>ClCOOH)，当 <i>c</i>(CH<sub>2</sub>ClCOOH) = <i>c</i>(CH<sub>2</sub>ClCOO<sup>-</sup>) 时，<i>K</i><sub>a</sub>(CH<sub>2</sub>ClCOOH) = <i>c</i>(H<sup>+</sup>) ≈ 10<sup>-2.8</sup>，同理，<i>K</i><sub>a</sub>(CHCl<sub>2</sub>COOH) = 10<sup>-1.3</sup>，若 a 点溶液中溶质只有 CHCl<sub>2</sub>COOH，则 <i>c</i>(H<sup>+</sup>) = <i>c</i>(CHCl<sub>2</sub>COO<sup>-</sup>) = √(10<sup>-1.3</sup> × 0.10) mol·L<sup>-1</sup> = 10<sup>-1.15</sup> mol·L<sup>-1</sup> &lt; 0.1 mol·L<sup>-1</sup>，故 a 点溶液中加入的有酸，则 a 点溶液中存在 <i>c</i>(H<sup>+</sup>) &gt; <i>c</i>(CHCl<sub>2</sub>COO<sup>-</sup>) + <i>c</i>(OH<sup>-</sup>)，B 错误，C 错误；电离度 <i>α</i>(CH<sub>2</sub>ClCOOH) / 电离度 <i>α</i>(CHCl<sub>2</sub>COOH) = {<i>c</i>(CH<sub>2</sub>ClCOO<sup>-</sup>) / [<i>c</i>(CH<sub>2</sub>ClCOOH) + <i>c</i>(CH<sub>2</sub>ClCOO<sup>-</sup>)]} / {<i>c</i>(CHCl<sub>2</sub>COO<sup>-</sup>) / [<i>c</i>(CHCl<sub>2</sub>COOH) + <i>c</i>(CHCl<sub>2</sub>COO<sup>-</sup>)]} = <i>δ</i>(CH<sub>2</sub>ClCOO<sup>-</sup>) / <i>δ</i>(CHCl<sub>2</sub>COO<sup>-</sup>)，当 pH = 2.08 时，<i>δ</i>(CH<sub>2</sub>ClCOO<sup>-</sup>) = 0.15，<i>δ</i>(CHCl<sub>2</sub>COO<sup>-</sup>) = 0.85，故电离度 <i>α</i>(CH<sub>2</sub>ClCOOH) / 电离度 <i>α</i>(CHCl<sub>2</sub>COOH) = 0.15 / 0.85，D 正确。<br><b>【难点点睛】</b>本题的难点在于判断各曲线含义，可结合题给分布系数公式，CH<sub>2</sub>ClCOOH 与 CH<sub>2</sub>ClCOO<sup>-</sup> 的分布系数之和为定值，CHCl<sub>2</sub>COOH 与 CHCl<sub>2</sub>COO<sup>-</sup> 的分布系数之和也为定值，再根据 CH<sub>2</sub>ClCOOH 的酸性小于 CHCl<sub>2</sub>COOH 的酸性，即可分析出各个曲线的含义。",
+    "crop": ["p250.jpg", [0.542, 0.522, 0.945, 0.738]]
+  },
+  {
+    "code": "双练高考·考点22·拓展变式4-1",
+    "source": "2025·山东潍坊调研｜高考基础练P090｜解析P115",
+    "question_type": 2,
+    "title": "（拓展变式·变载体：两种一元酸的分布分数图像变为一种三元酸的分布分数图像）（双选）亚砷酸（H<sub>3</sub>AsO<sub>3</sub>）常用于治疗白血病，在溶液中存在多种微粒形态，其各种微粒的物质的量分数与溶液 pH 的关系如图所示。亚砷酸的三级电离常数分别为 <i>K</i><sub>1</sub>、<i>K</i><sub>2</sub>、<i>K</i><sub>3</sub>。下列说法正确的是",
+    "items": [
+      ["A", "当 <i>n</i>(H<sub>3</sub>AsO<sub>3</sub>)/<i>n</i>(H<sub>2</sub>AsO<sub>3</sub><sup>-</sup>) = 1 时溶液显碱性"],
+      ["B", "<i>K</i><sub>1</sub>/<i>K</i><sub>2</sub> &gt; <i>K</i><sub>2</sub>/<i>K</i><sub>3</sub>"],
+      ["C", "pH = 13 时，溶液中 <i>c</i>(H<sub>2</sub>AsO<sub>3</sub><sup>-</sup>) + 2<i>c</i>(HAsO<sub>3</sub><sup>2-</sup>) + 3<i>c</i>(AsO<sub>3</sub><sup>3-</sup>) + <i>c</i>(OH<sup>-</sup>) = <i>c</i>(H<sup>+</sup>)"],
+      ["D", "pH = 14 时，<i>c</i>(AsO<sub>3</sub><sup>3-</sup>) &gt; <i>c</i>(HAsO<sub>3</sub><sup>2-</sup>) &gt; <i>c</i>(H<sub>2</sub>AsO<sub>3</sub><sup>-</sup>) &gt; <i>c</i>(OH<sup>-</sup>)"]
+    ],
+    "correct": "A,B",
+    "analyze": "<b>【考点】</b>亚砷酸的分布分数图像分析<br>由图像分析（见解析附图）：<i>n</i>(H<sub>3</sub>AsO<sub>3</sub>) = <i>n</i>(H<sub>2</sub>AsO<sub>3</sub><sup>-</sup>) 时，<i>K</i><sub>1</sub> = [<i>c</i>(H<sub>2</sub>AsO<sub>3</sub><sup>-</sup>)·<i>c</i>(H<sup>+</sup>)] / <i>c</i>(H<sub>3</sub>AsO<sub>3</sub>) ≈ 10<sup>-9</sup>；<i>n</i>(H<sub>2</sub>AsO<sub>3</sub><sup>-</sup>) = <i>n</i>(HAsO<sub>3</sub><sup>2-</sup>) 时，<i>K</i><sub>2</sub> = [<i>c</i>(HAsO<sub>3</sub><sup>2-</sup>)·<i>c</i>(H<sup>+</sup>)] / <i>c</i>(H<sub>2</sub>AsO<sub>3</sub><sup>-</sup>) ≈ 10<sup>-12</sup>；<i>n</i>(AsO<sub>3</sub><sup>3-</sup>) = <i>n</i>(HAsO<sub>3</sub><sup>2-</sup>) 时，<i>K</i><sub>3</sub> = [<i>c</i>(AsO<sub>3</sub><sup>3-</sup>)·<i>c</i>(H<sup>+</sup>)] / <i>c</i>(HAsO<sub>3</sub><sup>2-</sup>) ≈ 10<sup>-13.5</sup>。<br>结合上述分析可知，当 H<sub>3</sub>AsO<sub>3</sub> 与 H<sub>2</sub>AsO<sub>3</sub><sup>-</sup> 的物质的量相等时，对应溶液显碱性（pH ≈ 9），A 项正确；结合上述分析可知，<i>K</i><sub>1</sub>/<i>K</i><sub>2</sub> ≈ 10<sup>-9</sup>/10<sup>-12</sup> = 10<sup>3</sup>，<i>K</i><sub>2</sub>/<i>K</i><sub>3</sub> ≈ 10<sup>-12</sup>/10<sup>-13.5</sup> = 10<sup>1.5</sup>，则 <i>K</i><sub>1</sub>/<i>K</i><sub>2</sub> &gt; <i>K</i><sub>2</sub>/<i>K</i><sub>3</sub>，B 项正确；pH = 13 时，溶液中存在除 H<sup>+</sup> 以外的阳离子（M<sup><i>n</i>+</sup>）（关键点），根据电荷守恒可得 <i>c</i>(H<sub>2</sub>AsO<sub>3</sub><sup>-</sup>) + 2<i>c</i>(HAsO<sub>3</sub><sup>2-</sup>) + 3<i>c</i>(AsO<sub>3</sub><sup>3-</sup>) + <i>c</i>(OH<sup>-</sup>) = <i>c</i>(H<sup>+</sup>) + <i>n</i><i>c</i>(M<sup><i>n</i>+</sup>) [快解：pH = 13 时，<i>c</i>(H<sup>+</sup>) = 10<sup>-13</sup> mol·L<sup>-1</sup>，<i>c</i>(OH<sup>-</sup>) = 10<sup>-1</sup> mol·L<sup>-1</sup>，故题中关系式错误]，C 项错误；pH = 14 时，<i>c</i>(OH<sup>-</sup>) 较大，由图像可知，H<sub>2</sub>AsO<sub>3</sub><sup>-</sup> 的物质的量分数很小，则溶液中 <i>c</i>(H<sub>2</sub>AsO<sub>3</sub><sup>-</sup>) &lt; <i>c</i>(OH<sup>-</sup>)，D 项错误。",
+    "crop": ["p251.jpg", [0.115, 0.205, 0.445, 0.370]],
+    "analyze_crops": [
+      ["p438.jpg", [0.040, 0.562, 0.485, 0.752]]
+    ]
+  },
+  {
+    "code": "双练高考·考点22·第5题",
+    "source": "2024·海南卷·14｜高考基础练P090｜解析P115",
+    "question_type": 2,
+    "title": "（双选）H<sub>2</sub>S 在生态系统的硫循环中不可或缺。298 K，101 kPa 时，水溶液中 -2 价 S 不同形态的分布分数如图所示。下列说法正确的是",
+    "items": [
+      ["A", "线 a 表示 HS<sup>-</sup> 的分布分数"],
+      ["B", "298 K 时，Na<sub>2</sub>S 的 p<i>K</i><sub>h2</sub> 约为 7.0"],
+      ["C", "1.0 L 1 mol·L<sup>-1</sup> 的 NaOH 溶液吸收 H<sub>2</sub>S(g) 的量大于 1 mol"],
+      ["D", "可以向燃气中掺入微量 H<sub>2</sub>S(g) 以示警燃气泄漏"]
+    ],
+    "correct": "B,C",
+    "analyze": "<b>【考点】</b>H<sub>2</sub>S 及其分布分数图像的考查<br>H<sub>2</sub>S 水溶液显酸性，溶液 pH 增大，H<sub>2</sub>S 的分布分数减小，由图像可知，曲线 a 代表 H<sub>2</sub>S 的分布分数，曲线 b 代表 HS<sup>-</sup> 的分布分数，曲线 c 代表 S<sup>2-</sup> 的分布分数，A 项错误；Na<sub>2</sub>S 在溶液中发生水解反应 S<sup>2-</sup> + H<sub>2</sub>O ⇌ HS<sup>-</sup> + OH<sup>-</sup> &nbsp; <i>K</i><sub>h1</sub>，HS<sup>-</sup> + H<sub>2</sub>O ⇌ H<sub>2</sub>S + OH<sup>-</sup> &nbsp; <i>K</i><sub>h2</sub>，<i>K</i><sub>h2</sub> = [<i>c</i>(H<sub>2</sub>S)·<i>c</i>(OH<sup>-</sup>)] / <i>c</i>(HS<sup>-</sup>)，由图可知，当 pH = 7.0 时，<i>c</i>(OH<sup>-</sup>) = <i>c</i>(H<sup>+</sup>) = 10<sup>-7.0</sup> mol·L<sup>-1</sup>，且 <i>c</i>(H<sub>2</sub>S) = <i>c</i>(HS<sup>-</sup>)，则 <i>K</i><sub>h2</sub> = 10<sup>-7.0</sup>，故 p<i>K</i><sub>h2</sub> = -lg <i>K</i><sub>h2</sub> = -lg 10<sup>-7.0</sup> = 7.0，B 项正确；NaOH 吸收等量的 H<sub>2</sub>S 时发生反应：NaOH + H<sub>2</sub>S === NaHS + H<sub>2</sub>O，NaHS 溶液显碱性（由题图知，曲线 b 的最高点对应溶液的溶质为 NaHS，溶液的 pH &gt; 7），能继续吸收 H<sub>2</sub>S，即吸收 H<sub>2</sub>S 的量大于 1 mol，C 项正确；H<sub>2</sub>S 有毒，不能添加到燃气中，燃气中可添加乙硫醇 CH<sub>3</sub>CH<sub>2</sub>SH，其有臭味，可以示警燃气泄漏，D 项错误。",
+    "crop": ["p251.jpg", [0.130, 0.650, 0.422, 0.812]]
+  },
+  {
+    "code": "双练高考·考点22·拓展变式5-1",
+    "source": "2025·安徽六校教育研究会测试｜高考基础练P090｜解析P115",
+    "question_type": 1,
+    "title": "（拓展变式·变图像：分布分数-pH 图像变为 pX-pOH 图像）常温下，H<sub>3</sub>PO<sub>3</sub> 溶液中各含磷微粒的 pX - pOH（X 为某含磷微粒）关系如图所示。图中 pX 表示各含磷微粒浓度的负对数 [pX = -lg <i>c</i>(X)]，pOH 表示 OH<sup>-</sup> 浓度的负对数 [pOH = -lg <i>c</i>(OH<sup>-</sup>)]。<br>已知：H<sub>3</sub>PO<sub>3</sub> 溶液中含磷微粒的浓度之和始终为 0.1 mol·L<sup>-1</sup>。<br>x、y、z 三点的坐标：x(7.4, 1.3)、y(10.0, 3.6)、z(12.6, 1.3)。<br>下列说法不正确的是",
+    "items": [
+      ["A", "曲线①表示 p(H<sub>3</sub>PO<sub>3</sub>) 随 pOH 的变化"],
+      ["B", "NaH<sub>2</sub>PO<sub>3</sub> 的水溶液显酸性，Na<sub>2</sub>HPO<sub>3</sub> 属于正盐"],
+      ["C", "H<sub>3</sub>PO<sub>3</sub> + HPO<sub>3</sub><sup>2-</sup> ⇌ 2H<sub>2</sub>PO<sub>3</sub><sup>-</sup> 的平衡常数 <i>K</i> 的数量级为 10<sup>5</sup>"],
+      ["D", "pH = 4 的溶液中：<i>c</i>(H<sub>2</sub>PO<sub>3</sub><sup>-</sup>) + 2<i>c</i>(HPO<sub>3</sub><sup>2-</sup>) = 0.1 mol·L<sup>-1</sup>"]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>H<sub>3</sub>PO<sub>3</sub> 溶液中 pX - pOH 图像分析<br>第一步，图像分析。根据图像可知含磷微粒只有 3 种：H<sub>3</sub>PO<sub>3</sub>、H<sub>2</sub>PO<sub>3</sub><sup>-</sup>、HPO<sub>3</sub><sup>2-</sup>，说明 H<sub>3</sub>PO<sub>3</sub> 为二元弱酸。随着溶液碱性增强，<i>c</i>(OH<sup>-</sup>) 增大，<i>c</i>(H<sub>3</sub>PO<sub>3</sub>) 逐渐减小，<i>c</i>(H<sub>2</sub>PO<sub>3</sub><sup>-</sup>) 先增大后减小，<i>c</i>(HPO<sub>3</sub><sup>2-</sup>) 逐渐增大，即随着 pOH 减小，p(H<sub>3</sub>PO<sub>3</sub>) 逐渐增大，p(H<sub>2</sub>PO<sub>3</sub><sup>-</sup>) 先减小后增大，p(HPO<sub>3</sub><sup>2-</sup>) 逐渐减小，故曲线①表示 p(HPO<sub>3</sub><sup>2-</sup>) 随 pOH 的变化，曲线②表示 p(H<sub>2</sub>PO<sub>3</sub><sup>-</sup>) 随 pOH 的变化，曲线③表示 p(H<sub>3</sub>PO<sub>3</sub>) 随 pOH 的变化；交点 x(7.4, 1.3) 表示当 pOH = 7.4 时，<i>c</i>(HPO<sub>3</sub><sup>2-</sup>) = <i>c</i>(H<sub>2</sub>PO<sub>3</sub><sup>-</sup>)，此时 <i>c</i>(H<sup>+</sup>) = 10<sup>-6.6</sup> mol·L<sup>-1</sup>，<i>K</i><sub>a2</sub>(H<sub>3</sub>PO<sub>3</sub>) = [<i>c</i>(H<sup>+</sup>)·<i>c</i>(HPO<sub>3</sub><sup>2-</sup>)] / <i>c</i>(H<sub>2</sub>PO<sub>3</sub><sup>-</sup>) = 10<sup>-6.6</sup>；交点 y(10.0, 3.6) 表示当 pOH = 10.0 时，<i>c</i>(HPO<sub>3</sub><sup>2-</sup>) = <i>c</i>(H<sub>3</sub>PO<sub>3</sub>)、<i>c</i>(H<sup>+</sup>) = 10<sup>-4</sup> mol·L<sup>-1</sup>；交点 z(12.6, 1.3) 表示当 pOH = 12.6 时，<i>c</i>(H<sub>2</sub>PO<sub>3</sub><sup>-</sup>) = <i>c</i>(H<sub>3</sub>PO<sub>3</sub>)、<i>c</i>(H<sup>+</sup>) = 10<sup>-1.4</sup> mol·L<sup>-1</sup>，<i>K</i><sub>a1</sub>(H<sub>3</sub>PO<sub>3</sub>) = [<i>c</i>(H<sup>+</sup>)·<i>c</i>(H<sub>2</sub>PO<sub>3</sub><sup>-</sup>)] / <i>c</i>(H<sub>3</sub>PO<sub>3</sub>) = 10<sup>-1.4</sup>。<br>第二步，选项分析。曲线③表示 p(H<sub>3</sub>PO<sub>3</sub>) 随 pOH 的变化，A 项错误；由分析知，NaH<sub>2</sub>PO<sub>3</sub> 溶液中，H<sub>2</sub>PO<sub>3</sub><sup>-</sup> 的电离常数 <i>K</i><sub>a2</sub>(H<sub>3</sub>PO<sub>3</sub>) = 10<sup>-6.6</sup>，H<sub>2</sub>PO<sub>3</sub><sup>-</sup> 的水解常数为 <i>K</i><sub>w</sub> / <i>K</i><sub>a1</sub>(H<sub>3</sub>PO<sub>3</sub>) = 10<sup>-14</sup>/10<sup>-1.4</sup> = 10<sup>-12.6</sup>，则 H<sub>2</sub>PO<sub>3</sub><sup>-</sup> 的电离程度大于水解程度，溶液呈酸性，H<sub>3</sub>PO<sub>3</sub> 为二元弱酸，则 Na<sub>2</sub>HPO<sub>3</sub> 属于正盐，B 项正确；H<sub>3</sub>PO<sub>3</sub> + HPO<sub>3</sub><sup>2-</sup> ⇌ 2H<sub>2</sub>PO<sub>3</sub><sup>-</sup> 的平衡常数 <i>K</i> = <i>c</i><sup>2</sup>(H<sub>2</sub>PO<sub>3</sub><sup>-</sup>) / [<i>c</i>(H<sub>3</sub>PO<sub>3</sub>)·<i>c</i>(HPO<sub>3</sub><sup>2-</sup>)] = <i>K</i><sub>a1</sub>(H<sub>3</sub>PO<sub>3</sub>) / <i>K</i><sub>a2</sub>(H<sub>3</sub>PO<sub>3</sub>) = 10<sup>-1.4</sup>/10<sup>-6.6</sup> = 10<sup>5.2</sup> = 10<sup>0.2</sup> × 10<sup>5</sup>，1 &lt; 10<sup>0.2</sup> &lt; 10，<i>K</i> 的数量级为 10<sup>5</sup>，C 项正确；pH = 4 时，pOH = 10，由图中点 y(10.0, 3.6) 可知此时 <i>c</i>(HPO<sub>3</sub><sup>2-</sup>) = <i>c</i>(H<sub>3</sub>PO<sub>3</sub>)，由 <i>c</i>(H<sub>3</sub>PO<sub>3</sub>) + <i>c</i>(H<sub>2</sub>PO<sub>3</sub><sup>-</sup>) + <i>c</i>(HPO<sub>3</sub><sup>2-</sup>) = 0.1 mol·L<sup>-1</sup> 可得 <i>c</i>(H<sub>2</sub>PO<sub>3</sub><sup>-</sup>) + 2<i>c</i>(HPO<sub>3</sub><sup>2-</sup>) = 0.1 mol·L<sup>-1</sup>，D 项正确。",
+    "crop": ["p251.jpg", [0.610, 0.258, 0.865, 0.415]]
+  },
+  {
+    "code": "双练高考·考点22·第6题",
+    "source": "2025·湖北名校联考｜高考基础练P090｜解析P115-P116",
+    "question_type": 1,
+    "title": "常温下，相同浓度的弱酸 HA、弱酸 HB、弱碱 MOH 溶液中 pX 与 pH 的关系如图所示 [pX = -lg X，X = <i>c</i>(A<sup>-</sup>)/<i>c</i>(HA)、<i>c</i>(B<sup>-</sup>)/<i>c</i>(HB)、<i>c</i>(M<sup>+</sup>)/<i>c</i>(MOH)]。已知酸性 HA &lt; HB，下列说法错误的是",
+    "items": [
+      ["A", "直线②表示 HA 溶液中 p[<i>c</i>(A<sup>-</sup>)/<i>c</i>(HA)] 与 pH 的关系"],
+      ["B", "<i>K</i><sub>b</sub>(MOH) 的数量级为 10<sup>-5</sup>"],
+      ["C", "<i>K</i><sub>a</sub>(HA)/<i>K</i><sub>a</sub>(HB) = 10<sup>1.01</sup>"],
+      ["D", "向 HB 溶液中加入 MOH 溶液至 P 点：<i>c</i>(B<sup>-</sup>) &gt; <i>c</i>(M<sup>+</sup>)"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>弱酸 HA、弱酸 HB、弱碱 MOH 溶液中 pX 与 pH 图像分析<br>第一步，确定横轴和纵轴的含义。横、纵轴分别是浓度、浓度比值的负对数，坐标值越大，对应离子浓度、浓度比值越小。<br>第二步，厘清图像中直线的变化趋势，抓住图像中的特殊点进行计算并判断各直线代表的含义。设 pX = <i>y</i>，pH = <i>x</i>，lg <i>K</i><sub>a</sub>(HA) = lg [<i>c</i>(A<sup>-</sup>)·<i>c</i>(H<sup>+</sup>)/<i>c</i>(HA)] = lg [<i>c</i>(A<sup>-</sup>)/<i>c</i>(HA)] + lg <i>c</i>(H<sup>+</sup>) = -<i>y</i> - <i>x</i>，lg <i>K</i><sub>a</sub>(HB) = lg [<i>c</i>(B<sup>-</sup>)·<i>c</i>(H<sup>+</sup>)/<i>c</i>(HB)] = lg [<i>c</i>(B<sup>-</sup>)/<i>c</i>(HB)] + lg <i>c</i>(H<sup>+</sup>) = -<i>y</i> - <i>x</i>，则二者直线对应的斜率均为 -1，lg <i>K</i><sub>b</sub>(MOH) = lg [<i>c</i>(M<sup>+</sup>)·<i>c</i>(OH<sup>-</sup>)/<i>c</i>(MOH)] = lg [<i>c</i>(M<sup>+</sup>)/<i>c</i>(MOH)] + lg <i>c</i>(OH<sup>-</sup>) = lg [<i>c</i>(M<sup>+</sup>)/<i>c</i>(MOH)] + lg [<i>K</i><sub>w</sub>/<i>c</i>(H<sup>+</sup>)] = lg [<i>c</i>(M<sup>+</sup>)/<i>c</i>(MOH)] + lg <i>K</i><sub>w</sub> - lg <i>c</i>(H<sup>+</sup>) = -<i>y</i> - 14 + <i>x</i>，直线对应的斜率为 1，则直线①②对应两种弱酸溶液中 pX 与 pH 的关系，直线③对应 MOH 溶液中 pX 与 pH 的关系（详见解析附图）。<br>第三步，逐项判断。根据上述分析知，A 正确；<i>K</i><sub>b</sub>(MOH) = 10<sup>-4.76</sup>，则 <i>K</i><sub>b</sub>(MOH) 的数量级为 10<sup>-5</sup>，B 正确；<i>K</i><sub>a</sub>(HB) = 10<sup>-3.75</sup>，<i>K</i><sub>a</sub>(HA) = 10<sup>-4.76</sup>，则 <i>K</i><sub>a</sub>(HA)/<i>K</i><sub>a</sub>(HB) = 10<sup>-1.01</sup>，C 错误；向 HB 溶液中加入 MOH 溶液至 P 点，则 P 点时 <i>c</i>(B<sup>-</sup>)/<i>c</i>(HB) = <i>c</i>(M<sup>+</sup>)/<i>c</i>(MOH)，即 <i>K</i><sub>a</sub>(HB)/<i>c</i>(H<sup>+</sup>) = <i>K</i><sub>b</sub>(MOH)/<i>c</i>(OH<sup>-</sup>)，<i>c</i>(H<sup>+</sup>)/<i>c</i>(OH<sup>-</sup>) = <i>K</i><sub>a</sub>(HB)/<i>K</i><sub>b</sub>(MOH) = 10<sup>-3.75</sup>/10<sup>-4.76</sup> = 10<sup>1.01</sup> &gt; 1，即 <i>c</i>(H<sup>+</sup>) &gt; <i>c</i>(OH<sup>-</sup>)，溶液中存在电荷守恒关系 <i>c</i>(H<sup>+</sup>) + <i>c</i>(M<sup>+</sup>) = <i>c</i>(OH<sup>-</sup>) + <i>c</i>(B<sup>-</sup>)，则 <i>c</i>(B<sup>-</sup>) &gt; <i>c</i>(M<sup>+</sup>)，D 正确。",
+    "crop": ["p251.jpg", [0.618, 0.672, 0.890, 0.818]],
+    "analyze_crops": [
+      ["p439.jpg", [0.055, 0.265, 0.485, 0.415]]
+    ]
+  }
+]

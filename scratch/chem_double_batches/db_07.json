@@ -1,0 +1,267 @@
+[
+  {
+    "code": "双练教材·知识点30·第1题",
+    "source": "链接人教版必修第二册P101思考与讨论｜教材基础练P037｜解析P017",
+    "question_type": 1,
+    "title": "海水中溴元素以 Br<sup>-</sup> 形式存在，工业上用空气吹出法从海水中提取溴的工艺流程如图：<br>下列说法不正确的是（　　）",
+    "items": [
+      ["A", "设计步骤Ⅱ、Ⅲ的目的是富集溴元素"],
+      ["B", "步骤Ⅱ发生反应的离子方程式为 3Br<sub>2</sub> + 3CO<sub>3</sub><sup>2-</sup> === BrO<sub>3</sub><sup>-</sup> + 5Br<sup>-</sup> + 3CO<sub>2</sub>↑"],
+      ["C", "步骤Ⅲ中氧化 Br<sup>-</sup> 的微粒是 SO<sub>4</sub><sup>2-</sup>"],
+      ["D", "步骤Ⅱ吹出的溴也可先用二氧化硫水溶液吸收，再用氯气氧化后蒸馏得到 Br<sub>2</sub>"]
+    ],
+    "correct": "C",
+    "analyze": "【考点】用空气吹出法从海水中提取溴<br>【流程分析】海水晒盐可获得 NaCl、卤水等，电解氯化钠溶液可获得 Cl<sub>2</sub>，将 Cl<sub>2</sub> 通入卤水中，与卤水中的 Br<sup>-</sup> 反应生成低浓度 Br<sub>2</sub> 溶液，再通入热空气吹出 Br<sub>2</sub> 并用 Na<sub>2</sub>CO<sub>3</sub> 溶液吸收，可生成 Br<sup>-</sup>、BrO<sub>3</sub><sup>-</sup> 等，再用硫酸酸化，使 Br<sup>-</sup>、BrO<sub>3</sub><sup>-</sup> 发生反应重新生成 Br<sub>2</sub>，蒸馏得到 Br<sub>2</sub>。<br>【解析】步骤Ⅱ是将 Br<sub>2</sub> 转化为 Br<sup>-</sup>、BrO<sub>3</sub><sup>-</sup>，步骤Ⅲ是将 Br<sup>-</sup>、BrO<sub>3</sub><sup>-</sup> 转化为 Br<sub>2</sub>，从而使 Br<sub>2</sub> 的浓度由小变大，则设计步骤Ⅱ、Ⅲ的目的是富集溴元素，A正确；步骤Ⅱ中，热空气吹出 Br<sub>2</sub> 并用 Na<sub>2</sub>CO<sub>3</sub> 溶液吸收，生成 Br<sup>-</sup>、BrO<sub>3</sub><sup>-</sup> 等，发生反应的离子方程式为 3Br<sub>2</sub> + 3CO<sub>3</sub><sup>2-</sup> === BrO<sub>3</sub><sup>-</sup> + 5Br<sup>-</sup> + 3CO<sub>2</sub>↑，B正确；步骤Ⅲ中，Br<sup>-</sup>、BrO<sub>3</sub><sup>-</sup> 在酸性条件下发生归中反应（5Br<sup>-</sup> + BrO<sub>3</sub><sup>-</sup> + 6H<sup>+</sup> === 3Br<sub>2</sub> + 3H<sub>2</sub>O）生成 Br<sub>2</sub>，则氧化 Br<sup>-</sup> 的微粒是 BrO<sub>3</sub><sup>-</sup>，C错误；步骤Ⅱ吹出的溴也可先用二氧化硫水溶液吸收，生成硫酸和 HBr，再用氯气氧化 HBr 生成 Br<sub>2</sub>，蒸馏后获得 Br<sub>2</sub>，D正确。",
+    "crop": ["p046.jpg", [0.05, 0.49, 0.49, 0.605]]
+  },
+  {
+    "code": "双练教材·知识点30·第2题",
+    "source": "2024·浙江卷1月·6｜教材基础练P037｜解析P017",
+    "question_type": 1,
+    "title": "为回收利用含 I<sub>2</sub> 的 CCl<sub>4</sub> 废液，某小组设计方案如下所示，下列说法不正确的是（　　）",
+    "items": [
+      ["A", "步骤Ⅰ中，加入足量 Na<sub>2</sub>CO<sub>3</sub> 溶液充分反应后，上下两层均为无色"],
+      ["B", "步骤Ⅰ中，分液时从分液漏斗下口放出溶液 A"],
+      ["C", "试剂 X 可用硫酸"],
+      ["D", "粗 I<sub>2</sub> 可用升华法进一步提纯"]
+    ],
+    "correct": "B",
+    "analyze": "【考点】从含 I<sub>2</sub> 的 CCl<sub>4</sub> 废液中回收 I<sub>2</sub> 的简单流程分析<br>碳酸钠溶液呈碱性，碘单质在碱性溶液中发生歧化反应生成碘离子和碘酸根离子，则在步骤Ⅰ中，加入足量 Na<sub>2</sub>CO<sub>3</sub> 溶液后紫红色碘单质完全反应，上下两层溶液均为无色，A项正确；CCl<sub>4</sub> 的密度大于水，故分液时应从分液漏斗上口倒出水层（溶液A），B项错误；步骤Ⅱ的目的是生成粗 I<sub>2</sub>，碘离子和碘酸根离子在酸性环境中会发生归中反应生成碘单质，故试剂X可用硫酸，C项正确；碘单质受热易升华，故实验制得的粗碘可用升华法进一步提纯，D项正确。",
+    "crop": ["p046.jpg", [0.06, 0.87, 0.49, 0.955]]
+  },
+  {
+    "code": "双练教材·知识点30·第3题",
+    "source": "链接人教版必修第二册P100图8-3｜教材基础练P037｜解析P017",
+    "question_type": 1,
+    "title": "海洋中有丰富的食品、矿产、能源、药物和水产等资源，下列说法正确的是（　　）",
+    "items": [
+      ["A", "氯碱工业制碱的离子方程式：2Na<sup>+</sup> + 2Cl<sup>-</sup> + 2H<sub>2</sub>O ===(通电) H<sub>2</sub>↑ + Cl<sub>2</sub>↑ + 2NaOH"],
+      ["B", "第③步的反应可在直接加热的条件下实现"],
+      ["C", "第⑤步、第⑥步中试剂分别可以选用 SO<sub>2</sub> 水溶液和稀硫酸"],
+      ["D", "第②步中精盐水溶液中应先通入 NH<sub>3</sub>，再通入 CO<sub>2</sub>"]
+    ],
+    "correct": "D",
+    "analyze": "【考点】海水的综合利用<br>氯碱工业是指电解饱和 NaCl 溶液的工业，其反应的离子方程式为 2Cl<sup>-</sup> + 2H<sub>2</sub>O ===(通电) Cl<sub>2</sub>↑ + H<sub>2</sub>↑ + 2OH<sup>-</sup>，A项错误；MgCl<sub>2</sub> 水解生成 Mg(OH)<sub>2</sub> 和 HCl，直接加热 HCl 挥发，促进水解平衡正向移动，无法得到无水 MgCl<sub>2</sub>，需在 HCl 气流中加热 MgCl<sub>2</sub>·6H<sub>2</sub>O 以抑制 MgCl<sub>2</sub> 的水解，B项错误；第⑤步中选用二氧化硫水溶液，其与溴水反应生成硫酸和 HBr，第⑥步中需通入氯气氧化 HBr 生成单质溴，不能使用稀硫酸，C项错误；由于 NH<sub>3</sub> 的溶解度较大，CO<sub>2</sub> 的溶解度较小，因此第②步中精盐水溶液中应先通入 NH<sub>3</sub>，形成氨的饱和 NaCl 溶液，再通入 CO<sub>2</sub>，D项正确。",
+    "crop": ["p046.jpg", [0.51, 0.65, 0.96, 0.765]]
+  },
+  {
+    "code": "双练教材·知识点31·第1题",
+    "source": "2023·天津卷·12｜教材基础练P038｜解析P017",
+    "question_type": 1,
+    "title": "明代《武备志》中记载了提纯硫黄的油煎法：“先将硫打豆粒样碎块，每斤硫黄用麻油二斤，入锅烧滚。再下青柏叶半斤在油内，看柏枯黑色，捞去柏叶，然后入硫黄在滚油内，待油面上黄沫起至半锅，随取起，安在冷水盆内，倒去硫上黄油，净硫凝一并在锅底内者是。”下列叙述错误的是（　　）",
+    "items": [
+      ["A", "“先将硫打豆粒样碎块”增大了硫的表面积"],
+      ["B", "“青柏叶”变“枯黑色”起到指示油温的作用"],
+      ["C", "“倒去硫上黄油”实现固液分离"],
+      ["D", "提纯硫黄的油煎法利用了蒸馏原理"]
+    ],
+    "correct": "D",
+    "analyze": "【考点】油煎法提纯硫黄<br>将硫打到豆粒大小可以增大其表面积，有利于硫与麻油充分接触，A正确；麻油温度足够高时，青柏叶变为枯黑色，故B正确；由题可知，硫经冷却凝固后沉在容器底部，麻油浮于上层，因此“倒去硫上黄油”实现了固液分离，C正确；蒸馏用于分离和提纯液态物质，故油煎法不符合蒸馏原理，D错误。"
+  },
+  {
+    "code": "双练教材·知识点31·第2题",
+    "source": "2022·江苏卷·4｜教材基础练P038｜解析P017",
+    "question_type": 1,
+    "title": "实验室制取少量 SO<sub>2</sub> 水溶液并探究其酸性，下列实验装置和操作不能达到实验目的的是（　　）",
+    "items": [
+      ["A", "用装置甲制取 SO<sub>2</sub> 气体"],
+      ["B", "用装置乙制取 SO<sub>2</sub> 水溶液"],
+      ["C", "用装置丙吸收尾气中的 SO<sub>2</sub>"],
+      ["D", "用干燥 pH 试纸检验 SO<sub>2</sub> 水溶液的酸性"]
+    ],
+    "correct": "C",
+    "analyze": "【考点】实验室制备 SO<sub>2</sub> 水溶液并探究其酸性<br>A项，60%硫酸与 NaHSO<sub>3</sub> 反应可得 SO<sub>2</sub> 气体，正确；B项，SO<sub>2</sub> 通入水中形成 SO<sub>2</sub> 的水溶液，正确；C项，SO<sub>2</sub> 在饱和 NaHSO<sub>3</sub> 溶液中的溶解度很小，错误；D项，测定溶液的酸碱性时，用玻璃棒蘸取待测液点到干燥的 pH 试纸上，观察试纸颜色的变化，正确。",
+    "crop": ["p047.jpg", [0.06, 0.82, 0.505, 0.958]]
+  },
+  {
+    "code": "双练教材·知识点31·第3题",
+    "source": "链接人教版必修第二册P5【实验5-3】｜教材基础练P038｜解析P017",
+    "question_type": 1,
+    "title": "将铜丝浸没在浓硫酸中加热，按如图装置进行含硫物质的实验。下列说法不正确的是（　　）",
+    "items": [
+      ["A", "Cu 与浓硫酸反应，体现 H<sub>2</sub>SO<sub>4</sub> 的酸性和氧化性"],
+      ["B", "湿润蓝色石蕊试纸变红，说明 SO<sub>2</sub> 是酸性氧化物"],
+      ["C", "湿润品红试纸和酸性 KMnO<sub>4</sub> 溶液均褪色，体现 SO<sub>2</sub> 的还原性"],
+      ["D", "Na<sub>2</sub>S 溶液中出现淡黄色浑浊，体现 SO<sub>2</sub> 的氧化性"]
+    ],
+    "correct": "C",
+    "analyze": "【考点】SO<sub>2</sub> 的性质探究<br>Cu 和浓硫酸反应生成 SO<sub>2</sub> 体现 H<sub>2</sub>SO<sub>4</sub> 的氧化性，生成 CuSO<sub>4</sub> 体现 H<sub>2</sub>SO<sub>4</sub> 的酸性，A选项正确；SO<sub>2</sub> 与水反应生成亚硫酸使得湿润蓝色石蕊试纸变红，说明 SO<sub>2</sub> 为酸性氧化物，B选项正确；SO<sub>2</sub> 使酸性高锰酸钾溶液褪色，体现其还原性，而使湿润品红试纸褪色则体现其漂白性，C选项错误；Na<sub>2</sub>S 与 SO<sub>2</sub> 反应生成 S，体现 SO<sub>2</sub> 的氧化性，D选项正确。",
+    "crop": ["p047.jpg", [0.53, 0.59, 0.96, 0.745]]
+  },
+  {
+    "code": "双练教材·知识点32·第1题",
+    "source": "2023·北京卷·7｜教材基础练P039｜解析P017-P018",
+    "question_type": 1,
+    "title": "蔗糖与浓硫酸发生作用的过程如图所示。<br>下列关于该过程的分析不正确的是（　　）",
+    "items": [
+      ["A", "过程①白色固体变黑，主要体现了浓硫酸的脱水性"],
+      ["B", "过程②固体体积膨胀，与产生的大量气体有关"],
+      ["C", "过程中产生能使品红溶液褪色的气体，体现了浓硫酸的酸性"],
+      ["D", "过程中蔗糖分子发生了化学键的断裂"]
+    ],
+    "correct": "C",
+    "analyze": "【考点】蔗糖与浓硫酸反应<br>浓硫酸具有脱水性，能将有机物中的 H 原子和 O 原子按数目比为 2∶1 的比例脱去，向蔗糖中加入浓硫酸，白色固体变黑，体现了浓硫酸的脱水性，A正确；蔗糖脱水放出大量热，得到的黑色固体为碳单质，碳单质可与浓硫酸发生反应 C + 2H<sub>2</sub>SO<sub>4</sub>(浓) ===(△) CO<sub>2</sub>↑ + 2SO<sub>2</sub>↑ + 2H<sub>2</sub>O，产生大量的气体，使固体体积膨胀，B正确；产生的能使品红溶液褪色的气体为 SO<sub>2</sub>，S 元素化合价降低，体现浓硫酸的强氧化性，C错误；该过程中蔗糖发生了化学变化，存在化学键的断裂，D正确。",
+    "crop": ["p048.jpg", [0.10, 0.52, 0.45, 0.62]]
+  },
+  {
+    "code": "双练教材·知识点32·第2题",
+    "source": "2024·北京卷·7｜教材基础练P039｜解析P018",
+    "question_type": 1,
+    "title": "硫酸是重要化工原料，工业生产制取硫酸的原理示意图如下。<br>下列说法不正确的是（　　）",
+    "items": [
+      ["A", "Ⅰ的化学方程式：3FeS<sub>2</sub> + 8O<sub>2</sub> ===(△) Fe<sub>3</sub>O<sub>4</sub> + 6SO<sub>2</sub>"],
+      ["B", "Ⅱ中的反应条件都是为了提高 SO<sub>2</sub> 平衡转化率"],
+      ["C", "将黄铁矿换成硫黄可以减少废渣的产生"],
+      ["D", "生产过程中产生的尾气可用碱液吸收"]
+    ],
+    "correct": "B",
+    "analyze": "【考点】工业制取硫酸的原理分析<br>由题图知，Ⅰ中黄铁矿和空气中的 O<sub>2</sub> 在加热条件下反应生成 SO<sub>2</sub> 和 Fe<sub>3</sub>O<sub>4</sub>，反应的化学方程式为 3FeS<sub>2</sub> + 8O<sub>2</sub> ===(△) Fe<sub>3</sub>O<sub>4</sub> + 6SO<sub>2</sub>，A正确；2SO<sub>2</sub>(g) + O<sub>2</sub>(g) ⇌ 2SO<sub>3</sub>(g) 是熵减的放热反应，高压、低温有利于平衡正向移动，Ⅱ中采用 400～500 ℃、催化剂，均是为了提高反应速率，常压则是为了兼顾生产成本，故Ⅱ中的反应条件并不是为了提高 SO<sub>2</sub> 平衡转化率，B错误；若将黄铁矿换成硫黄，则无 Fe<sub>3</sub>O<sub>4</sub> 产生，即可以减少废渣的产生，C正确；生产过程中产生的 SO<sub>2</sub>、SO<sub>3</sub> 尾气均为酸性气体，可用碱液吸收，D正确。",
+    "crop": ["p048.jpg", [0.05, 0.84, 0.495, 0.935]]
+  },
+  {
+    "code": "双练教材·知识点32·第3题",
+    "source": "链接人教版必修第二册P6【实验5-4】｜教材基础练P039｜解析P018",
+    "question_type": 1,
+    "title": "下列四种溶液中，一定存在 SO<sub>4</sub><sup>2-</sup> 的是（　　）",
+    "items": [
+      ["A", "向甲溶液中加入 BaCl<sub>2</sub> 溶液，产生白色沉淀"],
+      ["B", "向乙溶液中加入稀硝酸酸化的 BaCl<sub>2</sub> 溶液，产生白色沉淀"],
+      ["C", "向丙溶液中加入稀盐酸，无白色沉淀生成，再加入 BaCl<sub>2</sub> 溶液，有白色沉淀产生"],
+      ["D", "向丁溶液中加入稀盐酸，无白色沉淀生成，再加入 Ba(NO<sub>3</sub>)<sub>2</sub> 溶液，有白色沉淀产生"]
+    ],
+    "correct": "C",
+    "analyze": "【考点】SO<sub>4</sub><sup>2-</sup> 的检验<br>向甲溶液中加入 BaCl<sub>2</sub> 溶液，产生白色沉淀，甲溶液中可能有 Ag<sup>+</sup> 或 SO<sub>3</sub><sup>2-</sup> 或 CO<sub>3</sub><sup>2-</sup> 等，不一定含有 SO<sub>4</sub><sup>2-</sup>，A项不符合题意；稀硝酸能将 SO<sub>3</sub><sup>2-</sup> 氧化为 SO<sub>4</sub><sup>2-</sup>，向乙溶液中加入稀硝酸酸化的 BaCl<sub>2</sub> 溶液，产生白色沉淀，不能说明乙溶液中一定含有 SO<sub>4</sub><sup>2-</sup>，B项不符合题意；向丙溶液中加入稀盐酸，无白色沉淀生成，可以排除 Ag<sup>+</sup>、SO<sub>3</sub><sup>2-</sup>、CO<sub>3</sub><sup>2-</sup> 等的干扰，再加入 BaCl<sub>2</sub> 溶液，有白色沉淀产生，说明丙溶液中一定含有 SO<sub>4</sub><sup>2-</sup>，C项符合题意；可能是 SO<sub>3</sub><sup>2-</sup> 被 NO<sub>3</sub><sup>-</sup>(H<sup>+</sup>) 氧化为 SO<sub>4</sub><sup>2-</sup>，故丁溶液中不一定含有 SO<sub>4</sub><sup>2-</sup>，D项不符合题意。"
+  },
+  {
+    "code": "双练教材·知识点32·第4题",
+    "source": "链接人教版必修第二册P4~10｜教材基础练P039-P040｜解析P018",
+    "question_type": 5,
+    "title": "（可能用到的相对原子质量：S—32　Cu—64）（12分）某学习小组利用如图装置探究铜与浓 H<sub>2</sub>SO<sub>4</sub> 的反应（夹持装置和 A 中加热装置已略，气密性已检验）。<br><table border=\"1\" cellpadding=\"4\" cellspacing=\"0\" style=\"border-collapse:collapse;margin:6px 0;font-size:13px;\"><tr><th>编号</th><th colspan=\"2\">实验用品</th><th>实验现象</th></tr><tr><td>①</td><td>10 mL 15 mol·L<sup>-1</sup> 浓 H<sub>2</sub>SO<sub>4</sub> 溶液</td><td>过量铜片</td><td>剧烈反应，品红溶液褪色，150 ℃时铜片表面产生大量黑色沉淀，继续加热，250 ℃时黑色沉淀消失</td></tr><tr><td>②</td><td>10 mL 15 mol·L<sup>-1</sup> 浓 H<sub>2</sub>SO<sub>4</sub> 溶液</td><td>适量铜片</td><td>剧烈反应，品红溶液褪色，150 ℃时铜片表面产生少量黑色沉淀，继续加热，250 ℃时黑色沉淀消失</td></tr></table>【资料】①微量 Cu<sup>2+</sup> 与过量 NaOH 溶液发生反应：Cu<sup>2+</sup> + 4OH<sup>-</sup> === [Cu(OH)<sub>4</sub>]<sup>2-</sup>，[Cu(OH)<sub>4</sub>]<sup>2-</sup> 溶于甘油形成特征的绛蓝色溶液。<br>②CuO、Cu<sub>2</sub>S 和 CuS 均为黑色固体。<br>(1) A 中主要反应的化学方程式为____________________。<br>(2) 装置 B 的作用是____________________。<br>(3) 为了探究黑色沉淀的成分，进行了下列实验：<br>实验Ⅰ：将含黑色固体的铜片取出放入试管中，加入稀硫酸搅拌，充分反应后加入过量的 NaOH 溶液，再滴入几滴甘油，无明显现象；<br>实验Ⅱ：将含黑色固体的铜片取出放入试管中，加入溶液 X 并加热，一段时间后，黑色沉淀全部溶解，试管口处出现红棕色气体，底部有淡黄色固体生成。<br>①实验Ⅰ说明黑色固体中________（填“含有”或“不含有”）CuO。<br>②实验Ⅱ中“溶液 X”是________，实验证明固体为 Cu<sub>2</sub>S 或 CuS。<br>(4) 用仪器分析黑色沉淀的成分，数据如下：<br>150 ℃取样：铜元素 3.2 g，硫元素 0.96 g。<br>230 ℃取样：铜元素 1.28 g，硫元素 0.64 g。<br>则 230 ℃时黑色沉淀的成分是________。<br>(5) 为探究黑色沉淀消失的原因，取 230 ℃时的黑色沉淀，加入浓 H<sub>2</sub>SO<sub>4</sub>，加热至 250 ℃时，黑色沉淀溶解，有刺激性气味的气体生成，试管底部出现淡黄色固体，溶液变为蓝色。该过程反应的化学方程式为____________________。<br>(6) 由实验可知，Cu 和浓 H<sub>2</sub>SO<sub>4</sub> 除发生主反应外，还发生着其他副反应，为了避免副反应的发生，Cu 和浓 H<sub>2</sub>SO<sub>4</sub> 反应时应选择的实验方案是________（填标号）。<br>A. 将烧瓶中 10 mL 15 mol·L<sup>-1</sup> 的浓 H<sub>2</sub>SO<sub>4</sub> 加热至 150 ℃以上，然后加入适量铜片<br>B. 将烧瓶中 10 mL 15 mol·L<sup>-1</sup> 的浓 H<sub>2</sub>SO<sub>4</sub> 加热至 250 ℃以上，然后加入适量铜片",
+    "items": [],
+    "correct": "（除标明外，每空2分）<br>(1) Cu + 2H<sub>2</sub>SO<sub>4</sub>(浓) ===(△) CuSO<sub>4</sub> + SO<sub>2</sub>↑ + 2H<sub>2</sub>O<br>(2) 检验二氧化硫（1分）<br>(3) ①不含有（1分）　②稀硝酸<br>(4) CuS<br>(5) CuS + 2H<sub>2</sub>SO<sub>4</sub>(浓) ===(250 ℃) S + CuSO<sub>4</sub> + SO<sub>2</sub>↑ + 2H<sub>2</sub>O<br>(6) B",
+    "analyze": "【命题立意】探究铜与浓硫酸的反应。<br>【解题思路】(3)①CuO 能溶解在稀硫酸中生成 Cu<sup>2+</sup>，结合已知信息①和实验Ⅰ的现象可知黑色固体中不含有 CuO。②由试管口处出现红棕色气体可知溶液X为稀硝酸。<br>(4)230 ℃时铜元素的物质的量为 1.28 g ÷ 64 g·mol<sup>-1</sup> = 0.02 mol，硫元素的物质的量为 0.64 g ÷ 32 g·mol<sup>-1</sup> = 0.02 mol，故 230 ℃时黑色沉淀的成分是 CuS。<br>(5)CuS 与浓硫酸在加热条件下反应生成的有刺激性气味的气体是 SO<sub>2</sub>，淡黄色固体为单质 S，溶液变为蓝色说明生成了 CuSO<sub>4</sub>，故 250 ℃时，CuS 与浓硫酸反应的化学方程式是 CuS + 2H<sub>2</sub>SO<sub>4</sub>(浓) ===(250 ℃) S + CuSO<sub>4</sub> + SO<sub>2</sub>↑ + 2H<sub>2</sub>O。<br>(6)由(5)中分析可知，250 ℃时 CuS 溶解，故可采取的反应条件为 B。",
+    "crop": ["p048.jpg", [0.53, 0.808, 0.94, 0.952]],
+    "analyze_crops": [["p341.jpg", [0.05, 0.81, 0.45, 0.948]]]
+  },
+  {
+    "code": "双练教材·知识点33·第1题",
+    "source": "链接人教版必修第二册P7资料卡片｜教材基础练P041｜解析P018",
+    "question_type": 1,
+    "title": "自然界与人类活动均对硫的循环产生影响。下列说法不正确的是（　　）",
+    "items": [
+      ["A", "火山口附近的硫单质会被 O<sub>2</sub> 直接氧化为 SO<sub>3</sub>"],
+      ["B", "大气中的 SO<sub>3</sub> 遇雨水形成 H<sub>2</sub>SO<sub>4</sub> 进入地面或海洋"],
+      ["C", "工业排放尾气中的 SO<sub>2</sub> 可与 CaO 和 O<sub>2</sub> 反应生成 CaSO<sub>4</sub>"],
+      ["D", "水垢中的 CaSO<sub>4</sub> 可与饱和 Na<sub>2</sub>CO<sub>3</sub> 溶液反应生成 CaCO<sub>3</sub>"]
+    ],
+    "correct": "A",
+    "analyze": "【考点】硫的循环<br>硫单质与氧气反应只能生成 SO<sub>2</sub>，不能生成 SO<sub>3</sub>，A项错误；大气中的 SO<sub>3</sub> 遇雨水形成 H<sub>2</sub>SO<sub>4</sub>，随雨水进入地面或海洋，B项正确；氧化钙与二氧化硫反应生成亚硫酸钙，亚硫酸钙被氧气氧化成硫酸钙，C项正确；由反应 CaSO<sub>4</sub>(s) + CO<sub>3</sub><sup>2-</sup>(aq) ⇌ CaCO<sub>3</sub>(s) + SO<sub>4</sub><sup>2-</sup>(aq) 可知，D项正确。"
+  },
+  {
+    "code": "双练教材·知识点33·第2题",
+    "source": "链接鲁科版必修第一册P98图3-2-3｜教材基础练P041｜解析P018",
+    "question_type": 1,
+    "title": "如图是某元素的“价—类”二维图。其中 X 是一种强碱，G 为正盐，通常条件下 Z 是无色液体，C 的相对分子质量比 D 大 16，各物质转化关系如图所示。下列说法正确的是（　　）",
+    "items": [
+      ["A", "A 的水溶液显碱性"],
+      ["B", "D 为一种红棕色气体"],
+      ["C", "B 和 F 能发生复分解反应生成盐"],
+      ["D", "F 在一定条件下可直接与 Y 反应生成 D"]
+    ],
+    "correct": "D",
+    "analyze": "【考点】硫元素的“价—类”二维图<br>【图像分析】由氢化物 F 和强碱 X 反应生成正盐 G 可知，氢化物 F 显酸性，由氧化物 C 的相对分子质量比氧化物 D 大 16，可知 Y 为 O<sub>2</sub>，结合图中物质之间的转化关系可推知 A 为硫酸盐或硫酸氢盐（Na<sub>2</sub>SO<sub>4</sub> 或 NaHSO<sub>4</sub> 等），B 为 H<sub>2</sub>SO<sub>4</sub>，C 为 SO<sub>3</sub>，D 为 SO<sub>2</sub>，E 为 S，F 为 H<sub>2</sub>S，G 为 Na<sub>2</sub>S 等，Y 为 O<sub>2</sub>，Z 为 H<sub>2</sub>O。<br>【解析】A 的水溶液显中性或酸性，A项错误；D 为 SO<sub>2</sub>，为无色气体，B项错误；B 和 F 分别为 H<sub>2</sub>SO<sub>4</sub> 和 H<sub>2</sub>S，二者可发生氧化还原反应，不能发生复分解反应，C项错误；H<sub>2</sub>S 在一定条件下可直接与 O<sub>2</sub> 反应生成 SO<sub>2</sub>，其化学方程式为 2H<sub>2</sub>S + 3O<sub>2</sub> ===(一定条件) 2SO<sub>2</sub> + 2H<sub>2</sub>O，D项正确。",
+    "crop": ["p050.jpg", [0.08, 0.50, 0.47, 0.655]],
+    "analyze_crops": [["p341.jpg", [0.55, 0.49, 0.94, 0.618]]]
+  },
+  {
+    "code": "双练教材·知识点33·第3题",
+    "source": "链接苏教版必修第一册P110回顾与总结｜教材基础练P041｜解析P018",
+    "question_type": 1,
+    "title": "几种含硫物质的转化如图（部分反应条件略去），下列判断不正确的是（　　）",
+    "items": [
+      ["A", "①中，试剂 a 可以是 Cu"],
+      ["B", "②中，需要确保 NaOH 溶液足量"],
+      ["C", "③中，生成 1 mol Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 时，转移 4 mol 电子"],
+      ["D", "③中，将 S 换为 Cl<sub>2</sub>，氧化产物为 Na<sub>2</sub>SO<sub>4</sub>"]
+    ],
+    "correct": "C",
+    "analyze": "【考点】含硫物质的转化<br>铜与浓硫酸在加热条件下反应生成二氧化硫，故A项正确；二氧化硫与 NaOH 反应，NaOH 少量、二氧化硫过量时生成 NaHSO<sub>3</sub>，因此为确保生成 Na<sub>2</sub>SO<sub>3</sub>，NaOH 溶液应过量，B项正确；③中亚硫酸钠与硫反应生成 Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>：S + Na<sub>2</sub>SO<sub>3</sub> === Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>，S 由 0 价、+4 价变成 +2 价，故生成 1 mol Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 转移 2 mol 电子，C项错误；③中将 S 换成 Cl<sub>2</sub>，发生反应 Cl<sub>2</sub> + Na<sub>2</sub>SO<sub>3</sub> + H<sub>2</sub>O === Na<sub>2</sub>SO<sub>4</sub> + 2HCl，Na<sub>2</sub>SO<sub>3</sub> 作还原剂，氧化产物为 Na<sub>2</sub>SO<sub>4</sub>，D项正确。",
+    "crop": ["p050.jpg", [0.06, 0.85, 0.49, 0.905]]
+  },
+  {
+    "code": "双练教材·知识点33·第4题",
+    "source": "链接人教版必修第二册P8探究｜教材基础练P041｜解析P018-P019",
+    "question_type": 5,
+    "title": "（10分）硫酸是一种重要的大宗工业化学品，应用广泛，可实现下列转化：<br>(1) 过程Ⅰ的化学方程式为____________________。<br>(2) 已知硫酸分子结构如图所示（HO—S(=O)<sub>2</sub>—OH），过程Ⅱ生成了焦硫酸钠（Na<sub>2</sub>S<sub>2</sub>O<sub>7</sub>），画出其阴离子的结构式__________；推测焦硫酸钠水溶液呈______（填“酸性”“中性”或“碱性”），用离子方程式表明原因____________________。<br>(3) Na<sub>2</sub>S<sub>2</sub>O<sub>7</sub> 高温下具有强氧化性，受热分解产生 SO<sub>3</sub> 气体。过程Ⅲ是将过量 Na<sub>2</sub>S<sub>2</sub>O<sub>7</sub> 固体与磁铁矿熔融反应，产生了混合气体。<br>①写出检验混合气体成分的方案____________________。<br>②写出 Na<sub>2</sub>S<sub>2</sub>O<sub>7</sub> 只与磁铁矿发生反应的总化学方程式____________________。<br>(4) 过量的焦硫酸（H<sub>2</sub>S<sub>2</sub>O<sub>7</sub>）和苯在加热条件下反应得到苯磺酸，写出反应的化学方程式____________________。",
+    "items": [],
+    "correct": "(1) H<sub>2</sub>SO<sub>4</sub> + NaCl ===(△) NaHSO<sub>4</sub> + HCl↑（1分）<br>(2) 焦硫酸根离子结构式见解析配图（[O<sub>3</sub>S—O—SO<sub>3</sub>]<sup>2-</sup>，1分）　酸性（1分）　S<sub>2</sub>O<sub>7</sub><sup>2-</sup> + H<sub>2</sub>O === 2SO<sub>4</sub><sup>2-</sup> + 2H<sup>+</sup> 或 S<sub>2</sub>O<sub>7</sub><sup>2-</sup> + H<sub>2</sub>O === 2HSO<sub>4</sub><sup>-</sup>（2分）<br>(3) ①先将混合气体通过足量 BaCl<sub>2</sub> 溶液，有白色沉淀生成，证明有 SO<sub>3</sub>；再将逸出气体通入品红溶液，品红溶液褪色，加热后恢复红色，证明有 SO<sub>2</sub>（2分）<br>② 10Na<sub>2</sub>S<sub>2</sub>O<sub>7</sub> + 2Fe<sub>3</sub>O<sub>4</sub> ===(高温) 3Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + SO<sub>2</sub>↑ + 10Na<sub>2</sub>SO<sub>4</sub>（2分）<br>(4) C<sub>6</sub>H<sub>6</sub> + H<sub>2</sub>S<sub>2</sub>O<sub>7</sub> —(△)→ C<sub>6</sub>H<sub>5</sub>—SO<sub>3</sub>H + H<sub>2</sub>SO<sub>4</sub>（结构简式方程式见解析配图，1分）",
+    "analyze": "【命题立意】考查硫酸的转化。<br>【解题思路】(1)由物料守恒和转化图可知过程Ⅰ为浓硫酸与 NaCl 反应生成 NaHSO<sub>4</sub> 和 HCl，化学方程式为 H<sub>2</sub>SO<sub>4</sub> + NaCl ===(△) NaHSO<sub>4</sub> + HCl↑。<br>(2)过程Ⅱ中发生反应：2NaHSO<sub>4</sub>(s) ===(△) Na<sub>2</sub>S<sub>2</sub>O<sub>7</sub> + H<sub>2</sub>O，两个羟基发生分子间脱水反应，故焦硫酸根离子的结构如配图所示；由焦硫酸根离子的结构知，焦硫酸钠溶于水发生反应：S<sub>2</sub>O<sub>7</sub><sup>2-</sup> + H<sub>2</sub>O === 2SO<sub>4</sub><sup>2-</sup> + 2H<sup>+</sup> 或 S<sub>2</sub>O<sub>7</sub><sup>2-</sup> + H<sub>2</sub>O === 2HSO<sub>4</sub><sup>-</sup>，故溶液呈酸性。<br>(3)①～②焦硫酸钠具有强氧化性，能将磁铁矿中的二价铁氧化成三价铁，同时生成二氧化硫气体，反应的化学方程式为 10Na<sub>2</sub>S<sub>2</sub>O<sub>7</sub> + 2Fe<sub>3</sub>O<sub>4</sub> ===(高温) 3Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + SO<sub>2</sub>↑ + 10Na<sub>2</sub>SO<sub>4</sub>。又过量的 Na<sub>2</sub>S<sub>2</sub>O<sub>7</sub> 受热分解产生 SO<sub>3</sub>，所以混合气体中含有 SO<sub>2</sub> 和 SO<sub>3</sub>，为避免检验 SO<sub>2</sub> 时 SO<sub>3</sub> 溶解在水中，故先用 BaCl<sub>2</sub> 溶液检验 SO<sub>3</sub>，再用品红溶液检验 SO<sub>2</sub>。<br>(4)由题意可知苯与焦硫酸反应生成苯磺酸和硫酸，反应的化学方程式见配图。",
+    "crops": [
+      ["p050.jpg", [0.52, 0.255, 0.955, 0.36]],
+      ["p050.jpg", [0.76, 0.425, 0.90, 0.50]]
+    ],
+    "analyze_crops": [
+      ["p341.jpg", [0.51, 0.865, 0.755, 0.908]],
+      ["p342.jpg", [0.13, 0.08, 0.48, 0.120]]
+    ]
+  },
+  {
+    "code": "双练教材·知识点34·第1题",
+    "source": "链接人教版必修第二册P11等｜教材基础练P042｜解析P019",
+    "question_type": 1,
+    "title": "氮气储粮是指利用制氮设备，通过人为调节，使氮气浓度上升至 95%～98%，从而有效保持粮食新鲜度，减少损失的一项储粮技术。下列说法错误的是（　　）",
+    "items": [
+      ["A", "由于粮堆中氧气浓度的减少，粮食中油脂的氧化速率减缓"],
+      ["B", "这项技术属于氮的固定"],
+      ["C", "标准状况下，11.2 L 氮气中含有的共用电子对数目为 1.5<i>N</i><sub>A</sub>（设 <i>N</i><sub>A</sub> 为阿伏加德罗常数的值）"],
+      ["D", "与低温储粮、二氧化碳气调相比，氮气储粮的经济优势更加显著"]
+    ],
+    "correct": "B",
+    "analyze": "【考点】氮气储粮<br>氧气浓度的减少，有利于油脂的氧化速率减缓，A项正确；氮的固定是指氮气转化为氮的化合物的过程，该技术只是提高氮气浓度，不属于氮的固定，B项错误；N<sub>2</sub> 的结构式为 N≡N，1 个氮气分子存在 3 个共用电子对，标准状况下，11.2 L 氮气的物质的量为 0.5 mol，含有的共用电子对数目为 1.5<i>N</i><sub>A</sub>，C项正确；氮气在空气中大量存在，获得相对简单，故氮气储粮的经济优势更加显著，D项正确。"
+  },
+  {
+    "code": "双练教材·知识点34·第2题",
+    "source": "链接人教版必修第二册P11｜教材基础练P042｜解析P019",
+    "question_type": 1,
+    "title": "氮元素在海洋中的循环，是整个海洋生态系统的基础和关键。海洋中无机氮的循环过程可用下图表示。下列关于海洋氮循环的说法正确的是（　　）",
+    "items": [
+      ["A", "①、②均属于固氮反应"],
+      ["B", "反硝化过程涉及氮元素的氧化和还原"],
+      ["C", "向海洋中排放含 NO<sub>3</sub><sup>-</sup> 的废水不会影响 NH<sub>4</sub><sup>+</sup> 的含量"],
+      ["D", "反应④的离子方程式可能为 4NH<sub>4</sub><sup>+</sup> + 5O<sub>2</sub> === 2NO<sub>2</sub><sup>-</sup> + 6H<sup>+</sup> + N<sub>2</sub>O + 5H<sub>2</sub>O"]
+    ],
+    "correct": "D",
+    "analyze": "【考点】海洋中无机氮的循环<br>A(×)：固氮是将氮元素的单质转化为化合物的过程，反应①是 N<sub>2</sub> 在水及空气中的变化，不属于固氮反应。<br>B(×)：反硝化过程中氮元素的化合价降低，被还原。<br>C(×)：转化关系图中 NO<sub>3</sub><sup>-</sup> 增多，反硝化作用增强，水中氮气含量增加，会引起 NH<sub>4</sub><sup>+</sup> 含量变化，故向海洋中排放含 NO<sub>3</sub><sup>-</sup> 的废水会影响海洋中 NH<sub>4</sub><sup>+</sup> 的含量。<br>D(√)：反应④是 NH<sub>4</sub><sup>+</sup> 被氧化成 NO<sub>2</sub><sup>-</sup> 和 N<sub>2</sub>O，离子方程式可能为 4NH<sub>4</sub><sup>+</sup> + 5O<sub>2</sub> === 2NO<sub>2</sub><sup>-</sup> + 6H<sup>+</sup> + N<sub>2</sub>O + 5H<sub>2</sub>O。",
+    "crop": ["p051.jpg", [0.09, 0.695, 0.47, 0.835]]
+  },
+  {
+    "code": "双练教材·知识点34·第3题",
+    "source": "链接人教版必修第二册P13等｜教材基础练P042｜解析P019",
+    "question_type": 1,
+    "title": "下列有关实验室制取、收集 NO<sub>2</sub> 并制备 Cu(NO<sub>3</sub>)<sub>2</sub>·6H<sub>2</sub>O 的实验原理和装置正确的是（　　）",
+    "items": [
+      ["A", "用装置甲制取 NO<sub>2</sub>"],
+      ["B", "用装置乙收集 NO<sub>2</sub>"],
+      ["C", "用装置丙吸收 NO<sub>2</sub>"],
+      ["D", "用装置丁蒸干溶液获得 Cu(NO<sub>3</sub>)<sub>2</sub>·6H<sub>2</sub>O"]
+    ],
+    "correct": "C",
+    "analyze": "【考点】实验室制取、收集 NO<sub>2</sub> 并制备 Cu(NO<sub>3</sub>)<sub>2</sub>·6H<sub>2</sub>O<br>Cu 与稀硝酸反应生成 NO，A错误；应用向上排空气法收集 NO<sub>2</sub>，B错误；NO<sub>2</sub> 和 NaOH 溶液反应生成 NaNO<sub>3</sub>、NaNO<sub>2</sub> 和 H<sub>2</sub>O，C正确；蒸干溶液不能获得含结晶水的 Cu(NO<sub>3</sub>)<sub>2</sub>·6H<sub>2</sub>O，应该蒸发浓缩、冷却结晶，D错误。",
+    "crop": ["p051.jpg", [0.515, 0.475, 0.96, 0.575]]
+  },
+  {
+    "code": "双练教材·知识点34·第4题",
+    "source": "人教版必修第二册P13【实验5-5】变式｜教材基础练P042｜解析P019",
+    "question_type": 1,
+    "title": "如图所示，在注射器里吸入 20 mL NO，然后吸入 5 mL 水。若再吸入 30 mL 空气（按 O<sub>2</sub> 体积占 1/5 计算），夹住弹簧夹，观察现象（不考虑摩擦力）。已知常温常压下，气体摩尔体积为 24.5 L·mol<sup>-1</sup>。下列叙述错误的是（　　）",
+    "items": [
+      ["A", "最终剩余气体体积约为 36 mL"],
+      ["B", "可观察到注射器的活塞缓缓向右移动"],
+      ["C", "可观察到注射器内气体由无色变成红棕色，最后变成无色"],
+      ["D", "若反应前后液体体积不变，所得硝酸溶液的浓度约为 0.07 mol·L<sup>-1</sup>"]
+    ],
+    "correct": "B",
+    "analyze": "【考点】NO、水、空气的相关反应<br>常温常压下，气体体积之比等于其物质的量之比，消耗的氧气为 30 mL × 1/5 = 6 mL，根据总反应 4NO + 3O<sub>2</sub> + 2H<sub>2</sub>O === 4HNO<sub>3</sub> 知，参与反应的一氧化氮为 8 mL，最终剩余气体体积约为 20 mL + 30 mL - 6 mL - 8 mL = 36 mL，A项正确；在注射器中发生的反应为气体分子数减小的反应，注射器内压强减小，则活塞缓缓向左移动，B项错误；一氧化氮与氧气发生反应生成二氧化氮，二氧化氮与水发生反应生成硝酸和一氧化氮，可观察到注射器内气体由无色变成红棕色，最后变成无色，C项正确；由总反应方程式，可以列出：NO ~ HNO<sub>3</sub>，24.5 L 对应 1 mol，8 mL 对应 <i>n</i>，则硝酸的浓度为 (1 mol × 8 mL) / (24.5 L × 5 mL) ≈ 0.07 mol·L<sup>-1</sup>，D项正确。",
+    "crop": ["p051.jpg", [0.56, 0.79, 0.92, 0.835]]
+  }
+]

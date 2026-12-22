@@ -1,0 +1,256 @@
+[
+  {
+    "code": "双练高考·热考题型4·第1题",
+    "source": "2024·贵州卷·13｜高考基础练P031｜解析P082",
+    "question_type": 1,
+    "title": "贵州重晶石矿（主要成分 BaSO<sub>4</sub>）储量占全国 1/3 以上。某研究小组对重晶石矿进行“富矿精开”研究，开发了制备高纯纳米钛酸钡（BaTiO<sub>3</sub>）工艺。部分流程如下：<br>下列说法正确的是",
+    "items": [
+      ["A", "“气体”主要成分是 H<sub>2</sub>S，“溶液 1”的主要溶质是 Na<sub>2</sub>S"],
+      ["B", "“系列操作”可为蒸发浓缩、冷却结晶、过滤、洗涤、干燥"],
+      ["C", "“合成反应”中生成 BaTiO<sub>3</sub> 的反应是氧化还原反应"],
+      ["D", "“洗涤”时可用稀 H<sub>2</sub>SO<sub>4</sub> 去除残留的碱，以提高纯度"]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>制备高纯纳米钛酸钡的工艺流程<br>根据原子守恒可知，BaS 溶液与盐酸反应生成的气体为 H<sub>2</sub>S，酸化后的溶液中含有 BaCl<sub>2</sub>、HCl 等，加入过量 NaOH 后，生成氯化钠、氢氧化钡，则“溶液 1”中溶质主要为氯化钠、氢氧化钠，A 错误；经过蒸发浓缩、冷却结晶、过滤、洗涤、干燥，可从溶液中得到 Ba(OH)<sub>2</sub>·8H<sub>2</sub>O，B 正确；根据化合物中元素正负化合价代数和为零可知，Ti(OC<sub>4</sub>H<sub>9</sub>)<sub>4</sub> 中 Ti 的化合价为 +4，则“合成反应”中生成 BaTiO<sub>3</sub> 的反应各元素化合价未发生变化，该反应是非氧化还原反应，C 错误；残留的碱为 Ba(OH)<sub>2</sub>，H<sub>2</sub>SO<sub>4</sub> 与 Ba(OH)<sub>2</sub> 反应会产生 BaSO<sub>4</sub> 沉淀，降低 BaTiO<sub>3</sub> 的纯度，D 错误。",
+    "crop": ["p192.jpg", [0.055, 0.215, 0.49, 0.328]]
+  },
+  {
+    "code": "双练高考·热考题型4·第2题",
+    "source": "2025·江苏南京六校联合体调研｜高考基础练P031｜解析P083",
+    "question_type": 5,
+    "title": "（可能用到的相对原子质量：H—1　O—16　S—32　Ni—59）某油脂厂废弃的油脂加氢的镍催化剂主要含金属 Ni、Al、Fe 及其氧化物，还有少量其他不溶性物质。采用如图工艺流程回收其中的镍制备硫酸镍晶体（NiSO<sub>4</sub>·6H<sub>2</sub>O）。<br>常温下，溶液中金属离子开始沉淀和完全沉淀的 pH 如表所示：<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>金属离子</th><th>Ni<sup>2+</sup></th><th>Al<sup>3+</sup></th><th>Fe<sup>3+</sup></th><th>Fe<sup>2+</sup></th></tr><tr><td>开始沉淀的 pH（<i>c</i> = 0.01 mol·L<sup>-1</sup>）</td><td>7.2</td><td>3.7</td><td>2.2</td><td>7.5</td></tr><tr><td>沉淀完全的 pH（<i>c</i> = 1.0×10<sup>-5</sup> mol·L<sup>-1</sup>）</td><td>8.7</td><td>4.7</td><td>3.2</td><td>9.0</td></tr></table>（1）“碱浸”中 NaOH 的两个作用分别是________。<br>（2）为回收金属，向“滤液①”中通入足量 CO<sub>2</sub>，写出反应生成沉淀的离子方程式________。“滤液②”中含有的金属离子是________。<br>（3）“转化”后的溶液中 Ni<sup>2+</sup> 浓度为 1.0 mol·L<sup>-1</sup>，则“调 pH”应控制的 pH 范围是________。<br>（4）硫酸镍在强碱性溶液中用 NaClO 氧化，可沉淀出能用作镍镉电池正极材料的 NiOOH。写出该反应的离子方程式________。<br>（5）TG-DTA 是指对同一个焙烧试样同时进行热重（TG）和差热（DTA）分析的同步热分析技术。由 TG-DTA 曲线可以同时得到焙烧试样的质量及焙烧过程热效应随温度的变化关系（如图所示）。当 DTA 曲线中出现明显的吸收峰时，说明该温度区间发生吸热反应。<br>①500 ℃时焙烧产物的成分为________。<br>②800 ℃，DTA 曲线出现一个吸收峰的可能原因是________。",
+    "items": [],
+    "correct": "（1）除去油脂、溶解铝及其氧化物（2分）<br>（2）[Al(OH)<sub>4</sub>]<sup>-</sup> + CO<sub>2</sub> === Al(OH)<sub>3</sub>↓ + HCO<sub>3</sub><sup>-</sup>（3分）；Ni<sup>2+</sup>、Fe<sup>2+</sup>、Fe<sup>3+</sup>（2分，答出 Ni<sup>2+</sup>、Fe<sup>2+</sup> 即可得2分）<br>（3）3.2～6.2（2分）<br>（4）2Ni<sup>2+</sup> + ClO<sup>-</sup> + 4OH<sup>-</sup> === 2NiOOH↓ + Cl<sup>-</sup> + H<sub>2</sub>O（3分）<br>（5）①NiSO<sub>4</sub>（2分）；②NiSO<sub>4</sub> 受热分解（2分）",
+    "analyze": "<b>【命题意图】</b>考查利用废镍催化剂制备硫酸镍晶体的工艺流程。<br><b>【解题思路】</b>（1）该废镍催化剂来自油脂厂，含有铝及其氧化物和油脂，“碱浸”中 NaOH 溶液可除去油脂、溶解铝及其氧化物。<br>（2）滤液①中含有 [Al(OH)<sub>4</sub>]<sup>-</sup>，通入足量 CO<sub>2</sub>，反应生成的沉淀是 Al(OH)<sub>3</sub>，反应的离子方程式为 [Al(OH)<sub>4</sub>]<sup>-</sup> + CO<sub>2</sub> === Al(OH)<sub>3</sub>↓ + HCO<sub>3</sub><sup>-</sup>；Ni、Fe 及其氧化物不与 NaOH 溶液反应，存在于滤饼①中，但能与稀硫酸反应，故滤液②中含有的金属离子有 Ni<sup>2+</sup>、Fe<sup>2+</sup>、Fe<sup>3+</sup>。<br>（3）由表格数据可知 <i>c</i>(Ni<sup>2+</sup>) = 0.01 mol·L<sup>-1</sup>，pH = 7.2 时 Ni<sup>2+</sup> 开始沉淀，则 <i>K</i><sub>sp</sub>[Ni(OH)<sub>2</sub>] = 0.01 × (10<sup>7.2-14</sup>)<sup>2</sup> = 10<sup>-15.6</sup>，若“转化”后的溶液中 Ni<sup>2+</sup> 浓度为 1.0 mol·L<sup>-1</sup>，为保证 Ni<sup>2+</sup> 不沉淀，<i>c</i>(OH<sup>-</sup>) &lt; √(10<sup>-15.6</sup> / 1.0) mol·L<sup>-1</sup> = 10<sup>-7.8</sup> mol·L<sup>-1</sup>，<i>c</i>(H<sup>+</sup>) &gt; (10<sup>-14</sup> / 10<sup>-7.8</sup>) mol·L<sup>-1</sup> = 10<sup>-6.2</sup> mol·L<sup>-1</sup>，此时 pH &lt; 6.2，再由表格数据可知，当 pH = 3.2 时 Fe<sup>3+</sup> 已经沉淀完全，所以应控制的 pH 范围是 3.2 ≤ pH &lt; 6.2。<br>（4）Ni<sup>2+</sup> → NiOOH 失 e<sup>-</sup>、ClO<sup>-</sup> → Cl<sup>-</sup> 得 2e<sup>-</sup>，根据得失电子守恒，Ni<sup>2+</sup>、ClO<sup>-</sup> 的化学计量数分别为 2、1，可得 2Ni<sup>2+</sup> + ClO<sup>-</sup> → 2NiOOH↓ + Cl<sup>-</sup>，再根据电荷守恒和原子守恒，配平离子方程式为 2Ni<sup>2+</sup> + ClO<sup>-</sup> + 4OH<sup>-</sup> === 2NiOOH↓ + Cl<sup>-</sup> + H<sub>2</sub>O。<br>（5）①由图可知，500 ℃下，NiSO<sub>4</sub>·6H<sub>2</sub>O 的质量减少 100% - 58.9% = 41.1%，NiSO<sub>4</sub>·6H<sub>2</sub>O 的相对分子质量为 263，所以 500 ℃下相对分子质量减小 263 × 41.1% ≈ 108，失去 6 个 H<sub>2</sub>O，所以此时焙烧产物的成分为 NiSO<sub>4</sub>。②800 ℃下，TG 曲线逐渐下降，DTA 曲线出现一个吸收峰，可能原因是 NiSO<sub>4</sub> 受热分解。",
+    "crops": [
+      ["p192.jpg", [0.08, 0.598, 0.47, 0.792]],
+      ["p192.jpg", [0.59, 0.55, 0.885, 0.748]]
+    ]
+  },
+  {
+    "code": "双练高考·热考题型4·第3题",
+    "source": "2025·湖北武汉部分学校调研｜高考基础练P031-P032｜解析P083",
+    "question_type": 5,
+    "title": "氧化铍是一种重要的化工原料，可用于制造陶瓷、玻璃和有机反应催化剂。工业上利用绿柱石（主要含有 3BeO·Al<sub>2</sub>O<sub>3</sub>·6SiO<sub>2</sub>，还含有 FeO 和 Fe<sub>2</sub>O<sub>3</sub> 等杂质）制备氧化铍的工艺流程如图所示。<br>已知“熔炼”时发生反应：3BeO·Al<sub>2</sub>O<sub>3</sub>·6SiO<sub>2</sub> + 2CaO === CaO·Al<sub>2</sub>O<sub>3</sub>·3SiO<sub>2</sub> + CaO·3BeO·SiO<sub>2</sub> + 2SiO<sub>2</sub>。<br>（1）绿柱石无法直接酸浸溶解是由于其晶体结构具有特殊性。则“熔炼”时加入生石灰的目的是________。<br>（2）“滤渣 1”的主要成分是________（填化学式）。<br>（3）“滤渣 2”的主要成分是 NH<sub>4</sub>Al(SO<sub>4</sub>)<sub>2</sub>·12H<sub>2</sub>O。检验其中是否含有 Fe<sup>3+</sup> 的操作：先将“滤渣 2”加水溶解，再滴加________，若溶液不变红，则说明“滤渣 2”中无 Fe<sup>3+</sup>。<br>（4）“氧化除杂”中发生反应的离子方程式分别为________，________。<br>（5）在常温下，Be<sup>2+</sup> 完全沉淀时，溶液的 pH 为 5.9，则 <i>K</i><sub>sp</sub>[Be(OH)<sub>2</sub>] = ________。<br>（6）“沉铍”时不宜使用 NaOH 溶液的理由是________（用离子方程式表示）。<br>（7）氯化铍在气态时存在二聚体分子 (BeCl<sub>2</sub>)<sub>2</sub>，其中 Be 的杂化方式为 sp<sup>2</sup> 杂化，则二聚体分子的结构为________。",
+    "items": [],
+    "correct": "（1）改变绿柱石的晶体结构，提高酸浸效果（2分）<br>（2）SiO<sub>2</sub>、CaSO<sub>4</sub>（2分，各1分）<br>（3）KSCN 溶液（2分，写“硫氰化钾溶液”也得分）<br>（4）2Fe<sup>2+</sup> + H<sub>2</sub>O<sub>2</sub> + 2H<sup>+</sup> === 2Fe<sup>3+</sup> + 2H<sub>2</sub>O（1分）；Fe<sup>3+</sup> + 3NH<sub>3</sub>·H<sub>2</sub>O === Fe(OH)<sub>3</sub>↓ + 3NH<sub>4</sub><sup>+</sup>（1分）<br>（5）10<sup>-21.2</sup>（2分）<br>（6）Be(OH)<sub>2</sub> + 2OH<sup>-</sup> === [Be(OH)<sub>4</sub>]<sup>2-</sup>（或 Be<sup>2+</sup> + 4OH<sup>-</sup> === [Be(OH)<sub>4</sub>]<sup>2-</sup>，2分）<br>（7）Cl—Be(μ-Cl)<sub>2</sub>Be—Cl（桥联二聚体结构，见解析配图，2分）",
+    "analyze": "<b>【命题意图】</b>考查工业上利用绿柱石制备氧化铍的工艺流程。<br><b>【解题思路】</b>（1）由已知反应可知，“熔炼”时加入生石灰可以改变绿柱石的晶体结构，从而提高酸浸效果。<br>（2）“酸浸”时 Al<sub>2</sub>O<sub>3</sub>、BeO、FeO、Fe<sub>2</sub>O<sub>3</sub> 分别与硫酸反应生成可溶的 Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>、BeSO<sub>4</sub>、FeSO<sub>4</sub>、Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>，CaO 与硫酸反应生成微溶的 CaSO<sub>4</sub>，SiO<sub>2</sub> 不溶于硫酸，则“滤渣 1”的主要成分是 CaSO<sub>4</sub>、SiO<sub>2</sub>。<br>（3）Fe<sup>3+</sup> 可与 KSCN 形成红色的 Fe(SCN)<sub>3</sub>，先将“滤渣 2”加水溶解，再滴加 KSCN 溶液，若溶液不变红，则说明“滤渣 2”中无 Fe<sup>3+</sup>。<br>（4）“氧化除杂”中先加入 H<sub>2</sub>O<sub>2</sub>，将 Fe<sup>2+</sup> 氧化为 Fe<sup>3+</sup>，再加入氨水，将 Fe<sup>3+</sup> 转化为 Fe(OH)<sub>3</sub> 沉淀。<br>（5）在常温下，Be<sup>2+</sup> 完全沉淀时，<i>c</i>(Be<sup>2+</sup>) = 10<sup>-5</sup> mol·L<sup>-1</sup>，溶液的 pH 为 5.9，<i>c</i>(OH<sup>-</sup>) = 10<sup>-8.1</sup> mol·L<sup>-1</sup>，则 <i>K</i><sub>sp</sub>[Be(OH)<sub>2</sub>] = <i>c</i>(Be<sup>2+</sup>) × <i>c</i><sup>2</sup>(OH<sup>-</sup>) = 10<sup>-5</sup> × (10<sup>-8.1</sup>)<sup>2</sup> = 10<sup>-21.2</sup>。<br>（6）根据对角线规则，Be 和 Al 的性质相似，Be(OH)<sub>2</sub> 和 Al(OH)<sub>3</sub> 均为两性氢氧化物，故“沉铍”时不宜使用 NaOH 溶液，否则发生反应 Be(OH)<sub>2</sub> + 2OH<sup>-</sup> === [Be(OH)<sub>4</sub>]<sup>2-</sup> 或 Be<sup>2+</sup> + 4OH<sup>-</sup> === [Be(OH)<sub>4</sub>]<sup>2-</sup>，得不到 Be(OH)<sub>2</sub>。<br>（7）氯化铍在气态时存在二聚体分子 (BeCl<sub>2</sub>)<sub>2</sub>，其中 Be 的杂化方式为 sp<sup>2</sup> 杂化，则每个 Be 形成 3 个键，其结构见下图。",
+    "crop": ["p193.jpg", [0.08, 0.042, 0.495, 0.21]],
+    "analyze_crops": [
+      ["p406.jpg", [0.692, 0.228, 0.832, 0.282]]
+    ]
+  },
+  {
+    "code": "双练高考·热考题型4·第4题",
+    "source": "2024·广东卷·18｜高考基础练P032｜解析P084",
+    "question_type": 5,
+    "title": "镓（Ga）在半导体、记忆合金等高精尖材料领域有重要应用。一种从电解铝的副产品炭渣（含 C、Na、Al、F 和少量的 Ga、Fe、K、Ca 等元素）中提取镓及循环利用铝的工艺如下：<br>工艺中，LAEM 是一种新型阴离子交换膜，允许带负电荷的配离子从高浓度区扩散至低浓度区。用 LAEM 提取金属离子 M<sup><i>n</i>+</sup> 的原理如图。已知：<br>①p<i>K</i><sub>a</sub>(HF) = 3.2。<br>②Na<sub>3</sub>[AlF<sub>6</sub>]（冰晶石）的 <i>K</i><sub>sp</sub> 为 4.0×10<sup>-10</sup>。<br>③浸取液中，Ga(Ⅲ) 和 Fe(Ⅲ) 以 [MCl<sub><i>m</i></sub>]<sup>(<i>m</i>-3)-</sup>（<i>m</i> = 0～4）微粒形式存在，Fe<sup>2+</sup> 最多可与 2 个 Cl<sup>-</sup> 配位，其他金属离子与 Cl<sup>-</sup> 的配位可忽略。<br>（1）“电解”中，反应的化学方程式为________。<br>（2）“浸取”中，由 Ga<sup>3+</sup> 形成 [GaCl<sub>4</sub>]<sup>-</sup> 的离子方程式为________。<br>（3）“还原”的目的：避免________元素以________（填化学式）微粒的形式通过 LAEM，从而有利于 Ga 的分离。<br>（4）“LAEM 提取”中，原料液的 Cl<sup>-</sup> 浓度越________，越有利于 Ga 的提取；研究表明，原料液酸度过高，会降低 Ga 的提取率。因此，在不提高原料液酸度的前提下，可向Ⅰ室中加入________（填化学式），以进一步提高 Ga 的提取率。<br>（5）“调 pH”中，pH 至少应大于________，使溶液中 <i>c</i>(F<sup>-</sup>) &gt; <i>c</i>(HF)，有利于 [AlF<sub>6</sub>]<sup>3-</sup> 配离子及 Na<sub>3</sub>[AlF<sub>6</sub>] 晶体的生成。若“结晶”后溶液中 <i>c</i>(Na<sup>+</sup>) = 0.10 mol·L<sup>-1</sup>，则 [AlF<sub>6</sub>]<sup>3-</sup> 浓度为________ mol·L<sup>-1</sup>。<br>（6）一种含 Ga、Ni、Co 元素的记忆合金的晶体结构可描述为 Ga 与 Ni 交替填充在 Co 构成的立方体体心，形成如图所示的结构单元。该合金的晶胞中，粒子个数最简比 Co∶Ga∶Ni = ________，其立方晶胞的体积为________ nm<sup>3</sup>。",
+    "items": [],
+    "correct": "（除标明外，每空1分）<br>（1）2Al<sub>2</sub>O<sub>3</sub>(熔融) =(通电、冰晶石)= 4Al + 3O<sub>2</sub>↑（2分）<br>（2）Ga<sup>3+</sup> + 4Cl<sup>-</sup> === [GaCl<sub>4</sub>]<sup>-</sup>（2分）<br>（3）铁；[FeCl<sub>4</sub>]<sup>-</sup><br>（4）高；NaCl<br>（5）3.2；4.0×10<sup>-7</sup>（2分）<br>（6）2∶1∶1；8<i>a</i><sup>3</sup>（2分）",
+    "analyze": "<b>【命题意图】</b>考查从电解铝的副产品炭渣中提取镓及循环利用铝的工艺流程分析。<br><b>【解题思路】</b>（1）“电解”是电解熔融的氧化铝冶炼铝单质，反应的化学方程式为 2Al<sub>2</sub>O<sub>3</sub>(熔融) =(通电、冰晶石)= 4Al + 3O<sub>2</sub>↑。<br>（2）“浸取”中，Ga<sup>3+</sup> 与 Cl<sup>-</sup> 结合形成 [GaCl<sub>4</sub>]<sup>-</sup>，离子方程式为 Ga<sup>3+</sup> + 4Cl<sup>-</sup> === [GaCl<sub>4</sub>]<sup>-</sup>。<br>（3）由已知信息可知，浸取液中，Ga(Ⅲ) 和 Fe(Ⅲ) 以 [MCl<sub><i>m</i></sub>]<sup>(<i>m</i>-3)-</sup>（<i>m</i> = 0～4）微粒形式存在，为了避免铁元素以 [FeCl<sub>4</sub>]<sup>-</sup> 的形式通过 LAEM，需要加入铝片还原 Fe<sup>3+</sup>，从而有利于 Ga 的分离。<br>（4）由 LAEM 允许配离子从高浓度区扩散至低浓度区知，原料液中的 Cl<sup>-</sup> 浓度越高，越有利于 Ga 的提取；在不提高原料液酸度的前提下，同时为了不引入新杂质，可向Ⅰ室中加入 NaCl，提高 Cl<sup>-</sup> 浓度，从而进一步提高 Ga 的提取率。<br>（5）由 p<i>K</i><sub>a</sub>(HF) = 3.2，知 <i>K</i><sub>a</sub>(HF) = <i>c</i>(H<sup>+</sup>)·<i>c</i>(F<sup>-</sup>) / <i>c</i>(HF) = 10<sup>-3.2</sup>，为了使溶液中 <i>c</i>(F<sup>-</sup>) &gt; <i>c</i>(HF)，<i>c</i>(H<sup>+</sup>) = [<i>c</i>(HF) / <i>c</i>(F<sup>-</sup>)] × 10<sup>-3.2</sup> mol·L<sup>-1</sup> &lt; 10<sup>-3.2</sup> mol·L<sup>-1</sup>，故 pH 至少应大于 3.2；根据 Na<sub>3</sub>[AlF<sub>6</sub>]（冰晶石）的 <i>K</i><sub>sp</sub> 为 4.0×10<sup>-10</sup>，知 <i>c</i>([AlF<sub>6</sub>]<sup>3-</sup>) = <i>K</i><sub>sp</sub> / <i>c</i><sup>3</sup>(Na<sup>+</sup>) = (4.0×10<sup>-10</sup>) / 0.10<sup>3</sup> mol·L<sup>-1</sup> = 4.0×10<sup>-7</sup> mol·L<sup>-1</sup>。<br>（6）由题可知，合金的晶胞由两种结构单元各 4 个构成，则晶胞中 Co 的数目为 8 × 1/8 × 8 = 8，Ga 的数目为 4，Ni 的数目为 4，故粒子个数最简比 Co∶Ga∶Ni = 2∶1∶1；晶胞棱长为 2<i>a</i> nm，体积为 8<i>a</i><sup>3</sup> nm<sup>3</sup>。",
+    "crops": [
+      ["p193.jpg", [0.068, 0.790, 0.495, 0.948]],
+      ["p193.jpg", [0.755, 0.112, 0.958, 0.222]],
+      ["p193.jpg", [0.575, 0.858, 0.92, 0.955]]
+    ]
+  },
+  {
+    "code": "双练高考·专题三综合·第1题",
+    "source": "2024·湖北名校协作体联考｜高考基础练P033｜解析P084",
+    "question_type": 1,
+    "title": "反应物量的变化可能会引起生成物的变化，下列化学事实不符合“量变会引起质变”的哲学观点的是",
+    "items": [
+      ["A", "Al 与稀硫酸反应生成 H<sub>2</sub>，但与浓硫酸发生钝化"],
+      ["B", "Fe 与稀硝酸反应生成 NO，但与浓硝酸反应生成 NO<sub>2</sub>"],
+      ["C", "Na<sub>2</sub>CO<sub>3</sub> 溶液中滴入少量稀盐酸生成 NaHCO<sub>3</sub>，但滴入过量稀盐酸生成 CO<sub>2</sub>"],
+      ["D", "钠与少量氧气在常温条件下反应生成 Na<sub>2</sub>O，但与过量氧气在加热条件下反应生成 Na<sub>2</sub>O<sub>2</sub>"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>反应物的量对生成物的影响<br>Al 与稀硫酸反应生成 H<sub>2</sub>，但与浓硫酸发生钝化，硫酸浓度的改变也就是单位体积内硫酸的量发生改变，引起产物的不同，A 项符合“量变会引起质变”的哲学观点；硝酸浓度的改变也就是单位体积内硝酸的量发生改变，引起产物的不同，B 项符合“量变会引起质变”的哲学观点；同量的 Na<sub>2</sub>CO<sub>3</sub> 溶液中滴入不同量的稀盐酸，得到不同的产物，C 项符合“量变会引起质变”的哲学观点；钠与氧气在加热条件下反应生成 Na<sub>2</sub>O<sub>2</sub>，常温条件下反应生成 Na<sub>2</sub>O，是因为反应条件不同，产物不同，与反应物量的多少无关，D 项不符合“量变会引起质变”的哲学观点。"
+  },
+  {
+    "code": "双练高考·专题三综合·第2题",
+    "source": "2024·海南卷·5｜高考基础练P033｜解析P084",
+    "question_type": 1,
+    "title": "下列化学应用实例与方程式不匹配的是<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>选项</th><th>应用实例</th><th>方程式</th></tr><tr><td>A</td><td>海上油气加工平台海葵一号的钢壳外壁辅装锌锭减缓腐蚀</td><td>Zn<sup>2+</sup>(aq) + 2e<sup>-</sup> === Zn(s)</td></tr><tr><td>B</td><td>用硫黄粉减少破损水银体温计洒落的 Hg 的危害</td><td>Hg(l) + S(s) === HgS(s)</td></tr><tr><td>C</td><td>用浓 Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 溶液洗除实验服上的黑色银斑</td><td>4Ag(s) + 8S<sub>2</sub>O<sub>3</sub><sup>2-</sup>(aq) + O<sub>2</sub>(g) + 2H<sub>2</sub>O(l) === 4[Ag(S<sub>2</sub>O<sub>3</sub>)<sub>2</sub>]<sup>3-</sup>(aq) + 4OH<sup>-</sup>(aq)</td></tr><tr><td>D</td><td>烘焙糕点时，以食品级 NH<sub>4</sub>HCO<sub>3</sub> 作膨松剂</td><td>NH<sub>4</sub>HCO<sub>3</sub>(aq) =(△)= NH<sub>3</sub>(g) + CO<sub>2</sub>(g) + H<sub>2</sub>O(l)</td></tr></table>",
+    "items": [
+      ["A", "海上油气加工平台海葵一号的钢壳外壁辅装锌锭减缓腐蚀：Zn<sup>2+</sup>(aq) + 2e<sup>-</sup> === Zn(s)"],
+      ["B", "用硫黄粉减少破损水银体温计洒落的 Hg 的危害：Hg(l) + S(s) === HgS(s)"],
+      ["C", "用浓 Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 溶液洗除实验服上的黑色银斑：4Ag(s) + 8S<sub>2</sub>O<sub>3</sub><sup>2-</sup>(aq) + O<sub>2</sub>(g) + 2H<sub>2</sub>O(l) === 4[Ag(S<sub>2</sub>O<sub>3</sub>)<sub>2</sub>]<sup>3-</sup>(aq) + 4OH<sup>-</sup>(aq)"],
+      ["D", "烘焙糕点时，以食品级 NH<sub>4</sub>HCO<sub>3</sub> 作膨松剂：NH<sub>4</sub>HCO<sub>3</sub>(aq) =(△)= NH<sub>3</sub>(g) + CO<sub>2</sub>(g) + H<sub>2</sub>O(l)"]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>化学应用实例与方程式<br>钢壳外壁辅装锌锭，采用了牺牲阳极的阴极保护法，锌锭作原电池的负极，电极反应式为 Zn(s) - 2e<sup>-</sup> === Zn<sup>2+</sup>(aq)，A 项错误；用硫黄粉处理水银温度计洒落的汞，硫与汞发生反应：Hg(l) + S(s) === HgS(s)，B 项正确；Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 处理银斑，利用氧气的氧化性以及银离子可与 S<sub>2</sub>O<sub>3</sub><sup>2-</sup> 形成配合物离子，发生反应：4Ag(s) + 8S<sub>2</sub>O<sub>3</sub><sup>2-</sup>(aq) + O<sub>2</sub>(g) + 2H<sub>2</sub>O(l) === 4[Ag(S<sub>2</sub>O<sub>3</sub>)<sub>2</sub>]<sup>3-</sup>(aq) + 4OH<sup>-</sup>(aq)，C 项正确；食品级 NH<sub>4</sub>HCO<sub>3</sub> 作膨松剂，烘焙时发生反应：NH<sub>4</sub>HCO<sub>3</sub>(aq) =(△)= NH<sub>3</sub>(g) + CO<sub>2</sub>(g) + H<sub>2</sub>O(l)，D 项正确。"
+  },
+  {
+    "code": "双练高考·专题三综合·第3题",
+    "source": "2024·广东卷·14｜高考基础练P033｜解析P084",
+    "question_type": 1,
+    "title": "部分含 Mg 或 Al 或 Fe 物质的分类与相应化合价关系如图。下列推断合理的是",
+    "items": [
+      ["A", "若 a 在沸水中可生成 e，则 a→f 的反应一定是化合反应"],
+      ["B", "在 g→f→e→d 转化过程中，一定存在物质颜色的变化"],
+      ["C", "加热 c 的饱和溶液，一定会形成能产生丁达尔效应的红棕色分散系"],
+      ["D", "若 b 和 d 均能与同一物质反应生成 c，则组成 a 的元素一定位于周期表 p 区"]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>含 Mg 或 Al 或 Fe 物质的价类二维图的分析<br>若 a 在沸水中可生成 e，则 a 为 Mg，a→f 为 Mg→Mg<sup>2+</sup>，可以是 Mg 和酸的反应，属于置换反应，A 项错误；g→f→e→d 为 FeO→Fe<sup>2+</sup>→Fe(OH)<sub>2</sub>→Fe(OH)<sub>3</sub>，该过程中黑色固体变为浅绿色溶液，然后产生白色沉淀，最后白色沉淀转化为红褐色沉淀，一定存在物质颜色的变化，B 项正确；c 可以为铝盐或铁盐，将饱和 FeCl<sub>3</sub> 溶液滴入沸水中继续煮沸至溶液呈红褐色可制得 Fe(OH)<sub>3</sub> 胶体，而加热铝盐的饱和溶液，不能形成红棕色分散系，C 项错误；b、d 都能与酸反应生成 c，该元素可以为 Al 或 Fe，Al 位于 p 区，Fe 位于 d 区，D 项错误。",
+    "crop": ["p194.jpg", [0.11, 0.828, 0.44, 0.955]]
+  },
+  {
+    "code": "双练高考·专题三综合·第4题",
+    "source": "2025·江苏南京六校联合体调研｜高考基础练P033｜解析P084",
+    "question_type": 1,
+    "title": "以炼铁厂锌灰（主要成分为 ZnO，并含少量的 CuO、MnO<sub>2</sub>、Fe<sub>2</sub>O<sub>3</sub> 等）为原料制备氧化锌的主要工艺流程如图。下列说法不正确的是",
+    "items": [
+      ["A", "浸取过程中 ZnO 转变为 [Zn(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup> 的离子方程式为 ZnO + 3NH<sub>3</sub>·H<sub>2</sub>O + HCO<sub>3</sub><sup>-</sup> + NH<sub>4</sub><sup>+</sup> === [Zn(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup> + CO<sub>3</sub><sup>2-</sup> + 4H<sub>2</sub>O"],
+      ["B", "过滤 1 所得滤液中大量存在的离子有 [Zn(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup>、Cu<sup>2+</sup>、HCO<sub>3</sub><sup>-</sup>"],
+      ["C", "蒸氨所得 NH<sub>3</sub> 用水吸收后可循环至浸取工序循环使用"],
+      ["D", "一种 ZnO 的晶胞结构如图所示，该晶胞中 Zn<sup>2+</sup> 数目为 2"]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>以炼铁厂锌灰为原料制备氧化锌的工艺流程<br>浸取过程中反应物为 ZnO、NH<sub>3</sub>·H<sub>2</sub>O、NH<sub>4</sub>HCO<sub>3</sub>，生成物为 [Zn(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup>，离子方程式为 ZnO + 3NH<sub>3</sub>·H<sub>2</sub>O + HCO<sub>3</sub><sup>-</sup> + NH<sub>4</sub><sup>+</sup> === [Zn(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup> + CO<sub>3</sub><sup>2-</sup> + 4H<sub>2</sub>O，A 项正确；浸取过程中 CuO 转变成 [Cu(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup>，过滤 1 所得滤液中不可能有大量的 Cu<sup>2+</sup>，B 项错误；蒸氨所得 NH<sub>3</sub> 用水吸收后得到氨水，可循环至浸取工序循环使用，C 项正确；该晶胞中 Zn<sup>2+</sup> 位于顶点和体内，数目为 8 × 1/8 + 1 = 2，D 项正确。",
+    "crops": [
+      ["p194.jpg", [0.525, 0.392, 0.945, 0.475]],
+      ["p194.jpg", [0.78, 0.65, 0.955, 0.745]]
+    ]
+  },
+  {
+    "code": "双练高考·专题三综合·第5题",
+    "source": "2024·重庆卷·8｜高考基础练P033｜解析P084",
+    "question_type": 1,
+    "title": "单质 M 的相关转化如图所示。下列说法错误的是",
+    "items": [
+      ["A", "a 可使灼热的铜变黑"],
+      ["B", "b 可与红热的铁产生气体"],
+      ["C", "c 可使燃烧的镁条熄灭"],
+      ["D", "d 可使湿润的淀粉碘化钾试纸变蓝"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>物质性质与转化<br><b>【物质辨析】</b>碱溶液与单质 d 反应生成漂白液（有效成分：NaClO），故单质 d 为 Cl<sub>2</sub>，碱溶液是 NaOH 溶液；NaOH 溶液与氧化物 c（适量）反应得纯碱溶液（Na<sub>2</sub>CO<sub>3</sub> 溶液），故氧化物 c 为 CO<sub>2</sub>；单质 M 与氧化物 b 反应得到 NaOH，则单质 M 为 Na，氧化物 b 为 H<sub>2</sub>O；Na 与单质 a 反应得氧化物，则单质 a 为 O<sub>2</sub>。<br>O<sub>2</sub> 可与灼热的铜反应生成黑色的氧化铜，A 项正确；水蒸气可与红热的铁在高温下反应生成四氧化三铁和氢气，B 项正确；镁条可在 CO<sub>2</sub> 中燃烧生成氧化镁和 C，C 项错误；Cl<sub>2</sub> 可与 KI 反应生成碘单质，淀粉遇 I<sub>2</sub> 变蓝，D 项正确。",
+    "crop": ["p194.jpg", [0.525, 0.79, 0.955, 0.862]]
+  },
+  {
+    "code": "双练高考·专题三综合·第6题",
+    "source": "2025·浙江Z20名校联盟联考｜高考基础练P034｜解析P084-P085",
+    "question_type": 5,
+    "title": "铜阳极泥（主要含有铜、银、金、铅等单质）是一种含贵金属的可再生资源，一种从铜阳极泥中分离提取多种金属元素的工艺流程如图 1 所示（所加试剂均过量）。<br>已知：①溶液 2 中 Au 的主要存在形式为 [AuCl<sub>4</sub>]<sup>-</sup>；<br>②AgCl + 2SO<sub>3</sub><sup>2-</sup> ⇌ [Ag(SO<sub>3</sub>)<sub>2</sub>]<sup>3-</sup> + Cl<sup>-</sup>。<br>（1）沉淀 B 的主要成分为________（填化学式），从氧化还原的角度分析，步骤 5 中 HCHO 体现的性质是________。<br>（2）步骤 2 中单质金发生反应的离子方程式为________。<br>（3）下列说法正确的是________（填标号）。<br>A. 步骤 1 中加入 NaCl 的主要作用是使溶解出的 Ag<sup>+</sup> 转化为 AgCl 沉淀<br>B. 步骤 1 可通过粉碎阳极泥、加热、搅拌、改用浓硫酸等方式加快反应速率<br>C. 溶液 1 可经蒸发浓缩、冷却结晶、过滤得到胆矾粗产品<br>D. 溶液 4 可返回步骤 3 中循环使用，但循环多次后可能导致银的浸出率降低<br>（4）Na<sub>2</sub>SO<sub>3</sub> 溶液中含硫微粒的物质的量分数与 pH 的关系如图 2 所示。步骤 4 中加入稀硫酸调节溶液 pH = 4 可析出 AgCl，请用离子方程式表示析出 AgCl 的原因________。<br>（5）步骤 5 需要在碱性环境下进行，设计实验验证溶液 4 中含有 Cl<sup>-</sup>：________。",
+    "items": [],
+    "correct": "（1）AgCl、PbSO<sub>4</sub>（1分）；还原性（1分）<br>（2）2Au + ClO<sub>3</sub><sup>-</sup> + 7Cl<sup>-</sup> + 6H<sup>+</sup> === 2[AuCl<sub>4</sub>]<sup>-</sup> + 3H<sub>2</sub>O（2分）<br>（3）ACD（2分）<br>（4）[Ag(SO<sub>3</sub>)<sub>2</sub>]<sup>3-</sup> + Cl<sup>-</sup> + 2H<sup>+</sup> === AgCl↓ + 2HSO<sub>3</sub><sup>-</sup>（2分）<br>（5）取一定量溶液 4 于试管中，加足量稀 HNO<sub>3</sub> 酸化，再加足量 Ba(NO<sub>3</sub>)<sub>2</sub> 溶液，静置后向上层清液中滴加 AgNO<sub>3</sub> 溶液，出现白色沉淀，则含 Cl<sup>-</sup>（2分，其他合理答案亦可）",
+    "analyze": "<b>【命题意图】</b>考查从铜阳极泥中分离提取多种金属元素的工艺流程。<br><b>【解题思路】</b>（1）步骤 5 中 [Ag(SO<sub>3</sub>)<sub>2</sub>]<sup>3-</sup> 转化为 Ag 单质，化合价降低，作氧化剂，则 HCHO 作还原剂，反应的离子方程式为 2[Ag(SO<sub>3</sub>)<sub>2</sub>]<sup>3-</sup> + HCHO + H<sub>2</sub>O === 2Ag↓ + 4SO<sub>3</sub><sup>2-</sup> + HCOOH + 2H<sup>+</sup>，HCHO 被氧化为 HCOOH，体现还原性。<br>（2）根据进出料可知，步骤 2 中 Au 发生反应的离子方程式为 2Au + ClO<sub>3</sub><sup>-</sup> + 7Cl<sup>-</sup> + 6H<sup>+</sup> === 2[AuCl<sub>4</sub>]<sup>-</sup> + 3H<sub>2</sub>O。<br>（3）步骤 1 中加入 NaCl 的主要作用是提供 Cl<sup>-</sup> 将 Ag<sup>+</sup> 转化为 AgCl 沉淀，A 项正确；改用浓 H<sub>2</sub>SO<sub>4</sub> 时，浓 H<sub>2</sub>SO<sub>4</sub> 溶于水放热，促进 H<sub>2</sub>O<sub>2</sub> 分解，不能加快步骤 1 的反应速率，B 项错误；溶液 1（主要成分是 CuSO<sub>4</sub>）可经蒸发浓缩、冷却结晶、过滤得到胆矾（CuSO<sub>4</sub>·5H<sub>2</sub>O）粗产品，C 项正确；溶液 4 中含有大量 SO<sub>3</sub><sup>2-</sup>，可返回步骤 3 中循环使用，但溶液 4 中含有 H<sup>+</sup>，可发生反应 SO<sub>3</sub><sup>2-</sup> + 2H<sup>+</sup> === SO<sub>2</sub>↑ + H<sub>2</sub>O，造成 SO<sub>3</sub><sup>2-</sup> 含量降低，故循环多次后可能导致银的浸出率降低，D 项正确。<br>（4）根据 Na<sub>2</sub>SO<sub>3</sub> 溶液中含硫微粒物质的量分数与 pH 的关系图可知，在 pH = 4 时，溶液中主要存在的是 HSO<sub>3</sub><sup>-</sup>，故步骤 4 反应的离子方程式是 [Ag(SO<sub>3</sub>)<sub>2</sub>]<sup>3-</sup> + Cl<sup>-</sup> + 2H<sup>+</sup> === AgCl↓ + 2HSO<sub>3</sub><sup>-</sup>。<br>（5）溶液 4 中阴离子为 Cl<sup>-</sup>、SO<sub>4</sub><sup>2-</sup>、SO<sub>3</sub><sup>2-</sup> 等，检验 Cl<sup>-</sup> 需要排除 SO<sub>4</sub><sup>2-</sup>、SO<sub>3</sub><sup>2-</sup> 等的干扰。",
+    "crops": [
+      ["p195.jpg", [0.08, 0.175, 0.495, 0.44]],
+      ["p195.jpg", [0.58, 0.042, 0.915, 0.21]]
+    ]
+  },
+  {
+    "code": "双练高考·专题三综合·第7题",
+    "source": "2024·贵州卷·16｜高考基础练P034-P035｜解析P085",
+    "question_type": 5,
+    "title": "煤气化渣属于大宗固废，主要成分为 Fe<sub>2</sub>O<sub>3</sub>、Al<sub>2</sub>O<sub>3</sub>、SiO<sub>2</sub> 及少量 MgO 等。一种利用“酸浸—碱沉—充钠”工艺，制备钠基正极材料 NaFePO<sub>4</sub> 和回收 Al<sub>2</sub>O<sub>3</sub> 的流程如下：<br>已知：①25 ℃时，<i>K</i><sub>sp</sub>[Fe(OH)<sub>3</sub>] = 2.8×10<sup>-39</sup>，<i>K</i><sub>sp</sub>[Al(OH)<sub>3</sub>] = 1.3×10<sup>-33</sup>，<i>K</i><sub>sp</sub>[Mg(OH)<sub>2</sub>] = 5.6×10<sup>-12</sup>；<br>②2Na[Al(OH)<sub>4</sub>](aq) ⇌(Al(OH)<sub>3</sub>晶种、加热溶出) Al<sub>2</sub>O<sub>3</sub>·3H<sub>2</sub>O(s) + 2NaOH(aq)。<br>回答下列问题：<br>（1）“滤渣”的主要成分为________（填化学式）。<br>（2）25 ℃时，“碱沉”控制溶液 pH 至 3.0，此时溶液中 <i>c</i>(Fe<sup>3+</sup>) = ________ mol·L<sup>-1</sup>。<br>（3）“除杂”时需加入的试剂 X 是________。<br>（4）“水热合成”中，NH<sub>4</sub>H<sub>2</sub>PO<sub>4</sub> 作为磷源，“滤液 2”的作用是________，水热合成 NaFePO<sub>4</sub> 的离子方程式为________。<br>（5）“煅烧”得到的物质也能合成钠基正极材料 NaFeO<sub>2</sub>，其工艺如下：<br>①该工艺经碳热还原得到 Fe<sub>3</sub>O<sub>4</sub>，“焙烧”生成 NaFeO<sub>2</sub> 的化学方程式为________。<br>②NaFeO<sub>2</sub> 的晶胞结构示意图如甲所示。每个晶胞中含有 NaFeO<sub>2</sub> 的单元数有________个。<br>③若“焙烧”温度为 700 ℃，<i>n</i>(Na<sub>2</sub>CO<sub>3</sub>)∶<i>n</i>(Fe<sub>3</sub>O<sub>4</sub>) = 9∶8 时，生成纯相 Na<sub>1-<i>x</i></sub>FeO<sub>2</sub>，则 <i>x</i> = ________，其可能的结构示意图为________（选填“乙”或“丙”）。",
+    "items": [],
+    "correct": "（除标明外，每空2分）<br>（1）SiO<sub>2</sub>（1分）<br>（2）2.8×10<sup>-6</sup><br>（3）NaOH（1分）<br>（4）作钠源、中和 H<sub>2</sub>PO<sub>4</sub><sup>-</sup> 电离出的 H<sup>+</sup>；Na<sup>+</sup> + Fe<sup>2+</sup> + H<sub>2</sub>PO<sub>4</sub><sup>-</sup> + NH<sub>4</sub><sup>+</sup> + 3OH<sup>-</sup> =(△)= NaFePO<sub>4</sub>↓ + NH<sub>3</sub>↑ + 3H<sub>2</sub>O<br>（5）①4Fe<sub>3</sub>O<sub>4</sub> + 6Na<sub>2</sub>CO<sub>3</sub> + O<sub>2</sub> =(焙烧)= 12NaFeO<sub>2</sub> + 6CO<sub>2</sub>；②3（1分）；③0.25；乙",
+    "analyze": "<b>【命题意图】</b>考查由煤气化渣制备钠基正极材料 NaFePO<sub>4</sub> 并回收氧化铝的流程。<br><b>【解题思路】</b>（1）SiO<sub>2</sub> 不溶于硫酸，也不与硫酸反应，故酸浸时滤渣主要为 SiO<sub>2</sub>。<br>（2）pH = 3.0，<i>c</i>(OH<sup>-</sup>) = 10<sup>-11</sup> mol·L<sup>-1</sup>，此时溶液中 <i>c</i>(Fe<sup>3+</sup>) = <i>K</i><sub>sp</sub>[Fe(OH)<sub>3</sub>] / <i>c</i><sup>3</sup>(OH<sup>-</sup>) = (2.8×10<sup>-39</sup>) / (10<sup>-11</sup>)<sup>3</sup> mol·L<sup>-1</sup> = 2.8×10<sup>-6</sup> mol·L<sup>-1</sup>。<br>（3）“碱沉”控制溶液 pH 至 3.0，所得滤液 1 主要含有 Al<sup>3+</sup>、Mg<sup>2+</sup>，加入过量 X 是为了分离二者，结合除杂后 Mg<sup>2+</sup> 转化为 Mg(OH)<sub>2</sub> 沉淀、Al<sup>3+</sup> 进入溶液可知，试剂 X 为 NaOH。<br>（4）结合已知②可知，水解所得滤液 2 的主要成分为 NaOH，其在“水热合成”中可提供 Na 元素形成 NaFePO<sub>4</sub>，并且 OH<sup>-</sup> 可中和 H<sub>2</sub>PO<sub>4</sub><sup>-</sup> 电离出的 H<sup>+</sup>，促进产物的生成。<br>（5）①“焙烧”时 Fe<sub>3</sub>O<sub>4</sub> 与 Na<sub>2</sub>CO<sub>3</sub> 以及空气中的氧气反应得到 NaFeO<sub>2</sub> 和 CO<sub>2</sub>，结合得失电子守恒以及原子守恒配平可得反应的化学方程式。②由图甲可知，NaFeO<sub>2</sub> 晶胞中 Na 位于顶点和体内，个数为 8 × 1/8 + 2 = 3，Fe 位于棱上和体内，个数为 4 × 1/4 + 2 = 3，O 位于棱上和体内，个数为 8 × 1/4 + 4 = 6，故每个晶胞中含有 NaFeO<sub>2</sub> 的单元数为 3。③由题目信息可知，9Na<sub>2</sub>CO<sub>3</sub> + 8Fe<sub>3</sub>O<sub>4</sub> → Na<sub>1-<i>x</i></sub>FeO<sub>2</sub>，结合 Fe 原子守恒可得，Na<sub>1-<i>x</i></sub>FeO<sub>2</sub> 的化学计量数为 24，再结合 Na 原子守恒可得 24 × (1 - <i>x</i>) = 18，解得 <i>x</i> = 0.25；Na<sub>0.75</sub>FeO<sub>2</sub> 中 Na 与 Fe 的个数比为 3∶4，图乙结构中 Na 原子数目为 2 × 1/8 + 2 = 2.25，Fe 原子数目为 3，图丙结构中 Na 原子数目为 6 × 1/8 + 1 = 1.75，Fe 原子数目为 3，故 Na<sub>0.75</sub>FeO<sub>2</sub> 可能的结构示意图为乙。",
+    "crops": [
+      ["p195.jpg", [0.53, 0.51, 0.985, 0.662]],
+      ["p196.jpg", [0.10, 0.238, 0.455, 0.305]],
+      ["p196.jpg", [0.11, 0.435, 0.445, 0.558]]
+    ]
+  },
+  {
+    "code": "双练高考·专题三综合·第8题",
+    "source": "2024·重庆卷·16｜高考基础练P035｜解析P085",
+    "question_type": 5,
+    "title": "FeS<sub>2</sub> 可用作锂电池和超级电容器的电极材料。制备 FeS<sub>2</sub> 的一种实验装置如图所示（加热及夹持装置略）。<br>（1）FeS<sub>2</sub> 的制备<br>N<sub>2</sub> 保护下，将溶有 S 的热二苯醚溶液注射到 FeS 热油胺溶液中（S 过量），继续加热回流 2 h，冷却至室温，离心分离，经洗涤得产品 FeS<sub>2</sub>。<br>①仪器 a 的名称为________；N<sub>2</sub> 保护的目的是________。<br>②生成 FeS<sub>2</sub> 的化学方程式为________。<br>③为除去产品中残留的 S，洗涤选用的试剂是________（填“H<sub>2</sub>O”或“CS<sub>2</sub>”）。<br>（2）FeS<sub>2</sub> 的含量测定<br>产品先用王水溶解，再经系列处理后，在热盐酸条件下，以甲基橙为指示剂，用 SnCl<sub>2</sub> 溶液将 Fe<sup>3+</sup> 还原至 Fe<sup>2+</sup>，终点为无色；用冰水迅速冷却，再以二苯胺磺酸钠为指示剂，用 K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 标准溶液滴定 Fe<sup>2+</sup> 至终点。<br>已知甲基橙的还原反应：氧化态（红色） + <i>n</i>e<sup>-</sup> === 还原态（无色）<br>①SnCl<sub>2</sub> 比 FeCl<sub>3</sub> 易水解，且易被氧化。配制和保存 SnCl<sub>2</sub> 溶液需加入的试剂是________。<br>②甲基橙指示终点的过程及作用原理是________。<br>③若称取的产品为 <i>a</i> g，K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 标准溶液浓度为 <i>c</i> mol·L<sup>-1</sup>，用量为 <i>V</i> mL，FeS<sub>2</sub> 的摩尔质量为 <i>M</i> g·mol<sup>-1</sup>，则产品中 FeS<sub>2</sub> 质量分数为________（写最简表达式）。<br>④下列操作可能导致测定结果偏高的是________。<br>A. 还原 Fe<sup>3+</sup> 时 SnCl<sub>2</sub> 溶液滴加过量<br>B. 热的 Fe<sup>2+</sup> 溶液在空气中缓慢冷却<br>C. 滴定开始时滴定管尖嘴部分有气泡，滴定后气泡消失<br>D. 滴定前仰视读数，滴定后俯视读数",
+    "items": [],
+    "correct": "（除标明外，每空2分）<br>（1）①三颈烧瓶（1分）；防止 FeS 被空气中氧气氧化<br>②FeS + S =(△)= FeS<sub>2</sub><br>③CS<sub>2</sub><br>（2）①浓盐酸、锡粒<br>②当 Fe<sup>3+</sup> 被完全还原为 Fe<sup>2+</sup> 时，再加入还原剂 SnCl<sub>2</sub>，甲基橙得电子由氧化态变为还原态，颜色由红色变为无色，且半分钟内不恢复原来的颜色<br>③3<i>cVM</i>/(5<i>a</i>)%<br>④AC",
+    "analyze": "<b>【命题意图】</b>考查 FeS<sub>2</sub> 的制备及含量测定。<br><b>【解题思路】</b>（1）①仪器 a 的名称为三颈烧瓶；N<sub>2</sub> 保护的目的是防止 FeS 被空气中的氧气氧化。③S 难溶于水，微溶于酒精，易溶于 CS<sub>2</sub>，故洗涤选用的试剂是 CS<sub>2</sub>。<br>（2）①SnCl<sub>2</sub> 比 FeCl<sub>3</sub> 易水解，且易被氧化，配制和保存 SnCl<sub>2</sub> 溶液时，需要加入浓盐酸抑制其水解，加入锡粒防止 SnCl<sub>2</sub> 被氧化。②产品先用王水溶解，发生反应：FeS<sub>2</sub> + 5HNO<sub>3</sub> + 3HCl === FeCl<sub>3</sub> + 2H<sub>2</sub>SO<sub>4</sub> + 5NO↑ + 2H<sub>2</sub>O，在热盐酸条件下，甲基橙显红色，为氧化态；加入 SnCl<sub>2</sub> 溶液后，SnCl<sub>2</sub> 将 Fe<sup>3+</sup> 还原至 Fe<sup>2+</sup>，到滴定终点时，Fe<sup>3+</sup> 全部被还原，SnCl<sub>2</sub> 将还原甲基橙，溶液变为无色，且半分钟内不恢复原来的颜色。③根据滴定原理，Fe<sup>2+</sup> 被 K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 氧化为 Fe<sup>3+</sup>，Cr<sub>2</sub>O<sub>7</sub><sup>2-</sup> 被还原为 Cr<sup>3+</sup>，由得失电子守恒，可得关系式：6Fe<sup>2+</sup> ～ Cr<sub>2</sub>O<sub>7</sub><sup>2-</sup>，<i>n</i>(FeS<sub>2</sub>) = <i>n</i>(Fe<sup>2+</sup>) = 6<i>n</i>(K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>) = 6 × <i>c</i> mol·L<sup>-1</sup> × <i>V</i> × 10<sup>-3</sup> L = 6<i>cV</i> × 10<sup>-3</sup> mol，产品中 FeS<sub>2</sub> 质量分数为 [6<i>cV</i> × 10<sup>-3</sup> mol × <i>M</i> g·mol<sup>-1</sup> / (<i>a</i> g)] × 100% = 3<i>cVM</i>/(5<i>a</i>)%。④还原 Fe<sup>3+</sup> 时 SnCl<sub>2</sub> 溶液滴加过量，消耗的 K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 标准溶液体积偏大，测定结果偏高，A 正确；热的 Fe<sup>2+</sup> 溶液在空气中缓慢冷却，导致部分 Fe<sup>2+</sup> 被 O<sub>2</sub> 氧化为 Fe<sup>3+</sup>，消耗的 K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 标准溶液体积偏小，测定结果偏低，B 错误；滴定开始时滴定管尖嘴部分有气泡，滴定后气泡消失，消耗的 K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 标准溶液体积偏大，测定结果偏高，C 正确；滴定前仰视读数，滴定后俯视读数，消耗的 K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 标准溶液体积偏小，测定结果偏低，D 错误。",
+    "crop": ["p196.jpg", [0.135, 0.748, 0.422, 0.928]]
+  },
+  {
+    "code": "双练高考·考点9·第1题",
+    "source": "2023·上海卷·6｜高考基础练P036｜解析P086",
+    "question_type": 1,
+    "title": "向饱和氯水中加入少量 Na<sub>2</sub>SO<sub>3</sub> 固体，下列说法正确的是",
+    "items": [
+      ["A", "溶液 pH 减小"],
+      ["B", "溶液颜色变深"],
+      ["C", "溶液漂白性增强"],
+      ["D", "溶液导电性减弱"]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>饱和氯水加入 Na<sub>2</sub>SO<sub>3</sub> 固体后溶液的性质<br>氯水中存在 Cl<sub>2</sub> + H<sub>2</sub>O ⇌ H<sup>+</sup> + Cl<sup>-</sup> + HClO，向其中加入少量 Na<sub>2</sub>SO<sub>3</sub> 固体，发生反应 Cl<sub>2</sub> + Na<sub>2</sub>SO<sub>3</sub> + H<sub>2</sub>O === 2HCl + Na<sub>2</sub>SO<sub>4</sub>，生成更多的 H<sup>+</sup>，溶液 pH 减小，A 正确；氯气被消耗，溶液颜色变浅，B 错误；Cl<sub>2</sub> 被消耗，上述平衡逆向移动，HClO 减少，溶液漂白性减弱，C 错误；溶液中离子数目增多，溶液导电性增强，D 错误。"
+  },
+  {
+    "code": "双练高考·考点9·第2题",
+    "source": "2025·江苏南通海安考试｜高考基础练P036｜解析P086",
+    "question_type": 1,
+    "title": "阅读下列材料，回答问题：<br>海洋是一个巨大的卤素资源宝库，从海水中能获得 NaCl。工业常用电解饱和 NaCl 溶液制备 Cl<sub>2</sub>，并进一步制得 SO<sub>2</sub>Cl<sub>2</sub>、Cl<sub>2</sub>O、HClO、NaClO、NaClO<sub>2</sub>、NaClO<sub>3</sub>、NaClO<sub>4</sub> 等用途更广泛的化合物。黄绿色气体 ClO<sub>2</sub> 可用于自来水消毒，在稀硫酸溶液中用草酸（H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>）还原 NaClO<sub>3</sub> 可制得 ClO<sub>2</sub>。<br>下列说法正确的是",
+    "items": [
+      ["A", "1 mol SO<sub>2</sub>Cl<sub>2</sub> 分子中含有 2 mol σ 键"],
+      ["B", "Cl<sub>2</sub>O 和 HClO 均是由极性键构成的非极性分子"],
+      ["C", "ClO<sub>3</sub><sup>-</sup> 中 O—Cl—O 夹角小于 ClO<sub>4</sub><sup>-</sup> 中 O—Cl—O"],
+      ["D", "在 NaCl 晶胞中，每个 Cl<sup>-</sup> 周围紧邻且距离相等的 Na<sup>+</sup> 构成正六面体结构"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>氯及其化合物的结构<br>1 mol SO<sub>2</sub>Cl<sub>2</sub>（O=S(Cl)<sub>2</sub>=O）分子中含有 4 mol σ 键，A 项错误；Cl<sub>2</sub>O 和 HClO 均是由极性键构成的极性分子，B 项错误；ClO<sub>3</sub><sup>-</sup> 中心氯原子价层电子对数为 3 + (7 + 1 - 2×3)/2 = 4，为 sp<sup>3</sup> 杂化，有 3 个 σ 键和 1 个孤电子对，ClO<sub>4</sub><sup>-</sup> 中心氯原子价层电子对数为 4 + (7 + 1 - 2×4)/2 = 4，为 sp<sup>3</sup> 杂化，有 4 个 σ 键，孤电子对对成键电子对排斥力更强，因此 ClO<sub>3</sub><sup>-</sup> 中 O—Cl—O 夹角小于 ClO<sub>4</sub><sup>-</sup> 中 O—Cl—O，C 项正确；NaCl 晶胞的形状为立方体，每个 Cl<sup>-</sup> 周围紧邻且距离相等的 Na<sup>+</sup> 有 6 个，6 个 Na<sup>+</sup> 构成正八面体结构，D 项错误。"
+  },
+  {
+    "code": "双练高考·考点9·第3题",
+    "source": "2025·江苏南通海安考试｜高考基础练P036｜解析P086",
+    "question_type": 1,
+    "title": "阅读下列材料，回答问题：<br>海洋是一个巨大的卤素资源宝库，从海水中能获得 NaCl。工业常用电解饱和 NaCl 溶液制备 Cl<sub>2</sub>，并进一步制得 SO<sub>2</sub>Cl<sub>2</sub>、Cl<sub>2</sub>O、HClO、NaClO、NaClO<sub>2</sub>、NaClO<sub>3</sub>、NaClO<sub>4</sub> 等用途更广泛的化合物。黄绿色气体 ClO<sub>2</sub> 可用于自来水消毒，在稀硫酸溶液中用草酸（H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>）还原 NaClO<sub>3</sub> 可制得 ClO<sub>2</sub>。<br>下列化学反应表示正确的是",
+    "items": [
+      ["A", "电解饱和食盐水制备 NaClO<sub>3</sub> 的离子方程式：Cl<sup>-</sup> + 3H<sub>2</sub>O =(通电)= ClO<sub>3</sub><sup>-</sup> + 3H<sub>2</sub>↑"],
+      ["B", "氯水在强光下照射的化学方程式：2HClO =(光照)= Cl<sub>2</sub>↑ + 2H<sub>2</sub>O"],
+      ["C", "在稀硫酸溶液中用草酸（H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>）还原 NaClO<sub>3</sub> 可制得 ClO<sub>2</sub> 的离子方程式：2ClO<sub>3</sub><sup>-</sup> + C<sub>2</sub>O<sub>4</sub><sup>2-</sup> + 4H<sup>+</sup> === 2ClO<sub>2</sub>↑ + 2CO<sub>2</sub>↑ + 2H<sub>2</sub>O"],
+      ["D", "常温下 Cl<sub>2</sub> 与 NaOH 溶液反应的离子方程式：Cl<sub>2</sub> + OH<sup>-</sup> === Cl<sup>-</sup> + HClO"]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>与氯及其化合物有关的反应方程式的正误判断<br>A（√）：电解饱和食盐水制备 NaClO<sub>3</sub>，阳极上生成 ClO<sub>3</sub><sup>-</sup>，阴极上生成 H<sub>2</sub>，离子方程式为 Cl<sup>-</sup> + 3H<sub>2</sub>O =(通电)= ClO<sub>3</sub><sup>-</sup> + 3H<sub>2</sub>↑。<br>B（×）：氯水中 HClO 在强光下照射反应生成 O<sub>2</sub> 和 HCl，化学方程式为 2HClO =(光照)= O<sub>2</sub>↑ + 2HCl。<br>C（×）：H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> 是弱酸，在离子方程式中不能拆，正确的离子方程式为 2ClO<sub>3</sub><sup>-</sup> + H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> + 2H<sup>+</sup> === 2ClO<sub>2</sub>↑ + 2CO<sub>2</sub>↑ + 2H<sub>2</sub>O。<br>D（×）：常温下 Cl<sub>2</sub> 与 NaOH 溶液反应生成 NaCl、NaClO 和 H<sub>2</sub>O，离子方程式为 Cl<sub>2</sub> + 2OH<sup>-</sup> === Cl<sup>-</sup> + ClO<sup>-</sup> + H<sub>2</sub>O。"
+  },
+  {
+    "code": "双练高考·考点9·第4题",
+    "source": "2025·江苏南通海安考试｜高考基础练P036｜解析P086",
+    "question_type": 1,
+    "title": "阅读下列材料，回答问题：<br>海洋是一个巨大的卤素资源宝库，从海水中能获得 NaCl。工业常用电解饱和 NaCl 溶液制备 Cl<sub>2</sub>，并进一步制得 SO<sub>2</sub>Cl<sub>2</sub>、Cl<sub>2</sub>O、HClO、NaClO、NaClO<sub>2</sub>、NaClO<sub>3</sub>、NaClO<sub>4</sub> 等用途更广泛的化合物。黄绿色气体 ClO<sub>2</sub> 可用于自来水消毒，在稀硫酸溶液中用草酸（H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>）还原 NaClO<sub>3</sub> 可制得 ClO<sub>2</sub>。<br>下列物质性质与用途具有对应关系的是",
+    "items": [
+      ["A", "Cl<sub>2</sub> 能溶于水，可用于工业制盐酸"],
+      ["B", "HCl 具有还原性，可用于实验室制取氯气"],
+      ["C", "NaClO 具有强碱性，可用作漂白液"],
+      ["D", "ClO<sub>2</sub> 气体呈黄绿色，可用作自来水消毒剂"]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>氯及其化合物的性质与用途<br>工业制盐酸是利用 H<sub>2</sub> 在 Cl<sub>2</sub> 中燃烧生成 HCl 气体后，将 HCl 气体溶于水制得，与 Cl<sub>2</sub> 溶于水无关，A 项错误；HCl 具有还原性，浓盐酸可与 MnO<sub>2</sub> 在加热条件下反应制取 Cl<sub>2</sub>，B 项正确；NaClO 可用作漂白液是因为其具有强氧化性，且 NaClO 无强碱性，C 项错误；ClO<sub>2</sub> 可以消毒是因为其具有强氧化性，D 项错误。"
+  },
+  {
+    "code": "双练高考·考点9·第5题",
+    "source": "2025·云南调研｜高考基础练P036｜解析P086",
+    "question_type": 1,
+    "title": "氯气及其化合物相互转化途径如图，下列说法正确的是",
+    "items": [
+      ["A", "步骤①②③⑥中均发生了氧化还原反应"],
+      ["B", "步骤④中浓氨水与 AgCl 反应生成配合物"],
+      ["C", "只有步骤⑤中发生的反应与沉淀溶解平衡有关"],
+      ["D", "步骤⑥中阳极的电极反应式为 2Cl<sup>-</sup> + 2e<sup>-</sup> === Cl<sub>2</sub>↑"]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>氯气及其化合物的相互转化<br>步骤①⑥中发生氧化还原反应，其他均为非氧化还原反应，A 错误；步骤④中浓氨水与 AgCl 反应生成配合物 Ag(NH<sub>3</sub>)<sub>2</sub>Cl，B 正确；步骤③④⑤中发生的反应均与沉淀溶解平衡有关，C 错误；步骤⑥中电解 NaCl 溶液时阳极上氯离子失去电子生成氯气，D 错误。",
+    "crop": ["p197.jpg", [0.59, 0.41, 0.908, 0.61]]
+  },
+  {
+    "code": "双练高考·考点9·第6题",
+    "source": "2025·湖南永州模拟｜高考基础练P036｜解析P086",
+    "question_type": 1,
+    "title": "一种海水提溴的部分工艺流程如图所示。下列说法错误的是",
+    "items": [
+      ["A", "“氧化”和“转化”工序中 Cl<sub>2</sub> 的主要作用相同"],
+      ["B", "“水相Ⅱ”中的溶质为 HCl"],
+      ["C", "“吸附”工序利用了溴易溶于有机溶剂的性质"],
+      ["D", "“洗脱”工序可完成 R<sub>3</sub>NCl 的再生"]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>海水提溴的工艺流程<br><b>【流程分析】</b>“氧化”时，Cl<sub>2</sub> 与卤水中 Br<sup>-</sup> 反应生成 Br<sub>2</sub>，“吸附”时，R<sub>3</sub>NCl 吸附 Br<sub>2</sub> 得到 R<sub>3</sub>N[ClBr<sub>2</sub>]，“还原”时，SO<sub>2</sub> 与 R<sub>3</sub>N[ClBr<sub>2</sub>] 反应得到 H<sub>2</sub>SO<sub>4</sub>、HCl 和 R<sub>3</sub>NBr，“洗脱”时，用盐酸洗脱 R<sub>3</sub>NBr 生成 HBr 和 R<sub>3</sub>NCl，“转化”时，HBr 被 Cl<sub>2</sub> 氧化为 Br<sub>2</sub>，蒸馏得到液溴。<br>“氧化”和“转化”工序中 Cl<sub>2</sub> 的主要作用相同，都是氧化 Br<sup>-</sup> 生成 Br<sub>2</sub>，A 项正确；水相Ⅱ的溶质有 HCl、H<sub>2</sub>SO<sub>4</sub>，B 项错误；“吸附”工序实际是发生了萃取，利用了溴易溶于有机溶剂的性质，C 项正确；盐酸洗脱 R<sub>3</sub>NBr 生成 HBr 和 R<sub>3</sub>NCl，“洗脱”工序完成了 R<sub>3</sub>NCl 的再生，D 项正确。",
+    "crop": ["p197.jpg", [0.57, 0.798, 0.922, 0.962]]
+  }
+]

@@ -1,0 +1,227 @@
+[
+  {
+    "code": "双练教材·拓展练5·第1题",
+    "source": "2023·天津卷·5 [链接鲁科版必修第二册P25等]｜教材基础练P067｜解析P030",
+    "question_type": 1,
+    "title": "下列性质不能用于判断 C、Si 的非金属性强弱的是（　　）",
+    "items": [
+      ["A", "元素的电负性"],
+      ["B", "最高价氧化物的熔点"],
+      ["C", "简单氢化物的热稳定性"],
+      ["D", "最高价氧化物对应的水化物的酸性"]
+    ],
+    "correct": "B",
+    "analyze": "【非金属性比较】根据元素周期律可知，元素的非金属性越强，其电负性越大、简单氢化物的热稳定性越强、最高价氧化物对应水化物的酸性越强，故 A、C、D 不符合题意；CO<sub>2</sub> 为分子晶体，SiO<sub>2</sub> 为共价晶体，共价晶体的熔点大于分子晶体的熔点，故根据最高价氧化物的熔点无法判断元素的非金属性强弱，B 符合题意。"
+  },
+  {
+    "code": "双练教材·拓展练5·第2题",
+    "source": "[链接人教版必修第一册P122实验活动3]｜教材基础练P067｜解析P030",
+    "question_type": 5,
+    "title": "(4分)某化学课外活动小组验证同周期主族元素 X、Y、Z 的金属性递变规律，进行如下实验探究。<br><table border=\"1\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>实验内容</th><th>实验现象</th></tr><tr><td>a.各取 1.0 g 金属 X 和金属 Y，分别加入 5 mL 水中</td><td>金属 X 与水反应比金属 Y 与水反应剧烈</td></tr><tr><td>b.各取 1.0 g 金属 Y 和金属 Z，分别加入 5 mL 1.0 mol·L<sup>-1</sup> 盐酸中</td><td>金属 Y 与盐酸反应比金属 Z 与盐酸反应剧烈</td></tr></table>通过实验验证三种元素金属性由强到弱的顺序是________，则下列判断正确的是________（填字母）。<br>A. 原子序数：X＞Y＞Z<br>B. 原子的最外层电子数：Z＞Y＞X<br>C. 原子半径：X＞Y＞Z<br>D. Y 的最高价氧化物对应水化物的碱性最强",
+    "items": [],
+    "correct": "X＞Y＞Z（2分）　BC（2分）",
+    "analyze": "【命题立意】探究同周期主族元素金属性的递变规律。<br>【解题思路】金属与水或酸反应越剧烈则金属越活泼，对应元素的金属性越强，由实验现象可知三种元素金属性 X＞Y、Y＞Z，即 X＞Y＞Z。三种元素为同周期元素，金属性从左到右减弱，故原子序数 X＜Y＜Z，A 项错误；同周期元素随原子序数的增大，最外层电子数增多，则最外层电子数：Z＞Y＞X，B 项正确；同周期元素从左到右原子半径减小，则原子半径：X＞Y＞Z，C 项正确；元素的金属性越强，其最高价氧化物对应水化物的碱性越强，X 的金属性最强，则其最高价氧化物对应水化物的碱性最强，D 项错误。"
+  },
+  {
+    "code": "双练教材·拓展练5·第3题",
+    "source": "[链接人教版必修第一册P109探究等]｜教材基础练P067｜解析P030",
+    "question_type": 5,
+    "title": "(5分)某同学设计实验以探究同周期元素 S 和 Cl 的非金属性强弱，实验装置如图所示。B 装置中装有 Na<sub>2</sub>S 溶液，C 装置中装有 NaOH 溶液。已知常温下高锰酸钾与浓盐酸混合可产生氯气，S 为淡黄色不溶于水的固体。试回答：<br>（1）B 中可观察到的现象是________________________。<br>（2）C 装置的作用是________________，写出 C 中发生反应的离子方程式________________________________。<br>（3）结论：氧化性：Cl<sub>2</sub> ________（填“＞”或“＜”，下同）S，非金属性：Cl ________ S。",
+    "items": [],
+    "correct": "（1）生成淡黄色沉淀（1分）<br>（2）吸收尾气（1分）　Cl<sub>2</sub>＋2OH<sup>-</sup>===Cl<sup>-</sup>＋ClO<sup>-</sup>＋H<sub>2</sub>O（1分）<br>（3）＞（1分）　＞（1分）",
+    "analyze": "【命题立意】探究同周期元素非金属性的强弱。<br>【解题思路】（1）在装置 A 中，浓盐酸与高锰酸钾反应生成氯气，装置 B 中氯气与硫化钠溶液发生反应：S<sup>2-</sup>＋Cl<sub>2</sub>===S↓＋2Cl<sup>-</sup>，溶液中出现淡黄色沉淀。<br>（2）装置 A 中产生的氯气有毒，会污染空气，氢氧化钠溶液能吸收氯气，所以装置 C 的作用是吸收尾气，发生反应的离子方程式为 Cl<sub>2</sub>＋2OH<sup>-</sup>===Cl<sup>-</sup>＋ClO<sup>-</sup>＋H<sub>2</sub>O。<br>（3）单质的氧化性越强，则相应元素的非金属性就越强。根据装置 B 的反应可知，氧化性：Cl<sub>2</sub>＞S，从而证明元素的非金属性：Cl＞S。",
+    "crop": ["p076.jpg", [0.24, 0.76, 0.49, 0.88]]
+  },
+  {
+    "code": "双练教材·拓展练5·第4题",
+    "source": "[链接鲁科版必修第二册P26活动·探究]｜教材基础练P067｜解析P030",
+    "question_type": 5,
+    "title": "(9分)为验证卤素单质氧化性的相对强弱，某小组用下图所示装置进行实验（夹持仪器已略去，气密性已检验）。<br>实验过程：<br>Ⅰ. 打开弹簧夹，打开活塞 a，滴加浓盐酸。<br>Ⅱ. 当 B 和 C 中的溶液都变为黄色时，夹紧弹簧夹。<br>Ⅲ. 当 B 中溶液由黄色变为棕红色时，关闭活塞 a。<br>Ⅳ. ……<br>（1）A 中产生黄绿色气体，其电子式是________。<br>（2）验证氯气的氧化性强于碘的实验现象是________________________。<br>（3）B 中溶液发生反应的离子方程式是________________________。<br>（4）为验证溴的氧化性强于碘，过程 Ⅳ 的操作和现象是________________________________。<br>（5）过程 Ⅲ 实验的目的是________________________。<br>（6）氯、溴、碘单质的氧化性逐渐减弱的原因：同主族元素从上到下________________，得电子能力逐渐减弱。",
+    "items": [],
+    "correct": "（1）Cl<sub>2</sub> 的电子式见解析附图（1分）<br>（2）淀粉 KI 试纸变蓝（1分）<br>（3）Cl<sub>2</sub>＋2Br<sup>-</sup>===Br<sub>2</sub>＋2Cl<sup>-</sup>（1分）<br>（4）打开活塞 b，将少量 C 中溶液滴入 D 中，关闭活塞 b，取下 D 振荡。静置后 CCl<sub>4</sub> 层溶液变为紫红色（2分）<br>（5）确认 C 的黄色溶液中无 Cl<sub>2</sub>，排除 Cl<sub>2</sub> 对溴置换碘实验的干扰（2分）<br>（6）原子半径逐渐增大（2分）",
+    "analyze": "【命题立意】验证卤素单质氧化性的相对强弱。<br>【解题思路】（1）A 中产生的黄绿色气体为 Cl<sub>2</sub>，其电子式见解析附图。<br>（2）氯气遇湿润的淀粉 KI 试纸时，发生反应：Cl<sub>2</sub>＋2KI===I<sub>2</sub>＋2KCl，产生的 I<sub>2</sub> 遇淀粉变蓝，可以证明氯气的氧化性强于碘。<br>（3）B 中 Cl<sub>2</sub> 与 NaBr 发生置换反应，离子方程式为：Cl<sub>2</sub>＋2Br<sup>-</sup>===2Cl<sup>-</sup>＋Br<sub>2</sub>。<br>（4）C 中 NaBr 与氯气反应生成 NaCl 和 Br<sub>2</sub>，将 C 中溶液滴入 D 中，振荡，发生反应：Br<sub>2</sub>＋2KI===I<sub>2</sub>＋2KBr，静置后 D 中溶液分层，下层为碘的四氯化碳溶液，显紫红色，可以说明溴的氧化性强于碘。<br>（5）过程 Ⅲ 主要是为了确认 C 的黄色溶液中无 Cl<sub>2</sub>，排除对溴置换碘实验的干扰。<br>（6）氯、溴、碘单质的氧化性逐渐减弱，是因为从 Cl 到 I，原子半径逐渐增大，得电子能力逐渐减弱。",
+    "crop": ["p076.jpg", [0.51, 0.365, 0.96, 0.495]],
+    "analyze_crops": [["p353.jpg", [0.193, 0.802, 0.244, 0.826]]]
+  },
+  {
+    "code": "双练教材·拓展练6·第1题",
+    "source": "[链接人教版选择性必修2 P96【实验3-3】]｜教材基础练P068｜解析P030",
+    "question_type": 1,
+    "title": "某化学小组向盛有 4 mL 0.1 mol·L<sup>-1</sup> CuSO<sub>4</sub> 溶液的试管中逐滴加入 1 mol·L<sup>-1</sup> 氨水，直至得到深蓝色透明溶液，再加入 8 mL 95% 乙醇，析出深蓝色晶体，过滤、洗涤，将晶体溶于水，取两份相同的溶液 a 和 b。向 a 中加入铁钉，无明显现象；向 b 中加入足量的稀盐酸，再加入 BaCl<sub>2</sub> 溶液，产生白色沉淀。下列说法错误的是（　　）",
+    "items": [
+      ["A", "该深蓝色晶体为 [Cu(NH<sub>3</sub>)<sub>4</sub>]SO<sub>4</sub>·<i>n</i>H<sub>2</sub>O"],
+      ["B", "加入乙醇后，[Cu(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup> 与乙醇发生反应"],
+      ["C", "溶液 a 中不存在大量 Cu<sup>2+</sup>"],
+      ["D", "向深蓝色透明溶液中加入固体 Na<sub>2</sub>SO<sub>4</sub>，有利于获得较多的深蓝色晶体"]
+    ],
+    "correct": "B",
+    "analyze": "【配合物的形成及相关分析】深蓝色晶体溶解液中加入足量的稀盐酸，再加入 BaCl<sub>2</sub> 溶液，产生白色沉淀，说明该深蓝色晶体为硫酸盐，而加入铁钉，无明显现象，说明溶液中无 Cu<sup>2+</sup>，故该深蓝色晶体中 Cu<sup>2+</sup> 形成稳定的配离子，则深蓝色晶体为 [Cu(NH<sub>3</sub>)<sub>4</sub>]SO<sub>4</sub>·<i>n</i>H<sub>2</sub>O，A 项、C 项正确；由于 [Cu(NH<sub>3</sub>)<sub>4</sub>]SO<sub>4</sub> 在乙醇中的溶解度小于在水中的溶解度，故可析出晶体，乙醇与 [Cu(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup> 并未发生反应，B 项错误；向深蓝色透明溶液中加入固体 Na<sub>2</sub>SO<sub>4</sub>，<i>c</i>(SO<sub>4</sub><sup>2-</sup>) 增大，有利于获得较多的深蓝色晶体（用化学平衡移动进行解释），D 项正确。"
+  },
+  {
+    "code": "双练教材·拓展练6·第2题",
+    "source": "[链接鲁科版选择性必修2 P81等]｜教材基础练P068｜解析P030",
+    "question_type": 5,
+    "title": "(8分)Fe<sup>3+</sup> 可与 H<sub>2</sub>O、SCN<sup>-</sup>、F<sup>-</sup> 等配体形成配位数为 6 的配离子，如 [Fe(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup>、[Fe(SCN)<sub>6</sub>]<sup>3-</sup>、[FeF<sub>6</sub>]<sup>3-</sup>。某同学按以下步骤完成实验（见图）：<br>（1）[Fe(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup> 为浅紫色，但溶液Ⅰ却呈黄色，其原因是________________________，为了能观察到溶液Ⅰ中 [Fe(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup> 的浅紫色，可采取的方法是________________________。<br>（2）已知 Fe<sup>3+</sup> 与 SCN<sup>-</sup>、F<sup>-</sup> 的反应在溶液中存在以下平衡：<br>Fe<sup>3+</sup>＋6SCN<sup>-</sup> ⇌ [Fe(SCN)<sub>6</sub>]<sup>3-</sup>（红色）　<i>K</i><sub>1</sub><br>Fe<sup>3+</sup>＋6F<sup>-</sup> ⇌ [FeF<sub>6</sub>]<sup>3-</sup>（无色）　<i>K</i><sub>2</sub><br>向溶液Ⅱ中加入 NaF 后，溶液颜色由红色转变为无色。若该反应是可逆反应，其离子方程式为________________________，平衡常数为________（用 <i>K</i><sub>1</sub> 和 <i>K</i><sub>2</sub> 表示）。",
+    "items": [],
+    "correct": "（1）Fe<sup>3+</sup> 的水解产物有颜色（2分）　向该溶液中加 HNO<sub>3</sub>（2分）<br>（2）[Fe(SCN)<sub>6</sub>]<sup>3-</sup>＋6F<sup>-</sup> ⇌ [FeF<sub>6</sub>]<sup>3-</sup>＋6SCN<sup>-</sup>（2分）　<i>K</i><sub>2</sub>/<i>K</i><sub>1</sub>（2分）",
+    "analyze": "【命题立意】考查与 Fe<sup>3+</sup> 有关的配离子。<br>【解题思路】（1）加入的水本身无色，而 [Fe(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup> 为浅紫色，说明溶液Ⅰ的黄色是由 Fe<sup>3+</sup> 的水解产物 Fe(OH)<sub>3</sub> 的颜色所致；为了观察 [Fe(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup> 的浅紫色，可以向溶液中加入 HNO<sub>3</sub>，使 Fe(OH)<sub>3</sub> 溶解。<br>（2）根据题目信息可得该反应的离子方程式为 [Fe(SCN)<sub>6</sub>]<sup>3-</sup>＋6F<sup>-</sup> ⇌ [FeF<sub>6</sub>]<sup>3-</sup>＋6SCN<sup>-</sup>，该反应可由已知两个反应相减得到，则其平衡常数为 <i>K</i><sub>2</sub>/<i>K</i><sub>1</sub>。",
+    "crop": ["p077.jpg", [0.065, 0.618, 0.50, 0.655]]
+  },
+  {
+    "code": "双练教材·拓展练6·第3题",
+    "source": "[链接苏教版选择性必修2 P108学以致用等]｜教材基础练P068-P069｜解析P030-P031",
+    "question_type": 5,
+    "title": "(14分)（可能用到的相对原子质量：H—1  N—14  Cl—35.5  Co—59）钴配合物 [Co(NH<sub>3</sub>)<sub><i>x</i></sub>]Cl<sub>3</sub> 溶于热水，在冷水中微溶。某学习小组在实验室中制备 [Co(NH<sub>3</sub>)<sub><i>x</i></sub>]Cl<sub>3</sub> 并测定其组成。<br>Ⅰ. 制备 [Co(NH<sub>3</sub>)<sub><i>x</i></sub>]Cl<sub>3</sub> 晶体<br>实验步骤：将 CoCl<sub>2</sub>·6H<sub>2</sub>O 分批加入 NH<sub>4</sub>Cl 溶液中；控温至 10 ℃ 以下，加入活性炭、浓氨水后，再逐滴加入 6% 的过氧化氢溶液；加热至 55～60 ℃ 充分反应，然后进行操作①；将所得固体转入盛有少量盐酸的沸水中，再进行操作②；向所得混合液中加入浓盐酸，冷却，过滤、用乙醇洗涤、干燥，得到 [Co(NH<sub>3</sub>)<sub><i>x</i></sub>]Cl<sub>3</sub> 晶体。<br>（1）温度保持 55～60 ℃ 采用的合适加热方式为________。<br>（2）活性炭是反应的催化剂，写出制备 [Co(NH<sub>3</sub>)<sub><i>x</i></sub>]Cl<sub>3</sub> 的化学方程式________________________________。<br>（3）操作①和操作②分别为________、________（填选项字母）。<br>A. 冷却、过滤　　B. 趁热过滤　　C. 蒸馏<br>（4）与水洗相比，用乙醇洗涤可减少晶体的溶解损耗，分析其原因________________________________。<br>Ⅱ. 测定 [Co(NH<sub>3</sub>)<sub><i>x</i></sub>]Cl<sub>3</sub> 中 <i>x</i> 的值<br>该小组同学采用如图所示装置进行测定（夹持装置省略）。<br>实验步骤如下：<br>步骤ⅰ. 向 a 中加入过量的 <i>V</i><sub>1</sub> mL <i>c</i><sub>1</sub> mol·L<sup>-1</sup> 的 H<sub>2</sub>SO<sub>4</sub> 溶液；<br>步骤ⅱ. 打开 K<sub>1</sub>，关闭 K<sub>2</sub>、K<sub>3</sub>，将含 <i>m</i> g [Co(NH<sub>3</sub>)<sub><i>x</i></sub>]Cl<sub>3</sub> 晶体的溶液和足量 NaOH 溶液分别由 d 加入 c 中，并用蒸馏水冲洗 d；<br>步骤ⅲ. 打开________，关闭________，并在 d 中保留少量水；<br>步骤ⅳ. 加热 e，使水蒸气进入 c，充分反应；<br>步骤ⅴ. 对 a 中溶液进行滴定。<br>（5）f 的作用为________________________。<br>（6）步骤ⅱ中如果未用蒸馏水冲洗 d，会导致所测 <i>x</i> 的值________（填“偏大”“偏小”或“无影响”）。<br>（7）将步骤ⅲ补充完整：打开________，关闭________，并在 d 中保留少量水。<br>（8）步骤ⅴ中，用 <i>c</i><sub>2</sub> mol·L<sup>-1</sup> NaOH 标准溶液滴定 a 中的溶液，消耗 <i>V</i><sub>2</sub> mL NaOH 标准溶液，滴定时选用的指示剂为________；[Co(NH<sub>3</sub>)<sub><i>x</i></sub>]Cl<sub>3</sub> 中 <i>x</i>＝________________（用代数式表示）。",
+    "items": [],
+    "correct": "（1）水浴加热或热水浴（1分）<br>（2）2CoCl<sub>2</sub>＋2NH<sub>4</sub>Cl＋(2<i>x</i>－2)NH<sub>3</sub>·H<sub>2</sub>O＋H<sub>2</sub>O<sub>2</sub> ==(活性炭)== 2[Co(NH<sub>3</sub>)<sub><i>x</i></sub>]Cl<sub>3</sub>＋2<i>x</i>H<sub>2</sub>O 或 2(CoCl<sub>2</sub>·6H<sub>2</sub>O)＋2NH<sub>4</sub>Cl＋(2<i>x</i>－2)NH<sub>3</sub>·H<sub>2</sub>O＋H<sub>2</sub>O<sub>2</sub> ==(活性炭)== 2[Co(NH<sub>3</sub>)<sub><i>x</i></sub>]Cl<sub>3</sub>＋(12＋2<i>x</i>)H<sub>2</sub>O（2分，方程式中物质化学式均正确得1分，配平正确得1分）<br>（3）A（1分）　B（1分）<br>（4）乙醇分子的极性小，降低了溶剂的极性，减小了钴配合物的溶解度（2分，答出“乙醇分子的极性小，降低了溶剂的极性”得1分，答出“减小了配合物的溶解度”再得1分）<br>（5）平衡气压（1分，答案合理均可得分）<br>（6）偏小（1分）<br>（7）K<sub>3</sub>（1分）　K<sub>1</sub>（1分）<br>（8）甲基橙（1分）　165.5(2<i>c</i><sub>1</sub><i>V</i><sub>1</sub>－<i>c</i><sub>2</sub><i>V</i><sub>2</sub>) / [1000<i>m</i>－17(2<i>c</i><sub>1</sub><i>V</i><sub>1</sub>－<i>c</i><sub>2</sub><i>V</i><sub>2</sub>)]（2分，其他正确形式也得分）",
+    "analyze": "【命题立意】考查钴配合物的制备及组成的测定。<br>【实验剖析】由六水合氯化亚钴制备钴配合物的过程为先向氯化亚钴和氯化铵的混合溶液中加入活性炭、浓氨水，将溶液中的亚钴离子转化为 [Co(NH<sub>3</sub>)<sub><i>x</i></sub>]<sup>2+</sup>，向充分反应后的溶液中加入过氧化氢，过氧化氢氧化 [Co(NH<sub>3</sub>)<sub><i>x</i></sub>]<sup>2+</sup> 生成 [Co(NH<sub>3</sub>)<sub><i>x</i></sub>]<sup>3+</sup>，已知钴配合物 [Co(NH<sub>3</sub>)<sub><i>x</i></sub>]Cl<sub>3</sub> 溶于热水，在冷水中微溶，所以冷却后过滤，得到钴配合物粗品，将粗品转入盛有少量盐酸的沸水中趁热过滤，向滤液中加入浓盐酸（同离子效应），冷却，过滤、用乙醇洗涤、干燥，得到钴配合物 [Co(NH<sub>3</sub>)<sub><i>x</i></sub>]Cl<sub>3</sub> 晶体。<br>【解题思路】（2）反应物为 CoCl<sub>2</sub>、NH<sub>4</sub>Cl、NH<sub>3</sub>·H<sub>2</sub>O 和 H<sub>2</sub>O<sub>2</sub>，生成物为 [Co(NH<sub>3</sub>)<sub><i>x</i></sub>]Cl<sub>3</sub>、H<sub>2</sub>O，活性炭作催化剂，根据得失电子守恒、原子守恒配平，可得反应的化学方程式。<br>（3）[Co(NH<sub>3</sub>)<sub><i>x</i></sub>]Cl<sub>3</sub> 溶于热水，在冷水中微溶，结合操作①后得到固体并利用所得固体进行后续实验知，操作①为冷却、过滤，目的是分离出 [Co(NH<sub>3</sub>)<sub><i>x</i></sub>]Cl<sub>3</sub> 晶体、活性炭固体；操作②的目的是分离 [Co(NH<sub>3</sub>)<sub><i>x</i></sub>]Cl<sub>3</sub> 和活性炭，故为趁热过滤。<br>（4）乙醇分子的极性小于水，用乙醇洗涤时降低了溶剂的极性，减小了钴配合物 [Co(NH<sub>3</sub>)<sub><i>x</i></sub>]Cl<sub>3</sub> 的溶解度，从而可减少晶体的溶解损耗。<br>（5）f 为长直玻璃管，与大气相通，作用为平衡装置内外压强，防止装置中压强过大引起事故。<br>（6）步骤ⅱ中如果未用蒸馏水冲洗 d，会使部分氮元素没有转入装置 c 进行反应，使得对 a 中溶液进行滴定时，标准液用量增大，导致所测 <i>x</i> 的值偏小。<br>（7）由题知，通过蒸氨法测定 <i>x</i> 的值，故步骤ⅲ为打开 K<sub>3</sub>，关闭 K<sub>1</sub>，并在 d 中保留少量水，从而利用右侧产生的水蒸气将装置中生成的氨气完全排入左侧装置中被吸收。<br>（8）用 <i>c</i><sub>2</sub> mol·L<sup>-1</sup> NaOH 标准溶液滴定 a 中的溶液，滴定终点得到溶液的溶质为硫酸铵和硫酸钠，硫酸铵水解使溶液显酸性，故滴定时选用的指示剂为甲基橙；由 NaOH 和 H<sub>2</sub>SO<sub>4</sub> 的反应得关系式：2NaOH～H<sub>2</sub>SO<sub>4</sub>，则与氢氧化钠标准溶液反应的硫酸的物质的量为 <i>V</i><sub>2</sub>×10<sup>-3</sup> L×<i>c</i><sub>2</sub> mol·L<sup>-1</sup>÷2＝(<i>c</i><sub>2</sub><i>V</i><sub>2</sub>×10<sup>-3</sup>)/2 mol，与氨气反应的硫酸的物质的量为 (<i>c</i><sub>1</sub><i>V</i><sub>1</sub>×10<sup>-3</sup>－<i>c</i><sub>2</sub><i>V</i><sub>2</sub>×10<sup>-3</sup>/2) mol，由氨气和 H<sub>2</sub>SO<sub>4</sub> 的反应得关系式：2NH<sub>3</sub>～H<sub>2</sub>SO<sub>4</sub>，则 NH<sub>3</sub> 的物质的量为 (2<i>c</i><sub>1</sub><i>V</i><sub>1</sub>×10<sup>-3</sup>－<i>c</i><sub>2</sub><i>V</i><sub>2</sub>×10<sup>-3</sup>) mol，由氮元素守恒，可列等式：[<i>m</i>/(59＋17<i>x</i>＋35.5×3)]×<i>x</i>＝2<i>c</i><sub>1</sub><i>V</i><sub>1</sub>×10<sup>-3</sup>－<i>c</i><sub>2</sub><i>V</i><sub>2</sub>×10<sup>-3</sup>，解得 <i>x</i>＝165.5(2<i>c</i><sub>1</sub><i>V</i><sub>1</sub>－<i>c</i><sub>2</sub><i>V</i><sub>2</sub>)/[1000<i>m</i>－17(2<i>c</i><sub>1</sub><i>V</i><sub>1</sub>－<i>c</i><sub>2</sub><i>V</i><sub>2</sub>)]。",
+    "crop": ["p077.jpg", [0.60, 0.755, 0.88, 0.955]]
+  },
+  {
+    "code": "双练教材·拓展练6·第4题",
+    "source": "2024·湖南卷·15 [链接鲁科版选择性必修2 P66活动·探究等]｜教材基础练P069｜解析P031",
+    "question_type": 5,
+    "title": "(14分)亚铜配合物广泛用作催化剂。实验室制备 [Cu(CH<sub>3</sub>CN)<sub>4</sub>]ClO<sub>4</sub> 的反应原理如下：<br>Cu(ClO<sub>4</sub>)<sub>2</sub>·6H<sub>2</sub>O＋Cu＋8CH<sub>3</sub>CN===2[Cu(CH<sub>3</sub>CN)<sub>4</sub>]ClO<sub>4</sub>＋6H<sub>2</sub>O<br>实验步骤见图1。<br>分别称取 3.71 g Cu(ClO<sub>4</sub>)<sub>2</sub>·6H<sub>2</sub>O 和 0.76 g Cu 粉置于 100 mL 乙腈（CH<sub>3</sub>CN）中反应，回流装置图和蒸馏装置图（加热、夹持等装置略）见图2。<br>已知：①乙腈是一种易挥发的强极性配位溶剂；<br>②相关物质的信息如表：<br><table border=\"1\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>化合物</th><th>[Cu(CH<sub>3</sub>CN)<sub>4</sub>]ClO<sub>4</sub></th><th>Cu(ClO<sub>4</sub>)<sub>2</sub>·6H<sub>2</sub>O</th></tr><tr><td>相对分子质量</td><td>327.5</td><td>371</td></tr><tr><td>在乙腈中颜色</td><td>无色</td><td>蓝色</td></tr></table>回答下列问题：<br>（1）下列与实验有关的图标（见图3）表示排风的是________（填标号）；<br>（2）装置Ⅰ中仪器 M 的名称为________；<br>（3）装置Ⅰ中反应完全的现象是________________________；<br>（4）装置Ⅰ和Ⅱ中 N<sub>2</sub> 气球的作用是________________________；<br>（5）[Cu(CH<sub>3</sub>CN)<sub>4</sub>]ClO<sub>4</sub> 不能由步骤 c 直接获得，而是先蒸馏至接近饱和，再经步骤 d 冷却获得。这样处理的目的是________________________；<br>（6）为了使母液中的 [Cu(CH<sub>3</sub>CN)<sub>4</sub>]ClO<sub>4</sub> 结晶，步骤 e 中向母液中加入的最佳溶剂是________（填标号）；<br>A. 水　　B. 乙醇　　C. 乙醚<br>（7）合并步骤 d 和 e 所得的产物，总质量为 5.32 g，则总收率为________（用百分数表示，保留一位小数）。",
+    "items": [],
+    "correct": "（每空2分）（1）D　（2）球形冷凝管　（3）溶液颜色由蓝色变为无色　（4）防止 [Cu(CH<sub>3</sub>CN)<sub>4</sub>]ClO<sub>4</sub> 被氧化　（5）防止乙腈解配挥发　（6）C　（7）81.2%",
+    "analyze": "【命题立意】考查 [Cu(CH<sub>3</sub>CN)<sub>4</sub>]ClO<sub>4</sub> 的制备实验。<br>【解题思路】（1）A 表示佩戴护目镜，B 表示明火，C 表示热烫，D 表示排风，E 表示洗手，故 D 正确。<br>（2）仪器 M 的名称为球形冷凝管。<br>（3）3.71 g Cu(ClO<sub>4</sub>)<sub>2</sub>·6H<sub>2</sub>O 的物质的量为 0.01 mol，0.76 g Cu 的物质的量为 0.011875 mol，显然 Cu 过量，根据 Cu(ClO<sub>4</sub>)<sub>2</sub>·6H<sub>2</sub>O 在乙腈中的颜色为蓝色，[Cu(CH<sub>3</sub>CN)<sub>4</sub>]ClO<sub>4</sub> 在乙腈中的颜色为无色，知装置Ⅰ中反应完全时，溶液颜色由蓝色变为无色。<br>（4）装置Ⅰ和Ⅱ中 N<sub>2</sub> 气球的作用是创造无氧环境，防止 [Cu(CH<sub>3</sub>CN)<sub>4</sub>]ClO<sub>4</sub> 被氧化。<br>（5）乙腈是易挥发的强极性配位溶剂，直接蒸馏时，乙腈易解配，导致产物产率降低。<br>（6）水、乙醇、乙腈均是极性溶剂，乙醚为非极性溶剂，故向母液中加入乙醚，可以使母液中的 [Cu(CH<sub>3</sub>CN)<sub>4</sub>]ClO<sub>4</sub> 结晶析出。<br>（7）3.71 g Cu(ClO<sub>4</sub>)<sub>2</sub>·6H<sub>2</sub>O 的物质的量为 0.01 mol，0.76 g Cu 的物质的量为 0.011875 mol，铜过量，则 [Cu(CH<sub>3</sub>CN)<sub>4</sub>]ClO<sub>4</sub> 的理论产量为 0.02 mol，质量为 0.02 mol×327.5 g·mol<sup>-1</sup>＝6.55 g，故总收率为 (5.32 g / 6.55 g)×100% ≈ 81.2%。",
+    "crops": [
+      ["p078.jpg", [0.055, 0.80, 0.48, 0.88]],
+      ["p078.jpg", [0.52, 0.075, 0.93, 0.23]],
+      ["p078.jpg", [0.52, 0.47, 0.94, 0.525]]
+    ]
+  },
+  {
+    "code": "双练教材·知识点50·第1题",
+    "source": "[链接人教版选择性必修1 P4~10]｜教材基础练P070｜解析P031",
+    "question_type": 1,
+    "title": "（可能用到的相对原子质量：H—1  C—12  O—16）下列说法正确的是（　　）",
+    "items": [
+      ["A", "H<sub>2</sub>(g)＋Cl<sub>2</sub>(g)===2HCl(g) 要在光照或点燃条件下才反应，所以 Δ<i>H</i>＞0"],
+      ["B", "由 C(石墨，s)===C(金刚石，s)　Δ<i>H</i>＝＋1.19 kJ·mol<sup>-1</sup> 可知，金刚石比石墨稳定"],
+      ["C", "在稀溶液中：H<sup>+</sup>(aq)＋OH<sup>-</sup>(aq)===H<sub>2</sub>O(l)　Δ<i>H</i>＝－57.3 kJ·mol<sup>-1</sup>，若将 0.5 mol·L<sup>-1</sup> 的 H<sub>2</sub>SO<sub>4</sub> 溶液与 1 mol·L<sup>-1</sup> 的 NaOH 溶液等体积混合，则放出的热量等于 57.3 kJ"],
+      ["D", "已知乙醇的燃烧热 Δ<i>H</i>＝－1366.8 kJ·mol<sup>-1</sup>，在 25 ℃、101 kPa 条件下，92 g 乙醇充分燃烧后放出 2733.6 kJ 热量"]
+    ],
+    "correct": "D",
+    "analyze": "【反应热、焓变的相关考查】Δ<i>H</i> 与反应条件无关，题中反应的 Δ<i>H</i>＜0（反应条件与放热反应或吸热反应无关，如需要加热的化学反应不一定是吸热反应，也可能是放热反应），A 项错误；Δ<i>H</i>＞0，说明石墨能量低，则石墨更稳定（能量越低，物质越稳定），B 项错误；溶液体积未知，不能计算放出的热量，C 项错误；92 g（即 2 mol）乙醇充分燃烧放出的热量为 2×1366.8 kJ＝2733.6 kJ，D 项正确。"
+  },
+  {
+    "code": "双练教材·知识点50·第2题",
+    "source": "2024·安徽卷·10 [链接鲁科版选择性必修1 P78图2-3-6等]｜教材基础练P070｜解析P031",
+    "question_type": 1,
+    "title": "某温度下，在密闭容器中充入一定量的 X(g)，发生下列反应：X(g) ⇌ Y(g)（Δ<i>H</i><sub>1</sub>＜0），Y(g) ⇌ Z(g)（Δ<i>H</i><sub>2</sub>＜0），测得各气体浓度与反应时间的关系如图1所示。下列反应进程示意图（见图2）符合题意的是（　　）",
+    "items": [
+      ["A", "A"],
+      ["B", "B"],
+      ["C", "C"],
+      ["D", "D"]
+    ],
+    "correct": "B",
+    "analyze": "【结合浓度与反应时间图像分析能量变化图像】由题图可知，生成 Y 的速率大于生成 Z 的速率，则第一步反应的活化能比第二步反应的活化能小，C 项、D 项错误；结合 Δ<i>H</i><sub>1</sub>、Δ<i>H</i><sub>2</sub> 均小于 0 可知，两步反应均为放热反应，故反应物总能量高于生成物总能量，则能量：X＞Y＞Z，A 项错误，B 项正确。",
+    "crops": [
+      ["p079.jpg", [0.18, 0.845, 0.40, 0.96]],
+      ["p079.jpg", [0.54, 0.41, 0.95, 0.665]]
+    ]
+  },
+  {
+    "code": "双练教材·知识点50·第3题",
+    "source": "2024·甘肃卷·10 [链接人教版选择性必修1 P28图2-3等]｜教材基础练P070｜解析P031",
+    "question_type": 1,
+    "title": "甲烷在某含 Mo 催化剂作用下部分反应的能量变化如图所示，下列说法错误的是（　　）",
+    "items": [
+      ["A", "<i>E</i><sub>2</sub>＝1.41 eV"],
+      ["B", "步骤 2 逆向反应的 Δ<i>H</i>＝＋0.29 eV"],
+      ["C", "步骤 1 的反应比步骤 2 快"],
+      ["D", "该过程实现了甲烷的氧化"]
+    ],
+    "correct": "C",
+    "analyze": "【相对能量与反应过程图像分析】由能量变化图可知，<i>E</i><sub>2</sub>＝0.70 eV－(－0.71 eV)＝1.41 eV，A 项正确；由 Δ<i>H</i>＝生成物总能量－反应物总能量知，步骤 2 逆向反应的 Δ<i>H</i>＝－0.71 eV－(－1.00 eV)＝＋0.29 eV，B 项正确；由能量变化图可知，步骤 1 的活化能（<i>E</i><sub>1</sub>）大于步骤 2 的活化能（<i>E</i><sub>3</sub>），则步骤 1 的反应比步骤 2 慢，C 项错误；该过程中甲烷转化为甲醇，实现了甲烷的氧化，D 项正确。",
+    "crop": ["p079.jpg", [0.59, 0.735, 0.91, 0.885]]
+  },
+  {
+    "code": "双练教材·知识点51·第1题",
+    "source": "2023·海南卷·7 [链接苏教版选择性必修1 P11表1-3等]｜教材基础练P071｜解析P031-P032",
+    "question_type": 1,
+    "title": "各相关物质的燃烧热数据如下表。下列热化学方程式正确的是（　　）<br><table border=\"1\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>物质</th><th>C<sub>2</sub>H<sub>6</sub>(g)</th><th>C<sub>2</sub>H<sub>4</sub>(g)</th><th>H<sub>2</sub>(g)</th></tr><tr><td>Δ<i>H</i>/(kJ·mol<sup>-1</sup>)</td><td>－1559.8</td><td>－1411</td><td>－285.8</td></tr></table>",
+    "items": [
+      ["A", "C<sub>2</sub>H<sub>4</sub>(g)＋3O<sub>2</sub>(g)===2CO<sub>2</sub>(g)＋2H<sub>2</sub>O(g)　Δ<i>H</i>＝－1411 kJ·mol<sup>-1</sup>"],
+      ["B", "C<sub>2</sub>H<sub>6</sub>(g)===C<sub>2</sub>H<sub>4</sub>(g)＋H<sub>2</sub>(g)　Δ<i>H</i>＝－137 kJ·mol<sup>-1</sup>"],
+      ["C", "H<sub>2</sub>O(l)===O<sub>2</sub>(g)＋H<sub>2</sub>(g)　Δ<i>H</i>＝＋285.8 kJ·mol<sup>-1</sup>"],
+      ["D", "C<sub>2</sub>H<sub>6</sub>(g)＋(7/2)O<sub>2</sub>(g)===2CO<sub>2</sub>(g)＋3H<sub>2</sub>O(l)　Δ<i>H</i>＝－1559.8 kJ·mol<sup>-1</sup>"]
+    ],
+    "correct": "D",
+    "analyze": "【热化学方程式的正误判断】燃烧热指的是在 101 kPa 时，1 mol 纯物质完全燃烧生成指定产物时所放出的热量，指定产物是指可燃物中的碳元素变为 CO<sub>2</sub>(g)，氢元素变为 H<sub>2</sub>O(l)，硫元素变为 SO<sub>2</sub>(g)，氮元素变为 N<sub>2</sub>(g) 等。由题目信息可得：<br>①C<sub>2</sub>H<sub>6</sub>(g)＋(7/2)O<sub>2</sub>(g)===2CO<sub>2</sub>(g)＋3H<sub>2</sub>O(l)　Δ<i>H</i>＝－1559.8 kJ·mol<sup>-1</sup>；<br>②C<sub>2</sub>H<sub>4</sub>(g)＋3O<sub>2</sub>(g)===2CO<sub>2</sub>(g)＋2H<sub>2</sub>O(l)　Δ<i>H</i>＝－1411 kJ·mol<sup>-1</sup>；<br>③H<sub>2</sub>(g)＋(1/2)O<sub>2</sub>(g)===H<sub>2</sub>O(l)　Δ<i>H</i>＝－285.8 kJ·mol<sup>-1</sup>。<br>A 项中 H<sub>2</sub>O 应为液态，A 错误；根据盖斯定律，由 ①－②－③ 得 C<sub>2</sub>H<sub>6</sub>(g)===C<sub>2</sub>H<sub>4</sub>(g)＋H<sub>2</sub>(g)　Δ<i>H</i>＝＋137 kJ·mol<sup>-1</sup>，B 错误；由 ③ 可知，H<sub>2</sub>O(l)===H<sub>2</sub>(g)＋(1/2)O<sub>2</sub>(g)　Δ<i>H</i>＝＋285.8 kJ·mol<sup>-1</sup>，C 错误；由 ① 知，D 正确。"
+  },
+  {
+    "code": "双练教材·知识点51·第2题",
+    "source": "[链接人教版选择性必修1 P8等]｜教材基础练P071｜解析P032",
+    "question_type": 5,
+    "title": "(2分)25 ℃、101 kPa 时，氯苯、邻苯二酚燃烧反应的热化学方程式如图所示。<br>25 ℃、101 kPa 时，在催化剂作用下，氯苯与 O<sub>2</sub>、H<sub>2</sub>O 反应生成邻苯二酚和 HCl 的热化学方程式为________________________________。",
+    "items": [],
+    "correct": "C<sub>6</sub>H<sub>5</sub>Cl(l)＋(1/2)O<sub>2</sub>(g)＋H<sub>2</sub>O(l)===HCl(g)＋<i>o</i>-C<sub>6</sub>H<sub>4</sub>(OH)<sub>2</sub>(s)　Δ<i>H</i>＝－171.6 kJ·mol<sup>-1</sup>（结构式写法见解析附图）（2分）",
+    "analyze": "【命题立意】结合盖斯定律书写热化学方程式。<br>【解题思路】根据盖斯定律，由第一个反应－第二个反应，可得目标热化学方程式（见解析附图），Δ<i>H</i>＝－3035.9 kJ·mol<sup>-1</sup>－(－2864.3 kJ·mol<sup>-1</sup>)＝－171.6 kJ·mol<sup>-1</sup>。",
+    "crop": ["p080.jpg", [0.055, 0.71, 0.49, 0.875]],
+    "analyze_crops": [["p355.jpg", [0.04, 0.215, 0.495, 0.265]]]
+  },
+  {
+    "code": "双练教材·知识点51·第3题",
+    "source": "[链接人教版选择性必修1 P14等]｜教材基础练P071｜解析P032",
+    "question_type": 5,
+    "title": "(2分)乙二醇（HOCH<sub>2</sub>CH<sub>2</sub>OH）是应用广泛的化工产品，草酸二甲酯（CH<sub>3</sub>OOCCOOCH<sub>3</sub>）的热催化加氢是生产乙二醇、乙醇酸甲酯（CH<sub>3</sub>OOCCH<sub>2</sub>OH）的重要工艺。主要反应如下：<br>Ⅰ. CH<sub>3</sub>OOCCOOCH<sub>3</sub>(g)＋2H<sub>2</sub>(g) ⇌ CH<sub>3</sub>OOCCH<sub>2</sub>OH(g)＋CH<sub>3</sub>OH(g)　Δ<i>H</i><sub>1</sub>＝－21.8 kJ·mol<sup>-1</sup><br>Ⅱ. CH<sub>3</sub>OOCCH<sub>2</sub>OH(g)＋2H<sub>2</sub>(g) ⇌ HOCH<sub>2</sub>CH<sub>2</sub>OH(g)＋CH<sub>3</sub>OH(g)　Δ<i>H</i><sub>2</sub>＝－17.1 kJ·mol<sup>-1</sup><br>Ⅲ. HOCH<sub>2</sub>CH<sub>2</sub>OH(g)＋H<sub>2</sub>(g)===C<sub>2</sub>H<sub>5</sub>OH(g)＋H<sub>2</sub>O(g)　Δ<i>H</i><sub>3</sub>＝－86.7 kJ·mol<sup>-1</sup><br>写出由草酸二甲酯热催化加氢生成乙二醇的热化学方程式：________________________________。",
+    "items": [],
+    "correct": "CH<sub>3</sub>OOCCOOCH<sub>3</sub>(g)＋4H<sub>2</sub>(g) ⇌ HOCH<sub>2</sub>CH<sub>2</sub>OH(g)＋2CH<sub>3</sub>OH(g)　Δ<i>H</i>＝－38.9 kJ·mol<sup>-1</sup>（2分）",
+    "analyze": "【命题立意】结合盖斯定律书写热化学方程式。<br>【解题思路】根据盖斯定律，由反应Ⅰ＋反应Ⅱ可得 CH<sub>3</sub>OOCCOOCH<sub>3</sub>(g)＋4H<sub>2</sub>(g) ⇌ HOCH<sub>2</sub>CH<sub>2</sub>OH(g)＋2CH<sub>3</sub>OH(g)　Δ<i>H</i>＝Δ<i>H</i><sub>1</sub>＋Δ<i>H</i><sub>2</sub>＝－21.8 kJ·mol<sup>-1</sup>＋(－17.1 kJ·mol<sup>-1</sup>)＝－38.9 kJ·mol<sup>-1</sup>。"
+  },
+  {
+    "code": "双练教材·知识点51·第4题",
+    "source": "[鲁科版选择性必修1 P89第3题变式]｜教材基础练P071｜解析P032",
+    "question_type": 5,
+    "title": "(2分)硫酸是一种重要的基本化工产品。接触法制硫酸生产中的关键工序是 SO<sub>2</sub> 的催化氧化：SO<sub>2</sub>(g)＋(1/2)O<sub>2</sub>(g) —(钒催化剂)→ SO<sub>3</sub>(g)　Δ<i>H</i>＝－98 kJ·mol<sup>-1</sup>。钒催化剂参与反应的能量变化如图所示，V<sub>2</sub>O<sub>5</sub>(s) 与 SO<sub>2</sub>(g) 反应生成 VOSO<sub>4</sub>(s) 和 V<sub>2</sub>O<sub>4</sub>(s) 的热化学方程式为________________________________。",
+    "items": [],
+    "correct": "2V<sub>2</sub>O<sub>5</sub>(s)＋2SO<sub>2</sub>(g)===2VOSO<sub>4</sub>(s)＋V<sub>2</sub>O<sub>4</sub>(s)　Δ<i>H</i>＝－351 kJ·mol<sup>-1</sup>（2分）",
+    "analyze": "【命题立意】结合能量变化图示、盖斯定律书写热化学方程式。<br>【解题思路】根据题图知，V<sub>2</sub>O<sub>4</sub>(s)＋SO<sub>3</sub>(g)===V<sub>2</sub>O<sub>5</sub>(s)＋SO<sub>2</sub>(g)　Δ<i>H</i><sub>2</sub>＝－24 kJ·mol<sup>-1</sup> ①，V<sub>2</sub>O<sub>4</sub>(s)＋2SO<sub>3</sub>(g)===2VOSO<sub>4</sub>(s)　Δ<i>H</i><sub>1</sub>＝－399 kJ·mol<sup>-1</sup> ②。根据盖斯定律，由 ②－①×2 得：2V<sub>2</sub>O<sub>5</sub>(s)＋2SO<sub>2</sub>(g)===2VOSO<sub>4</sub>(s)＋V<sub>2</sub>O<sub>4</sub>(s)　Δ<i>H</i>＝(－399＋48) kJ·mol<sup>-1</sup>＝－351 kJ·mol<sup>-1</sup>。",
+    "crop": ["p080.jpg", [0.695, 0.655, 0.96, 0.80]]
+  },
+  {
+    "code": "双练教材·知识点52·第1题",
+    "source": "[鲁科版选择性必修1 P12第6题变式]｜教材基础练P072｜解析P032",
+    "question_type": 1,
+    "title": "已知反应：<br>①2H<sub>2</sub>(g)＋O<sub>2</sub>(g)===2H<sub>2</sub>O(g)　Δ<i>H</i><sub>1</sub><br>②N<sub>2</sub>(g)＋2O<sub>2</sub>(g)===2NO<sub>2</sub>(g)　Δ<i>H</i><sub>2</sub><br>③N<sub>2</sub>(g)＋3H<sub>2</sub>(g)===2NH<sub>3</sub>(g)　Δ<i>H</i><sub>3</sub><br>则反应 4NH<sub>3</sub>(g)＋7O<sub>2</sub>(g)===4NO<sub>2</sub>(g)＋6H<sub>2</sub>O(g) 的 Δ<i>H</i> 为（　　）",
+    "items": [
+      ["A", "2Δ<i>H</i><sub>1</sub>＋2Δ<i>H</i><sub>2</sub>－2Δ<i>H</i><sub>3</sub>"],
+      ["B", "Δ<i>H</i><sub>1</sub>＋Δ<i>H</i><sub>2</sub>－Δ<i>H</i><sub>3</sub>"],
+      ["C", "3Δ<i>H</i><sub>1</sub>＋2Δ<i>H</i><sub>2</sub>－2Δ<i>H</i><sub>3</sub>"],
+      ["D", "3Δ<i>H</i><sub>1</sub>＋2Δ<i>H</i><sub>2</sub>＋2Δ<i>H</i><sub>3</sub>"]
+    ],
+    "correct": "C",
+    "analyze": "【根据盖斯定律计算反应热】根据盖斯定律，①×3＋②×2－③×2 可得 4NH<sub>3</sub>(g)＋7O<sub>2</sub>(g)===4NO<sub>2</sub>(g)＋6H<sub>2</sub>O(g)　Δ<i>H</i>＝3Δ<i>H</i><sub>1</sub>＋2Δ<i>H</i><sub>2</sub>－2Δ<i>H</i><sub>3</sub>，C 项正确。"
+  },
+  {
+    "code": "双练教材·知识点52·第2题",
+    "source": "2024·安徽卷·17节选 [链接苏教版选择性必修1 P9方法导引]｜教材基础练P072｜解析P032",
+    "question_type": 5,
+    "title": "(2分)C<sub>2</sub>H<sub>6</sub> 氧化脱氢反应：<br>2C<sub>2</sub>H<sub>6</sub>(g)＋O<sub>2</sub>(g)===2C<sub>2</sub>H<sub>4</sub>(g)＋2H<sub>2</sub>O(g)　Δ<i>H</i><sub>1</sub>＝－209.8 kJ·mol<sup>-1</sup><br>C<sub>2</sub>H<sub>6</sub>(g)＋CO<sub>2</sub>(g)===C<sub>2</sub>H<sub>4</sub>(g)＋H<sub>2</sub>O(g)＋CO(g)　Δ<i>H</i><sub>2</sub>＝＋178.1 kJ·mol<sup>-1</sup><br>计算：2CO(g)＋O<sub>2</sub>(g)===2CO<sub>2</sub>(g)　Δ<i>H</i><sub>3</sub>＝________ kJ·mol<sup>-1</sup>。",
+    "items": [],
+    "correct": "－566（2分）",
+    "analyze": "【命题立意】根据盖斯定律计算反应热。<br>【解题思路】由盖斯定律可知，目标反应＝第 1 个反应－2×第 2 个反应，则 Δ<i>H</i><sub>3</sub>＝Δ<i>H</i><sub>1</sub>－2Δ<i>H</i><sub>2</sub>＝－209.8 kJ·mol<sup>-1</sup>－2×178.1 kJ·mol<sup>-1</sup>＝－566 kJ·mol<sup>-1</sup>。"
+  },
+  {
+    "code": "双练教材·知识点52·第3题",
+    "source": "2024·贵州卷·17节选 [链接鲁科版选择性必修1 P10交流·研讨等]｜教材基础练P072｜解析P032",
+    "question_type": 5,
+    "title": "(4分)在无氧环境下，CH<sub>4</sub> 经催化脱氢芳构化可以直接转化为高附加值的芳烃产品。一定温度下，CH<sub>4</sub> 芳构化时同时存在如下反应：<br>ⅰ. CH<sub>4</sub>(g) → C(s)＋2H<sub>2</sub>(g)　Δ<i>H</i><sub>1</sub>＝＋74.6 kJ·mol<sup>-1</sup>　Δ<i>S</i>＝＋80.84 J·mol<sup>-1</sup>·K<sup>-1</sup><br>ⅱ. 6CH<sub>4</sub>(g) → C<sub>6</sub>H<sub>6</sub>(l)＋9H<sub>2</sub>(g)　Δ<i>H</i><sub>2</sub><br>回答下列问题：<br>（1）反应ⅰ在 1000 K 时________（选填“能”或“不能”）自发进行。<br>（2）已知 25 ℃ 时有关物质的燃烧热数据如表，则反应ⅱ的 Δ<i>H</i><sub>2</sub>＝________ kJ·mol<sup>-1</sup>（用含 <i>a</i>、<i>b</i>、<i>c</i> 的代数式表示）。<br><table border=\"1\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>物质</th><th>CH<sub>4</sub>(g)</th><th>C<sub>6</sub>H<sub>6</sub>(l)</th><th>H<sub>2</sub>(g)</th></tr><tr><td>Δ<i>H</i>/(kJ·mol<sup>-1</sup>)</td><td><i>a</i></td><td><i>b</i></td><td><i>c</i></td></tr></table>",
+    "items": [],
+    "correct": "（1）能（2分）　（2）6<i>a</i>－<i>b</i>－9<i>c</i>（2分）",
+    "analyze": "【命题立意】结合燃烧热和盖斯定律计算反应热等。<br>【解题思路】（1）Δ<i>G</i>＝Δ<i>H</i>－<i>T</i>Δ<i>S</i>＜0 时反应能自发进行，1000 K 时反应ⅰ的 Δ<i>G</i>＝74.6 kJ·mol<sup>-1</sup>－1000 K×80.84×10<sup>-3</sup> kJ·mol<sup>-1</sup>·K<sup>-1</sup>＝－6.24 kJ·mol<sup>-1</sup>＜0，故 1000 K 时反应ⅰ能自发进行。<br>（2）由题中信息可得：①CH<sub>4</sub>(g)＋2O<sub>2</sub>(g)===CO<sub>2</sub>(g)＋2H<sub>2</sub>O(l)　Δ<i>H</i>＝<i>a</i> kJ·mol<sup>-1</sup>，②C<sub>6</sub>H<sub>6</sub>(l)＋(15/2)O<sub>2</sub>(g)===6CO<sub>2</sub>(g)＋3H<sub>2</sub>O(l)　Δ<i>H</i>＝<i>b</i> kJ·mol<sup>-1</sup>，③H<sub>2</sub>(g)＋(1/2)O<sub>2</sub>(g)===H<sub>2</sub>O(l)　Δ<i>H</i>＝<i>c</i> kJ·mol<sup>-1</sup>，根据盖斯定律，由 6×①－②－9×③ 可得反应ⅱ，故 Δ<i>H</i><sub>2</sub>＝(6<i>a</i>－<i>b</i>－9<i>c</i>) kJ·mol<sup>-1</sup>。"
+  },
+  {
+    "code": "双练教材·知识点52·第4题",
+    "source": "2024·广东卷·19节选 [链接人教版选择性必修1 P14等]｜教材基础练P072｜解析P032",
+    "question_type": 5,
+    "title": "(2分)酸催化下 NaNO<sub>2</sub> 与 NH<sub>4</sub>Cl 混合溶液的反应（反应 a），可用于石油开采中油路解堵。<br>反应 a：NO<sub>2</sub><sup>-</sup>(aq)＋NH<sub>4</sub><sup>+</sup>(aq)===N<sub>2</sub>(g)＋2H<sub>2</sub>O(l)<br>已知关系如图所示，则反应 a 的 Δ<i>H</i>＝________________。",
+    "items": [],
+    "correct": "Δ<i>H</i><sub>1</sub>－Δ<i>H</i><sub>2</sub>－Δ<i>H</i><sub>3</sub>＋Δ<i>H</i><sub>4</sub>（2分）",
+    "analyze": "【命题立意】结合盖斯定律计算反应热。<br>【解题思路】由已知信息可得：Ⅰ. NaNO<sub>2</sub>(s)＋NH<sub>4</sub>Cl(s)===N<sub>2</sub>(g)＋NaCl(s)＋2H<sub>2</sub>O(l)　Δ<i>H</i><sub>1</sub>；Ⅱ. NaNO<sub>2</sub>(s)===Na<sup>+</sup>(aq)＋NO<sub>2</sub><sup>-</sup>(aq)　Δ<i>H</i><sub>2</sub>；Ⅲ. NH<sub>4</sub>Cl(s)===Cl<sup>-</sup>(aq)＋NH<sub>4</sub><sup>+</sup>(aq)　Δ<i>H</i><sub>3</sub>；Ⅳ. NaCl(s)===Na<sup>+</sup>(aq)＋Cl<sup>-</sup>(aq)　Δ<i>H</i><sub>4</sub>；根据盖斯定律，由 Ⅰ－Ⅱ－Ⅲ＋Ⅳ 可得 NO<sub>2</sub><sup>-</sup>(aq)＋NH<sub>4</sub><sup>+</sup>(aq)===N<sub>2</sub>(g)＋2H<sub>2</sub>O(l)　Δ<i>H</i>＝Δ<i>H</i><sub>1</sub>－Δ<i>H</i><sub>2</sub>－Δ<i>H</i><sub>3</sub>＋Δ<i>H</i><sub>4</sub>。",
+    "crop": ["p081.jpg", [0.535, 0.85, 0.96, 0.935]]
+  }
+]

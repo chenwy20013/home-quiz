@@ -1,0 +1,242 @@
+[
+  {
+    "code": "双练教材·知识点53·第1题",
+    "source": "教材基础练P073｜解析P032",
+    "question_type": 1,
+    "title": "已知：<br>①S(g)＋O<sub>2</sub>(g)===SO<sub>2</sub>(g)　Δ<i>H</i><sub>1</sub>；<br>②S(s)＋O<sub>2</sub>(g)===SO<sub>2</sub>(g)　Δ<i>H</i><sub>2</sub>；<br>③2H<sub>2</sub>S(g)＋O<sub>2</sub>(g)===2S(s)＋2H<sub>2</sub>O(l)　Δ<i>H</i><sub>3</sub>；<br>④2H<sub>2</sub>S(g)＋3O<sub>2</sub>(g)===2SO<sub>2</sub>(g)＋2H<sub>2</sub>O(l)　Δ<i>H</i><sub>4</sub>；<br>⑤SO<sub>2</sub>(g)＋2H<sub>2</sub>S(g)===3S(s)＋2H<sub>2</sub>O(l)　Δ<i>H</i><sub>5</sub>。<br>下列判断错误的是（　）",
+    "items": [
+      ["A", "Δ<i>H</i><sub>1</sub>＜Δ<i>H</i><sub>2</sub>"],
+      ["B", "Δ<i>H</i><sub>3</sub>＜Δ<i>H</i><sub>4</sub>"],
+      ["C", "Δ<i>H</i><sub>5</sub>＝Δ<i>H</i><sub>3</sub>－Δ<i>H</i><sub>2</sub>"],
+      ["D", "2Δ<i>H</i><sub>5</sub>＝3Δ<i>H</i><sub>3</sub>－Δ<i>H</i><sub>4</sub>"]
+    ],
+    "correct": "B",
+    "analyze": "等量时，气态硫的能量比固态硫的能量高，所以气态硫与O<sub>2</sub>(g)反应时放出的热量多，故Δ<i>H</i><sub>1</sub>＜Δ<i>H</i><sub>2</sub>，A项正确；硫化氢不完全燃烧放出的热量比完全燃烧放出的热量少，故Δ<i>H</i><sub>3</sub>＞Δ<i>H</i><sub>4</sub>，B项错误；根据盖斯定律，由③－②可得⑤，故Δ<i>H</i><sub>5</sub>＝Δ<i>H</i><sub>3</sub>－Δ<i>H</i><sub>2</sub>，C项正确；根据盖斯定律，由(③×3－④)×1/2可得⑤，故Δ<i>H</i><sub>5</sub>＝(3Δ<i>H</i><sub>3</sub>－Δ<i>H</i><sub>4</sub>)×1/2，整理可得2Δ<i>H</i><sub>5</sub>＝3Δ<i>H</i><sub>3</sub>－Δ<i>H</i><sub>4</sub>，D项正确。"
+  },
+  {
+    "code": "双练教材·知识点53·第2题",
+    "source": "教材基础练P073｜解析P032",
+    "question_type": 1,
+    "title": "工业合成氰化氢(H—C≡N)的一种反应原理为CH<sub>4</sub>＋NH<sub>3</sub>===HCN＋3H<sub>2</sub>。利用下列相关化学键的键能数据，估算该反应的Δ<i>H</i>为（　）<br><table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;text-align:center;\"><tr><th>化学键</th><th>C—H</th><th>N—H</th><th>C≡N</th><th>H—H</th></tr><tr><td>键能/(kJ·mol<sup>－1</sup>)</td><td>414</td><td>389</td><td>896</td><td>436</td></tr></table>",
+    "items": [
+      ["A", "＋205 kJ·mol<sup>－1</sup>"],
+      ["B", "－205 kJ·mol<sup>－1</sup>"],
+      ["C", "＋529 kJ·mol<sup>－1</sup>"],
+      ["D", "－529 kJ·mol<sup>－1</sup>"]
+    ],
+    "correct": "A",
+    "analyze": "根据Δ<i>H</i>＝反应物总键能－生成物总键能，知该反应的Δ<i>H</i>＝4×414 kJ·mol<sup>－1</sup>＋3×389 kJ·mol<sup>－1</sup>－414 kJ·mol<sup>－1</sup>－896 kJ·mol<sup>－1</sup>－3×436 kJ·mol<sup>－1</sup>＝＋205 kJ·mol<sup>－1</sup>，A项正确。"
+  },
+  {
+    "code": "双练教材·知识点53·第3题",
+    "source": "2024·河北卷·17节选｜教材基础练P073｜解析P032",
+    "question_type": 5,
+    "title": "（1分）硫酰氯常用作氯化剂和氯磺化剂，工业上制备原理如下：<br>SO<sub>2</sub>(g)＋Cl<sub>2</sub>(g)⇌SO<sub>2</sub>Cl<sub>2</sub>(g)　Δ<i>H</i>＝－67.59 kJ·mol<sup>－1</sup><br>若正反应的活化能为<i>E</i><sub>正</sub> kJ·mol<sup>－1</sup>，则逆反应的活化能<i>E</i><sub>逆</sub>＝________ kJ·mol<sup>－1</sup>（用含<i>E</i><sub>正</sub>的代数式表示）。",
+    "items": [],
+    "correct": "(<i>E</i><sub>正</sub>＋67.59)（1分）",
+    "analyze": "【命题立意】考查反应热与活化能。<br>【解题思路】Δ<i>H</i>＝正反应的活化能－逆反应的活化能。代入数据得：－67.59 kJ·mol<sup>－1</sup>＝<i>E</i><sub>正</sub> kJ·mol<sup>－1</sup>－<i>E</i><sub>逆</sub>，则<i>E</i><sub>逆</sub>＝(<i>E</i><sub>正</sub>＋67.59) kJ·mol<sup>－1</sup>。"
+  },
+  {
+    "code": "双练教材·知识点53·第4题",
+    "source": "2024·甘肃卷·17节选｜教材基础练P073｜解析P032",
+    "question_type": 5,
+    "title": "（5分）由SiCl<sub>4</sub>制备SiHCl<sub>3</sub>：SiCl<sub>4</sub>(g)＋H<sub>2</sub>(g)===SiHCl<sub>3</sub>(g)＋HCl(g)　Δ<i>H</i><sub>1</sub>＝＋74.22 kJ·mol<sup>－1</sup>（298 K）<br>已知SiHCl<sub>3</sub>(g)＋H<sub>2</sub>(g)===Si(s)＋3HCl(g)　Δ<i>H</i><sub>2</sub>＝＋219.29 kJ·mol<sup>－1</sup>（298 K）<br>298 K时，由SiCl<sub>4</sub>(g)＋2H<sub>2</sub>(g)===Si(s)＋4HCl(g)制备56 g硅________（填“吸”或“放”）热________ kJ。升高温度有利于制备硅的原因是________________。（相对原子质量：Si—28）",
+    "items": [],
+    "correct": "（除标明外，每空2分）吸（1分）　587.02　该反应为吸热反应，升高温度，反应正向移动",
+    "analyze": "【命题立意】考查盖斯定律与反应热。<br>【解题思路】根据盖斯定律，由第一个反应＋第二个反应，可得热化学方程式SiCl<sub>4</sub>(g)＋2H<sub>2</sub>(g)===Si(s)＋4HCl(g)　Δ<i>H</i>＝Δ<i>H</i><sub>1</sub>＋Δ<i>H</i><sub>2</sub>＝＋74.22 kJ·mol<sup>－1</sup>＋(＋219.29 kJ·mol<sup>－1</sup>)＝＋293.51 kJ·mol<sup>－1</sup>，则制备56 g（2 mol）Si，需要吸收的热量为293.51 kJ·mol<sup>－1</sup>×2 mol＝587.02 kJ；该反应为吸热反应，则升高温度，反应正向移动，有利于制备硅。"
+  },
+  {
+    "code": "双练教材·知识点53·第5题",
+    "source": "教材基础练P073｜解析P032",
+    "question_type": 5,
+    "title": "（4分）100 mL 0.200 mol·L<sup>－1</sup> CuSO<sub>4</sub>溶液与1.95 g锌粉在量热计中充分反应。测得反应前温度为20.1 ℃，反应后最高温度为30.1 ℃。<br>已知：反应前后，溶液的比热容均近似为4.18 J·g<sup>－1</sup>·℃<sup>－1</sup>、溶液的密度均近似为1.00 g·cm<sup>－3</sup>，忽略溶液体积、质量变化和金属吸收的热量。请计算：（相对原子质量：Zn—65）<br>(1)反应放出的热量<i>Q</i>＝________ J。<br>(2)反应Zn(s)＋CuSO<sub>4</sub>(aq)===ZnSO<sub>4</sub>(aq)＋Cu(s)的Δ<i>H</i>＝________ kJ·mol<sup>－1</sup>（列式计算）。",
+    "items": [],
+    "correct": "(1)4.18×10<sup>3</sup>（2分）　(2)－(4.18×10<sup>3</sup>/1 000)/(0.100×0.200)＝－209（2分）",
+    "analyze": "【命题立意】考查反应热的计算。<br>【解题思路】(1)根据<i>Q</i>＝<i>cm</i>Δ<i>t</i>，反应放出的热量<i>Q</i>＝4.18 J·g<sup>－1</sup>·℃<sup>－1</sup>×100 mL×1.00 g·cm<sup>－3</sup>×(30.1 ℃－20.1 ℃)＝4.18×10<sup>3</sup> J。<br>(2)<i>n</i>(CuSO<sub>4</sub>)＝0.1 L×0.200 mol·L<sup>－1</sup>＝0.02 mol，<i>n</i>(Zn)＝1.95 g / (65 g·mol<sup>－1</sup>)＝0.03 mol，显然Zn过量，即0.02 mol Zn和0.02 mol CuSO<sub>4</sub>反应放出的热量为4.18 kJ，故反应Zn(s)＋CuSO<sub>4</sub>(aq)===ZnSO<sub>4</sub>(aq)＋Cu(s)的Δ<i>H</i>＝－4.18 kJ / 0.02 mol＝－209 kJ·mol<sup>－1</sup>。"
+  },
+  {
+    "code": "双练教材·知识点54·第1题",
+    "source": "2022·浙江卷6月·20｜教材基础练P074｜解析P033",
+    "question_type": 1,
+    "title": "恒温恒容的密闭容器中，在某催化剂表面上发生氨的分解反应：2NH<sub>3</sub>(g)⇌N<sub>2</sub>(g)＋3H<sub>2</sub>(g)（催化剂），测得不同起始浓度和催化剂表面积下氨浓度随时间的变化如下表所示，下列说法不正确的是（　）<br><table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;text-align:center;\"><tr><th rowspan=\"2\">编号</th><th rowspan=\"2\">表面积/cm<sup>2</sup></th><th colspan=\"5\"><i>c</i>(NH<sub>3</sub>)/(10<sup>－3</sup> mol·L<sup>－1</sup>)（时间/min）</th></tr><tr><th>0</th><th>20</th><th>40</th><th>60</th><th>80</th></tr><tr><td>①</td><td><i>a</i></td><td>2.40</td><td>2.00</td><td>1.60</td><td>1.20</td><td>0.80</td></tr><tr><td>②</td><td><i>a</i></td><td>1.20</td><td>0.80</td><td>0.40</td><td><i>x</i></td><td></td></tr><tr><td>③</td><td>2<i>a</i></td><td>2.40</td><td>1.60</td><td>0.80</td><td>0.40</td><td>0.40</td></tr></table>",
+    "items": [
+      ["A", "实验①，0～20 min，<i>v</i>(N<sub>2</sub>)＝1.00×10<sup>－5</sup> mol·L<sup>－1</sup>·min<sup>－1</sup>"],
+      ["B", "实验②，60 min时处于平衡状态，<i>x</i>≠0.40"],
+      ["C", "相同条件下，增加氨气的浓度，反应速率增大"],
+      ["D", "相同条件下，增加催化剂的表面积，反应速率增大"]
+    ],
+    "correct": "C",
+    "analyze": "由表格中数据可知，0～20 min，平均反应速率<i>v</i>(N<sub>2</sub>)＝<i>v</i>(NH<sub>3</sub>)/2＝(2.40－2.00)×10<sup>－3</sup> mol·L<sup>－1</sup>/(20 min×2)＝1.00×10<sup>－5</sup> mol·L<sup>－1</sup>·min<sup>－1</sup>，A项正确；催化剂表面积的大小只影响反应速率，不影响平衡，实验③中氨气初始浓度与实验①中一样，实验③达到平衡时氨气浓度为4.00×10<sup>－4</sup> mol·L<sup>－1</sup>，则实验①达平衡时氨气浓度也为4.00×10<sup>－4</sup> mol·L<sup>－1</sup>，而恒温恒容条件下，实验②相对于实验①为减小压强，平衡正向移动，因此实验②60 min平衡时<i>x</i>≠0.40，B项正确；对比实验①、②可知，增加氨气的浓度，反应速率不变，C项错误；对比实验①、③可知，催化剂表面积增大，反应速率增大，D项正确。"
+  },
+  {
+    "code": "双练教材·知识点54·第2题",
+    "source": "教材基础练P074｜解析P033",
+    "question_type": 1,
+    "title": "反应4A(g)＋5B(g)⇌4C(g)＋6D(g)在四种不同情况下的反应速率分别为：<br>①<i>v</i>(A)＝0.6 mol·L<sup>－1</sup>·min<sup>－1</sup><br>②<i>v</i>(B)＝0.5 mol·L<sup>－1</sup>·s<sup>－1</sup><br>③<i>v</i>(C)＝0.4 mol·L<sup>－1</sup>·s<sup>－1</sup><br>④<i>v</i>(D)＝0.5 mol·L<sup>－1</sup>·s<sup>－1</sup><br>下列有关反应速率的比较中，正确的是（　）",
+    "items": [
+      ["A", "①＞②＞③＞④"],
+      ["B", "②＝④＞③＝①"],
+      ["C", "③＝②＞④＞①"],
+      ["D", "④＞③＞②＞①"]
+    ],
+    "correct": "C",
+    "analyze": "【解题指导】不同物质表示的反应速率之比等于其化学计量数之比，转化为同一物质的反应速率时，数值越大，表示的反应速率越快，应保持单位一致。<br>均转化为<i>v</i>(A)，单位为mol·L<sup>－1</sup>·s<sup>－1</sup>。①<i>v</i>(A)＝0.01 mol·L<sup>－1</sup>·s<sup>－1</sup>，②<i>v</i>(A)＝4/5 <i>v</i>(B)＝0.4 mol·L<sup>－1</sup>·s<sup>－1</sup>，③<i>v</i>(A)＝<i>v</i>(C)＝0.4 mol·L<sup>－1</sup>·s<sup>－1</sup>，④<i>v</i>(A)＝4/6 <i>v</i>(D)＝1/3 mol·L<sup>－1</sup>·s<sup>－1</sup>，则反应速率大小关系为③＝②＞④＞①，本题选C。"
+  },
+  {
+    "code": "双练教材·知识点54·第3题",
+    "source": "2024·山东卷·15｜教材基础练P074｜解析P033",
+    "question_type": 2,
+    "title": "（双选）逆水气变换反应：CO<sub>2</sub>(g)＋H<sub>2</sub>(g)⇌CO(g)＋H<sub>2</sub>O(g)　Δ<i>H</i>＞0。一定压力下，按CO<sub>2</sub>、H<sub>2</sub>物质的量之比<i>n</i>(CO<sub>2</sub>)∶<i>n</i>(H<sub>2</sub>)＝1∶1投料，<i>T</i><sub>1</sub>、<i>T</i><sub>2</sub>温度时反应物摩尔分数随时间变化关系如图所示。已知该反应的速率方程为<i>v</i>＝<i>kc</i><sup>0.5</sup>(H<sub>2</sub>)<i>c</i>(CO<sub>2</sub>)，<i>T</i><sub>1</sub>、<i>T</i><sub>2</sub>温度时反应速率常数<i>k</i>分别为<i>k</i><sub>1</sub>、<i>k</i><sub>2</sub>。下列说法错误的是（　）",
+    "items": [
+      ["A", "<i>k</i><sub>1</sub>＞<i>k</i><sub>2</sub>"],
+      ["B", "<i>T</i><sub>1</sub>、<i>T</i><sub>2</sub>温度下达平衡时反应速率的比值：<i>v</i>(<i>T</i><sub>1</sub>)/<i>v</i>(<i>T</i><sub>2</sub>)＜<i>k</i><sub>1</sub>/<i>k</i><sub>2</sub>"],
+      ["C", "温度不变，仅改变体系初始压力，反应物摩尔分数随时间的变化曲线不变"],
+      ["D", "<i>T</i><sub>2</sub>温度下，改变初始投料比例，可使平衡时各组分摩尔分数与<i>T</i><sub>1</sub>温度时相同"]
+    ],
+    "correct": "C,D",
+    "crop": ["p083.jpg", [0.56, 0.642, 0.92, 0.795]],
+    "analyze_crops": [["p356.jpg", [0.045, 0.584, 0.488, 0.738]]],
+    "analyze": "【图像分析】<i>T</i><sub>1</sub>温度下逆水气变换反应达到平衡所需的时间小于<i>T</i><sub>2</sub>温度下逆水气变换反应达到平衡所需的时间，则<i>T</i><sub>1</sub>＞<i>T</i><sub>2</sub>，<i>T</i><sub>1</sub>温度下反应速率快；平衡时，<i>T</i><sub>1</sub>温度下反应物的浓度小于<i>T</i><sub>2</sub>温度下反应物的浓度。<br>结合上述分析及反应的速率方程可知，<i>k</i><sub>1</sub>＞<i>k</i><sub>2</sub>，A正确；根据反应的速率方程可知，<i>v</i>(<i>T</i><sub>1</sub>)＝<i>k</i><sub>1</sub>×<i>c</i><sub>1</sub><sup>0.5</sup>(H<sub>2</sub>)<i>c</i><sub>1</sub>(CO<sub>2</sub>)，<i>v</i>(<i>T</i><sub>2</sub>)＝<i>k</i><sub>2</sub>×<i>c</i><sub>2</sub><sup>0.5</sup>(H<sub>2</sub>)<i>c</i><sub>2</sub>(CO<sub>2</sub>)，<i>v</i>(<i>T</i><sub>1</sub>)/<i>v</i>(<i>T</i><sub>2</sub>)＝[<i>k</i><sub>1</sub>×<i>c</i><sub>1</sub><sup>0.5</sup>(H<sub>2</sub>)<i>c</i><sub>1</sub>(CO<sub>2</sub>)]/[<i>k</i><sub>2</sub>×<i>c</i><sub>2</sub><sup>0.5</sup>(H<sub>2</sub>)<i>c</i><sub>2</sub>(CO<sub>2</sub>)]，<i>T</i><sub>1</sub>温度下平衡时反应物的浓度小于<i>T</i><sub>2</sub>温度下平衡时反应物的浓度，则<i>v</i>(<i>T</i><sub>1</sub>)/<i>v</i>(<i>T</i><sub>2</sub>)＜<i>k</i><sub>1</sub>/<i>k</i><sub>2</sub>，B正确；该反应为反应前后气体分子数不变的反应，仅改变体系初始压力，平衡不移动，但是反应物的浓度改变，反应速率会发生变化，反应物摩尔分数随时间的变化曲线也会发生变化，C错误；<i>T</i><sub>2</sub>温度下，改变初始投料比例，相当于改变某一反应物浓度，则平衡时CO<sub>2</sub>和H<sub>2</sub>的摩尔分数一定不相等，故D错误。"
+  },
+  {
+    "code": "双练教材·知识点55·第1题",
+    "source": "教材基础练P075｜解析P033",
+    "question_type": 1,
+    "title": "已知反应S<sub>2</sub>O<sub>8</sub><sup>2－</sup>(aq)＋2I<sup>－</sup>(aq)⇌2SO<sub>4</sub><sup>2－</sup>(aq)＋I<sub>2</sub>(aq)，若向该反应体系中加入含Fe<sup>3＋</sup>的某溶液，反应机理如图所示。下列有关该反应的说法正确的是（　）<br>①2Fe<sup>3＋</sup>(aq)＋2I<sup>－</sup>(aq)⇌I<sub>2</sub>(aq)＋2Fe<sup>2＋</sup>(aq)<br>②2Fe<sup>2＋</sup>(aq)＋S<sub>2</sub>O<sub>8</sub><sup>2－</sup>(aq)===2Fe<sup>3＋</sup>(aq)＋2SO<sub>4</sub><sup>2－</sup>(aq)",
+    "items": [
+      ["A", "反应①和反应②相比，反应①更容易发生"],
+      ["B", "Fe<sup>3＋</sup>是该反应的催化剂"],
+      ["C", "增大Fe<sup>3＋</sup>的浓度，对反应速率无影响"],
+      ["D", "若不加Fe<sup>3＋</sup>，正反应的活化能比逆反应的活化能大"]
+    ],
+    "correct": "B",
+    "crop": ["p084.jpg", [0.135, 0.549, 0.43, 0.672]],
+    "analyze": "由图可知，反应①的活化能大于反应②，故反应②更容易发生，A项错误；Fe<sup>3＋</sup>在反应前后没有变化，是该反应的催化剂，B项正确；由反应①、②知，增大Fe<sup>3＋</sup>的浓度，可以加快反应速率，C项错误；催化剂不能改变反应的焓变，由图可知，总反应是放热反应，即正反应的活化能比逆反应的活化能小，D项错误。"
+  },
+  {
+    "code": "双练教材·知识点55·第2题",
+    "source": "2024·安徽卷·12｜教材基础练P075｜解析P033",
+    "question_type": 1,
+    "title": "室温下，为探究纳米铁去除水样中SeO<sub>4</sub><sup>2－</sup>的影响因素，测得不同条件下SeO<sub>4</sub><sup>2－</sup>浓度随时间变化关系如图。<br><table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;text-align:center;\"><tr><th>实验序号</th><th>水样体积/mL</th><th>纳米铁质量/mg</th><th>水样初始pH</th></tr><tr><td>①</td><td>50</td><td>8</td><td>6</td></tr><tr><td>②</td><td>50</td><td>2</td><td>6</td></tr><tr><td>③</td><td>50</td><td>2</td><td>8</td></tr></table><br>下列说法正确的是（　）",
+    "items": [
+      ["A", "实验①中，0～2小时内平均反应速率<i>v</i>(SeO<sub>4</sub><sup>2－</sup>)＝2.0 mol·L<sup>－1</sup>·h<sup>－1</sup>"],
+      ["B", "实验③中，反应的离子方程式为：2Fe＋SeO<sub>4</sub><sup>2－</sup>＋8H<sup>＋</sup>===2Fe<sup>3＋</sup>＋Se＋4H<sub>2</sub>O"],
+      ["C", "其他条件相同时，适当增加纳米铁质量可加快反应速率"],
+      ["D", "其他条件相同时，水样初始pH越小，SeO<sub>4</sub><sup>2－</sup>的去除效果越好"]
+    ],
+    "correct": "C",
+    "crop": ["p084.jpg", [0.72, 0.402, 0.96, 0.518]],
+    "analyze": "实验①中，0～2小时内平均反应速率<i>v</i>(SeO<sub>4</sub><sup>2－</sup>)＝(5.0－1.0)×10<sup>－5</sup> mol·L<sup>－1</sup> / 2 h＝2.0×10<sup>－5</sup> mol·L<sup>－1</sup>·h<sup>－1</sup>，A项错误；实验③中水样初始pH＝8，溶液呈弱碱性，结合氧化还原反应规律可得离子方程式为2Fe＋SeO<sub>4</sub><sup>2－</sup>＋4H<sub>2</sub>O===2Fe(OH)<sub>3</sub>＋Se＋2OH<sup>－</sup>，B项错误；由实验①、②可知，其他条件相同时，适当增加纳米铁质量，反应速率加快，C项正确；由实验②、③可知，其他条件相同时，适当减小水样初始pH，SeO<sub>4</sub><sup>2－</sup>的去除效果更好，但若水样初始pH太小，与H<sup>＋</sup>反应的纳米铁的量增多，从而影响SeO<sub>4</sub><sup>2－</sup>的去除效果，故D项错误。"
+  },
+  {
+    "code": "双练教材·知识点55·第3题",
+    "source": "2023·海南卷·13｜教材基础练P075｜解析P033",
+    "question_type": 2,
+    "title": "（双选）工业上苯乙烯的生产主要采用乙苯脱氢工艺：C<sub>6</sub>H<sub>5</sub>CH<sub>2</sub>CH<sub>3</sub>(g)⇌C<sub>6</sub>H<sub>5</sub>CH===CH<sub>2</sub>(g)＋H<sub>2</sub>(g)。某条件下无催化剂存在时，该反应的正、逆反应速率<i>v</i>随时间<i>t</i>的变化关系如图所示。下列说法正确的是（　）",
+    "items": [
+      ["A", "曲线①表示的是逆反应的<i>v</i>－<i>t</i>关系"],
+      ["B", "<i>t</i><sub>2</sub>时刻体系处于平衡状态"],
+      ["C", "反应进行到<i>t</i><sub>1</sub>时，<i>Q</i>＞<i>K</i>（<i>Q</i>为浓度商）"],
+      ["D", "催化剂存在时，<i>v</i><sub>1</sub>、<i>v</i><sub>2</sub>都增大"]
+    ],
+    "correct": "B,D",
+    "crop": ["p084.jpg", [0.762, 0.73, 0.96, 0.848]],
+    "analyze": "反应开始时反应物浓度最大，正反应速率最大，生成物浓度为0，逆反应速率为0，因此曲线①表示的是正反应的<i>v</i>－<i>t</i>关系，曲线②表示的是逆反应的<i>v</i>－<i>t</i>关系，A错误；由图像可知，<i>t</i><sub>2</sub>时，正、逆反应速率相等，体系处于平衡状态，B正确；反应进行到<i>t</i><sub>1</sub>时，正反应速率大于逆反应速率，说明此时反应正向进行，因此<i>Q</i>＜<i>K</i>，C错误；催化剂能同等程度地降低正、逆反应的活化能，加快化学反应速率，使<i>v</i><sub>1</sub>、<i>v</i><sub>2</sub>都增大，D正确。"
+  },
+  {
+    "code": "双练教材·知识点56·第1题",
+    "source": "教材基础练P076｜解析P033-P034",
+    "question_type": 1,
+    "title": "在1 L恒温恒容的密闭容器中通入一定量N<sub>2</sub>O<sub>5</sub>，发生反应：<br>反应1：N<sub>2</sub>O<sub>5</sub>(g)===N<sub>2</sub>O<sub>4</sub>(g)＋1/2 O<sub>2</sub>(g)<br>反应2：N<sub>2</sub>O<sub>4</sub>(g)⇌2NO<sub>2</sub>(g)<br>现有下列情况：<br>①混合气体的密度保持不变；<br>②气体压强保持不变；<br>③气体的平均摩尔质量保持不变；<br>④<i>c</i>(NO<sub>2</sub>)/<i>c</i>(N<sub>2</sub>O<sub>4</sub>)保持不变；<br>⑤O<sub>2</sub>的物质的量保持不变；<br>⑥<i>v</i><sub>正</sub>(N<sub>2</sub>O<sub>4</sub>)∶<i>v</i><sub>逆</sub>(NO<sub>2</sub>)＝1∶2<br>能表明反应2一定达到平衡状态的是（　）",
+    "items": [
+      ["A", "①②③⑤"],
+      ["B", "②③④⑥"],
+      ["C", "①③⑤⑥"],
+      ["D", "②③④⑤"]
+    ],
+    "correct": "B",
+    "analyze": "反应中各物质均为气体，混合气体的总质量不变，且反应在恒容条件下进行，则混合气体的密度始终不变，故当混合气体密度保持不变时不能判断是否达到平衡状态，①错误；反应2的平衡建立过程中，气体总分子数不断变化，则气体压强不断变化，当气体压强保持不变时，反应2达到平衡状态，②正确；平衡建立过程中，混合气体的总质量不变，但其总物质的量不断变化，当气体的平均摩尔质量保持不变时，反应2达到平衡状态，③正确；<i>c</i>(NO<sub>2</sub>)/<i>c</i>(N<sub>2</sub>O<sub>4</sub>)不是平衡常数，在反应过程中是个变量，若其保持不变，说明反应2达到平衡状态，④正确；反应1是不可逆反应，O<sub>2</sub>的物质的量始终保持不变，不能据此判断反应2是否达到平衡状态，⑤错误；<i>v</i><sub>正</sub>(N<sub>2</sub>O<sub>4</sub>)∶<i>v</i><sub>逆</sub>(NO<sub>2</sub>)＝1∶2，说明正、逆反应速率相等，反应2达到平衡状态，⑥正确。本题选B。"
+  },
+  {
+    "code": "双练教材·知识点56·第2题",
+    "source": "教材基础练P076｜解析P034",
+    "question_type": 5,
+    "title": "（4分）CS<sub>2</sub>是一种重要的化工原料。工业上可以利用硫(S<sub>8</sub>)与CH<sub>4</sub>为原料制备CS<sub>2</sub>，S<sub>8</sub>受热分解成气态S<sub>2</sub>，发生反应2S<sub>2</sub>(g)＋CH<sub>4</sub>(g)⇌CS<sub>2</sub>(g)＋2H<sub>2</sub>S(g)。某温度下，若S<sub>8</sub>完全分解成气态S<sub>2</sub>。在恒温恒容密闭容器中，S<sub>2</sub>与CH<sub>4</sub>物质的量比为2∶1时开始反应。<br>①当CS<sub>2</sub>的体积分数为10%时，CH<sub>4</sub>的转化率为________。<br>②当以下数值不变时，能说明该反应达到平衡的是________（填序号）。<br>a. 气体密度　　b. 气体总压<br>c. CH<sub>4</sub>与S<sub>2</sub>体积比　　d. CS<sub>2</sub>的体积分数",
+    "items": [],
+    "correct": "①30%（2分）　②d（2分）",
+    "analyze": "【命题立意】考查化学平衡状态的判断等。<br>【解题思路】①设S<sub>2</sub>与CH<sub>4</sub>起始物质的量分别为2<i>a</i> mol、<i>a</i> mol，当CS<sub>2</sub>体积分数为10%时，CH<sub>4</sub>的转化率为<i>x</i>，列三段式：<br><table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;text-align:center;\"><tr><th></th><th>2S<sub>2</sub>(g)</th><th>＋ CH<sub>4</sub>(g)</th><th>⇌ CS<sub>2</sub>(g)</th><th>＋ 2H<sub>2</sub>S(g)</th></tr><tr><td>起始量/mol</td><td>2<i>a</i></td><td><i>a</i></td><td>0</td><td>0</td></tr><tr><td>变化量/mol</td><td>2<i>ax</i></td><td><i>ax</i></td><td><i>ax</i></td><td>2<i>ax</i></td></tr><tr><td>某时刻量/mol</td><td>2(1－<i>x</i>)<i>a</i></td><td>(1－<i>x</i>)<i>a</i></td><td><i>ax</i></td><td>2<i>ax</i></td></tr></table>则CS<sub>2</sub>体积分数为(<i>ax</i>)/(3<i>a</i>)×100%＝10%，解得<i>x</i>＝30%。<br>②反应2S<sub>2</sub>(g)＋CH<sub>4</sub>(g)⇌CS<sub>2</sub>(g)＋2H<sub>2</sub>S(g)中全为气体，气体总质量不变，容器的体积不变，故反应过程中气体密度一直不变，a项错误；该反应为气体分子数不变的反应，反应过程中气体总压一直不变，b项错误；起始时按化学计量数之比投料，则反应过程中CH<sub>4</sub>与S<sub>2</sub>的体积比始终等于化学计量数之比，c项错误；CS<sub>2</sub>的体积分数不变时，该反应一定达到平衡，d项正确。"
+  },
+  {
+    "code": "双练教材·知识点56·第3题",
+    "source": "教材基础练P076｜解析P034",
+    "question_type": 5,
+    "title": "（2分）H<sub>2</sub>NCOONH<sub>4</sub>是工业上由氨气合成尿素的中间产物。在一定温度下、容积不变的密闭容器中发生反应H<sub>2</sub>NCOONH<sub>4</sub>(s)⇌2NH<sub>3</sub>(g)＋CO<sub>2</sub>(g)，能说明该反应达到平衡状态的是________（填序号）。（相对原子质量：H—1　C—12　N—14　O—16）<br>①每生成34 g NH<sub>3</sub>的同时消耗44 g CO<sub>2</sub><br>②混合气体的密度保持不变<br>③NH<sub>3</sub>的体积分数保持不变<br>④混合气体的平均相对分子质量不变<br>⑤<i>c</i>(NH<sub>3</sub>)∶<i>c</i>(CO<sub>2</sub>)＝2∶1",
+    "items": [],
+    "correct": "①②（2分）",
+    "analyze": "【命题立意】考查化学平衡状态的判断。<br>【解题思路】34 g NH<sub>3</sub>的物质的量为2 mol、44 g CO<sub>2</sub>的物质的量为1 mol，每生成2 mol NH<sub>3</sub>同时消耗1 mol CO<sub>2</sub>，说明正、逆反应速率相等，反应达到了平衡状态，故①符合题意；反应物为固体，产物为气体，容器容积恒定，随着反应进行，混合气体的密度逐渐增大，为变量，混合气体密度保持不变时说明反应达到了平衡状态，故②符合题意；反应物为固体，容器中氨气与二氧化碳的物质的量之比始终为2∶1，NH<sub>3</sub>的体积分数始终保持不变，混合气体的平均相对分子质量始终不变，所以<i>c</i>(NH<sub>3</sub>)∶<i>c</i>(CO<sub>2</sub>)＝2∶1、NH<sub>3</sub>的体积分数不变、混合气体的平均相对分子质量不变不能作为判断该反应达到平衡的条件，故⑤③④不符合题意。"
+  },
+  {
+    "code": "双练教材·知识点57·第1题",
+    "source": "2023·上海卷·20｜教材基础练P077｜解析P034",
+    "question_type": 1,
+    "title": "在密闭容器中发生反应：2A(g)＋B(g)⇌2C(g)，往密闭容器中以<i>n</i>(A)∶<i>n</i>(B)＝1∶2通入两种反应物，15 min后A在四种不同温度下的转化率如表所示，且<i>T</i><sub>1</sub>＜<i>T</i><sub>2</sub>＜<i>T</i><sub>3</sub>＜<i>T</i><sub>4</sub>，则下列说法正确的是（　）<br><table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;text-align:center;\"><tr><th>温度</th><th><i>T</i><sub>1</sub></th><th><i>T</i><sub>2</sub></th><th><i>T</i><sub>3</sub></th><th><i>T</i><sub>4</sub></th></tr><tr><td>转化率</td><td>10%</td><td>70%</td><td>70%</td><td>60%</td></tr></table>",
+    "items": [
+      ["A", "该反应是吸热反应"],
+      ["B", "<i>T</i>温度时（<i>T</i><sub>2</sub>＜<i>T</i>＜<i>T</i><sub>3</sub>），A的转化率是70%"],
+      ["C", "<i>T</i><sub>3</sub>温度下，若反应在15 min后继续进行，则A的转化率变大"],
+      ["D", "<i>T</i><sub>4</sub>温度反应15 min后，若<i>c</i>(B)＝0.5 mol·L<sup>－1</sup>，则<i>T</i><sub>4</sub>温度时的平衡常数是4.5"]
+    ],
+    "correct": "D",
+    "analyze": "<i>T</i><sub>3</sub>→<i>T</i><sub>4</sub>升高温度，A的转化率减小，说明升高温度，该反应平衡逆向移动，该反应为放热反应，A错误；该反应为放热反应，升高温度，A的平衡转化率减小，表中<i>T</i><sub>2</sub>、<i>T</i><sub>3</sub>下A的转化率相等，说明<i>T</i><sub>2</sub>下反应未达平衡，则<i>T</i>下A的转化率不为70%，B错误；<i>T</i><sub>3</sub>下反应已达平衡，延长反应时间，A的转化率不变，C错误；由表可知，<i>T</i><sub>4</sub>下A的平衡转化率为60%，起始时<i>n</i>(A)∶<i>n</i>(B)＝1∶2，设起始通入的<i>c</i>(A)＝<i>x</i> mol·L<sup>－1</sup>，则：<br><table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;text-align:center;\"><tr><th></th><th>2A(g)</th><th>＋ B(g)</th><th>⇌ 2C(g)</th></tr><tr><td>起始浓度/(mol·L<sup>－1</sup>)</td><td><i>x</i></td><td>2<i>x</i></td><td>0</td></tr><tr><td>转化浓度/(mol·L<sup>－1</sup>)</td><td>0.6<i>x</i></td><td>0.3<i>x</i></td><td>0.6<i>x</i></td></tr><tr><td>平衡浓度/(mol·L<sup>－1</sup>)</td><td>0.4<i>x</i></td><td>1.7<i>x</i></td><td>0.6<i>x</i></td></tr></table>平衡时<i>c</i>(B)＝0.5 mol·L<sup>－1</sup>，则1.7<i>x</i>＝0.5，解得<i>x</i>＝5/17，则A、B、C的平衡浓度分别为2/17 mol·L<sup>－1</sup>、1/2 mol·L<sup>－1</sup>、3/17 mol·L<sup>－1</sup>，反应的平衡常数为<i>c</i><sup>2</sup>(C)/[<i>c</i><sup>2</sup>(A)·<i>c</i>(B)]＝(3/17)<sup>2</sup> / [(2/17)<sup>2</sup>×(1/2)]＝4.5，D正确。"
+  },
+  {
+    "code": "双练教材·知识点57·第2题",
+    "source": "教材基础练P077｜解析P034",
+    "question_type": 1,
+    "title": "某温度下，在容积为2 L的刚性密闭容器中加入1 mol环戊烯和1 mol I<sub>2</sub>发生可逆反应（反应方程式及实验测得容器内压强随时间的变化关系如图所示），Δ<i>H</i>＞0。下列说法错误的是（　）",
+    "items": [
+      ["A", "0～2 min内，环戊烯的平均反应速率为0.1 mol·L<sup>－1</sup>·min<sup>－1</sup>"],
+      ["B", "环戊烯的平衡转化率为50%"],
+      ["C", "高温低压有利于提高环戊烯的平衡转化率"],
+      ["D", "该温度下，反应的平衡常数为2"]
+    ],
+    "correct": "D",
+    "crops": [
+      ["p086.jpg", [0.06, 0.915, 0.47, 0.968]],
+      ["p086.jpg", [0.61, 0.505, 0.88, 0.61]]
+    ],
+    "analyze": "恒温恒容条件下，压强之比等于物质的量之比，<i>p</i><sub>0</sub> kPa / (1.20<i>p</i><sub>0</sub> kPa)＝2 mol / <i>n</i>(总)<sub>2 min</sub>，解得<i>n</i>(总)<sub>2 min</sub>＝2.4 mol，设0～2 min内，消耗的环戊烯为<i>x</i> mol，列三段式：起始量(mol)为环戊烯1、I<sub>2</sub> 1、环戊二烯0、HI 0；变化量(mol)为<i>x</i>、<i>x</i>、<i>x</i>、2<i>x</i>；2 min时(mol)为1－<i>x</i>、1－<i>x</i>、<i>x</i>、2<i>x</i>。(1－<i>x</i>)＋(1－<i>x</i>)＋<i>x</i>＋2<i>x</i>＝2.4，则<i>x</i>＝0.4，所以0～2 min内，环戊烯的平均反应速率为0.4 mol / (2 L×2 min)＝0.1 mol·L<sup>－1</sup>·min<sup>－1</sup>，A项正确；1.25<i>p</i><sub>0</sub> kPa / <i>p</i><sub>0</sub> kPa＝<i>n</i>(总)<sub>平衡</sub> / 2 mol，<i>n</i>(总)<sub>平衡</sub>＝2.5 mol，同理列“三段式”可得消耗0.5 mol环戊烯，环戊烯的平衡转化率为50%，B项正确；该反应为气体分子数增大的吸热反应，升高温度、减小压强有利于提高环戊烯的平衡转化率，C项正确；平衡时，<i>n</i>(环戊烯)＝<i>n</i>(I<sub>2</sub>)＝<i>n</i>(环戊二烯)＝0.5 mol、<i>n</i>(HI)＝1 mol，该反应的平衡常数<i>K</i>＝[(0.5/2)×(1/2)<sup>2</sup>] / [(0.5/2)×(0.5/2)]＝1，D项错误。"
+  },
+  {
+    "code": "双练教材·知识点57·第3题",
+    "source": "2024·黑吉辽卷·18节选｜教材基础练P077-P078｜解析P034",
+    "question_type": 5,
+    "title": "（9分）为实现氯资源循环利用，工业上采用RuO<sub>2</sub>催化氧化法处理HCl废气：<br>2HCl(g)＋1/2 O<sub>2</sub>(g)⇌Cl<sub>2</sub>(g)＋H<sub>2</sub>O(g)　Δ<i>H</i><sub>1</sub>＝－57.2 kJ·mol<sup>－1</sup>　Δ<i>S</i>　<i>K</i><br>将HCl和O<sub>2</sub>分别以不同起始流速通入反应器中，在360 ℃、400 ℃和440 ℃下反应，通过检测流出气成分绘制HCl转化率(<i>α</i>)曲线，如图所示（较低流速下转化率可近似为平衡转化率）。<br>回答下列问题：<br>(1)Δ<i>S</i>________0（填“＞”或“＜”）；<i>T</i><sub>3</sub>＝________℃。<br>(2)下列措施可提高M点HCl转化率的是________（填标号）。<br>A. 增大HCl的流速　　B. 将温度升高40 ℃<br>C. 增大<i>n</i>(HCl)∶<i>n</i>(O<sub>2</sub>)　　D. 使用更高效的催化剂<br>(3)图中较高流速时，<i>α</i>(<i>T</i><sub>3</sub>)小于<i>α</i>(<i>T</i><sub>2</sub>)和<i>α</i>(<i>T</i><sub>1</sub>)，原因是________________________。<br>(4)设N点的转化率为平衡转化率，则该温度下反应的平衡常数<i>K</i>＝________（用平衡物质的量分数代替平衡浓度计算）。",
+    "items": [],
+    "correct": "（除标明外，每空2分）(1)＜（1分）　360　(2)BD　(3)反应未达到平衡，<i>T</i><sub>3</sub>温度低，反应速率慢，且反应物在催化剂表面接触时间短，相同时间内HCl的转化率低　(4)6",
+    "crops": [
+      ["p087.jpg", [0.13, 0.052, 0.43, 0.214]],
+      ["p087.jpg", [0.13, 0.212, 0.39, 0.365]]
+    ],
+    "analyze": "【命题立意】转化率、平衡常数的相关考查。<br>【解题思路】(1)该反应反应后气体分子数减少，Δ<i>S</i>＜0。该反应为放热反应，达到平衡后，其他条件不变时，升高温度，平衡逆向移动，HCl的平衡转化率降低，由题图知，较低流速下，<i>T</i><sub>3</sub>时HCl的转化率最大，故<i>T</i><sub>3</sub>＝360 ℃。<br>(2)由题图可知，增大HCl的流速，HCl的转化率降低，A项错误；将温度升高40 ℃，即升温至400 ℃，由题图可知，HCl的转化率增大，B项正确；增大<i>n</i>(HCl)∶<i>n</i>(O<sub>2</sub>)，HCl的转化率减小，C项错误；M点该反应未达到平衡，使用更高效的催化剂，可以加快反应速率，提高HCl的转化率，D项正确。<br>(3)图中较高流速时，反应未达到平衡状态，<i>T</i><sub>3</sub>温度低，反应速率慢，且较高流速时，反应物在催化剂表面接触时间短，故HCl的转化率低。<br>(4)N点起始时<i>n</i>(HCl)∶<i>n</i>(O<sub>2</sub>)＝4∶4，HCl的平衡转化率为80%，设起始时HCl、O<sub>2</sub>的物质的量均为1 mol，列三段式：<br><table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;text-align:center;\"><tr><th></th><th>2HCl(g)</th><th>＋ 1/2 O<sub>2</sub>(g)</th><th>⇌ Cl<sub>2</sub>(g)</th><th>＋ H<sub>2</sub>O(g)</th></tr><tr><td>起始量/mol</td><td>1</td><td>1</td><td>0</td><td>0</td></tr><tr><td>转化量/mol</td><td>0.8</td><td>0.2</td><td>0.4</td><td>0.4</td></tr><tr><td>平衡量/mol</td><td>0.2</td><td>0.8</td><td>0.4</td><td>0.4</td></tr></table>则该温度下反应的平衡常数<i>K</i>＝[(0.4/1.8)×(0.4/1.8)] / [(0.2/1.8)<sup>2</sup>×(0.8/1.8)<sup>1/2</sup>]＝6。"
+  },
+  {
+    "code": "双练教材·知识点57·第4题",
+    "source": "2024·贵州卷·17节选｜教材基础练P078｜解析P034-P035",
+    "question_type": 5,
+    "title": "（3分）973 K、100 kPa下，在某密闭容器中按<i>n</i>(C<sub>6</sub>H<sub>6</sub>)∶<i>n</i>(CH<sub>4</sub>)＝1∶5充入气体，发生反应C<sub>6</sub>H<sub>6</sub>(g)＋CH<sub>4</sub>(g)→C<sub>7</sub>H<sub>8</sub>(g)＋H<sub>2</sub>(g)，平衡时C<sub>6</sub>H<sub>6</sub>与C<sub>7</sub>H<sub>8</sub>的分压比为4∶1，则C<sub>6</sub>H<sub>6</sub>的平衡转化率为________，平衡常数<i>K</i><sub>p</sub>＝________（用平衡分压代替平衡浓度计算，分压＝总压×物质的量分数，列出计算式即可）。",
+    "items": [],
+    "correct": "20%（1分）　[(0.2/6)×100×(0.2/6)×100] / [(0.8/6)×100×(4.8/6)×100] 或 (0.2×0.2)/(0.8×4.8)（2分）",
+    "analyze": "【命题立意】转化率、压强平衡常数的计算。<br>【解题思路】设起始时充入的C<sub>6</sub>H<sub>6</sub>为1 mol，CH<sub>4</sub>为5 mol，达到平衡时转化的C<sub>6</sub>H<sub>6</sub>为<i>x</i> mol，列三段式：<br><table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;text-align:center;\"><tr><th></th><th>C<sub>6</sub>H<sub>6</sub>(g)</th><th>＋ CH<sub>4</sub>(g)</th><th>→ C<sub>7</sub>H<sub>8</sub>(g)</th><th>＋ H<sub>2</sub>(g)</th></tr><tr><td>起始量/mol</td><td>1</td><td>5</td><td>0</td><td>0</td></tr><tr><td>转化量/mol</td><td><i>x</i></td><td><i>x</i></td><td><i>x</i></td><td><i>x</i></td></tr><tr><td>平衡量/mol</td><td>1－<i>x</i></td><td>5－<i>x</i></td><td><i>x</i></td><td><i>x</i></td></tr></table>平衡时C<sub>6</sub>H<sub>6</sub>与C<sub>7</sub>H<sub>8</sub>的分压比为4∶1，即(1－<i>x</i>)/<i>x</i>＝4/1，解得<i>x</i>＝0.2，故C<sub>6</sub>H<sub>6</sub>的平衡转化率为0.2/1×100%＝20%；平衡时C<sub>6</sub>H<sub>6</sub>的物质的量为0.8 mol，CH<sub>4</sub>的物质的量为4.8 mol，C<sub>7</sub>H<sub>8</sub>的物质的量为0.2 mol，H<sub>2</sub>的物质的量为0.2 mol，气体总物质的量为6 mol，总压为100 kPa，故<i>K</i><sub>p</sub>＝[(0.2/6)×100×(0.2/6)×100] / [(0.8/6)×100×(4.8/6)×100]＝(0.2×0.2)/(0.8×4.8)。"
+  },
+  {
+    "code": "双练教材·知识点57·第5题",
+    "source": "2024·湖北卷·17节选｜教材基础练P078｜解析P035",
+    "question_type": 5,
+    "title": "（6分）用BaCO<sub>3</sub>和焦炭为原料，经反应Ⅰ、Ⅱ得到BaC<sub>2</sub>，再制备乙炔是我国科研人员提出的绿色环保新路线。<br>反应Ⅰ：BaCO<sub>3</sub>(s)＋C(s)⇌BaO(s)＋2CO(g)<br>反应Ⅱ：BaO(s)＋3C(s)⇌BaC<sub>2</sub>(s)＋CO(g)<br>已知<i>K</i><sub>p</sub>＝(<i>p</i><sub>CO</sub>)<sup><i>n</i></sup>、<i>K</i>＝(<i>p</i><sub>CO</sub> / 10<sup>5</sup> Pa)<sup><i>n</i></sup>（<i>n</i>是CO的化学计量数）。反应Ⅰ、Ⅱ的lg <i>K</i>与温度的关系曲线如图。<br>①反应BaCO<sub>3</sub>(s)＋4C(s)⇌BaC<sub>2</sub>(s)＋3CO(g)在1 585 K的<i>K</i><sub>p</sub>＝________ Pa<sup>3</sup>。<br>②保持1 320 K不变，假定恒容容器中只发生反应Ⅰ，达到平衡时<i>p</i><sub>CO</sub>＝________ Pa，若将容器体积压缩到原来的1/2，重新建立平衡后<i>p</i><sub>CO</sub>＝________ Pa。",
+    "items": [],
+    "correct": "（每空2分）①10<sup>16</sup>　②10<sup>5</sup>　10<sup>5</sup>",
+    "crop": ["p087.jpg", [0.715, 0.415, 0.955, 0.585]],
+    "analyze": "【命题立意】压强平衡常数的相关考查等。<br>【解题思路】①将BaCO<sub>3</sub>(s)＋4C(s)⇌BaC<sub>2</sub>(s)＋3CO(g)记为反应Ⅲ，由盖斯定律可知，反应Ⅲ＝反应Ⅰ＋反应Ⅱ，根据方程式相加，<i>K</i>相乘的原则，有<i>K</i><sub>Ⅲ</sub>＝<i>K</i><sub>Ⅰ</sub>·<i>K</i><sub>Ⅱ</sub>。由图可知，1 585 K时lg <i>K</i><sub>Ⅰ</sub>＝2.5，lg <i>K</i><sub>Ⅱ</sub>＝－1.5，则该温度下<i>K</i><sub>Ⅲ</sub>＝10<sup>2.5</sup>×10<sup>－1.5</sup>＝10。根据<i>K</i><sub>p</sub>＝(<i>p</i><sub>CO</sub>)<sup><i>n</i></sup>、<i>K</i>＝(<i>p</i><sub>CO</sub> / 10<sup>5</sup> Pa)<sup><i>n</i></sup>可知，<i>K</i><sub>p</sub>＝<i>K</i>×(10<sup>5</sup> Pa)<sup><i>n</i></sup>，其中<i>n</i>为方程式中CO的化学计量数。反应Ⅲ中CO的化学计量数为3，因此反应Ⅲ的<i>K</i><sub>p</sub>＝<i>K</i><sub>Ⅲ</sub>×(10<sup>5</sup> Pa)<sup>3</sup>＝10<sup>16</sup> Pa<sup>3</sup>。<br>②由图可知，1 320 K时，lg <i>K</i><sub>Ⅰ</sub>＝0，即<i>K</i><sub>Ⅰ</sub>＝1。反应Ⅰ中CO的化学计量数为2，则该温度下，<i>K</i><sub>p(Ⅰ)</sub>＝<i>K</i><sub>Ⅰ</sub>×(10<sup>5</sup> Pa)<sup>2</sup>＝10<sup>10</sup> Pa<sup>2</sup>。根据反应Ⅰ可知，其分压平衡常数表达式为<i>K</i><sub>p(Ⅰ)</sub>＝<i>p</i><sub>CO</sub><sup>2</sup>，因此平衡时<i>p</i><sub>CO</sub>＝√<i>K</i><sub>p(Ⅰ)</sub>＝√(10<sup>10</sup> Pa<sup>2</sup>)＝10<sup>5</sup> Pa。平衡常数只与温度有关，将容器体积压缩到原来的1/2，<i>K</i><sub>p(Ⅰ)</sub>不变，则<i>p</i><sub>CO</sub>不变，仍为10<sup>5</sup> Pa。"
+  }
+]

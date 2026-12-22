@@ -1,0 +1,320 @@
+[
+  {
+    "code": "双练教材·知识点6·第1题",
+    "source": "2024 浙江卷1月·5 [苏教版必修第一册 P77 第7题变式]｜教材基础练P007｜解析P003",
+    "question_type": 1,
+    "title": "在溶液中能大量共存的离子组是",
+    "items": [
+      ["A", "H<sup>+</sup>、I<sup>-</sup>、Ba<sup>2+</sup>、NO<sub>3</sub><sup>-</sup>"],
+      ["B", "Fe<sup>3+</sup>、K<sup>+</sup>、CN<sup>-</sup>、Cl<sup>-</sup>"],
+      ["C", "Na<sup>+</sup>、SiO<sub>3</sub><sup>2-</sup>、Br<sup>-</sup>、Ca<sup>2+</sup>"],
+      ["D", "NH<sub>4</sub><sup>+</sup>、SO<sub>4</sub><sup>2-</sup>、CH<sub>3</sub>COO<sup>-</sup>、HCO<sub>3</sub><sup>-</sup>"]
+    ],
+    "correct": "D",
+    "analyze": "【离子共存的判断】硝酸根离子在酸性环境下具有强氧化性，能将碘离子氧化为碘单质而不能大量共存，A项不符合题意；铁离子能与 CN<sup>-</sup> 反应生成 Fe(CN)<sub>6</sub><sup>3-</sup> 而不能大量共存，B项不符合题意；硅酸根离子能与钙离子反应生成难溶于水的硅酸钙沉淀而不能大量共存，C项不符合题意；NH<sub>4</sub><sup>+</sup>、SO<sub>4</sub><sup>2-</sup>、CH<sub>3</sub>COO<sup>-</sup>、HCO<sub>3</sub><sup>-</sup> 之间不反应，能大量共存，D项符合题意。"
+  },
+  {
+    "code": "双练教材·知识点6·第2题",
+    "source": "[链接人教版必修第一册 P20 第4题]｜教材基础练P007｜解析P003",
+    "question_type": 1,
+    "title": "某无色透明的酸性溶液中，能大量共存的离子组是",
+    "items": [
+      ["A", "Na<sup>+</sup>、SO<sub>4</sub><sup>2-</sup>、HCO<sub>3</sub><sup>-</sup>"],
+      ["B", "Fe<sup>2+</sup>、SO<sub>4</sub><sup>2-</sup>、Cl<sup>-</sup>"],
+      ["C", "Na<sup>+</sup>、Cl<sup>-</sup>、NO<sub>3</sub><sup>-</sup>"],
+      ["D", "K<sup>+</sup>、SO<sub>3</sub><sup>2-</sup>、NO<sub>3</sub><sup>-</sup>"]
+    ],
+    "correct": "C",
+    "analyze": "【限定溶液中离子共存的判断】酸性溶液中存在大量的 H<sup>+</sup>，HCO<sub>3</sub><sup>-</sup> 与 H<sup>+</sup> 不能大量共存，A项错误；Fe<sup>2+</sup> 在水溶液中一般呈浅绿色，题目要求无色，B项错误；Na<sup>+</sup>、Cl<sup>-</sup>、NO<sub>3</sub><sup>-</sup>、H<sup>+</sup> 之间不反应，能大量共存，且能形成无色透明溶液，C项正确；酸性条件下 SO<sub>3</sub><sup>2-</sup>、NO<sub>3</sub><sup>-</sup> 之间发生氧化还原反应而不能大量共存，D项错误。"
+  },
+  {
+    "code": "双练教材·知识点6·第3题",
+    "source": "[鲁科版必修第一册 P82 第8题变式]｜教材基础练P007｜解析P003",
+    "question_type": 1,
+    "title": "下列各组离子在指定溶液中一定能大量共存的是",
+    "items": [
+      ["A", "遇酚酞变红的溶液中：Na<sup>+</sup>、K<sup>+</sup>、SO<sub>4</sub><sup>2-</sup>、F<sup>-</sup>"],
+      ["B", "无色透明溶液中：Cu<sup>2+</sup>、Al<sup>3+</sup>、HCO<sub>3</sub><sup>-</sup>、SO<sub>4</sub><sup>2-</sup>"],
+      ["C", "能使品红褪色的溶液中：MnO<sub>4</sub><sup>-</sup>、Mg<sup>2+</sup>、I<sup>-</sup>、Ca<sup>2+</sup>"],
+      ["D", "与 Al 反应能生成氢气的溶液中：NH<sub>4</sub><sup>+</sup>、Fe<sup>3+</sup>、NO<sub>3</sub><sup>-</sup>、SO<sub>4</sub><sup>2-</sup>"]
+    ],
+    "correct": "A",
+    "analyze": "【指定溶液中离子共存的判断】遇酚酞变红的溶液显碱性，碱性条件下，Na<sup>+</sup>、K<sup>+</sup>、SO<sub>4</sub><sup>2-</sup>、F<sup>-</sup> 之间不反应，能大量共存，A项正确；Cu<sup>2+</sup> 在水溶液中显蓝色，且铜离子和 HCO<sub>3</sub><sup>-</sup>、铝离子和 HCO<sub>3</sub><sup>-</sup> 均能发生相互促进的水解反应而不能大量共存，B项错误；能使品红褪色的溶液具有强氧化性，I<sup>-</sup> 不能大量存在，且 MnO<sub>4</sub><sup>-</sup> 与 I<sup>-</sup> 也能发生氧化还原反应而不能大量共存，C项错误；铝与强酸、强碱反应均能产生氢气，强碱性条件下，Fe<sup>3+</sup>、NH<sub>4</sub><sup>+</sup> 都不能大量存在，D项错误。"
+  },
+  {
+    "code": "双练教材·知识点6·第4题",
+    "source": "2022 湖北卷·4 [鲁科版必修第一册 P82 第8题变式]｜教材基础练P007｜解析P003",
+    "question_type": 1,
+    "title": "下列各组离子在给定溶液中能大量共存的是",
+    "items": [
+      ["A", "在 0.1 mol·L<sup>-1</sup> 氨水中：Ag<sup>+</sup>、Cu<sup>2+</sup>、NO<sub>3</sub><sup>-</sup>、SO<sub>3</sub><sup>2-</sup>"],
+      ["B", "在 0.1 mol·L<sup>-1</sup> 氯化钠溶液中：Fe<sup>3+</sup>、I<sup>-</sup>、Ba<sup>2+</sup>、HCO<sub>3</sub><sup>-</sup>"],
+      ["C", "在 0.1 mol·L<sup>-1</sup> 醋酸溶液中：SO<sub>4</sub><sup>2-</sup>、NH<sub>4</sub><sup>+</sup>、Br<sup>-</sup>、H<sup>+</sup>"],
+      ["D", "在 0.1 mol·L<sup>-1</sup> 硝酸银溶液中：K<sup>+</sup>、Cl<sup>-</sup>、Na<sup>+</sup>、CO<sub>3</sub><sup>2-</sup>"]
+    ],
+    "correct": "C",
+    "analyze": "【限定条件下的离子共存判断】氨水呈碱性，Ag<sup>+</sup>、Cu<sup>2+</sup> 不能大量存在，且 Ag<sup>+</sup>、Cu<sup>2+</sup> 均与 SO<sub>3</sub><sup>2-</sup> 发生反应生成沉淀，A项错误；在中性溶液中，Fe<sup>3+</sup> 不能大量存在，且 Fe<sup>3+</sup> 与 I<sup>-</sup>、HCO<sub>3</sub><sup>-</sup> 均能反应而不能大量共存，B项错误；AgNO<sub>3</sub> 溶液中不能大量存在 CO<sub>3</sub><sup>2-</sup>、Cl<sup>-</sup>，D项错误。"
+  },
+  {
+    "code": "双练教材·知识点6·第5题",
+    "source": "[链接人教版必修第一册 P20 第4题等]｜教材基础练P007｜解析P003",
+    "question_type": 1,
+    "title": "下列各组离子在溶液中能大量共存，且加入相应试剂后发生反应的离子方程式正确的是",
+    "items": [
+      ["A", "离子组：I<sup>-</sup>、Na<sup>+</sup>、SO<sub>4</sub><sup>2-</sup>、H<sup>+</sup>；加入试剂：H<sub>2</sub>O<sub>2</sub> 溶液；加入试剂后发生反应的离子方程式：2I<sup>-</sup> + 2H<sub>2</sub>O<sub>2</sub> === I<sub>2</sub> + 2H<sub>2</sub>O + O<sub>2</sub>↑"],
+      ["B", "离子组：K<sup>+</sup>、HCO<sub>3</sub><sup>-</sup>、[Al(OH)<sub>4</sub>]<sup>-</sup>；加入试剂：少量 CO<sub>2</sub>；加入试剂后发生反应的离子方程式：2[Al(OH)<sub>4</sub>]<sup>-</sup> + CO<sub>2</sub> === 2Al(OH)<sub>3</sub>↓ + CO<sub>3</sub><sup>2-</sup> + H<sub>2</sub>O"],
+      ["C", "离子组：Ba<sup>2+</sup>、Cl<sup>-</sup>、NO<sub>3</sub><sup>-</sup>；加入试剂：少量 SO<sub>2</sub>；加入试剂后发生反应的离子方程式：3Ba<sup>2+</sup> + 3SO<sub>2</sub> + 2H<sub>2</sub>O + 2NO<sub>3</sub><sup>-</sup> === 3BaSO<sub>4</sub>↓ + 2NO↑ + 4H<sup>+</sup>"],
+      ["D", "离子组：NH<sub>4</sub><sup>+</sup>、SO<sub>4</sub><sup>2-</sup>、HCO<sub>3</sub><sup>-</sup>；加入试剂：过量 NaOH；加入试剂后发生反应的离子方程式：NH<sub>4</sub><sup>+</sup> + OH<sup>-</sup> === NH<sub>3</sub>·H<sub>2</sub>O"]
+    ],
+    "correct": "C",
+    "analyze": "【离子共存、离子方程式】I<sup>-</sup>、Na<sup>+</sup>、SO<sub>4</sub><sup>2-</sup>、H<sup>+</sup> 间不反应，可大量共存，加入 H<sub>2</sub>O<sub>2</sub> 溶液，发生反应：H<sub>2</sub>O<sub>2</sub> + 2I<sup>-</sup> + 2H<sup>+</sup> === I<sub>2</sub> + 2H<sub>2</sub>O，A项错误；HCO<sub>3</sub><sup>-</sup> 和 [Al(OH)<sub>4</sub>]<sup>-</sup> 会发生反应而不能大量共存（HCO<sub>3</sub><sup>-</sup> + [Al(OH)<sub>4</sub>]<sup>-</sup> === Al(OH)<sub>3</sub>↓ + CO<sub>3</sub><sup>2-</sup> + H<sub>2</sub>O），B项错误；Ba<sup>2+</sup>、Cl<sup>-</sup>、NO<sub>3</sub><sup>-</sup> 间不反应，可大量共存，通入少量 SO<sub>2</sub>，二氧化硫与水反应生成亚硫酸，亚硫酸电离出的氢离子使溶液中的 NO<sub>3</sub><sup>-</sup> 的氧化性增强，从而将亚硫酸氧化成硫酸，硝酸根离子被还原成 NO，Ba<sup>2+</sup> 与生成的 SO<sub>4</sub><sup>2-</sup> 结合生成 BaSO<sub>4</sub> 沉淀，发生的离子反应为 3Ba<sup>2+</sup> + 3SO<sub>2</sub> + 2NO<sub>3</sub><sup>-</sup> + 2H<sub>2</sub>O === 3BaSO<sub>4</sub>↓ + 2NO↑ + 4H<sup>+</sup>，C项正确；常温下 NH<sub>4</sub><sup>+</sup>、SO<sub>4</sub><sup>2-</sup>、HCO<sub>3</sub><sup>-</sup> 可大量共存，加入过量 NaOH，NH<sub>4</sub><sup>+</sup>、HCO<sub>3</sub><sup>-</sup> 都与 NaOH 反应，离子方程式为 HCO<sub>3</sub><sup>-</sup> + OH<sup>-</sup> === CO<sub>3</sub><sup>2-</sup> + H<sub>2</sub>O、NH<sub>4</sub><sup>+</sup> + OH<sup>-</sup> === NH<sub>3</sub>·H<sub>2</sub>O，D项错误。"
+  },
+  {
+    "code": "双练教材·知识点7·第1题",
+    "source": "[链接人教版必修第二册 P6 等]｜教材基础练P008｜解析P003",
+    "question_type": 1,
+    "title": "向四支试管中分别加入少量不同的无色溶液进行如下操作，结论正确的是",
+    "items": [
+      ["A", "操作：滴加 BaCl<sub>2</sub> 溶液；现象：生成白色沉淀；结论：原溶液中有 SO<sub>4</sub><sup>2-</sup>"],
+      ["B", "操作：滴加硫酸；现象：产生有刺激性气味的气体；结论：原溶液中有 SO<sub>3</sub><sup>2-</sup>"],
+      ["C", "操作：用洁净铂丝蘸取溶液进行焰色反应；现象：火焰呈紫色（透过蓝色钴玻璃）；结论：原溶液中有 K<sup>+</sup>"],
+      ["D", "操作：滴加 NaOH 溶液，将湿润红色石蕊试纸置于试管口；现象：试纸不变蓝；结论：原溶液中无 NH<sub>4</sub><sup>+</sup>"]
+    ],
+    "correct": "C",
+    "analyze": "【简单的离子检验】加入 BaCl<sub>2</sub> 溶液得到白色沉淀，原溶液中也可能含有 CO<sub>3</sub><sup>2-</sup> 或 SO<sub>3</sub><sup>2-</sup> 或 SO<sub>4</sub><sup>2-</sup> 或 Ag<sup>+</sup> 等，不一定含有 SO<sub>4</sub><sup>2-</sup>，A项错误；原溶液中有 HSO<sub>3</sub><sup>-</sup> 也会有同样的现象，B项错误；透过蓝色钴玻璃观察到火焰呈紫色，说明原溶液中一定含有 K<sup>+</sup>，C项正确；原溶液中可能含有 NH<sub>4</sub><sup>+</sup>，生成 NH<sub>3</sub>·H<sub>2</sub>O，未加热，不生成 NH<sub>3</sub>，试纸不变蓝，D项错误。"
+  },
+  {
+    "code": "双练教材·知识点7·第2题",
+    "source": "[人教版必修第一册 P32 第13题变式]｜教材基础练P008｜解析P004",
+    "question_type": 1,
+    "title": "某固体混合物中可能含有 K<sup>+</sup>、NH<sub>4</sub><sup>+</sup>、Al<sup>3+</sup>、Br<sup>-</sup>、HCO<sub>3</sub><sup>-</sup>、SO<sub>3</sub><sup>2-</sup>、SO<sub>4</sub><sup>2-</sup> 等离子，某同学为了确认其成分进行了实验探究，实验及现象如图（所加试剂均足量）。下列说法正确的是",
+    "crop": ["p017.jpg", [0.535, 0.372, 0.955, 0.458]],
+    "items": [
+      ["A", "气体 A 中可能含有 SO<sub>2</sub>"],
+      ["B", "固体混合物中一定含有 Br<sup>-</sup>、HCO<sub>3</sub><sup>-</sup> 和 SO<sub>4</sub><sup>2-</sup>"],
+      ["C", "固体混合物中一定不含 Al<sup>3+</sup>"],
+      ["D", "为确定固体混合物中是否含 K<sup>+</sup>，需进行焰色试验"]
+    ],
+    "correct": "C",
+    "analyze": "【离子的检验与推断】由于氯水具有强氧化性，气体 A 不能是 SO<sub>2</sub>，只能是 CO<sub>2</sub>，说明固体混合物中含有 HCO<sub>3</sub><sup>-</sup>；橙色溶液中含有 Br<sub>2</sub>，说明固体混合物中含有 Br<sup>-</sup>；用湿润的红色石蕊试纸检验，没有明显变化，无 NH<sub>3</sub>，说明固体混合物中一定不含 NH<sub>4</sub><sup>+</sup>；该白色沉淀只能是 BaSO<sub>4</sub>，固体混合物中一定含有 SO<sub>3</sub><sup>2-</sup>、SO<sub>4</sub><sup>2-</sup> 中的一种或两种。<br>由上述分析可知，气体 A 不可能含有 SO<sub>2</sub>，A项错误；固体混合物中一定含有 Br<sup>-</sup>、HCO<sub>3</sub><sup>-</sup>，不一定含有 SO<sub>4</sub><sup>2-</sup>，B项错误；固体混合物中含有 HCO<sub>3</sub><sup>-</sup>，由于 Al<sup>3+</sup> 与 HCO<sub>3</sub><sup>-</sup> 会发生水解相互促进的反应生成氢氧化铝沉淀，故固体混合物中一定不含 Al<sup>3+</sup>，C项正确；固体混合物中不含 NH<sub>4</sub><sup>+</sup>、Al<sup>3+</sup>，由电荷守恒可知，固体混合物中一定含有 K<sup>+</sup>，不需要进行焰色试验，D项错误。"
+  },
+  {
+    "code": "双练教材·知识点7·第3题",
+    "source": "[鲁科版必修第一册 P65 第7题变式]｜教材基础练P008｜解析P004",
+    "question_type": 1,
+    "title": "某 100 mL 溶液可能含有 Na<sup>+</sup>、NH<sub>4</sub><sup>+</sup>、Fe<sup>3+</sup>、CO<sub>3</sub><sup>2-</sup>、SO<sub>4</sub><sup>2-</sup>、Cl<sup>-</sup> 中的若干种，取该溶液进行连续实验，实验过程如图所示（所加试剂均过量，气体全部逸出；可能用到的相对原子质量：C—12、O—16、S—32、Ba—137）：下列说法错误的是",
+    "crop": ["p017.jpg", [0.542, 0.706, 0.948, 0.798]],
+    "items": [
+      ["A", "原溶液中一定存在 CO<sub>3</sub><sup>2-</sup>，理由是沉淀①在盐酸中部分溶解"],
+      ["B", "是否存在 Na<sup>+</sup> 只有通过焰色试验才能确定"],
+      ["C", "原溶液中一定不存在 Fe<sup>3+</sup>，可能存在 Cl<sup>-</sup>"],
+      ["D", "原溶液中 <i>c</i>(Na<sup>+</sup>) ≥ 0.1 mol·L<sup>-1</sup>"]
+    ],
+    "correct": "B",
+    "analyze": "【离子的检验与推断】加入 BaCl<sub>2</sub> 溶液之后，有沉淀生成，且加入过量的盐酸之后，沉淀质量减少，则说明原溶液中一定有 CO<sub>3</sub><sup>2-</sup>、SO<sub>4</sub><sup>2-</sup>，一定没有 Fe<sup>3+</sup>（Fe<sup>3+</sup> 和 CO<sub>3</sub><sup>2-</sup> 会发生相互促进的水解反应，不能大量共存），且沉淀②为 BaSO<sub>4</sub>，<i>n</i>(BaSO<sub>4</sub>) = 2.33 g ÷ 233 g·mol<sup>-1</sup> = 0.01 mol，沉淀①为 BaCO<sub>3</sub> 和 BaSO<sub>4</sub>，<i>m</i>(BaCO<sub>3</sub>) = 4.30 g - 2.33 g = 1.97 g，<i>n</i>(BaCO<sub>3</sub>) = 1.97 g ÷ 197 g·mol<sup>-1</sup> = 0.01 mol；滤液中加入 NaOH 溶液并加热产生 0.672 L（标准状况）气体，则原溶液中含有 NH<sub>4</sub><sup>+</sup>，<i>n</i>(NH<sub>3</sub>) = 0.672 L ÷ 22.4 L·mol<sup>-1</sup> = 0.03 mol，则 <i>n</i>(NH<sub>4</sub><sup>+</sup>) = 0.03 mol；CO<sub>3</sub><sup>2-</sup> 和 SO<sub>4</sub><sup>2-</sup> 所带的负电荷的物质的量为 0.01 mol×2 + 0.01 mol×2 = 0.04 mol，NH<sub>4</sub><sup>+</sup> 所带的正电荷的物质的量为 0.03 mol×1 = 0.03 mol，根据溶液呈电中性，可以推断出原溶液中一定含有 Na<sup>+</sup>，且最少为 0.01 mol（无法判断原溶液中是否含有 Cl<sup>-</sup>，如果含有 Cl<sup>-</sup>，需要更多的 Na<sup>+</sup> 去保持溶液的电中性）。<br>由上述分析可知，原溶液中一定有 CO<sub>3</sub><sup>2-</sup>，A项正确；根据溶液呈电中性，可以推断出溶液中一定含有 Na<sup>+</sup>，不必通过焰色试验确定，B项错误；原溶液中一定有 CO<sub>3</sub><sup>2-</sup>，Fe<sup>3+</sup> 和 CO<sub>3</sub><sup>2-</sup> 会发生相互促进的水解反应，不能大量共存，则一定不存在 Fe<sup>3+</sup>，原溶液中一定含有 Na<sup>+</sup>，但 Na<sup>+</sup> 含量不确定，若大于 0.01 mol，需要 Cl<sup>-</sup> 去保持溶液的电中性，故可能存在 Cl<sup>-</sup>，C项正确；若原溶液中不存在 Cl<sup>-</sup>，则 <i>c</i>(Na<sup>+</sup>) = 0.01 mol ÷ 0.1 L = 0.1 mol·L<sup>-1</sup>，若原溶液中存在 Cl<sup>-</sup>，则 <i>c</i>(Na<sup>+</sup>) > 0.1 mol·L<sup>-1</sup>，即原溶液中 <i>c</i>(Na<sup>+</sup>) ≥ 0.1 mol·L<sup>-1</sup>，D项正确。"
+  },
+  {
+    "code": "双练教材·知识点8·第1题",
+    "source": "2024 山东卷·1 [人教版必修第一册 P27 第4题变式]｜教材基础练P009｜解析P004",
+    "question_type": 1,
+    "title": "中国书画是世界艺术瑰宝，古人所用文房四宝制作过程中发生氧化还原反应的是",
+    "items": [
+      ["A", "竹管、动物尾毫 → 湖笔"],
+      ["B", "松木 → 油烟 → 徽墨"],
+      ["C", "楮树皮 → 纸浆纤维 → 宣纸"],
+      ["D", "端石 → 端砚"]
+    ],
+    "correct": "B",
+    "analyze": "【以文房四宝制作过程为素材考查氧化还原反应的判断】徽墨由松木不完全燃烧产生的油烟加工而成，松木的燃烧涉及氧化还原反应，B正确。"
+  },
+  {
+    "code": "双练教材·知识点8·第2题",
+    "source": "[链接鲁科版必修第一册 P66]｜教材基础练P009｜解析P004",
+    "question_type": 1,
+    "title": "ClO<sub>2</sub> 是一种高效水处理剂，可用稀盐酸和 NaClO<sub>2</sub> 为原料制备，反应原理如下：5NaClO<sub>2</sub> + 4HCl === 5NaCl + 4ClO<sub>2</sub>↑ + 2H<sub>2</sub>O。下列判断正确的是",
+    "items": [
+      ["A", "ClO<sub>2</sub> 是还原产物"],
+      ["B", "HCl 发生氧化反应"],
+      ["C", "<i>n</i>(氧化剂) : <i>n</i>(还原剂) = 5 : 4"],
+      ["D", "生成 10 mol NaCl，转移 8 mol 电子"]
+    ],
+    "correct": "D",
+    "analyze": "【以 ClO<sub>2</sub> 的制备反应为载体考查氧化还原反应的相关概念】根据邻位转化规律知该反应中：5NaClO<sub>2</sub> 中有 1 个 Cl 由 +3 价降至 NaCl 中的 -1 价（得 1×4e<sup>-</sup>），4 个 Cl 由 +3 价升至 ClO<sub>2</sub> 中的 +4 价（失 4×1e<sup>-</sup>）。<br>NaClO<sub>2</sub> 中氯元素由 +3 价升高为 ClO<sub>2</sub> 中的 +4 价，ClO<sub>2</sub> 是氧化产物，A错误；NaClO<sub>2</sub> 既是氧化剂又是还原剂，HCl 只起酸化作用，B错误；由上述分析知 <i>n</i>(氧化剂) : <i>n</i>(还原剂) = 1 : 4，C错误；由上述分析知生成 10 mol NaCl 时，转移 8 mol 电子，D正确。"
+  },
+  {
+    "code": "双练教材·知识点8·第3题",
+    "source": "2024 浙江卷1月·4 [链接人教版必修第一册 P26 思考与讨论]｜教材基础练P009｜解析P004",
+    "question_type": 1,
+    "title": "汽车尾气中的 NO 和 CO 在催化剂作用下发生反应：2NO + 2CO ==(催化剂)== 2CO<sub>2</sub> + N<sub>2</sub>，下列说法不正确的是（<i>N</i><sub>A</sub> 为阿伏加德罗常数的值）",
+    "items": [
+      ["A", "生成 1 mol CO<sub>2</sub> 转移电子的数目为 2<i>N</i><sub>A</sub>"],
+      ["B", "催化剂降低 NO 与 CO 反应的活化能"],
+      ["C", "NO 是氧化剂，CO 是还原剂"],
+      ["D", "N<sub>2</sub> 既是氧化产物又是还原产物"]
+    ],
+    "correct": "D",
+    "analyze": "【以汽车尾气中 NO 与 CO 的反应为载体考查氧化还原反应的相关概念】由题给方程式可知，1 mol CO 失去 2 mol e<sup>-</sup> 生成 1 mol CO<sub>2</sub>，故生成 1 mol CO<sub>2</sub> 时转移电子的数目为 2<i>N</i><sub>A</sub>，A项正确；催化剂可以降低反应的活化能，提高反应速率，B项正确；NO 中 N 为 +2 价，N<sub>2</sub> 中 N 为 0 价，N 元素的化合价降低，发生还原反应，则 NO 作氧化剂，N<sub>2</sub> 为还原产物，同理可得，CO 作还原剂，CO<sub>2</sub> 为氧化产物，C项正确、D项错误。"
+  },
+  {
+    "code": "双练教材·知识点8·第4题",
+    "source": "[链接鲁科版必修第一册 P70 活动·探究]｜教材基础练P009｜解析P004",
+    "question_type": 1,
+    "title": "探究 H<sub>2</sub>O<sub>2</sub> 溶液的性质，实验装置如图所示（向盛有试剂 a 的试管中滴加 H<sub>2</sub>O<sub>2</sub> 溶液），根据实验所得结论错误的是",
+    "crop": ["p018.jpg", [0.583, 0.800, 0.651, 0.883]],
+    "items": [
+      ["A", "试剂 a：溶有 SO<sub>2</sub> 的 BaCl<sub>2</sub> 溶液；现象：产生沉淀；结论：H<sub>2</sub>O<sub>2</sub> 有氧化性"],
+      ["B", "试剂 a：酸性 KMnO<sub>4</sub> 溶液；现象：紫红色溶液褪色；结论：H<sub>2</sub>O<sub>2</sub> 有氧化性"],
+      ["C", "试剂 a：KI 淀粉溶液；现象：溶液变蓝；结论：H<sub>2</sub>O<sub>2</sub> 有氧化性"],
+      ["D", "试剂 a：盐酸酸化的 FeCl<sub>2</sub> 溶液；现象：溶液变黄；结论：H<sub>2</sub>O<sub>2</sub> 有氧化性"]
+    ],
+    "correct": "B",
+    "analyze": "【探究 H<sub>2</sub>O<sub>2</sub> 溶液的性质】将 H<sub>2</sub>O<sub>2</sub> 溶液加入溶有 SO<sub>2</sub> 的 BaCl<sub>2</sub> 溶液中，H<sub>2</sub>O<sub>2</sub> 先与 SO<sub>2</sub> 发生氧化还原反应，即 H<sub>2</sub>O<sub>2</sub> + SO<sub>2</sub> === H<sub>2</sub>SO<sub>4</sub>，H<sub>2</sub>O<sub>2</sub> 作氧化剂，体现氧化性，BaCl<sub>2</sub> 与生成的 H<sub>2</sub>SO<sub>4</sub> 反应生成 BaSO<sub>4</sub> 沉淀，即 H<sub>2</sub>SO<sub>4</sub> + BaCl<sub>2</sub> === BaSO<sub>4</sub>↓ + 2HCl，A项正确；将 H<sub>2</sub>O<sub>2</sub> 溶液加入酸性 KMnO<sub>4</sub> 溶液中，紫红色溶液褪色，发生氧化还原反应，即 2MnO<sub>4</sub><sup>-</sup> + 5H<sub>2</sub>O<sub>2</sub> + 6H<sup>+</sup> === 2Mn<sup>2+</sup> + 5O<sub>2</sub>↑ + 8H<sub>2</sub>O，MnO<sub>4</sub><sup>-</sup> 中锰元素由 +7 价降至 +2 价，发生还原反应，KMnO<sub>4</sub> 作氧化剂，H<sub>2</sub>O<sub>2</sub> 中氧元素由 -1 价升至 0 价，发生氧化反应，H<sub>2</sub>O<sub>2</sub> 作还原剂，体现 H<sub>2</sub>O<sub>2</sub> 的还原性，B项错误；将 H<sub>2</sub>O<sub>2</sub> 溶液加入 KI 淀粉溶液中，生成的 I<sub>2</sub> 遇淀粉变蓝，发生氧化还原反应，即 H<sub>2</sub>O<sub>2</sub> + 2I<sup>-</sup> + 2H<sup>+</sup> === I<sub>2</sub> + 2H<sub>2</sub>O，H<sub>2</sub>O<sub>2</sub> 中氧元素由 -1 价降至 -2 价，发生还原反应，H<sub>2</sub>O<sub>2</sub> 作氧化剂，体现氧化性，C项正确；将 H<sub>2</sub>O<sub>2</sub> 溶液加入盐酸酸化的 FeCl<sub>2</sub> 溶液中，反应生成了 Fe<sup>3+</sup>，溶液变黄，发生氧化还原反应，即 2Fe<sup>2+</sup> + H<sub>2</sub>O<sub>2</sub> + 2H<sup>+</sup> === 2Fe<sup>3+</sup> + 2H<sub>2</sub>O，H<sub>2</sub>O<sub>2</sub> 中氧元素由 -1 价降至 -2 价，发生还原反应，H<sub>2</sub>O<sub>2</sub> 作氧化剂，体现氧化性，D项正确。"
+  },
+  {
+    "code": "双练教材·知识点9·第1题",
+    "source": "2024 浙江卷6月·6 [链接人教版必修第一册 P25 等]｜教材基础练P010｜解析P004-P005",
+    "question_type": 1,
+    "title": "利用 CH<sub>3</sub>OH 可将废水中的 NO<sub>3</sub><sup>-</sup> 转化为对环境无害的物质后排放。反应原理为：H<sup>+</sup> + CH<sub>3</sub>OH + NO<sub>3</sub><sup>-</sup> → CO<sub>2</sub> + X + H<sub>2</sub>O（未配平）。下列说法正确的是",
+    "items": [
+      ["A", "X 表示 NO<sub>2</sub>"],
+      ["B", "可用 O<sub>3</sub> 替换 CH<sub>3</sub>OH"],
+      ["C", "氧化剂与还原剂物质的量之比为 6 : 5"],
+      ["D", "若生成标准状况下的 CO<sub>2</sub> 气体 11.2 L，则反应转移的电子数为 2<i>N</i><sub>A</sub>（<i>N</i><sub>A</sub> 表示阿伏加德罗常数的值）"]
+    ],
+    "correct": "C",
+    "analyze": "【以废水处理为素材考查氧化还原反应的规律及应用】硝酸根离子转化为对环境无害的物质，结合元素守恒可知，硝酸根离子转化为氮气，故 X 应为氮气，A错误；CH<sub>3</sub>OH 转化为 CO<sub>2</sub>，被氧化，在该反应中作还原剂，O<sub>3</sub> 有强氧化性，故不可用 O<sub>3</sub> 替换 CH<sub>3</sub>OH，B错误；根据得失电子守恒、电荷守恒和原子守恒配平方程式：6H<sup>+</sup> + 5CH<sub>3</sub>OH + 6NO<sub>3</sub><sup>-</sup> === 5CO<sub>2</sub> + 3N<sub>2</sub> + 13H<sub>2</sub>O，其中硝酸根离子为氧化剂，甲醇为还原剂，则该反应中氧化剂和还原剂的物质的量之比为 6 : 5，C正确；CH<sub>3</sub>OH 中 C 元素的化合价由 -2 升高到 +4，则每生成 1 mol CO<sub>2</sub>，转移 6 mol e<sup>-</sup>，则生成标准状况下 11.2 L（0.5 mol）CO<sub>2</sub> 气体，反应转移的电子数为 3<i>N</i><sub>A</sub>，D错误。"
+  },
+  {
+    "code": "双练教材·知识点9·第2题",
+    "source": "[链接人教版必修第一册 P25 等]｜教材基础练P010｜解析P005",
+    "question_type": 1,
+    "title": "硝酸厂烟气中含有大量 NO<sub>2</sub>，将烟气与 H<sub>2</sub> 混合后通入 Ce(SO<sub>4</sub>)<sub>2</sub> 与 Ce<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> 的混合溶液中可实现无害化处理，其转化过程如图所示。下列说法正确的是",
+    "crop": ["p019.jpg", [0.295, 0.562, 0.495, 0.662]],
+    "items": [
+      ["A", "转化过程的实质为 NO<sub>2</sub> 被 H<sub>2</sub> 氧化"],
+      ["B", "处理过程中，混合溶液中 Ce<sup>3+</sup> 起催化作用"],
+      ["C", "过程Ⅰ中发生反应的离子方程式为 H<sub>2</sub> + 2Ce<sup>4+</sup> === 2H<sup>+</sup> + 2Ce<sup>3+</sup>"],
+      ["D", "氧化性：Ce<sup>4+</sup> > NO<sub>2</sub>"]
+    ],
+    "correct": "C",
+    "analyze": "【氧化还原反应过程分析】由图可知，处理过程中 H<sub>2</sub> 和 NO<sub>2</sub> 在催化剂作用下反应生成 N<sub>2</sub> 和 H<sub>2</sub>O，即实质为 NO<sub>2</sub> 被 H<sub>2</sub> 还原，A错误；过程Ⅰ中，Ce<sup>4+</sup> 被还原生成 Ce<sup>3+</sup>，过程Ⅱ中，Ce<sup>3+</sup> 又被氧化生成 Ce<sup>4+</sup>，故混合溶液中 Ce<sup>4+</sup> 起催化作用，B错误；根据得失电子守恒，过程Ⅰ中发生反应的离子方程式为 H<sub>2</sub> + 2Ce<sup>4+</sup> === 2H<sup>+</sup> + 2Ce<sup>3+</sup>，C正确；分析可知，过程Ⅱ中 NO<sub>2</sub> 为氧化剂，Ce<sup>4+</sup> 为氧化产物，故氧化性：NO<sub>2</sub> > Ce<sup>4+</sup>，D错误。"
+  },
+  {
+    "code": "双练教材·知识点9·第3题",
+    "source": "[链接鲁科版必修第一册 P66 等]｜教材基础练P010｜解析P005",
+    "question_type": 1,
+    "title": "几种含碘粒子之间的转化关系如图所示，下列说法正确的是",
+    "crop": ["p019.jpg", [0.102, 0.855, 0.468, 0.935]],
+    "items": [
+      ["A", "I<sub>2</sub>、IO<sub>3</sub><sup>-</sup> 和 Cl<sub>2</sub> 的氧化性强弱：IO<sub>3</sub><sup>-</sup> > Cl<sub>2</sub> > I<sub>2</sub>"],
+      ["B", "为增大 I<sub>2</sub> 的产量，反应②可以加过量 NaHSO<sub>3</sub>"],
+      ["C", "产生等量的 I<sub>2</sub>，反应④消耗的 H<sup>+</sup> 与反应②产生的 H<sup>+</sup> 的量相等"],
+      ["D", "将淀粉 KI 溶液逐滴滴入新制氯水中，溶液颜色先变浅后变蓝"]
+    ],
+    "correct": "D",
+    "analyze": "【以含碘粒子之间的转化关系图为载体考查氧化还原反应的规律及应用】根据反应①可知氧化性：Cl<sub>2</sub> > I<sub>2</sub>，根据反应②可知氧化性：IO<sub>3</sub><sup>-</sup> > I<sub>2</sub>，根据反应③可知氧化性：Cl<sub>2</sub> > IO<sub>3</sub><sup>-</sup>，氧化性：Cl<sub>2</sub> > IO<sub>3</sub><sup>-</sup> > I<sub>2</sub>，A项错误；过量的 NaHSO<sub>3</sub> 会与产物碘单质进一步反应，导致碘单质被消耗，B项错误；根据得失电子守恒、电荷守恒和元素守恒，可得反应④离子方程式为 5I<sup>-</sup> + IO<sub>3</sub><sup>-</sup> + 6H<sup>+</sup> === 3I<sub>2</sub> + 3H<sub>2</sub>O，反应②离子方程式为 2IO<sub>3</sub><sup>-</sup> + 5HSO<sub>3</sub><sup>-</sup> === 3H<sup>+</sup> + 5SO<sub>4</sub><sup>2-</sup> + H<sub>2</sub>O + I<sub>2</sub>，产生等量的 I<sub>2</sub>，反应④消耗的 H<sup>+</sup> 与反应②产生的 H<sup>+</sup> 的量不相等，C项错误；将淀粉 KI 溶液逐滴滴入新制氯水中，氯水可将碘离子氧化为碘单质，溶液颜色先变浅后变蓝，D项正确。"
+  },
+  {
+    "code": "双练教材·知识点9·第4题",
+    "source": "[链接苏教版必修第一册 P64 等]｜教材基础练P010｜解析P005",
+    "question_type": 1,
+    "title": "某实验小组探究 KMnO<sub>4</sub> 溶液与 NH<sub>3</sub> 以及铵盐溶液的反应。<br>已知：MnO<sub>4</sub><sup>-</sup> 的氧化性随溶液酸性增强而增强；MnO<sub>2</sub> 为棕黑色，Mn<sup>2+</sup> 接近无色。<br>实验装置如下图所示，具体试剂与现象如下表：<br><table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>序号</th><th>试剂 a</th><th>实验现象</th></tr><tr><td>Ⅰ</td><td>8 mol·L<sup>-1</sup> 氨水（pH ≈ 13）</td><td>紫色变浅，底部有棕黑色沉淀</td></tr><tr><td>Ⅱ</td><td>0.1 mol·L<sup>-1</sup> NaOH 溶液</td><td>无明显变化</td></tr><tr><td>Ⅲ</td><td>4 mol·L<sup>-1</sup> (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub> 溶液（pH ≈ 6）</td><td>紫色略变浅，底部有少量棕黑色沉淀</td></tr><tr><td>Ⅳ</td><td>硫酸酸化的 4 mol·L<sup>-1</sup> (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub> 溶液（pH ≈ 1）</td><td>紫色变浅</td></tr><tr><td>Ⅴ</td><td>硫酸酸化的 4 mol·L<sup>-1</sup> NH<sub>4</sub>Cl 溶液（pH ≈ 1）</td><td>紫色褪去</td></tr></table>下列说法错误的是",
+    "crop": ["p019.jpg", [0.542, 0.598, 0.638, 0.778]],
+    "items": [
+      ["A", "由Ⅱ可知，pH ≈ 13 时，OH<sup>-</sup> 不能还原 MnO<sub>4</sub><sup>-</sup>"],
+      ["B", "由Ⅰ、Ⅱ、Ⅲ可知，与 NH<sub>4</sub><sup>+</sup> 相比，NH<sub>3</sub> 更易还原 MnO<sub>4</sub><sup>-</sup>"],
+      ["C", "由Ⅲ、Ⅳ可探究溶液 pH 对 NH<sub>4</sub><sup>+</sup> 与 MnO<sub>4</sub><sup>-</sup> 反应的影响"],
+      ["D", "由Ⅳ、Ⅴ可知，NH<sub>4</sub><sup>+</sup> 浓度降低，其还原性增强"]
+    ],
+    "correct": "D",
+    "analyze": "【探究 KMnO<sub>4</sub> 溶液与 NH<sub>3</sub> 以及铵盐溶液的反应】0.1 mol·L<sup>-1</sup> 的 NaOH 溶液的 pH = 13，将其加入 KMnO<sub>4</sub> 溶液中，无明显变化，说明 pH ≈ 13 时，OH<sup>-</sup> 不能还原 MnO<sub>4</sub><sup>-</sup>，A项正确；对比实验Ⅰ、Ⅱ可知，NH<sub>3</sub> 可还原 MnO<sub>4</sub><sup>-</sup>，对比实验Ⅰ、Ⅲ可知，NH<sub>3</sub> 相对于 NH<sub>4</sub><sup>+</sup> 更容易还原 MnO<sub>4</sub><sup>-</sup>，B项正确；实验Ⅲ和实验Ⅳ中 (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub> 溶液浓度相同，但 pH 不同，故这两个实验可探究 pH 对 NH<sub>4</sub><sup>+</sup> 与 MnO<sub>4</sub><sup>-</sup> 反应的影响，C项正确；实验Ⅳ和实验Ⅴ中 NH<sub>4</sub><sup>+</sup> 浓度不同，阴离子种类也不同，不符合控制单一变量原则，且 Cl<sup>-</sup> 也可还原 KMnO<sub>4</sub>，故D项错误。<br>【易错警示】探究实验中，要注意分析不同组实验中的变量和不变量，实验现象为变量导致；特别注意不能出现多个变量，如该题的实验Ⅳ和实验Ⅴ。"
+  },
+  {
+    "code": "双练教材·知识点10·第1题",
+    "source": "[链接鲁科版必修第一册 P68 方法导引]｜教材基础练P011｜解析P005",
+    "question_type": 1,
+    "title": "神舟十七号飞船的天线用钛镍记忆合金制造，工业上用钛酸亚铁（FeTiO<sub>3</sub>）冶炼钛（Ti）过程发生反应：FeTiO<sub>3</sub> + C + Cl<sub>2</sub> → TiCl<sub>4</sub> + FeCl<sub>3</sub> + CO（未配平）。下列说法正确的是",
+    "items": [
+      ["A", "C 是氧化剂"],
+      ["B", "TiCl<sub>4</sub> 是氧化产物"],
+      ["C", "生成 3 mol CO 时反应转移 6 mol 电子"],
+      ["D", "配平后 C 和 Cl<sub>2</sub> 的化学计量数之比为 6 : 7"]
+    ],
+    "correct": "D",
+    "analyze": "【氧化还原反应方程式的配平】根据得失电子守恒、原子守恒，配平化学方程式为 2FeTiO<sub>3</sub> + 6C + 7Cl<sub>2</sub> === 2TiCl<sub>4</sub> + 2FeCl<sub>3</sub> + 6CO，反应中 C 元素由 0 价升高到 +2 价，C 为还原剂，A错误；反应中 Cl 元素由 0 价变为 -1 价，Cl 元素化合价降低，生成的产物 TiCl<sub>4</sub> 为还原产物，B错误；由反应方程式可知，每生成 6 mol CO，转移 14 mol 电子，故生成 3 mol CO 时反应转移 7 mol 电子，C错误；配平后 C 和 Cl<sub>2</sub> 的化学计量数之比为 6 : 7，D正确。"
+  },
+  {
+    "code": "双练教材·知识点10·第2题",
+    "source": "[链接人教版必修第一册 P25 等]｜教材基础练P011｜解析P005",
+    "question_type": 5,
+    "title": "（2分）NaClO 能氧化 CN<sup>-</sup>，生成无毒无味气体，补全该反应的离子方程式：<br>□CN<sup>-</sup> + □______ + □______ === □HCO<sub>3</sub><sup>-</sup> + □______ + □______。",
+    "items": [],
+    "correct": "2　5　ClO<sup>-</sup>　1　H<sub>2</sub>O　2　1　N<sub>2</sub>↑　5　Cl<sup>-</sup>（即 2CN<sup>-</sup> + 5ClO<sup>-</sup> + H<sub>2</sub>O === 2HCO<sub>3</sub><sup>-</sup> + N<sub>2</sub>↑ + 5Cl<sup>-</sup>）",
+    "analyze": "【命题立意】考查氧化还原反应方程式的配平。<br>【解题思路】由题中信息知，NaClO 将 CN<sup>-</sup> 氧化成 HCO<sub>3</sub><sup>-</sup> 和无色无味的气体 N<sub>2</sub>，ClO<sup>-</sup> 被还原为 Cl<sup>-</sup>，由氧化还原反应中得失电子守恒、电荷守恒与原子守恒可知，离子方程式是 2CN<sup>-</sup> + 5ClO<sup>-</sup> + H<sub>2</sub>O === 2HCO<sub>3</sub><sup>-</sup> + N<sub>2</sub>↑ + 5Cl<sup>-</sup>。"
+  },
+  {
+    "code": "双练教材·知识点10·第3题",
+    "source": "2023 辽宁卷·16节选 [链接鲁科版必修第一册 P66~72]｜教材基础练P011｜解析P005",
+    "question_type": 5,
+    "title": "（11分）某工厂采用如下工艺处理镍钴矿硫酸浸取液（含 Ni<sup>2+</sup>、Co<sup>2+</sup>、Fe<sup>2+</sup>、Fe<sup>3+</sup>、Mg<sup>2+</sup> 和 Mn<sup>2+</sup>），实现镍、钴、镁元素的回收。<br>已知：<br><table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>物质</th><td>Fe(OH)<sub>3</sub></td><td>Co(OH)<sub>2</sub></td><td>Ni(OH)<sub>2</sub></td><td>Mg(OH)<sub>2</sub></td></tr><tr><th><i>K</i><sub>sp</sub></th><td>10<sup>-37.4</sup></td><td>10<sup>-14.7</sup></td><td>10<sup>-14.7</sup></td><td>10<sup>-10.8</sup></td></tr></table>回答下列问题：<br>（1）“氧化”中，混合气在金属离子的催化作用下产生具有强氧化性的过一硫酸（H<sub>2</sub>SO<sub>5</sub>），1 mol H<sub>2</sub>SO<sub>5</sub> 中过氧键的数目约为______。<br>（2）“氧化”中，用石灰乳调节 pH = 4，Mn<sup>2+</sup> 被 H<sub>2</sub>SO<sub>5</sub> 氧化为 MnO<sub>2</sub>，该反应的离子方程式为______（H<sub>2</sub>SO<sub>5</sub> 的电离第一步完全，第二步微弱）；滤渣的成分为 MnO<sub>2</sub>、______（填化学式）。<br>（3）“氧化”中保持空气通入速率不变，Mn(Ⅱ) 氧化率与时间的关系如下图。SO<sub>2</sub> 体积分数为______时，Mn(Ⅱ) 氧化速率最大；继续增大 SO<sub>2</sub> 体积分数时，Mn(Ⅱ) 氧化速率减小的原因是______。<br>（4）“沉钴镍”中得到的 Co(Ⅱ) 在空气中可被氧化成 CoO(OH)，该反应的化学方程式为______。",
+    "crops": [
+      ["p020.jpg", [0.062, 0.805, 0.502, 0.888]],
+      ["p020.jpg", [0.555, 0.710, 0.935, 0.878]]
+    ],
+    "items": [],
+    "correct": "（除标明外，每空2分）<br>（1）6.02×10<sup>23</sup><br>（2）Mn<sup>2+</sup> + HSO<sub>5</sub><sup>-</sup> + H<sub>2</sub>O === MnO<sub>2</sub>↓ + SO<sub>4</sub><sup>2-</sup> + 3H<sup>+</sup>；Fe(OH)<sub>3</sub>、CaSO<sub>4</sub><br>（3）9.0%（1分）；SO<sub>2</sub> 具有还原性，也能还原 H<sub>2</sub>SO<sub>5</sub><br>（4）4Co(OH)<sub>2</sub> + O<sub>2</sub> === 4CoO(OH) + 2H<sub>2</sub>O",
+    "analyze": "【命题立意】以工艺流程为载体考查氧化还原反应的书写等。<br>【解题思路】（1）H<sub>2</sub>SO<sub>5</sub> 可以看成是 H<sub>2</sub>O<sub>2</sub> 中一个氢原子被磺基 —SO<sub>3</sub>H 取代的产物，即 H—O—O—SO<sub>3</sub>H，故分子中有一个过氧键，1 mol H<sub>2</sub>SO<sub>5</sub> 中过氧键的数目约为 6.02×10<sup>23</sup>。<br>（2）根据题干信息可知，“氧化”中 Mn<sup>2+</sup> 被 H<sub>2</sub>SO<sub>5</sub> 氧化为 MnO<sub>2</sub>，则 H<sub>2</sub>SO<sub>5</sub> 被还原为 SO<sub>4</sub><sup>2-</sup>，结合 H<sub>2</sub>SO<sub>5</sub> 的电离第一步完全可知，反应的离子方程式为 Mn<sup>2+</sup> + HSO<sub>5</sub><sup>-</sup> + H<sub>2</sub>O === MnO<sub>2</sub>↓ + SO<sub>4</sub><sup>2-</sup> + 3H<sup>+</sup>；“氧化”中 Fe<sup>2+</sup> 会被氧化为 Fe<sup>3+</sup>，用石灰乳调节 pH = 4 时 Fe 元素沉淀为 Fe(OH)<sub>3</sub>，Ca<sup>2+</sup> 与 SO<sub>4</sub><sup>2-</sup> 结合生成 CaSO<sub>4</sub> 沉淀，故滤渣中还含有 Fe(OH)<sub>3</sub>、CaSO<sub>4</sub>。<br>（3）由图可知，当 SO<sub>2</sub> 体积分数为 9.0% 时，Mn(Ⅱ) 氧化率达到 100% 所用时间最短，氧化速率最大；SO<sub>2</sub> 具有还原性，也能还原 H<sub>2</sub>SO<sub>5</sub>，其体积分数过大时，与 H<sub>2</sub>SO<sub>5</sub> 反应，使 Mn(Ⅱ) 氧化速率减小。<br>（4）“沉钴镍”中得到的 Co(Ⅱ) 以 Co(OH)<sub>2</sub> 形式存在，其可被空气中 O<sub>2</sub> 氧化为 CoO(OH)，根据氧化还原反应规律可写出反应的化学方程式：4Co(OH)<sub>2</sub> + O<sub>2</sub> === 4CoO(OH) + 2H<sub>2</sub>O。"
+  },
+  {
+    "code": "双练教材·知识点11·第1题",
+    "source": "2024 北京卷·14 [链接苏教版必修第一册 P64 等]｜教材基础练P012｜解析P005",
+    "question_type": 1,
+    "title": "不同条件下，当 KMnO<sub>4</sub> 与 KI 按照反应①②的化学计量比恰好反应，结果如下。<br><table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th rowspan=\"2\">反应序号</th><th rowspan=\"2\">起始酸碱性</th><th>KI</th><th>KMnO<sub>4</sub></th><th rowspan=\"2\">还原产物</th><th rowspan=\"2\">氧化产物</th></tr><tr><th>物质的量/mol</th><th>物质的量/mol</th></tr><tr><td>①</td><td>酸性</td><td>0.001</td><td><i>n</i></td><td>Mn<sup>2+</sup></td><td>I<sub>2</sub></td></tr><tr><td>②</td><td>中性</td><td>0.001</td><td>10<i>n</i></td><td>MnO<sub>2</sub></td><td>IO<sub><i>x</i></sub><sup>-</sup></td></tr></table>已知：MnO<sub>4</sub><sup>-</sup> 的氧化性随酸性减弱而减弱。<br>下列说法正确的是",
+    "items": [
+      ["A", "反应①，<i>n</i>(Mn<sup>2+</sup>) : <i>n</i>(I<sub>2</sub>) = 1 : 5"],
+      ["B", "对比反应①和②，<i>x</i> = 3"],
+      ["C", "对比反应①和②，I<sup>-</sup> 的还原性随酸性减弱而减弱"],
+      ["D", "随反应进行，体系 pH 变化：①增大，②不变"]
+    ],
+    "correct": "B",
+    "analyze": "【以 KMnO<sub>4</sub> 与 KI 的反应为载体考查氧化还原反应的相关计算等】反应①中 Mn 元素的化合价由 +7 降低至 +2，I 元素的化合价由 -1 升高至 0，根据得失电子守恒、原子守恒和电荷守恒可得反应①的离子方程式是 10I<sup>-</sup> + 2MnO<sub>4</sub><sup>-</sup> + 16H<sup>+</sup> === 2Mn<sup>2+</sup> + 5I<sub>2</sub> + 8H<sub>2</sub>O，则 <i>n</i> = 0.0002，反应②中加入的 KMnO<sub>4</sub> 的物质的量为 0.002 mol，反应②中 Mn 元素的化合价由 +7 降低至 +4，KMnO<sub>4</sub> 共得到 0.006 mol 电子，由得失电子守恒知，KI 应失去 0.006 mol 电子，则 I 元素的化合价应由 -1 升高至 +5，故 IO<sub><i>x</i></sub><sup>-</sup> 为 IO<sub>3</sub><sup>-</sup>，反应②的离子方程式是 I<sup>-</sup> + 2MnO<sub>4</sub><sup>-</sup> + H<sub>2</sub>O === 2MnO<sub>2</sub>↓ + IO<sub>3</sub><sup>-</sup> + 2OH<sup>-</sup>。<br>由上述分析知，反应①中 <i>n</i>(Mn<sup>2+</sup>) : <i>n</i>(I<sub>2</sub>) = 2 : 5，A错误；由上述分析知，<i>x</i> = 3，B正确；MnO<sub>4</sub><sup>-</sup> 的氧化性随酸性减弱而减弱，但反应①中 MnO<sub>4</sub><sup>-</sup> 只将 I<sup>-</sup> 氧化成 I<sub>2</sub>，反应②中 MnO<sub>4</sub><sup>-</sup> 却将 I<sup>-</sup> 氧化成了 IO<sub>3</sub><sup>-</sup>，故 I<sup>-</sup> 的还原性随酸性减弱而增强，C错误；反应①中消耗 H<sup>+</sup>，同时产生水，体系 pH 增大，反应②中产生 OH<sup>-</sup>，同时消耗水，体系 pH 增大，D错误。"
+  },
+  {
+    "code": "双练教材·知识点11·第2题",
+    "source": "[链接苏教版必修第一册 P65 学科提炼]｜教材基础练P012｜解析P006",
+    "question_type": 1,
+    "title": "已知 PbO<sub>2</sub> 受热分解为 +4 价和 +2 价的 Pb 的混合氧化物（+4 价的 Pb 能氧化浓盐酸生成 Cl<sub>2</sub>）。1 mol PbO<sub>2</sub> 受热分解得到固体和 <i>a</i> mol 氧气，固体与足量的浓盐酸反应得 <i>b</i> mol 氯气，若 <i>a</i> : <i>b</i> 为 3 : 2，则分解所得固体的成分及物质的量之比可能是<br>① PbO<sub>2</sub>、PbO；1 : 2　② PbO<sub>2</sub>、Pb<sub>3</sub>O<sub>4</sub>；1 : 3<br>③ Pb<sub>3</sub>O<sub>4</sub>、PbO；1 : 1　④ PbO<sub>2</sub>、Pb<sub>3</sub>O<sub>4</sub>、PbO；1 : 1 : 4",
+    "items": [
+      ["A", "③④"],
+      ["B", "②③"],
+      ["C", "①②"],
+      ["D", "①④"]
+    ],
+    "correct": "A",
+    "analyze": "【氧化还原反应的相关计算】PbO<sub>2</sub> 受热分解得到氧气和铅的氧化物（铅元素的化合价为 +4 和 +2）的混合物，铅的氧化物的混合物再与浓盐酸作用，+4 价 Pb 被还原为 +2 价，Cl<sup>-</sup> 被氧化为 Cl<sub>2</sub>，此时得到的溶液为 PbCl<sub>2</sub> 溶液，根据化合价变化可知 1 mol PbO<sub>2</sub> 在上述转化过程中共转移 2 mol e<sup>-</sup>，设该过程得到 O<sub>2</sub> 的物质的量为 3<i>x</i> mol，则 Cl<sub>2</sub> 的物质的量为 2<i>x</i> mol，利用得失电子守恒可得：2 = 3<i>x</i>×4 + 2<i>x</i>×2，解得 <i>x</i> = 0.125，故 1 mol PbO<sub>2</sub> 在受热分解过程中产生 0.375 mol O<sub>2</sub>，利用原子守恒可知受热后所得固体中 <i>n</i>(O) = 2 mol - 0.375 mol×2 = 1.25 mol，则受热后所得固体中 <i>n</i>(Pb) : <i>n</i>(O) = 4 : 5，结合选项可知只有③、④满足 <i>n</i>(Pb) : <i>n</i>(O) = 4 : 5，A项正确。"
+  },
+  {
+    "code": "双练教材·知识点11·第3题",
+    "source": "2022 湖南卷·9 [链接人教版必修第二册 P11~12]｜教材基础练P012｜解析P006",
+    "question_type": 1,
+    "title": "科学家发现某些生物酶体系可以促进 H<sup>+</sup> 和 e<sup>-</sup> 的转移（如 a、b 和 c），能将海洋中的 NO<sub>2</sub><sup>-</sup> 转化为 N<sub>2</sub> 进入大气层，反应过程如图所示。下列说法正确的是",
+    "crop": ["p021.jpg", [0.605, 0.455, 0.880, 0.562]],
+    "items": [
+      ["A", "过程Ⅰ中 NO<sub>2</sub><sup>-</sup> 发生氧化反应"],
+      ["B", "a 和 b 中转移的 e<sup>-</sup> 数目相等"],
+      ["C", "过程Ⅱ中参与反应的 <i>n</i>(NO) : <i>n</i>(NH<sub>4</sub><sup>+</sup>) = 1 : 4"],
+      ["D", "过程Ⅰ→Ⅲ的总反应为 NO<sub>2</sub><sup>-</sup> + NH<sub>4</sub><sup>+</sup> === N<sub>2</sub>↑ + 2H<sub>2</sub>O"]
+    ],
+    "correct": "D",
+    "analyze": "【以 NO<sub>2</sub><sup>-</sup> 转化为 N<sub>2</sub> 的反应过程图示为载体考查氧化还原反应的相关计算等】过程Ⅰ中 NO<sub>2</sub><sup>-</sup> + e<sup>-</sup> + 2H<sup>+</sup> === H<sub>2</sub>O + NO↑，发生的是还原反应，A项错误；过程Ⅱ中 NO + NH<sub>4</sub><sup>+</sup> + 2H<sup>+</sup> + 3e<sup>-</sup> === N<sub>2</sub>H<sub>4</sub> + H<sub>2</sub>O，过程Ⅲ中 N<sub>2</sub>H<sub>4</sub> === N<sub>2</sub> + 4H<sup>+</sup> + 4e<sup>-</sup>，由上述分析知，a（1e<sup>-</sup>）、b（3e<sup>-</sup>）中转移电子数目不相等，B项错误；过程Ⅱ中参加反应的 <i>n</i>(NO) : <i>n</i>(NH<sub>4</sub><sup>+</sup>) 之比为 1 : 1，C项错误；由图知，总反应为 NH<sub>4</sub><sup>+</sup> + NO<sub>2</sub><sup>-</sup> === N<sub>2</sub>↑ + 2H<sub>2</sub>O，D项正确。"
+  },
+  {
+    "code": "双练教材·知识点11·第4题",
+    "source": "[链接苏教版必修第一册 P65 学科提炼]｜教材基础练P012｜解析P006",
+    "question_type": 5,
+    "title": "（2分）向 <i>a</i> g 产品（MnO<sub>2</sub>）中依次加入足量 <i>b</i> g Na<sub>2</sub>C<sub>2</sub>O<sub>4</sub> 和足量稀 H<sub>2</sub>SO<sub>4</sub>，加热至充分反应。再用 <i>c</i> mol·L<sup>-1</sup> KMnO<sub>4</sub> 溶液滴定剩余 Na<sub>2</sub>C<sub>2</sub>O<sub>4</sub> 至终点，消耗 KMnO<sub>4</sub> 溶液的体积为 <i>d</i> L（已知：MnO<sub>2</sub> 及 MnO<sub>4</sub><sup>-</sup> 均被还原为 Mn<sup>2+</sup>。相对分子质量：MnO<sub>2</sub> 86.94；Na<sub>2</sub>C<sub>2</sub>O<sub>4</sub> 134.0）。产品纯度为______（用质量分数表示）。",
+    "items": [],
+    "correct": "[(<i>b</i> - 335<i>cd</i>) × 86.94] / (134.0<i>a</i>) × 100%",
+    "analyze": "【命题立意】以氧化还原滴定为载体考查氧化还原反应的相关计算。<br>【解题思路】根据题意可知，产品纯度测定时先是二氧化锰与部分草酸钠发生反应：MnO<sub>2</sub> + C<sub>2</sub>O<sub>4</sub><sup>2-</sup> + 4H<sup>+</sup> === Mn<sup>2+</sup> + 2CO<sub>2</sub>↑ + 2H<sub>2</sub>O，后是剩余的草酸钠与高锰酸钾反应：5C<sub>2</sub>O<sub>4</sub><sup>2-</sup> + 2MnO<sub>4</sub><sup>-</sup> + 16H<sup>+</sup> === 2Mn<sup>2+</sup> + 10CO<sub>2</sub>↑ + 8H<sub>2</sub>O。则与二氧化锰反应的草酸钠为 [<i>b</i> g / (134.0 g·mol<sup>-1</sup>) - (<i>c</i> mol·L<sup>-1</sup> × <i>d</i> L / 2) × 5]，由发生的反应知，<i>n</i>(MnO<sub>2</sub>) = <i>b</i> g / (134.0 g·mol<sup>-1</sup>) - (<i>c</i> mol·L<sup>-1</sup> × <i>d</i> L / 2) × 5，故产品纯度 = {[<i>b</i> g / (134.0 g·mol<sup>-1</sup>) - (<i>c</i> mol·L<sup>-1</sup> × <i>d</i> L / 2) × 5] × 86.94 g·mol<sup>-1</sup>} / (<i>a</i> g) × 100% = [(<i>b</i> - 335<i>cd</i>) × 86.94] / (134.0<i>a</i>) × 100%。"
+  }
+]

@@ -1,0 +1,232 @@
+[
+  {
+    "code": "双练教材·知识点58·第1题",
+    "source": "2023·北京卷·4 [链接人教版选择性必修1 P39【实验2-3】等]｜教材基础练P079｜解析P035",
+    "question_type": 1,
+    "title": "下列事实能用平衡移动原理解释的是（　　）",
+    "items": [
+      ["A", "H<sub>2</sub>O<sub>2</sub> 溶液中加入少量 MnO<sub>2</sub> 固体，促进 H<sub>2</sub>O<sub>2</sub> 分解"],
+      ["B", "密闭烧瓶内的 NO<sub>2</sub> 和 N<sub>2</sub>O<sub>4</sub> 的混合气体，受热后颜色加深"],
+      ["C", "铁钉放入浓 HNO<sub>3</sub> 中，待不再变化后，加热能产生大量红棕色气体"],
+      ["D", "锌片与稀 H<sub>2</sub>SO<sub>4</sub> 反应过程中，加入少量 CuSO<sub>4</sub> 固体，促进 H<sub>2</sub> 的产生"]
+    ],
+    "correct": "B",
+    "analyze": "【化学平衡移动原理】MnO<sub>2</sub> 是 H<sub>2</sub>O<sub>2</sub> 分解的催化剂，与平衡移动无关，A 错误；NO<sub>2</sub> 转化为 N<sub>2</sub>O<sub>4</sub> 的反应是放热的可逆反应，升温平衡向生成 NO<sub>2</sub> 的方向移动，NO<sub>2</sub> 浓度增大，混合气体颜色加深，B 正确；铁遇浓硝酸发生钝化，加热会使其表面的致密氧化膜溶解，铁与浓硝酸发生氧化还原反应生成大量 NO<sub>2</sub>，与平衡移动无关，C 错误；锌片与稀硫酸反应的过程中加入硫酸铜，锌置换出铜，进而构成原电池，从而使反应速率加快，与平衡移动无关，D 错误。"
+  },
+  {
+    "code": "双练教材·知识点58·第2题",
+    "source": "2024·江西卷·9 [链接人教版选择性必修1 P36~40]｜教材基础练P079｜解析P035",
+    "question_type": 1,
+    "title": "温度 <i>T</i> 下，向 1 L 真空刚性容器中加入 1 mol (CH<sub>3</sub>)<sub>2</sub>CHOH，反应达到平衡时，<i>c</i>(Y)＝0.4 mol·L<sup>-1</sup>。下列说法正确的是（　　）<br>(CH<sub>3</sub>)<sub>2</sub>CHOH(g)（X） ⇌ (CH<sub>3</sub>)<sub>2</sub>CO(g)（Y）＋H<sub>2</sub>(g)（Z）",
+    "items": [
+      ["A", "再充入 1 mol X 和 1 mol Y，此时 <i>v</i><sub>正</sub>＜<i>v</i><sub>逆</sub>"],
+      ["B", "再充入 1 mol X，平衡时，<i>c</i>(Y)＝0.8 mol·L<sup>-1</sup>"],
+      ["C", "再充入 1 mol N<sub>2</sub>，平衡向右移动"],
+      ["D", "若温度升高，X 的转化率增加，则上述反应 Δ<i>H</i>＜0"]
+    ],
+    "correct": "A",
+    "analyze": "【化学平衡移动原理、浓度商和平衡常数】由题可知，达到平衡时 <i>c</i>(X)＝0.6 mol·L<sup>-1</sup>，<i>c</i>(Y)＝<i>c</i>(Z)＝0.4 mol·L<sup>-1</sup>，反应的平衡常数 <i>K</i>＝(0.4×0.4)/0.6 ≈ 0.27，再充入 1 mol X 和 1 mol Y，此时 <i>Q</i>＝(1.4×0.4)/1.6＝0.35＞<i>K</i>，反应逆向进行，<i>v</i><sub>正</sub>＜<i>v</i><sub>逆</sub>，A 项正确；再充入 1 mol X，相当于将两个该容器叠加后体积压缩一半，若平衡不移动，则 <i>c</i>(Y)＝0.8 mol·L<sup>-1</sup>，而加压时平衡逆向移动，则 <i>c</i>(Y)＜0.8 mol·L<sup>-1</sup>，B 项错误；再充入 1 mol N<sub>2</sub>，平衡体系中各物质浓度不变，平衡不移动，C 项错误；若温度升高，X 的转化率增加，说明平衡正向移动，根据升温时平衡向吸热反应方向移动，知正反应为吸热反应，Δ<i>H</i>＞0，D 项错误。"
+  },
+  {
+    "code": "双练教材·知识点58·第3题",
+    "source": "2023·湖南卷·13 [链接鲁科版选择性必修1 P70第7题等]｜教材基础练P079｜解析P035",
+    "question_type": 1,
+    "title": "向一恒容密闭容器中加入 1 mol CH<sub>4</sub> 和一定量的 H<sub>2</sub>O，发生反应：CH<sub>4</sub>(g)＋H<sub>2</sub>O(g) ⇌ CO(g)＋3H<sub>2</sub>(g)。CH<sub>4</sub> 的平衡转化率按不同投料比 <i>x</i>（<i>x</i>＝<i>n</i>(CH<sub>4</sub>)/<i>n</i>(H<sub>2</sub>O)）随温度的变化曲线如图所示。下列说法错误的是（　　）",
+    "items": [
+      ["A", "<i>x</i><sub>1</sub>＜<i>x</i><sub>2</sub>"],
+      ["B", "反应速率：<i>v</i><sub>b正</sub>＜<i>v</i><sub>c正</sub>"],
+      ["C", "点 a、b、c 对应的平衡常数：<i>K</i><sub>a</sub>＜<i>K</i><sub>b</sub>＝<i>K</i><sub>c</sub>"],
+      ["D", "反应温度为 <i>T</i><sub>1</sub>，当容器内压强不变时，反应达到平衡状态"]
+    ],
+    "correct": "B",
+    "analyze": "【物质的平衡转化率按不同投料比随温度的变化曲线】结合图像分析可知：a→b 温度升高，CH<sub>4</sub> 的平衡转化率增大，则正反应为吸热反应；温度相同时，H<sub>2</sub>O 越多，CH<sub>4</sub> 的平衡转化率越高，但 <i>x</i> 越小，故 <i>x</i><sub>1</sub>＜<i>x</i><sub>2</sub>，A 项正确；b、c 点达到平衡状态，H<sub>2</sub>O(g) 越多，反应速率越快，即 <i>v</i><sub>b正</sub>＞<i>v</i><sub>c正</sub>，B 项错误；该反应为吸热反应，温度升高，平衡常数增大，结合图像可知平衡常数 <i>K</i><sub>a</sub>＜<i>K</i><sub>b</sub>＝<i>K</i><sub>c</sub>，C 项正确；该反应反应前后气体分子数不相等，恒温恒容时，容器内压强不再发生变化，即达到平衡状态，D 项正确。",
+    "crop": ["p088.jpg", [0.265, 0.785, 0.492, 0.935]],
+    "analyze_crops": [["p358.jpg", [0.505, 0.088, 0.935, 0.238]]]
+  },
+  {
+    "code": "双练教材·知识点58·第4题",
+    "source": "[链接人教版选择性必修1 P33方法导引等]｜教材基础练P079｜解析P035",
+    "question_type": 1,
+    "title": "向丙烷脱氢制丙烯的反应体系中加入 CO<sub>2</sub>，可以提高丙烷的利用率。在相同温度下，分别将投料比相同的 CO<sub>2</sub>—C<sub>3</sub>H<sub>8</sub>、N<sub>2</sub>—C<sub>3</sub>H<sub>8</sub> 混合气体以相同流速持续通过同种催化剂表面，C<sub>3</sub>H<sub>8</sub> 转化率和 C<sub>3</sub>H<sub>6</sub> 选择性随通入气体时间的变化如图：<br>已知：<br>Ⅰ. 反应①　C<sub>3</sub>H<sub>8</sub>(g) ⇌ C<sub>3</sub>H<sub>6</sub>(g)＋H<sub>2</sub>(g)　Δ<i>H</i><sub>1</sub>＝＋124 kJ·mol<sup>-1</sup><br>反应②　H<sub>2</sub>(g)＋CO<sub>2</sub>(g) ⇌ H<sub>2</sub>O(g)＋CO(g)　Δ<i>H</i><sub>2</sub>＝＋41.2 kJ·mol<sup>-1</sup><br>Ⅱ. 反应体系中存在 C<sub>3</sub>H<sub>8</sub> 的裂解和生成积炭等副反应<br>Ⅲ. C<sub>3</sub>H<sub>6</sub> 的选择性＝[<i>n</i>(生成 C<sub>3</sub>H<sub>6</sub> 所用的 C<sub>3</sub>H<sub>8</sub>) / <i>n</i>(反应消耗的 C<sub>3</sub>H<sub>8</sub>)]×100%<br>下列说法正确的是（　　）",
+    "items": [
+      ["A", "C<sub>3</sub>H<sub>8</sub>(g)＋CO<sub>2</sub>(g) ⇌ C<sub>3</sub>H<sub>6</sub>(g)＋H<sub>2</sub>O(g)＋CO(g)　Δ<i>H</i>＝＋82.8 kJ·mol<sup>-1</sup>"],
+      ["B", "30 min 内，两体系中 C<sub>3</sub>H<sub>6</sub> 选择性相同，生成 C<sub>3</sub>H<sub>6</sub> 的速率也相同"],
+      ["C", "ⅲ 中的 C<sub>3</sub>H<sub>8</sub> 转化率高于 ⅳ 中的，是因为反应②使反应①的平衡正向移动"],
+      ["D", "ⅲ、ⅳ 对比，150 min 后 ⅳ 中 C<sub>3</sub>H<sub>8</sub> 转化率为 0，可能是因为积炭使催化剂失效"]
+    ],
+    "correct": "D",
+    "analyze": "【物质的转化率、选择性随通入气体时间的变化图像】根据盖斯定律，由反应①＋反应②可得 C<sub>3</sub>H<sub>8</sub>(g)＋CO<sub>2</sub>(g) ⇌ C<sub>3</sub>H<sub>6</sub>(g)＋H<sub>2</sub>O(g)＋CO(g)　Δ<i>H</i>＝＋124 kJ·mol<sup>-1</sup>＋41.2 kJ·mol<sup>-1</sup>＝＋165.2 kJ·mol<sup>-1</sup>，故 A 错误；由题图可知，30 min 内，两体系中丙烯的选择性相同，但丙烷的转化率不同，故生成丙烯的物质的量不同，反应速率也不同，B 错误；由已知Ⅱ可知，反应过程中会产生积炭，而 CO<sub>2</sub>—C<sub>3</sub>H<sub>8</sub> 体系中，CO<sub>2</sub> 可与积炭反应而使催化剂保持较高的活性，故相同流速下转化率高，与平衡移动无关，C 错误；N<sub>2</sub>—C<sub>3</sub>H<sub>8</sub> 体系中，积炭无法被消耗，附着在催化剂表面导致催化剂失效，使得反应无法进行，D 正确。",
+    "crop": ["p088.jpg", [0.515, 0.245, 0.975, 0.452]]
+  },
+  {
+    "code": "双练教材·知识点59·第1题",
+    "source": "2023·江苏卷·10 [链接苏教版选择性必修1 P56等]｜教材基础练P080｜解析P035",
+    "question_type": 1,
+    "title": "金属硫化物（M<sub><i>x</i></sub>S<sub><i>y</i></sub>）催化反应 CH<sub>4</sub>(g)＋2H<sub>2</sub>S(g)===CS<sub>2</sub>(g)＋4H<sub>2</sub>(g)，既可以除去天然气中的 H<sub>2</sub>S，又可以获得 H<sub>2</sub>。下列说法正确的是（　　）",
+    "items": [
+      ["A", "该反应的 Δ<i>S</i>＜0"],
+      ["B", "该反应的平衡常数 <i>K</i>＝[<i>c</i>(CH<sub>4</sub>)·<i>c</i><sup>2</sup>(H<sub>2</sub>S)] / [<i>c</i>(CS<sub>2</sub>)·<i>c</i><sup>4</sup>(H<sub>2</sub>)]"],
+      ["C", "题图所示的反应机理中，步骤Ⅰ可理解为 H<sub>2</sub>S 中带部分负电荷的 S 与催化剂中的 M 之间发生作用"],
+      ["D", "该反应中每消耗 1 mol H<sub>2</sub>S，转移电子的数目约为 2×6.02×10<sup>23</sup>"]
+    ],
+    "correct": "C",
+    "analyze": "【结合金属硫化物催化反应进行考查】反应 CH<sub>4</sub>(g)＋2H<sub>2</sub>S(g)===CS<sub>2</sub>(g)＋4H<sub>2</sub>(g) 为气体物质的量增大的反应，故该反应的 Δ<i>S</i>＞0，A 错误；化学反应的平衡常数为生成物浓度的幂之积比上反应物浓度的幂之积，因此该反应的平衡常数表达式为 <i>K</i>＝[<i>c</i>(CS<sub>2</sub>)·<i>c</i><sup>4</sup>(H<sub>2</sub>)] / [<i>c</i>(CH<sub>4</sub>)·<i>c</i><sup>2</sup>(H<sub>2</sub>S)]，B 错误；由图示可以看出，步骤Ⅰ为 H<sub>2</sub>S 中带部分负电荷的 S 与催化剂中的 M 之间发生作用，C 正确；由反应方程式可知，反应过程中 CH<sub>4</sub> 中 －4 价的 C 转化为 CS<sub>2</sub> 中 ＋4 价的 C（失 8e<sup>-</sup>），H<sub>2</sub>S 和 CH<sub>4</sub> 中 ＋1 价的 H 转化为 H<sub>2</sub> 中 0 价的 H（得 8e<sup>-</sup>），每消耗 2 mol H<sub>2</sub>S 转移 8 mol 电子，故反应中每消耗 1 mol H<sub>2</sub>S，转移 4 mol 电子，即转移电子的数目约为 4×6.02×10<sup>23</sup>，D 错误。",
+    "crop": ["p089.jpg", [0.145, 0.408, 0.415, 0.513]]
+  },
+  {
+    "code": "双练教材·知识点59·第2题",
+    "source": "[链接人教版选择性必修1 P45资料卡片]｜教材基础练P080｜解析P035",
+    "question_type": 1,
+    "title": "在 298 K 和 100 kPa 压强下，已知金刚石和石墨的熵、燃烧热和密度分别如下：<br><table border=\"1\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>物质</th><th><i>S</i> / (J·mol<sup>-1</sup>·K<sup>-1</sup>)</th><th>Δ<i>H</i> / (kJ·mol<sup>-1</sup>)</th><th><i>ρ</i> / (kg·m<sup>-3</sup>)</th></tr><tr><td>C(s,金刚石)</td><td>2.4</td><td>－395.40</td><td>3 513</td></tr><tr><td>C(s,石墨)</td><td>5.7</td><td>－393.51</td><td>2 260</td></tr></table>此条件下，对于反应 C(s,石墨)===C(s,金刚石)，下列说法正确的是（　　）",
+    "items": [
+      ["A", "该反应的 Δ<i>H</i>＜0，Δ<i>S</i>＜0"],
+      ["B", "由公式 Δ<i>G</i>＝Δ<i>H</i>－<i>T</i>Δ<i>S</i> 可知，该反应 Δ<i>G</i>＝985.29 kJ·mol<sup>-1</sup>"],
+      ["C", "金刚石比石墨稳定"],
+      ["D", "超高压条件下，石墨有可能变为金刚石"]
+    ],
+    "correct": "D",
+    "analyze": "【结合金刚石和石墨进行考查】由题给数据可知 C(s,石墨)===C(s,金刚石)　Δ<i>H</i>＝＋1.89 kJ·mol<sup>-1</sup>，Δ<i>S</i>＝－3.3 J·mol<sup>-1</sup>·K<sup>-1</sup>，A 项错误；石墨转化为金刚石为吸热反应，故石墨比金刚石稳定，C 项错误；Δ<i>S</i> 的单位是 J·mol<sup>-1</sup>·K<sup>-1</sup>，而 Δ<i>H</i> 的单位是 kJ·mol<sup>-1</sup>，单位统一后，代入公式，Δ<i>G</i>＝Δ<i>H</i>－<i>T</i>Δ<i>S</i>＝1.89 kJ·mol<sup>-1</sup>－298×(－3.3×10<sup>-3</sup>) kJ·mol<sup>-1</sup>＝2.873 4 kJ·mol<sup>-1</sup>，B 项错误；由于金刚石的密度大于石墨，故相同质量的金刚石的体积小于石墨，石墨转变为金刚石是一个体积减小的过程，随着体积差的增大，相变速率减小，增大压强，成核速率加快，有利于相变向密度大的多面体方向转变，故超高压条件下，石墨有可能转变为金刚石，D 项正确。"
+  },
+  {
+    "code": "双练教材·知识点59·第3题",
+    "source": "2024·浙江卷6月·19节选 [链接苏教版选择性必修1 P58拓展视野]｜教材基础练P080｜解析P036",
+    "question_type": 1,
+    "title": "(1分)氢是清洁能源，硼氢化钠（NaBH<sub>4</sub>）是一种环境友好的固体储氢材料，其水解生氢反应方程式如下：<br>NaBH<sub>4</sub>(s)＋2H<sub>2</sub>O(l)===NaBO<sub>2</sub>(aq)＋4H<sub>2</sub>(g)　Δ<i>H</i>＜0<br>该反应能自发进行的条件是________。",
+    "items": [
+      ["A", "高温"],
+      ["B", "低温"],
+      ["C", "任意温度"],
+      ["D", "无法判断"]
+    ],
+    "correct": "C",
+    "analyze": "【命题立意】考查自发进行的条件。<br>【解题思路】该反应为熵增反应，即 Δ<i>S</i>＞0，又知该反应 Δ<i>H</i>＜0，代入 Δ<i>G</i>＝Δ<i>H</i>－<i>T</i>Δ<i>S</i>，可知在任意温度下均有 Δ<i>G</i>＜0，即任意温度下该反应均可自发进行。"
+  },
+  {
+    "code": "双练教材·知识点59·第4题",
+    "source": "[链接鲁科版选择性必修1 P55拓展视野]｜教材基础练P080｜解析P036",
+    "question_type": 5,
+    "title": "(4分)氨气中氢含量高，是一种优良的小分子储氢载体，且安全、易储运，可通过氨热分解法制氢气。<br>相关化学键的键能数据如表所示：<br><table border=\"1\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>化学键</th><th>N≡N</th><th>H—H</th><th>N—H</th></tr><tr><td>键能 <i>E</i> / (kJ·mol<sup>-1</sup>)</td><td>946</td><td>436.0</td><td>390.8</td></tr></table>在一定温度下，利用催化剂将 NH<sub>3</sub> 分解为 N<sub>2</sub> 和 H<sub>2</sub>。回答下列问题：<br>（1）反应 2NH<sub>3</sub>(g) ⇌ N<sub>2</sub>(g)＋3H<sub>2</sub>(g)　Δ<i>H</i>＝________ kJ·mol<sup>-1</sup>。<br>（2）已知该反应的 Δ<i>S</i>＝198.9 J·mol<sup>-1</sup>·K<sup>-1</sup>，在下列哪些温度下反应能自发进行？________（填标号）。<br>A. 25 ℃　　B. 125 ℃　　C. 225 ℃　　D. 325 ℃",
+    "items": [],
+    "correct": "（1）＋90.8（2分）<br>（2）CD（2分）",
+    "analyze": "【命题立意】考查焓变计算、能自发进行的温度计算。<br>【解题思路】（1）根据键能与反应热的关系，可知 Δ<i>H</i>＝反应物键能之和－生成物键能之和＝390.8 kJ·mol<sup>-1</sup>×6－(946＋436.0×3) kJ·mol<sup>-1</sup>＝＋90.8 kJ·mol<sup>-1</sup>。<br>（2）因为反应自发进行，故 Δ<i>G</i>＝Δ<i>H</i>－<i>T</i>Δ<i>S</i>＝＋90.8 kJ·mol<sup>-1</sup>－<i>T</i>×198.9×10<sup>-3</sup> kJ·mol<sup>-1</sup>·K<sup>-1</sup>＜0，<i>T</i>＞457 K，即温度高于 184 ℃，选 C、D。"
+  },
+  {
+    "code": "双练教材·知识点60·第1题",
+    "source": "[人教版选择性必修1 P49图2-13变式]｜教材基础练P081｜解析P036",
+    "question_type": 1,
+    "title": "氨对发展农业有着重要意义，也是重要的化工原料。合成氨的生产流程示意图如下：<br>下列说法错误的是（　　）",
+    "items": [
+      ["A", "控制原料气 <i>n</i>(H<sub>2</sub>)∶<i>n</i>(N<sub>2</sub>)＝2.7～2.9，是因为 N<sub>2</sub> 相对易得，适度过量有利于提高 H<sub>2</sub> 转化率"],
+      ["B", "合成氨一般选择 400～500 ℃ 进行，主要目的是使铁触媒的活性最大，并提高原料平衡转化率"],
+      ["C", "热交换的目的是预热原料气，同时对合成的氨气进行降温，便于液化分离"],
+      ["D", "中国科学家研制的新型催化剂将合成氨的温度、压强分别降到了 350 ℃、1 MPa，显著降低了合成氨的能耗"]
+    ],
+    "correct": "B",
+    "analyze": "【工业合成氨】合成氨一般选择 400～500 ℃ 进行，主要目的是使铁触媒的活性最大，反应速率增大，但该反应是放热反应，温度升高，该反应的平衡转化率降低，B 项错误。",
+    "crop": ["p090.jpg", [0.060, 0.392, 0.502, 0.532]]
+  },
+  {
+    "code": "双练教材·知识点60·第2题",
+    "source": "2023·辽宁卷·18节选 [人教版选择性必修1 P51第3题变式]｜教材基础练P081｜解析P036",
+    "question_type": 5,
+    "title": "(6分)硫酸工业在国民经济中占有重要地位。接触法制硫酸的关键反应为 SO<sub>2</sub> 的催化氧化：<br>SO<sub>2</sub>(g)＋(1/2)O<sub>2</sub>(g) ⇌ SO<sub>3</sub>(g)　Δ<i>H</i>＝－98.9 kJ·mol<sup>-1</sup><br>（ⅰ）为寻求固定投料比下不同反应阶段的最佳生产温度，绘制相应转化率（<i>α</i>）下反应速率（数值已略去）与温度的关系如图所示，下列说法正确的是________。<br>a. 温度越高，反应速率越大<br>b. <i>α</i>＝0.88 的曲线代表平衡转化率<br>c. <i>α</i> 越大，反应速率最大值对应温度越低<br>d. 可根据不同 <i>α</i> 下的最大速率，选择最佳生产温度<br>（ⅱ）为提高钒催化剂的综合性能，我国科学家对其进行了改良。不同催化剂下，温度和转化率关系如图所示，催化性能最佳的是________（填标号）。<br>（ⅲ）设 O<sub>2</sub> 的平衡分压为 <i>p</i>，SO<sub>2</sub> 的平衡转化率为 <i>α</i><sub>e</sub>。用含 <i>p</i> 和 <i>α</i><sub>e</sub> 的代数式表示上述催化氧化反应的 <i>K</i><sub>p</sub>＝________（用平衡分压代替平衡浓度计算）。",
+    "items": [],
+    "correct": "（每空2分）（ⅰ）cd　（ⅱ）d　（ⅲ）<i>α</i><sub>e</sub> / [(1－<i>α</i><sub>e</sub>)·<i>p</i><sup>1/2</sup>]",
+    "analyze": "【命题立意】考查 SO<sub>2</sub> 的催化氧化。<br>【解题思路】（ⅰ）由图可知，温度高于一定值时，温度升高，反应速率减小，a 错误；相同温度下，存在转化率大于 0.88 的情况，则 <i>α</i>＝0.88 的曲线不能代表平衡转化率，b 错误；由图可知，<i>α</i> 越大，反应速率最大值对应温度越低，c 正确；可根据不同 <i>α</i> 下的最大速率，选择最佳生产温度，d 正确。<br>（ⅱ）根据图示所知，在相同温度下 d 催化剂对应的 SO<sub>2</sub> 转化率最高，催化性能最佳。<br>（ⅲ）设 SO<sub>2</sub> 的起始分压为 2<i>x</i>，则结合题中信息可得：<br>SO<sub>2</sub>(g)＋(1/2)O<sub>2</sub>(g) ⇌ SO<sub>3</sub>(g)<br>起始分压：2<i>x</i>，<i>p</i>＋<i>xα</i><sub>e</sub>，0<br>变化分压：2<i>xα</i><sub>e</sub>，<i>xα</i><sub>e</sub>，2<i>xα</i><sub>e</sub><br>平衡分压：2<i>x</i>(1－<i>α</i><sub>e</sub>)，<i>p</i>，2<i>xα</i><sub>e</sub><br>则 <i>K</i><sub>p</sub>＝<i>p</i>(SO<sub>3</sub>) / [<i>p</i>(SO<sub>2</sub>)·<i>p</i><sup>1/2</sup>(O<sub>2</sub>)]＝2<i>xα</i><sub>e</sub> / [2<i>x</i>(1－<i>α</i><sub>e</sub>)·<i>p</i><sup>1/2</sup>]＝<i>α</i><sub>e</sub> / [(1－<i>α</i><sub>e</sub>)·<i>p</i><sup>1/2</sup>]。",
+    "crops": [
+      ["p090.jpg", [0.575, 0.330, 0.915, 0.485]],
+      ["p090.jpg", [0.580, 0.700, 0.915, 0.862]]
+    ]
+  },
+  {
+    "code": "双练教材·拓展练7·第1题",
+    "source": "[鲁科版选择性必修1 P97第9题变式]｜教材基础练P082｜解析P036",
+    "question_type": 1,
+    "title": "已知：2KMnO<sub>4</sub>＋5H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>＋3H<sub>2</sub>SO<sub>4</sub>===2MnSO<sub>4</sub>＋K<sub>2</sub>SO<sub>4</sub>＋10CO<sub>2</sub>↑＋8H<sub>2</sub>O。某化学小组欲探究该反应过程中浓度、温度对化学反应速率的影响，进行如下实验（忽略溶液体积变化）。<br><table border=\"1\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>编号</th><th>0.01 mol·L<sup>-1</sup> 酸性 KMnO<sub>4</sub> 溶液体积/mL</th><th>0.1 mol·L<sup>-1</sup> H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> 溶液体积/mL</th><th>水的体积/mL</th><th>反应温度/℃</th><th>反应时间/min</th></tr><tr><td>Ⅰ</td><td>2</td><td>2</td><td>0</td><td>20</td><td>2.1</td></tr><tr><td>Ⅱ</td><td>2</td><td><i>V</i><sub>1</sub></td><td>1</td><td>20</td><td>5.5</td></tr><tr><td>Ⅲ</td><td>2</td><td><i>V</i><sub>2</sub></td><td>0</td><td>50</td><td>0.5</td></tr></table>下列说法错误的是（　　）",
+    "items": [
+      ["A", "<i>V</i><sub>1</sub>＝1，<i>V</i><sub>2</sub>＝2"],
+      ["B", "实验Ⅲ中用 KMnO<sub>4</sub> 浓度变化表示的反应速率 <i>v</i>(KMnO<sub>4</sub>)＝0.02 mol·L<sup>-1</sup>·min<sup>-1</sup>"],
+      ["C", "实验Ⅰ、Ⅲ的目的是探究温度对化学反应速率的影响"],
+      ["D", "若改用 0.1 mol·L<sup>-1</sup> 酸性 KMnO<sub>4</sub> 溶液，将不能达到实验目的"]
+    ],
+    "correct": "B",
+    "analyze": "【探究浓度、温度对化学反应速率的影响】探究外界条件对化学反应速率的影响需保证唯一变量，则三组实验中溶液体积之和不变，故 <i>V</i><sub>1</sub>＝1，<i>V</i><sub>2</sub>＝2，A 项正确；实验Ⅲ中用 KMnO<sub>4</sub> 浓度变化表示的反应速率 <i>v</i>(KMnO<sub>4</sub>)＝(0.01 mol·L<sup>-1</sup>×2/4) / (0.5 min)＝0.01 mol·L<sup>-1</sup>·min<sup>-1</sup>，B 项错误；实验Ⅰ、Ⅲ的唯一变量是温度，故实验目的是探究温度对化学反应速率的影响，C 项正确；该实验是根据酸性高锰酸钾溶液褪色时间来判断反应快慢的，若改用 0.1 mol·L<sup>-1</sup> 酸性 KMnO<sub>4</sub> 溶液，则高锰酸钾溶液过量，无法观察到溶液褪色，将不能达到实验目的，D 项正确。"
+  },
+  {
+    "code": "双练教材·拓展练7·第2题",
+    "source": "[链接人教版必修第二册 P45方法导引]｜教材基础练P082｜解析P036",
+    "question_type": 5,
+    "title": "(10分)NaNO<sub>2</sub> 溶液和 NH<sub>4</sub>Cl 溶液可发生反应：NaNO<sub>2</sub>＋NH<sub>4</sub>Cl ==(Δ)== N<sub>2</sub>↑＋NaCl＋2H<sub>2</sub>O。为探究反应速率与 <i>c</i>(NaNO<sub>2</sub>) 的关系，利用如图装置（夹持仪器略去）进行实验。<br>实验步骤：往 A 中加入一定体积（<i>V</i>）的 2.0 mol·L<sup>-1</sup> NaNO<sub>2</sub> 溶液、2.0 mol·L<sup>-1</sup> NH<sub>4</sub>Cl 溶液和水，充分搅拌。控制体系温度，通过分液漏斗往 A 中加入 1.0 mol·L<sup>-1</sup> 醋酸。当导管口气泡均匀稳定冒出时，开始用排水法收集气体。用秒表测量收集 1.0 mL N<sub>2</sub> 所需的时间，重复多次取平均值（<i>t</i>）。<br>回答下列问题：<br>（1）仪器 A 的名称为________。<br>（2）检验装置气密性的方法：关闭止水夹 K，________________________________。<br>（3）若需控制体系的温度为 36 ℃，采取的合理加热方式为________。<br>（4）每组实验过程中，反应物浓度变化很小，忽略其对反应速率测定的影响。实验数据如表所示。<br><table border=\"1\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th rowspan=\"2\">实验编号</th><th colspan=\"4\"><i>V</i> / mL</th><th rowspan=\"2\"><i>t</i> / s</th></tr><tr><th>NaNO<sub>2</sub> 溶液</th><th>NH<sub>4</sub>Cl 溶液</th><th>醋酸</th><th>水</th></tr><tr><td>1</td><td>4.0</td><td><i>V</i><sub>1</sub></td><td>4.0</td><td>8.0</td><td>334</td></tr><tr><td>2</td><td><i>V</i><sub>2</sub></td><td>4.0</td><td>4.0</td><td><i>V</i><sub>3</sub></td><td>150</td></tr><tr><td>3</td><td>8.0</td><td>4.0</td><td>4.0</td><td>4.0</td><td>83</td></tr><tr><td>4</td><td>12.0</td><td>4.0</td><td>4.0</td><td>0.0</td><td>38</td></tr></table>①<i>V</i><sub>1</sub>＝________，<i>V</i><sub>3</sub>＝________。<br>②该反应的速率方程为 <i>v</i>＝<i>k</i>·<i>c</i><sup><i>m</i></sup>(NaNO<sub>2</sub>)·<i>c</i>(NH<sub>4</sub>Cl)·<i>c</i>(H<sup>+</sup>)，<i>k</i> 为反应速率常数。利用实验数据计算得 <i>m</i>＝________（填整数）。<br>③醋酸的作用是________________________。",
+    "items": [],
+    "correct": "（除标明外，每空2分）（1）锥形瓶（1分）<br>（2）通过分液漏斗往 A 中加水，一段时间后水难以滴入，则气密性良好<br>（3）水浴加热（1分）<br>（4）①4.0（1分）　6.0（1分）　②2　③加快反应速率",
+    "analyze": "【命题立意】探究反应速率与 <i>c</i>(NaNO<sub>2</sub>) 的关系。<br>【解题思路】（2）利用气压法检验装置气密性的方法为：关闭止水夹 K，通过分液漏斗往 A 中加水，一段时间后水难以滴下，则装置气密性良好。<br>（3）控制体系温度为 36 ℃ 时，可以采取水浴加热。<br>（4）①运用控制单一变量思想，要探究 <i>c</i>(NaNO<sub>2</sub>) 对反应速率的影响，则只能改变 <i>c</i>(NaNO<sub>2</sub>)，故 <i>V</i><sub>1</sub>＝4.0；要保持 NH<sub>4</sub>Cl 的浓度不变，则各组中溶液总体积相同，故 <i>V</i><sub>2</sub>＋<i>V</i><sub>3</sub>＝12，比较实验 1 和实验 3 中数据，<i>c</i>(NaNO<sub>2</sub>) 增大 1 倍，时间减小为 334 s 的约 1/4，即实验 3 的反应速率是实验 1 的约 4 倍；同理，实验 4 的反应速率是实验 2 的约 4 倍，则实验 4 中 <i>c</i>(NaNO<sub>2</sub>) 是实验 2 的 2 倍，故 <i>V</i><sub>2</sub>＝6.0，<i>V</i><sub>3</sub>＝6.0。②根据上述分析，知反应速率与 <i>c</i>(NaNO<sub>2</sub>) 的平方成正比，故 <i>m</i>＝2。③结合反应速率方程和 NH<sub>4</sub>Cl 水解显酸性知，醋酸的作用是提供酸性环境，加快反应速率。",
+    "crop": ["p091.jpg", [0.232, 0.815, 0.492, 0.948]]
+  },
+  {
+    "code": "双练教材·拓展练8·第1题",
+    "source": "[链接苏教版选择性必修1 P70基础实验]｜教材基础练P083｜解析P036",
+    "question_type": 1,
+    "title": "室温下，向 3 mL 0.1 mol·L<sup>-1</sup> 稀盐酸中加入 1 mL 0.1 mol·L<sup>-1</sup> 氯化钴溶液发生反应：<br>[Co(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup>（粉红色）＋4Cl<sup>-</sup> ⇌ [CoCl<sub>4</sub>]<sup>2-</sup>（蓝色）＋6H<sub>2</sub>O　Δ<i>H</i>＞0，平衡时溶液呈浅紫色。下列说法错误的是（　　）",
+    "items": [
+      ["A", "加热，溶液会逐渐变成蓝色"],
+      ["B", "向溶液中加 AgNO<sub>3</sub>，若生成白色沉淀，则说明该反应存在限度"],
+      ["C", "加入少量水，平衡会逆向移动"],
+      ["D", "加入 NaCl 固体，平衡右移，但平衡常数不变"]
+    ],
+    "correct": "B",
+    "analyze": "【影响化学平衡移动的因素】正反应为吸热反应，加热使平衡正向移动，溶液会逐渐变成蓝色，A 项正确；氯化钴溶液与稀盐酸混合后，溶液中 Cl<sup>-</sup> 过量，所以向溶液中加入 AgNO<sub>3</sub>，会生成 AgCl 白色沉淀，不能说明反应存在限度，B 项错误；加入少量水，平衡逆向移动，C 项正确；加入 NaCl 固体，Cl<sup>-</sup> 浓度增大，平衡向右移动，但平衡常数只受温度影响，平衡常数不变，D 项正确。"
+  },
+  {
+    "code": "双练教材·拓展练8·第2题",
+    "source": "2024·浙江卷6月·16 [链接人教版选择性必修1 P55实验活动等]｜教材基础练P083｜解析P036",
+    "question_type": 1,
+    "title": "为探究化学平衡移动的影响因素，设计方案并进行实验，观察到相关现象。其中方案设计和结论都正确的是（　　）",
+    "items": [
+      ["A", "影响因素：浓度｜方案设计：向 1 mL 0.1 mol·L<sup>-1</sup> K<sub>2</sub>CrO<sub>4</sub> 溶液中加入 1 mL 0.1 mol·L<sup>-1</sup> HBr 溶液｜现象：黄色溶液变橙色｜结论：增大反应物浓度，平衡向正反应方向移动"],
+      ["B", "影响因素：压强｜方案设计：向恒温恒容密闭玻璃容器中充入 100 mL HI 气体，分解达到平衡后再充入 100 mL Ar｜现象：气体颜色不变｜结论：对于反应前后气体总体积不变的可逆反应，改变压强平衡不移动"],
+      ["C", "影响因素：温度｜方案设计：将封装有 NO<sub>2</sub> 和 N<sub>2</sub>O<sub>4</sub> 混合气体的烧瓶浸泡在热水中｜现象：气体颜色变深｜结论：升高温度，平衡向吸热反应方向移动"],
+      ["D", "影响因素：催化剂｜方案设计：向 1 mL 乙酸乙酯中加入 1 mL 0.3 mol·L<sup>-1</sup> H<sub>2</sub>SO<sub>4</sub> 溶液，水浴加热｜现象：上层液体逐渐减少｜结论：使用合适的催化剂可使平衡向正反应方向移动"]
+    ],
+    "correct": "C",
+    "analyze": "【探究化学平衡移动的影响因素】CrO<sub>4</sub><sup>2-</sup>（黄色）在酸性条件下转变为 Cr<sub>2</sub>O<sub>7</sub><sup>2-</sup>（橙色），但 Cr<sub>2</sub>O<sub>7</sub><sup>2-</sup> 能氧化 Br<sup>-</sup>，故不能得出相应结论，A 不符合题意；恒温恒容条件下充入 Ar，反应物与生成物浓度不变，故气体颜色不变，反应物与生成物的分压均不变，故平衡不移动，由题中方案不能得出相应结论，B 不符合题意；2NO<sub>2</sub> ⇌ N<sub>2</sub>O<sub>4</sub> 正向为放热反应，受热后颜色加深，平衡逆向移动，即向吸热反应方向移动，故 C 符合题意；催化剂不影响平衡移动，D 不符合题意。"
+  },
+  {
+    "code": "双练教材·拓展练8·第3题",
+    "source": "2023·辽宁卷·13 [链接苏教版选择性必修1 P65等]｜教材基础练P083｜解析P036",
+    "question_type": 1,
+    "title": "某小组进行实验，向 10 mL 蒸馏水中加入 0.4 g I<sub>2</sub>，充分振荡，溶液呈浅棕色，再加入 0.2 g 锌粒，溶液颜色加深；最终紫黑色晶体消失，溶液褪色。已知 I<sub>3</sub><sup>-</sup>(aq) 为棕色，下列关于颜色变化的解释错误的是（　　）",
+    "items": [
+      ["A", "颜色变化：溶液呈浅棕色｜解释：I<sub>2</sub> 在水中溶解度较小"],
+      ["B", "颜色变化：溶液颜色加深｜解释：发生了反应：I<sub>2</sub>＋I<sup>-</sup> ⇌ I<sub>3</sub><sup>-</sup>"],
+      ["C", "颜色变化：紫黑色晶体消失｜解释：I<sub>2</sub>(aq) 的消耗使溶解平衡 I<sub>2</sub>(s) ⇌ I<sub>2</sub>(aq) 右移"],
+      ["D", "颜色变化：溶液褪色｜解释：Zn 与有色物质发生了置换反应"]
+    ],
+    "correct": "D",
+    "analyze": "【探究碘单质在溶液中的变化】向 10 mL 蒸馏水中加入 0.4 g I<sub>2</sub>，溶液呈浅棕色，说明 I<sub>2</sub> 在水中的溶解度较小，A 项正确；I<sub>3</sub><sup>-</sup>(aq) 为棕色，溶液颜色加深，说明 I<sub>2</sub> 转化为 I<sub>3</sub><sup>-</sup>，发生了反应 I<sub>2</sub>＋I<sup>-</sup> ⇌ I<sub>3</sub><sup>-</sup>，B 项正确；紫黑色晶体消失，说明 I<sub>2</sub>(s) 溶解，则 I<sub>2</sub>(aq) 的消耗使溶解平衡 I<sub>2</sub>(s) ⇌ I<sub>2</sub>(aq) 右移，C 项正确；溶液褪色，是因为 Zn 与 I<sub>2</sub> 反应生成 ZnI<sub>2</sub>，<i>c</i>(I<sub>2</sub>) 减小，I<sub>2</sub>＋I<sup>-</sup> ⇌ I<sub>3</sub><sup>-</sup> 平衡逆向移动，I<sub>3</sub><sup>-</sup>(aq) 浓度减小，D 项错误。"
+  },
+  {
+    "code": "双练教材·拓展练8·第4题",
+    "source": "[链接人教版选择性必修1 P55实验活动1]｜教材基础练P083｜解析P036",
+    "question_type": 1,
+    "title": "以相同的滴速分别向同体积的蒸馏水和 0.1 mol·L<sup>-1</sup> CuSO<sub>4</sub> 溶液中滴入 NaCl 溶液，Cl<sup>-</sup> 浓度随氯化钠加入量的变化关系如图1所示。CuCl<sub>2</sub> 溶液中 Cl<sup>-</sup> 浓度随温度变化关系如图2所示。已知 CuSO<sub>4</sub> 溶液中存在平衡 X：Cu<sup>2+</sup>＋4H<sub>2</sub>O ⇌ [Cu(H<sub>2</sub>O)<sub>4</sub>]<sup>2+</sup>（蓝色）；CuCl<sub>2</sub> 溶液呈绿色，溶液中存在平衡 Y：4Cl<sup>-</sup>＋[Cu(H<sub>2</sub>O)<sub>4</sub>]<sup>2+</sup> ⇌ [CuCl<sub>4</sub>]<sup>2-</sup>＋4H<sub>2</sub>O。<br>下列推断不合理的是（　　）",
+    "items": [
+      ["A", "平衡 Y 是图1中两条曲线没有重合的主要原因"],
+      ["B", "由图2可知平衡 Y 为吸热反应"],
+      ["C", "平衡 X 是无水硫酸铜粉末和硫酸铜溶液颜色不同的原因"],
+      ["D", "CuCl<sub>2</sub> 溶液加水稀释，溶液最终变为浅绿色"]
+    ],
+    "correct": "D",
+    "analyze": "【探究化学平衡移动的影响因素】以相同的滴加速度滴加相同浓度的 NaCl 溶液，图1中 CuSO<sub>4</sub> 溶液中 Cl<sup>-</sup> 浓度增加幅度小，是由于发生了反应 Y，消耗了 Cl<sup>-</sup>，A 项正确；由图2可知，升高温度，CuCl<sub>2</sub> 溶液中 Cl<sup>-</sup> 浓度降低，说明升高温度，平衡 4Cl<sup>-</sup>＋[Cu(H<sub>2</sub>O)<sub>4</sub>]<sup>2+</sup> ⇌ [CuCl<sub>4</sub>]<sup>2-</sup>＋4H<sub>2</sub>O 正向移动，则该反应的正反应为吸热反应，B 项正确；无水硫酸铜是白色粉末，当溶于水时，与水发生反应生成 [Cu(H<sub>2</sub>O)<sub>4</sub>]<sup>2+</sup>，使溶液显蓝色，即平衡 X 的存在导致无水硫酸铜粉末和硫酸铜溶液显示不同的颜色，C 项正确；CuCl<sub>2</sub> 溶液呈绿色，加水稀释，平衡 4Cl<sup>-</sup>＋[Cu(H<sub>2</sub>O)<sub>4</sub>]<sup>2+</sup> ⇌ [CuCl<sub>4</sub>]<sup>2-</sup>＋4H<sub>2</sub>O 逆向移动，[Cu(H<sub>2</sub>O)<sub>4</sub>]<sup>2+</sup> 的浓度增大，溶液会逐渐变为蓝色，D 项错误。",
+    "crop": ["p092.jpg", [0.520, 0.680, 0.960, 0.800]]
+  },
+  {
+    "code": "双练教材·拓展练8·第5题",
+    "source": "[链接鲁科版选择性必修1 P64活动·探究]｜教材基础练P084｜解析P036-P037",
+    "question_type": 5,
+    "title": "(14分)某小组同学探究盐对 Fe<sup>3+</sup>＋3SCN<sup>-</sup> ⇌ Fe(SCN)<sub>3</sub> 平衡体系的影响。<br>实验Ⅰ：探究 KCl 对 Fe<sup>3+</sup> 和 SCN<sup>-</sup> 平衡体系的影响<br>将已用稀盐酸酸化的 0.005 mol·L<sup>-1</sup> FeCl<sub>3</sub> 溶液和 0.01 mol·L<sup>-1</sup> KSCN 溶液等体积混合，静置至体系平衡，得红色溶液 X，分别取 3 mL 溶液 X 放入比色皿中，分别滴加 0.1 mL 的试剂①～④，并测定各溶液的透光率随时间的变化，结果如图所示。<br>已知：<br>ⅰ. Cl<sup>-</sup> 与 Fe<sup>3+</sup> 能发生络合反应：Fe<sup>3+</sup>＋4Cl<sup>-</sup> ⇌ [FeCl<sub>4</sub>]<sup>-</sup>（黄色）；<br>ⅱ. Fe<sup>3+</sup> 与 NO<sub>3</sub><sup>-</sup> 不能形成配位化合物；<br>ⅲ. 溶液的透光率与溶液颜色深浅有关，颜色越深，透光率越低，忽略 [FeCl<sub>4</sub>]<sup>-</sup> 对透光率的影响。<br>（1）本实验配制溶液时用到的玻璃仪器除烧杯、量筒、玻璃棒、容量瓶外，还需要________，用稀盐酸酸化 FeCl<sub>3</sub> 溶液的目的是________________________。<br>（2）注入试剂①后溶液透光率升高，甲同学认为是溶液稀释导致颜色变浅，乙同学认为还可能是稀释的过程中，Fe<sup>3+</sup>＋3SCN<sup>-</sup> ⇌ Fe(SCN)<sub>3</sub> 平衡向________（填“正”或“逆”）反应方向移动。<br>（3）注入试剂④后的溶液透光率比注入试剂①后高，结合平衡移动原理分析其原因________________________。<br>（4）注入试剂③后的溶液透光率比注入试剂②后高，可能是________导致的（答出一种影响因素即可，不需详细说明理由）。<br>实验Ⅱ：探究不同盐对 Fe<sup>3+</sup> 和 SCN<sup>-</sup> 平衡体系的影响<br>取 2 mL 溶液 X，分别加入下列试剂进行实验，一段时间后测得各溶液的透光率如下表。<br><table border=\"1\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>序号</th><th>加入试剂</th><th>溶液透光率</th></tr><tr><td>1</td><td>1 mL 蒸馏水</td><td><i>A</i><sub>1</sub></td></tr><tr><td>2</td><td>1 mL 3 mol·L<sup>-1</sup> KNO<sub>3</sub></td><td><i>A</i><sub>2</sub></td></tr><tr><td>3</td><td>1 mL 3 mol·L<sup>-1</sup> NaNO<sub>3</sub></td><td><i>A</i><sub>3</sub></td></tr></table>（5）丙同学发现 <i>A</i><sub>3</sub>＞<i>A</i><sub>2</sub>＞<i>A</i><sub>1</sub>，查阅资料认为可能的原因：溶液中的离子会受到周围带有异性电荷离子的屏蔽，使该离子的有效浓度降低，这种影响称为盐效应。推断盐效应较强的金属阳离子为________（填离子符号），试分析该离子盐效应对 Fe<sup>3+</sup> 和 SCN<sup>-</sup> 平衡体系有影响的原因________________________。<br>（6）拓展应用：盐效应对多种平衡体系有影响。<br><table border=\"1\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th><i>c</i>(Na<sub>2</sub>SO<sub>4</sub>) / (mol·L<sup>-1</sup>)</th><td>0</td><td>0.01</td><td>0.02</td><td>0.04</td><td>0.10</td><td>0.20</td></tr><tr><th>PbSO<sub>4</sub> 溶解度 / mg</th><td>4.5</td><td>0.48</td><td>0.42</td><td>0.39</td><td>0.48</td><td>0.69</td></tr></table>分析 <i>c</i>(Na<sub>2</sub>SO<sub>4</sub>) 在 0～0.20 mol·L<sup>-1</sup> 范围内，PbSO<sub>4</sub> 溶解度发生变化的原因：________________________。<br>（7）FeCl<sub>3</sub> 用途十分广泛，请写出一种其在生活中的用途________________________。",
+    "items": [],
+    "correct": "（1）胶头滴管（1分）　抑制 Fe<sup>3+</sup> 水解（2分）<br>（2）逆（1分）<br>（3）Cl<sup>-</sup> 与 Fe<sup>3+</sup> 生成 [FeCl<sub>4</sub>]<sup>-</sup> 导致 Fe<sup>3+</sup> 浓度下降，使 Fe<sup>3+</sup>＋3SCN<sup>-</sup> ⇌ Fe(SCN)<sub>3</sub> 平衡向逆反应方向移动，溶液颜色变浅，透光率升高（2分，“Fe<sup>3+</sup> 浓度下降”1分，“平衡逆向移动”1分）<br>（4）阳离子种类或溶液 pH（2分，其他合理答案均可，答出一个即可）<br>（5）Na<sup>+</sup>（1分，写名称不得分）　Na<sup>+</sup> 盐效应更强，导致 SCN<sup>-</sup> 的有效浓度降低，使 Fe<sup>3+</sup>＋3SCN<sup>-</sup> ⇌ Fe(SCN)<sub>3</sub> 平衡向逆反应方向移动，溶液颜色变浅，透光率升高（2分，“SCN<sup>-</sup> 的浓度降低”1分，“平衡逆向移动”1分）<br>（6）溶液中存在溶解平衡：PbSO<sub>4</sub>(s) ⇌ Pb<sup>2+</sup>(aq)＋SO<sub>4</sub><sup>2-</sup>(aq)，随着 <i>c</i>(SO<sub>4</sub><sup>2-</sup>) 增大，沉淀溶解平衡逆向移动，PbSO<sub>4</sub> 溶解度降低；当 <i>c</i>(Na<sub>2</sub>SO<sub>4</sub>) 进一步增大时，以 SO<sub>4</sub><sup>2-</sup> 的盐效应为主，降低了 Pb<sup>2+</sup> 有效浓度，沉淀溶解平衡正向移动，PbSO<sub>4</sub> 溶解度升高（2分，分段解释，一个点1分）<br>（7）净水剂、止血剂、腐蚀铜质电路板（1分，其他合理答案均可，答出一个即可）",
+    "analyze": "【命题立意】探究 KCl、不同盐对 Fe<sup>3+</sup> 和 SCN<sup>-</sup> 平衡体系的影响。<br>【解题思路】（1）配制一定物质的量浓度溶液用到的玻璃仪器除烧杯、量筒、玻璃棒、容量瓶外，还有胶头滴管。FeCl<sub>3</sub> 容易水解：Fe<sup>3+</sup>＋3H<sub>2</sub>O ⇌ Fe(OH)<sub>3</sub>＋3H<sup>+</sup>，用稀盐酸酸化 FeCl<sub>3</sub> 溶液可以抑制 Fe<sup>3+</sup> 水解。<br>（2）由勒夏特列原理知，稀释时 Fe<sup>3+</sup>＋3SCN<sup>-</sup> ⇌ Fe(SCN)<sub>3</sub> 平衡向离子浓度增大的方向移动，即向逆反应方向移动。<br>（3）试剂④相对于试剂①，增大了 <i>c</i>(Cl<sup>-</sup>)，Cl<sup>-</sup> 可与 Fe<sup>3+</sup> 生成 [FeCl<sub>4</sub>]<sup>-</sup> 导致 Fe<sup>3+</sup> 浓度下降，从而使 Fe<sup>3+</sup>＋3SCN<sup>-</sup> ⇌ Fe(SCN)<sub>3</sub> 平衡向逆反应方向移动，溶液颜色变浅，透光率升高。<br>（4）试剂③相对于试剂②，阳离子种类不同，溶液 pH 也不同，均可影响溶液透光率。<br>（5）根据 <i>A</i><sub>3</sub>＞<i>A</i><sub>2</sub>＞<i>A</i><sub>1</sub> 和盐效应的概念知，Na<sup>+</sup> 盐效应更强，其对带负电荷的 SCN<sup>-</sup> 有屏蔽作用，导致 SCN<sup>-</sup> 的有效浓度降低，Fe<sup>3+</sup>＋3SCN<sup>-</sup> ⇌ Fe(SCN)<sub>3</sub> 平衡向逆反应方向移动。<br>（7）FeCl<sub>3</sub> 水解生成的氢氧化铁胶体能吸附水中悬浮物质，故可用作净水剂；FeCl<sub>3</sub> 能使血液胶体聚沉，故可用作止血剂；FeCl<sub>3</sub> 能与 Cu 反应生成 FeCl<sub>2</sub> 和 CuCl<sub>2</sub>，故可用于腐蚀铜质电路板。",
+    "crop": ["p093.jpg", [0.065, 0.345, 0.500, 0.512]]
+  }
+]

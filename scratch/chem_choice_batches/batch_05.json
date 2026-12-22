@@ -1,0 +1,181 @@
+[
+  {
+    "code": "巩固训练1·第1题",
+    "source": "传统文化·高考溯源题（链接2024·河北卷T1）｜书本P034｜深度解析P22",
+    "title": "辽宁博物馆是新中国成立后建立的第一座博物馆，藏品丰富，以辽宁地区考古出土文物和传世的历史艺术类文物为主体。下列藏品的主要成分属于有机材料的是",
+    "items": [
+      ["A", "商父乙铜爵（见上图 A 项）"],
+      ["B", "三联玉璧（见上图 B 项）"],
+      ["C", "中和木琴（见上图 C 项）"],
+      ["D", "商饕餮纹彩绘陶鬲（见上图 D 项）"]
+    ],
+    "correct": "C",
+    "crop": ["p035.jpg", [0.252, 0.420, 0.948, 0.533]],
+    "analyze": "<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;text-align:center;\"><tr><th>藏品</th><th>商父乙铜爵</th><th>三联玉璧</th><th>中和木琴</th><th>商饕餮纹彩绘陶鬲</th></tr><tr><td>主要成分</td><td>金属铜</td><td>硅酸盐</td><td>纤维素</td><td>硅酸盐</td></tr><tr><td>材料类型</td><td>金属材料</td><td>无机非金属材料</td><td>有机高分子材料</td><td>无机非金属材料</td></tr><tr><td>判断</td><td>A 错误</td><td>B 错误</td><td>C 正确</td><td>D 错误</td></tr></table><b>【速解】</b>结合常识！古琴的琴弦一般是由蚕丝制成，蚕丝作为天然蛋白质纤维，是典型的有机材料，C 正确。"
+  },
+  {
+    "code": "巩固训练1·第2题",
+    "source": "教材溯源题（链接人教版必修第一册 P113“资料卡片”）｜书本P034｜深度解析P22",
+    "title": "下列有关化学用语表示正确的是",
+    "items": [
+      ["A", "NaClO 的电子式（见上图 A 项）"],
+      ["B", "C 原子的一种激发态（见上图 B 项）"],
+      ["C", "O<sup>2-</sup> 的结构示意图（见上图 C 项）"],
+      ["D", "K<sup>+</sup> 的基态电子排布式：1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup>4s<sup>2</sup>"]
+    ],
+    "correct": "B",
+    "crop": ["p035.jpg", [0.252, 0.562, 0.675, 0.706]],
+    "analyze": "NaClO 由 Na<sup>+</sup> 和 ClO<sup>-</sup> 构成，含有离子键，ClO<sup>-</sup> 中 Cl、O 原子共用 1 对电子，使 O、Cl 原子都达到 8e<sup>-</sup> 结构，其电子式应写出阴、阳离子，A 错误。基态原子吸收能量，它的电子会跃迁到较高能级，变为激发态原子，基态碳原子的电子排布式为 1s<sup>2</sup>2s<sup>2</sup>2p<sup>2</sup>，2s 轨道中一个电子跃迁至 2p 轨道中形成 1s<sup>2</sup>2s<sup>1</sup>2p<sup>3</sup>，是碳原子的一种激发态，B 正确。O<sup>2-</sup> 的核电荷数为 8，最外层电子数为 8，其核外电子排布应为 2、8，C 错误。基态钾原子的电子排布式为 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup>4s<sup>1</sup>，则 K<sup>+</sup> 的基态电子排布式为 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup>，D 错误。<br><b>【巧解】</b>排除法！NaClO 是离子化合物，电子式中应该有离子，A 错误；常见主族元素的简单离子的最外层电子数一般是 2 或 8，C、D 错误；选 B。"
+  },
+  {
+    "code": "巩固训练1·第3题",
+    "source": "新素材·仙鹤草内酯｜2025·河北石家庄检测｜书本P034｜深度解析P22",
+    "title": "中草药活性成分仙鹤草内酯的结构简式如图所示，下列关于该物质的说法正确的是",
+    "items": [
+      ["A", "含有 2 个手性碳原子"],
+      ["B", "含有 9 种不同化学环境的氢原子"],
+      ["C", "1 mol 该物质发生加成反应时最多消耗 7 mol H<sub>2</sub>"],
+      ["D", "能发生水解反应"]
+    ],
+    "correct": "D",
+    "crop": ["p035.jpg", [0.700, 0.752, 0.920, 0.840]],
+    "analyze": "该分子只含有 1 个手性碳原子，A 错误；该物质中含有 11 种不同化学环境的氢原子，B 错误；分子中含有 2 个苯环，而酯基中的碳氧双键不能与氢气发生加成反应，故 1 mol 该物质发生加成反应时最多消耗 6 mol H<sub>2</sub>，C 错误；分子中含有酯基，能发生水解反应，D 正确。<br><b>【速解】</b>套用结论！该分子的结构可以看作有 7 个双键，而酯基中的碳氧双键不能与氢气发生加成反应，故只有 6 个双键能与氢气发生加成反应，C 错误。"
+  },
+  {
+    "code": "巩固训练1·第4题",
+    "source": "新情境·氨法脱硫工艺｜2025·甘肃兰州西北师范大学附属中学模拟｜书本P034｜深度解析P22",
+    "title": "氨法脱硫工艺是利用氨水吸收烟气中的 SO<sub>2</sub> 生成亚硫酸铵溶液，并在富氧条件下将亚硫酸铵氧化成硫酸铵，再经加热蒸发结晶析出硫酸铵，过滤干燥后得化肥产品。关于该工艺的说法正确的是（设 <i>N</i><sub>A</sub> 为阿伏加德罗常数的值）",
+    "items": [
+      ["A", "1 L 0.1 mol·L<sup>-1</sup> 氨水中含有的 OH<sup>-</sup> 数目为 0.1<i>N</i><sub>A</sub>"],
+      ["B", "0.01 mol·L<sup>-1</sup> (NH<sub>4</sub>)<sub>2</sub>SO<sub>3</sub> 溶液中，SO<sub>3</sub><sup>2-</sup>、HSO<sub>3</sub><sup>-</sup> 与 H<sub>2</sub>SO<sub>3</sub> 的数目之和为 0.01<i>N</i><sub>A</sub>"],
+      ["C", "每氧化 1 mol (NH<sub>4</sub>)<sub>2</sub>SO<sub>3</sub>，转移的电子数为 2<i>N</i><sub>A</sub>"],
+      ["D", "若将 2 mol SO<sub>2</sub> 与 1 mol O<sub>2</sub> 置于密闭容器中充分反应，产物的分子数为 2<i>N</i><sub>A</sub>"]
+    ],
+    "correct": "C",
+    "analyze": "NH<sub>3</sub>·H<sub>2</sub>O 不能完全电离，故 1 L 0.1 mol·L<sup>-1</sup> 氨水中含有的 OH<sup>-</sup> 数目小于 0.1<i>N</i><sub>A</sub>，A 错误。未说明 (NH<sub>4</sub>)<sub>2</sub>SO<sub>3</sub> 溶液体积，无法判断其中微粒数目，B 错误。在富氧条件下将亚硫酸铵氧化成硫酸铵，S 的化合价由 +4 升至 +6，则每氧化 1 mol (NH<sub>4</sub>)<sub>2</sub>SO<sub>3</sub>，(NH<sub>4</sub>)<sub>2</sub>SO<sub>3</sub> 失去 2 mol 电子，转移的电子数为 2<i>N</i><sub>A</sub>，C 正确。反应 2SO<sub>2</sub> + O<sub>2</sub> ⇌ 2SO<sub>3</sub>（催化剂、△）为可逆反应，2 mol SO<sub>2</sub> 与 1 mol O<sub>2</sub> 反应生成产物 SO<sub>3</sub> 的分子数小于 2<i>N</i><sub>A</sub>，D 错误。"
+  },
+  {
+    "code": "巩固训练1·第5题",
+    "source": "教材溯源题（链接人教版选择性必修1 P5“探究”）｜书本P035｜深度解析P22",
+    "title": "下列实验操作或处理方法错误的是",
+    "items": [
+      ["A", "在中和反应反应热测定实验中，为了保证盐酸完全被中和，采用稍过量的 NaOH 溶液"],
+      ["B", "在燃烧热测定实验中，必须使用 1 mol 可燃物进行实验"],
+      ["C", "在化学反应速率测定实验中，可以用单位时间内固体物质质量的变化量来衡量反应进行的快慢"],
+      ["D", "在沉淀转化实验中，向盛有 2 mL 0.1 mol·L<sup>-1</sup> MgCl<sub>2</sub> 溶液的试管中滴加 2 ~ 4 滴 2 mol·L<sup>-1</sup> NaOH 溶液，再滴加 4 滴 0.1 mol·L<sup>-1</sup> FeCl<sub>3</sub> 溶液，观察现象"]
+    ],
+    "correct": "B",
+    "analyze": "中和反应反应热的测定实验中，通常需要让一种反应物稍过量，以确保另一种反应物完全反应，从而准确测定反应热，为了保证盐酸完全被中和，采用稍过量的 NaOH 溶液，A 正确。在 101 kPa 时，1 mol 纯物质完全燃烧生成指定产物时所放出的热量，叫做该物质的燃烧热；实验中纯物质的实际使用量可能不为 1 mol，但可通过数据换算为 1 mol 对应的热量，因此“必须使用 1 mol 可燃物”的说法错误，B 错误。化学反应速率通常通过浓度变化衡量，但是对于固体反应物的分解反应，可以用单位时间内固体质量的变化量来衡量反应进行的快慢，C 正确。在沉淀转化实验中，向盛有 2 mL 0.1 mol·L<sup>-1</sup> MgCl<sub>2</sub> 溶液的试管中滴加 2 ~ 4 滴 2 mol·L<sup>-1</sup> NaOH 溶液，OH<sup>-</sup> 完全转化生成了白色沉淀 Mg(OH)<sub>2</sub>，再滴加 4 滴 0.1 mol·L<sup>-1</sup> FeCl<sub>3</sub> 溶液，若观察到红褐色沉淀说明生成了 Fe(OH)<sub>3</sub>，则发生了沉淀转化 3Mg(OH)<sub>2</sub> + 2Fe<sup>3+</sup> ⇌ 2Fe(OH)<sub>3</sub> + 3Mg<sup>2+</sup>，D 正确。"
+  },
+  {
+    "code": "巩固训练1·第6题",
+    "source": "新考法·反应机理与物质结构融合考查｜2025·天津红桥区检测｜书本P035｜深度解析P23",
+    "title": "联氨(N<sub>2</sub>H<sub>4</sub>)可用于处理水中的溶解氧，其反应机理如图所示。下列说法错误的是",
+    "items": [
+      ["A", "N<sub>2</sub>H<sub>4</sub> 分子中的共价键只有极性键"],
+      ["B", "N<sub>2</sub>H<sub>4</sub> 具有还原性，在一定条件下可被 O<sub>2</sub> 氧化"],
+      ["C", "过程②发生的是非氧化还原反应"],
+      ["D", "过程③中发生反应：4[Cu(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup> + O<sub>2</sub> + 8NH<sub>3</sub>·H<sub>2</sub>O === 4[Cu(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup> + 4OH<sup>-</sup> + 6H<sub>2</sub>O"]
+    ],
+    "correct": "A",
+    "crop": ["p036.jpg", [0.165, 0.402, 0.692, 0.468]],
+    "analyze": "N<sub>2</sub>H<sub>4</sub> 的结构式为 H<sub>2</sub>N—NH<sub>2</sub>，既有极性键，也有非极性键，A 错误。过程①中 N<sub>2</sub>H<sub>4</sub> 将 CuO 还原为 Cu<sub>2</sub>O，说明 N<sub>2</sub>H<sub>4</sub> 具有还原性，氧化性：CuO > N<sub>2</sub>H<sub>4</sub>；O<sub>2</sub> 能将 Cu<sub>2</sub>O 氧化为 CuO，说明氧化性：O<sub>2</sub> > CuO，故 N<sub>2</sub>H<sub>4</sub> 在一定条件下可被 O<sub>2</sub> 氧化，B 正确。过程②中没有元素化合价发生变化，属于非氧化还原反应，C 正确。根据得失电子守恒、电荷守恒和原子守恒，可知过程③发生反应：4[Cu(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup> + O<sub>2</sub> + 8NH<sub>3</sub>·H<sub>2</sub>O === 4[Cu(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup> + 4OH<sup>-</sup> + 6H<sub>2</sub>O，D 正确。"
+  },
+  {
+    "code": "巩固训练1·第7题",
+    "source": "试题调研原创｜书本P035｜深度解析P23",
+    "title": "X、Y、Z、W、M 为原子序数依次增大的短周期元素，X 原子的原子核外没有成对电子，M 原子的核外电子共有 9 种空间运动状态，且最外层有 2 个未成对电子。Y、Z、W 形成的一种化合物的结构如图所示，其中 Y 显其最高正价。下列说法不正确的是",
+    "items": [
+      ["A", "简单离子半径：Z > W > M"],
+      ["B", "最简单氢化物的稳定性：Z > M"],
+      ["C", "化学键中离子键成分的百分数：W<sub>2</sub>Z > W<sub>2</sub>M"],
+      ["D", "W 的最高价氧化物对应水化物的碱性弱于 KOH 的"]
+    ],
+    "correct": "A",
+    "crop": ["p036.jpg", [0.505, 0.665, 0.768, 0.745]],
+    "analyze": "X、Y、Z、W、M 为原子序数依次增大的短周期元素。X 原子的原子核外没有成对电子，则 X 为 H；M 原子的核外电子共有 9 种空间运动状态，且最外层有 2 个未成对电子，则 M 为 S；Z 能形成 2 个共价键，Y 能形成 3 个共价键，原子序数 Y < Z < S，且 Y 显其最高正价，则 Z 为 O，Y 为 B；W 在该化合物中是 +1 价阳离子，且其原子序数大于 O、小于 S，则 W 为 Na。<br>同主族从上到下，元素简单离子半径逐渐增大，核外电子排布相同的微粒，核电荷数越大，半径越小，则简单离子半径 S<sup>2-</sup> > O<sup>2-</sup> > Na<sup>+</sup>，A 错误。非金属性 O > S，元素的非金属性越强，对应简单氢化物的稳定性越强，则简单氢化物的稳定性 H<sub>2</sub>O > H<sub>2</sub>S，B 正确。Na<sub>2</sub>O、Na<sub>2</sub>S 均是由离子键构成的离子化合物，同主族从上到下，元素的电负性逐渐减小，则电负性 O > S，化学键中离子键成分的百分数 Na<sub>2</sub>O > Na<sub>2</sub>S，C 正确。同主族从上到下，元素最高价氧化物对应水化物的碱性逐渐增强，则 W 的最高价氧化物对应水化物 NaOH 的碱性弱于 KOH 的，D 正确。<br><b>【巧解】</b>口诀法！根据“氧稳最酸化非右（上）”可知，最简单氢化物的稳定性 H<sub>2</sub>O > H<sub>2</sub>S，B 正确。根据“还烈最碱金左（下）”可知，NaOH 的碱性弱于 KOH 的，D 正确。<br><b>【易错警示】</b>注意区分电子的空间运动状态数与电子运动状态数。核外电子的空间运动状态数 = 电子所占据的轨道数，电子运动状态数 = 核外电子数。"
+  },
+  {
+    "code": "巩固训练1·第8题",
+    "source": "2025·黑龙江哈尔滨三中模拟｜书本P035｜深度解析P23",
+    "title": "亚氯酸钠(NaClO<sub>2</sub>)具有强氧化性，受热易分解，可作漂白剂、食品消毒剂等。一种制备 NaClO<sub>2</sub> 的工艺流程如图所示，下列说法正确的是<br>已知：消毒能力表示每克含氯消毒剂的氧化能力相当于多少克 Cl<sub>2</sub> 的氧化能力。",
+    "items": [
+      ["A", "理论上，反应 1 生成 1 mol ClO<sub>2</sub> 时，NaClO<sub>3</sub> 失去 1 mol e<sup>-</sup>"],
+      ["B", "ClO<sub>2</sub> 的消毒能力强于 NaClO<sub>2</sub>"],
+      ["C", "为了加快“反应 2”的速率，将溶液加热到 80 ℃ 左右效果最佳"],
+      ["D", "“操作 1”为蒸发结晶、过滤、洗涤、干燥"]
+    ],
+    "correct": "B",
+    "crop": ["p036.jpg", [0.180, 0.858, 0.668, 0.942]],
+    "analyze": "反应 1 中发生反应：2ClO<sub>3</sub><sup>-</sup> + SO<sub>2</sub> === 2ClO<sub>2</sub> + SO<sub>4</sub><sup>2-</sup>，理论上反应 1 生成 1 mol ClO<sub>2</sub> 时，NaClO<sub>3</sub> 得到 1 mol 电子，A 错误。1 mol Cl<sub>2</sub> 作氧化剂完全反应时得到 2 mol 电子，1 mol ClO<sub>2</sub> 作氧化剂完全反应时得到 5 mol 电子，1 mol NaClO<sub>2</sub> 作氧化剂完全反应时得到 4 mol 电子，由已知信息可知，ClO<sub>2</sub> 消毒能力为 (5 / 67.5) ÷ (2 / 71) ≈ 2.63，NaClO<sub>2</sub> 消毒能力为 (4 / 90.5) ÷ (2 / 71) ≈ 1.57，ClO<sub>2</sub> 的消毒能力强于 NaClO<sub>2</sub>，B 正确。反应 2 中发生反应：2ClO<sub>2</sub> + H<sub>2</sub>O<sub>2</sub> + 2NaOH === 2NaClO<sub>2</sub> + O<sub>2</sub> + 2H<sub>2</sub>O，温度过高时 NaClO<sub>2</sub>、H<sub>2</sub>O<sub>2</sub> 易分解，影响反应 2，使 NaClO<sub>2</sub> 产量降低，C 错误。NaClO<sub>2</sub> 受热易分解，故“操作 1”为减压蒸发、冷却结晶、过滤、洗涤、干燥，D 错误。<br><b>【巧解】</b>排除法！反应 1 中 NaClO<sub>3</sub> → ClO<sub>2</sub>，Cl 元素化合价降低，得电子，A 错误。NaClO<sub>2</sub> 受热易分解，故反应 2 及操作 1 过程中温度不宜过高，否则会使产物损失，C、D 错误。<br><b>【速解】</b>B 项，Cl 的化合价 NaClO<sub>2</sub> < ClO<sub>2</sub>，相对分子质量 NaClO<sub>2</sub> > ClO<sub>2</sub>，可知质量相同的两种物质作氧化剂完全反应时得电子量 NaClO<sub>2</sub> < ClO<sub>2</sub>，ClO<sub>2</sub> 的氧化能力更强，B 正确。"
+  },
+  {
+    "code": "巩固训练1·第9题",
+    "source": "新素材·SO3分子的不同结构｜教材溯源题（链接人教版必修第一册 P116“资料卡片”）｜书本P036｜深度解析P23",
+    "title": "SO<sub>3</sub> 固态时有无限长链形式[(SO<sub>3</sub>)<sub><i>n</i></sub>]和三聚分子形式[(SO<sub>3</sub>)<sub>3</sub>]，结构如图所示，已知长链结构中，连接 2 个 S 原子的 O 原子称为桥氧，连接 1 个 S 原子的 O 原子称为端基氧。二者受热可分解生成以单分子形式存在的 SO<sub>3</sub>(g)。下列说法正确的是（设 <i>N</i><sub>A</sub> 为阿伏加德罗常数的值）",
+    "items": [
+      ["A", "(SO<sub>3</sub>)<sub><i>n</i></sub> 中键长：<i>m</i> > <i>n</i>"],
+      ["B", "分子中 O—S—O 键角：SO<sub>3</sub>(g) < (SO<sub>3</sub>)<sub>3</sub>"],
+      ["C", "(SO<sub>3</sub>)<sub><i>n</i></sub> 晶体中存在的作用力只有共价键"],
+      ["D", "1 mol (SO<sub>3</sub>)<sub>3</sub> 分子中含共价键的数目为 9<i>N</i><sub>A</sub>"]
+    ],
+    "correct": "A",
+    "crop": ["p037.jpg", [0.402, 0.273, 0.798, 0.340]],
+    "analyze": "端基氧与硫形成双键，桥氧与硫形成单键，单键键长大于双键键长，则键长：<i>m</i> > <i>n</i>，A 正确。(SO<sub>3</sub>)<sub>3</sub> 中每个中心 S 原子形成 4 个 σ 键，为 sp<sup>3</sup> 杂化，O—S—O 键角约为 109.5°；由题中信息可知，气态 SO<sub>3</sub> 以单分子形式存在，空间结构为平面正三角形，中心原子为 sp<sup>2</sup> 杂化，O—S—O 键角约为 120°，则分子中 O—S—O 键角：SO<sub>3</sub>(g) > (SO<sub>3</sub>)<sub>3</sub>，B 错误。(SO<sub>3</sub>)<sub><i>n</i></sub> 晶体为无限长链的聚合物，链内以共价键连接，但不同链间还存在分子间作用力，C 错误。一个 (SO<sub>3</sub>)<sub>3</sub> 分子中含有 6 个 S—O 和 6 个 S=O，则 1 mol (SO<sub>3</sub>)<sub>3</sub> 分子中含共价键的数目不为 9<i>N</i><sub>A</sub>，D 错误。"
+  },
+  {
+    "code": "巩固训练1·第14题",
+    "source": "新图像·电导率-体积曲线｜2025·湖北武汉二中模拟｜书本P037｜深度解析P25",
+    "title": "某温度下，用 0.100 0 mol·L<sup>-1</sup> NaHC<sub>2</sub>O<sub>4</sub> 标准溶液滴定 100 mL Ba(OH)<sub>2</sub> 溶液，测得溶液的电导率及 -lg <i>c</i>(Ba<sup>2+</sup>) 随滴入的 NaHC<sub>2</sub>O<sub>4</sub> 标准溶液的体积 <i>V</i>(NaHC<sub>2</sub>O<sub>4</sub>) 的变化关系如图所示。已知 <i>K</i><sub>a1</sub>(H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>) = 1.0 × 10<sup>-2</sup>，<i>K</i><sub>a2</sub>(H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>) = 1.0 × 10<sup>-4</sup>。下列说法正确的是",
+    "items": [
+      ["A", "c 点之后电导率持续上升，说明 HC<sub>2</sub>O<sub>4</sub><sup>-</sup> 的导电能力强于 C<sub>2</sub>O<sub>4</sub><sup>2-</sup>"],
+      ["B", "b 点 → c 点的过程中，溶液中 [<i>c</i>(C<sub>2</sub>O<sub>4</sub><sup>2-</sup>)·<i>c</i>(H<sup>+</sup>)] / <i>c</i>(H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>) 逐渐增大"],
+      ["C", "c 点溶液中 <i>c</i>(Ba<sup>2+</sup>) 约为 1.2 × 10<sup>-6</sup> mol·L<sup>-1</sup>"],
+      ["D", "d 点溶液中 <i>c</i>(Na<sup>+</sup>) > <i>c</i>(HC<sub>2</sub>O<sub>4</sub><sup>-</sup>) > <i>c</i>(C<sub>2</sub>O<sub>4</sub><sup>2-</sup>) > <i>c</i>(OH<sup>-</sup>) > <i>c</i>(H<sup>+</sup>)"]
+    ],
+    "correct": "C",
+    "crop": ["p038.jpg", [0.438, 0.762, 0.778, 0.890]],
+    "analyze": "随 <i>V</i>(NaHC<sub>2</sub>O<sub>4</sub>) 增大，溶液中 <i>c</i>(Ba<sup>2+</sup>) 减小，-lg <i>c</i>(Ba<sup>2+</sup>) 增大，故上升曲线代表 -lg <i>c</i>(Ba<sup>2+</sup>) 随 <i>V</i>(NaHC<sub>2</sub>O<sub>4</sub>) 的变化关系，另一条曲线代表电导率随 <i>V</i>(NaHC<sub>2</sub>O<sub>4</sub>) 的变化关系。a 点 → b 点发生反应：NaHC<sub>2</sub>O<sub>4</sub> + Ba(OH)<sub>2</sub> === BaC<sub>2</sub>O<sub>4</sub>↓ + NaOH + H<sub>2</sub>O；b 点 → c 点发生反应：NaHC<sub>2</sub>O<sub>4</sub> + NaOH === Na<sub>2</sub>C<sub>2</sub>O<sub>4</sub> + H<sub>2</sub>O，NaOH 被消耗，溶液 pH 减小；c 点 → d 点加入的 NaHC<sub>2</sub>O<sub>4</sub> 不发生反应，溶液中有更多的 Na<sup>+</sup> 等参加导电，故 c 点之后电导率持续上升不能说明 HC<sub>2</sub>O<sub>4</sub><sup>-</sup> 的导电能力比 C<sub>2</sub>O<sub>4</sub><sup>2-</sup> 强，A 错误。<i>K</i><sub>a1</sub>·<i>K</i><sub>a2</sub> = [<i>c</i>(C<sub>2</sub>O<sub>4</sub><sup>2-</sup>)·<i>c</i><sup>2</sup>(H<sup>+</sup>)] / <i>c</i>(H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>)，则 [<i>c</i>(C<sub>2</sub>O<sub>4</sub><sup>2-</sup>)·<i>c</i>(H<sup>+</sup>)] / <i>c</i>(H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>) = <i>K</i><sub>a1</sub><i>K</i><sub>a2</sub> / <i>c</i>(H<sup>+</sup>)，结合上述分析，b 点 → c 点的过程中，溶液中 <i>c</i>(H<sup>+</sup>) 逐渐增大，则 [<i>c</i>(C<sub>2</sub>O<sub>4</sub><sup>2-</sup>)·<i>c</i>(H<sup>+</sup>)] / <i>c</i>(H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>) 逐渐减小，B 错误。b 点溶液中，<i>c</i>(Ba<sup>2+</sup>) = 10<sup>-4</sup> mol·L<sup>-1</sup>，则 <i>K</i><sub>sp</sub>(BaC<sub>2</sub>O<sub>4</sub>) = 10<sup>-8</sup>；c 点溶液中 <i>c</i>(C<sub>2</sub>O<sub>4</sub><sup>2-</sup>) = 0.001 / 0.12 mol·L<sup>-1</sup>，则 c 点溶液中 <i>c</i>(Ba<sup>2+</sup>) ≈ <i>K</i><sub>sp</sub>(BaC<sub>2</sub>O<sub>4</sub>) / <i>c</i>(C<sub>2</sub>O<sub>4</sub><sup>2-</sup>) = 10<sup>-8</sup> / (0.001 / 0.12) mol·L<sup>-1</sup> = 1.2 × 10<sup>-6</sup> mol·L<sup>-1</sup>，C 正确。d 点溶液中溶质为等物质的量的 Na<sub>2</sub>C<sub>2</sub>O<sub>4</sub> 和 NaHC<sub>2</sub>O<sub>4</sub>，<i>K</i><sub>h</sub>(C<sub>2</sub>O<sub>4</sub><sup>2-</sup>) = <i>K</i><sub>w</sub> / <i>K</i><sub>a2</sub> = 10<sup>-10</sup>，<i>K</i><sub>h</sub>(HC<sub>2</sub>O<sub>4</sub><sup>-</sup>) = 10<sup>-12</sup>，即 HC<sub>2</sub>O<sub>4</sub><sup>-</sup> 的电离程度远大于 C<sub>2</sub>O<sub>4</sub><sup>2-</sup> 和 HC<sub>2</sub>O<sub>4</sub><sup>-</sup> 的水解程度，则溶液中 <i>c</i>(C<sub>2</sub>O<sub>4</sub><sup>2-</sup>) > <i>c</i>(HC<sub>2</sub>O<sub>4</sub><sup>-</sup>)，D 错误。<br><b>【速解】</b>套用结论！对于相同浓度的离子，离子所带电荷数越多，在电场作用下定向移动时携带的电量就越多，导电能力也就越强，故 C<sub>2</sub>O<sub>4</sub><sup>2-</sup> 的导电能力强于 HC<sub>2</sub>O<sub>4</sub><sup>-</sup>，A 错误。"
+  },
+  {
+    "code": "巩固训练2·第1题",
+    "source": "2025·江西南昌模拟｜书本P038｜深度解析P25",
+    "title": "化学与生活密切相关，以下说法不正确的是",
+    "items": [
+      ["A", "吉州窑出品的木叶盏极具美学观赏及收藏价值，其制备主要原料是铝硅酸盐矿物"],
+      ["B", "井冈山的红米饭、南瓜汤美味又营养，富含人体易消化的糖类物质淀粉及膳食纤维"],
+      ["C", "安福火腿色泽红润，鲜香可口，可适量添加亚硝酸钠防腐，提升风味"],
+      ["D", "永和豆腐口感细腻，豆香醇厚，豆腐的制作应用了胶体聚沉的原理"]
+    ],
+    "correct": "B",
+    "analyze": "木叶盏是一种陶瓷艺术品，其主要原料为铝硅酸盐矿物，A 正确。红米饭、南瓜汤都是富含淀粉的食物，淀粉是一种多糖，是人体主要的能量来源之一，南瓜还含有丰富的膳食纤维，但膳食纤维不能被人体消化，B 错误。亚硝酸钠具有防腐作用，可适量添加亚硝酸钠防腐，提升风味，C 正确。豆浆为胶体，加入石膏、卤水等，可使胶体聚沉，D 正确。<br><b>【速解】</b>结合常识！膳食纤维可促进肠道蠕动等，但由于人体缺乏能够分解膳食纤维的酶，膳食纤维并不能被人体消化吸收，B 错误。"
+  },
+  {
+    "code": "巩固训练2·第2题",
+    "source": "2025·山东济南模拟改编｜书本P038｜深度解析P25",
+    "title": "下列化学用语的表达错误的是",
+    "items": [
+      ["A", "顺丁橡胶的结构简式（见上图 A 项）"],
+      ["B", "葡萄糖的实验式：CH<sub>2</sub>O"],
+      ["C", "CCl<sub>4</sub> 是正四面体形的非极性分子，其电子式（见上图 C 项）"],
+      ["D", "用电子云轮廓图表示 HCl 的 s—p σ 键的形成（见上图 D 项）"]
+    ],
+    "correct": "C",
+    "crop": ["p039.jpg", [0.255, 0.495, 0.942, 0.718]],
+    "analyze": "顺丁橡胶是由 1,3-丁二烯通过加聚反应形成的高分子化合物，结构简式正确，A 正确。实验式是指有机化合物各元素原子的最简整数比，葡萄糖的分子式为 C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>，实验式为 CH<sub>2</sub>O，B 正确。CCl<sub>4</sub> 中心原子的价层电子对数为 4，孤电子对数为 0，其空间结构为正四面体形，属于非极性分子，但其电子式中 Cl 原子周围的孤电子对未全部标出，C 错误。s 电子云轮廓图为球形，p 电子云轮廓图为哑铃形，用电子云轮廓图表示 HCl 的 s—p σ 键的形成正确，D 正确。<br><b>【巧解】</b>套用结论！CCl<sub>4</sub> 中的 Cl 原子满足最外层 8 电子的稳定结构，其周围的电子需要全部画出，C 错误。"
+  },
+  {
+    "code": "巩固训练2·第3题",
+    "source": "新形式·以转化关系图为载体考查 N_A｜高考溯源题（链接2024·辽宁卷T4）｜书本P038｜深度解析P25",
+    "title": "氯及其化合物的转化关系如图所示，<i>N</i><sub>A</sub> 为阿伏加德罗常数的值，下列说法正确的是",
+    "items": [
+      ["A", "11.2 L Cl<sub>2</sub> 中含有的质子数为 17<i>N</i><sub>A</sub>"],
+      ["B", "理论上反应①每消耗 0.2 mol HCl，生成的 Cl<sub>2</sub> 分子数为 0.1<i>N</i><sub>A</sub>"],
+      ["C", "在 0.1 mol·L<sup>-1</sup> 的 Ca(ClO)<sub>2</sub> 溶液中，含有的 ClO<sup>-</sup> 数目小于 0.02<i>N</i><sub>A</sub>"],
+      ["D", "反应②中每有 0.3 mol Cl<sub>2</sub> 参加反应，转移电子数为 0.6<i>N</i><sub>A</sub>"]
+    ],
+    "correct": "B",
+    "crop": ["p039.jpg", [0.415, 0.772, 0.785, 0.836]],
+    "analyze": "题中未明确气体所处的状态，无法计算 Cl<sub>2</sub> 的物质的量，A 错误。由题图可知，反应①为归中反应，HCl 中氯元素的化合价由 -1 升高为 0，Ca(ClO)<sub>2</sub> 中氯元素化合价由 +1 降低为 0，根据得失电子守恒、元素守恒可得：Ca(ClO)<sub>2</sub> + 4HCl === CaCl<sub>2</sub> + 2Cl<sub>2</sub>↑ + 2H<sub>2</sub>O，故理论上每消耗 0.2 mol HCl，生成 0.1 mol Cl<sub>2</sub>，即生成的 Cl<sub>2</sub> 分子数为 0.1<i>N</i><sub>A</sub>，B 正确。题中未给出 Ca(ClO)<sub>2</sub> 溶液的体积，无法计算 ClO<sup>-</sup> 的物质的量，且 ClO<sup>-</sup> 在溶液中会发生水解反应，C 错误。反应②为歧化反应，Cl<sub>2</sub> 中部分氯元素化合价升高发生氧化反应生成 KClO<sub>3</sub>、部分氯元素化合价降低发生还原反应生成 KCl，根据得失电子守恒、元素守恒可得：3Cl<sub>2</sub> + 6KOH === 5KCl + KClO<sub>3</sub> + 3H<sub>2</sub>O（△），故每有 0.3 mol Cl<sub>2</sub> 参加反应，转移 0.5 mol 电子，即 0.5<i>N</i><sub>A</sub> 个电子，D 错误。<br><b>【巧解】</b>口诀法！根据口诀“气体物质非标况”可知，无法根据标准状况下气体摩尔体积计算 Cl<sub>2</sub> 的物质的量，A 错误。根据口诀“浓度体积二缺一”可知，未给出体积，无法计算 ClO<sup>-</sup> 的物质的量，C 错误。<br><b>【易错警示】</b>注意反应②为歧化反应，Cl<sub>2</sub> 既作氧化剂又作还原剂，故不能直接根据 Cl<sub>2</sub> 前的化学计量数判断转移的电子数。"
+  }
+]

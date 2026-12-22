@@ -1,0 +1,315 @@
+[
+  {
+    "code": "双练高考·热考题型3·第1题",
+    "source": "2025·天星原创｜高考基础练P019｜解析P076-P077",
+    "question_type": 5,
+    "title": "（4 分）测量某 CuCl 样品的质量分数：准确称取所制备的氯化亚铜样品 <i>m</i> g，将其置于过量的 FeCl<sub>3</sub> 溶液中，待样品完全溶解后，加入适量稀硫酸，用 <i>a</i> mol·L<sup>-1</sup> 的 K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 标准溶液滴定到终点，消耗 <i>b</i> mL K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 标准溶液，反应中 Cr<sub>2</sub>O<sub>7</sub><sup>2-</sup> 被还原为 Cr<sup>3+</sup>。（已知：Fe<sup>3+</sup> + CuCl === Cu<sup>2+</sup> + Fe<sup>2+</sup> + Cl<sup>-</sup>；上述条件下 Cr<sub>2</sub>O<sub>7</sub><sup>2-</sup> 与 Cl<sup>-</sup> 不反应；相对原子质量：Cl—35.5，Cu—64）<br>（1）样品中 CuCl 的质量分数表达式 <i>w</i> = <u>　　　　</u>（用含 <i>a</i>、<i>b</i>、<i>m</i> 的代数式表示）。<br>（2）下列因素引起测定结果 <i>w</i> 偏高的是<u>　　　　</u>（填标号）。<br>①配制 K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 标准溶液时，烧杯中的溶液有少量溅出<br>②在接近滴定终点时，用少量蒸馏水冲洗锥形瓶的内壁<br>③滴定终点读取滴定管刻度时，俯视 K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 标准溶液液面<br>④滴定前滴定管尖嘴处有气泡，滴定后气泡消失",
+    "items": [],
+    "correct": "（1）59.7<i>ab</i>/<i>m</i> %（2 分）<br>（2）①④（2 分）",
+    "analyze": "【命题立意】测定样品中氯化亚铜的质量分数及误差分析。<br>【解题思路】（1）第一步分析试题特点：由题干信息可得相关反应方程式：Fe<sup>3+</sup> + CuCl === Cu<sup>2+</sup> + Fe<sup>2+</sup> + Cl<sup>-</sup>；6Fe<sup>2+</sup> + Cr<sub>2</sub>O<sub>7</sub><sup>2-</sup> + 14H<sup>+</sup> === 2Cr<sup>3+</sup> + 6Fe<sup>3+</sup> + 7H<sub>2</sub>O。<br>第二步得出关系式：根据原子守恒与得失电子守恒建立已知物质、中间物质和所求物质之间的关系：6CuCl ~ 6Fe<sup>2+</sup> ~ K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>。<br>第三步代入数据计算：<i>n</i>(CuCl) = 6 × <i>a</i> mol·L<sup>-1</sup> × <i>b</i> × 10<sup>-3</sup> L = 6<i>ab</i> × 10<sup>-3</sup> mol；则样品中 CuCl 的质量分数表达式 <i>w</i> = (6<i>ab</i> × 10<sup>-3</sup> mol × 99.5 g·mol<sup>-1</sup>) / (<i>m</i> g) × 100% = (59.7<i>ab</i> / <i>m</i>)%。<br>（2）利用（1）中的 <i>w</i> = (59.7<i>ab</i> / <i>m</i>)% 进行判断：①配制 K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 标准溶液时，烧杯中的溶液有少量溅出，导致配制的 K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 标准溶液浓度偏小，<i>b</i> 偏大，故 <i>w</i> 偏高；②在接近滴定终点时，用少量蒸馏水冲洗锥形瓶的内壁，不影响 K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 标准溶液的用量，对 <i>w</i> 无影响；③滴定终点读取滴定管刻度时，俯视 K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 标准溶液液面，导致对消耗的 K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 标准溶液体积读数偏小，<i>b</i> 偏小，故 <i>w</i> 偏低；④滴定前滴定管尖嘴处有气泡，滴定后气泡消失，读取的 K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 标准溶液体积为实际消耗体积 + 气泡体积，<i>b</i> 偏大，故 <i>w</i> 偏高，①④符合题意。"
+  },
+  {
+    "code": "双练高考·热考题型3·第2题",
+    "source": "2024·河北唐山摸底｜高考基础练P019｜解析P077",
+    "question_type": 5,
+    "title": "（2 分）某实验小组利用硫渣与氯气反应制备四氯化锡，用碘量法测定四氯化锡粗产品（含有 AsCl<sub>3</sub> 杂质，摩尔质量为 181.5 g·mol<sup>-1</sup>）的纯度：取 10.00 g 四氯化锡粗产品溶于水，向所得溶液中加入 20.00 mL 0.100 mol·L<sup>-1</sup> I<sub>2</sub> 标准溶液，再加入少量的淀粉溶液；用 1.00×10<sup>-3</sup> mol·L<sup>-1</sup> 的 Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 标准溶液滴定过量的 I<sub>2</sub>。达到滴定终点时消耗 20.00 mL Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 标准溶液。测定过程中发生的相关反应：①AsCl<sub>3</sub> + 3H<sub>2</sub>O === H<sub>3</sub>AsO<sub>3</sub> + 3HCl；②H<sub>3</sub>AsO<sub>3</sub> + I<sub>2</sub> + H<sub>2</sub>O === H<sub>3</sub>AsO<sub>4</sub> + 2HI；③2Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> + I<sub>2</sub> === Na<sub>2</sub>S<sub>4</sub>O<sub>6</sub> + 2NaI。则该粗产品中 SnCl<sub>4</sub> 的质量分数为<u>　　　　</u>%（结果保留三位有效数字）。",
+    "items": [],
+    "correct": "96.4（2 分）",
+    "analyze": "【命题立意】考查四氯化锡粗产品的纯度测定。<br>【解题思路】根据题给各步反应的化学方程式及原子守恒，建立已知物质与所求物质之间的关系：AsCl<sub>3</sub> ~ H<sub>3</sub>AsO<sub>3</sub> ~ I<sub>2</sub>，2Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> ~ I<sub>2</sub>。<br>与 Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 标准溶液反应的过量的 I<sub>2</sub> 的物质的量 <i>n</i>(I<sub>2</sub>)<sub>1</sub> = (1/2)<i>n</i>(Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>) = (1/2) × 1.00×10<sup>-3</sup> mol·L<sup>-1</sup> × 20.00×10<sup>-3</sup> L = 1×10<sup>-5</sup> mol，则与 H<sub>3</sub>AsO<sub>3</sub> 反应的 I<sub>2</sub> 的物质的量 <i>n</i>(I<sub>2</sub>)<sub>2</sub> = <i>n</i>(I<sub>2</sub>) - <i>n</i>(I<sub>2</sub>)<sub>1</sub> = 0.100 mol·L<sup>-1</sup> × 20.00×10<sup>-3</sup> L - 1×10<sup>-5</sup> mol = 1.99×10<sup>-3</sup> mol，<i>n</i>(AsCl<sub>3</sub>) = <i>n</i>(I<sub>2</sub>)<sub>2</sub> = 1.99×10<sup>-3</sup> mol。<br>产品中 SnCl<sub>4</sub> 的质量分数为 [(10.00 g - 1.99×10<sup>-3</sup> mol × 181.5 g·mol<sup>-1</sup>) / 10.00 g] × 100% ≈ 96.4%。"
+  },
+  {
+    "code": "双练高考·热考题型3·第3题",
+    "source": "2023·全国乙卷·28节选｜高考基础练P019｜解析P077",
+    "question_type": 5,
+    "title": "（4 分）在 N<sub>2</sub> 气氛中，FeSO<sub>4</sub>·7H<sub>2</sub>O 的脱水热分解过程如图所示：<br>根据上述实验结果，可知 <i>x</i> = <u>　　　　</u>，<i>y</i> = <u>　　　　</u>。",
+    "items": [],
+    "correct": "4（2 分）　1（2 分）",
+    "analyze": "【命题立意】考查 FeSO<sub>4</sub>·7H<sub>2</sub>O 的热重曲线分析。<br>【解题思路】由图可知，FeSO<sub>4</sub>·7H<sub>2</sub>O → FeSO<sub>4</sub> 即 7 个结晶水完全失去时失重比为 45.3%，则失重比为 19.4% 时，失去的结晶水数目为 (19.4% × 7) / 45.3% = 3，故 <i>x</i> = 7 - 3 = 4；同理可推出 <i>y</i> = 7 - (38.8% × 7) / 45.3% = 1。",
+    "crop": ["p180.jpg", [0.565, 0.228, 0.920, 0.408]]
+  },
+  {
+    "code": "双练高考·热考题型3·第3-1题",
+    "source": "2025·安徽合肥考试｜高考基础练P019｜解析P077",
+    "question_type": 5,
+    "title": "【拓展变式·变载体：由 FeSO<sub>4</sub>·7H<sub>2</sub>O 的热重曲线变为 CoC<sub>2</sub>O<sub>4</sub>·2H<sub>2</sub>O 的热重曲线】（4 分）中国科学技术大学某课题组以 Pd 掺杂的 Co<sub>3</sub>O<sub>4</sub> 原子层为原型，在温和条件下，通过 CO<sub>2</sub> 光还原合成乙酸，获得选择性近 100% 的好成绩。草酸钴是制备钴的氧化物的重要原料，18.3 g CoC<sub>2</sub>O<sub>4</sub>·2H<sub>2</sub>O 在空气中受热时固体质量随温度变化的曲线如图所示。已知：b 点对应的固体产物的化学式为 Co<sub>3</sub>O<sub>4</sub>；Co 的相对原子质量为 59（C—12，O—16，H—1）。<br>（1）a 点对应的固体产物是<u>　　　　</u>（填化学式）。<br>（2）bc 段发生反应的化学方程式为<u>　　　　　　　　　　　　</u>。",
+    "items": [],
+    "correct": "（1）CoC<sub>2</sub>O<sub>4</sub>（2 分）<br>（2）2Co<sub>3</sub>O<sub>4</sub> ===（400~1000 ℃）6CoO + O<sub>2</sub>↑（2 分）",
+    "analyze": "【命题立意】考查 CoC<sub>2</sub>O<sub>4</sub>·2H<sub>2</sub>O 的热重曲线分析。<br>【解题思路】18.3 g CoC<sub>2</sub>O<sub>4</sub>·2H<sub>2</sub>O 的物质的量为 0.1 mol。<br>（1）a 点时，固体质量减少 18.3 g - 14.7 g = 3.6 g，此时减少 H<sub>2</sub>O 的物质的量为 0.2 mol，则 a 点对应的固体产物的化学式为 CoC<sub>2</sub>O<sub>4</sub>。<br>（2）由题意知，b 点对应的固体产物为 Co<sub>3</sub>O<sub>4</sub>；c 点时残留的固体质量为 7.5 g，根据元素守恒可知，固体产物中 Co 元素质量为 5.9 g，则 c 点对应的固体产物中 O 元素质量为 7.5 g - 5.9 g = 1.6 g，即含有 0.1 mol O，则 c 点对应的固体产物的化学式为 CoO，故 bc 段发生反应的化学方程式为 2Co<sub>3</sub>O<sub>4</sub> ===（400~1000 ℃）6CoO + O<sub>2</sub>↑。",
+    "crop": ["p180.jpg", [0.565, 0.700, 0.895, 0.878]],
+    "analyze_crops": [
+      ["p400.jpg", [0.028, 0.640, 0.482, 0.824]]
+    ]
+  },
+  {
+    "code": "双练高考·专题二综合·第1题",
+    "source": "2025·江西南昌摸底｜高考基础练P020｜解析P077",
+    "question_type": 1,
+    "title": "设 <i>N</i><sub>A</sub> 为阿伏加德罗常数的值（相对原子质量：H—1，O—16）。下列叙述错误的是（　　）",
+    "items": [
+      ["A", "1 mol CaH<sub>2</sub> 固体含有的离子数目为 3<i>N</i><sub>A</sub>"],
+      ["B", "1 mol CH<sub>3</sub>Cl 的中心原子的孤电子对数为 3<i>N</i><sub>A</sub>"],
+      ["C", "20 g 的 D<sub>2</sub>O 中所含质子数目和中子数目均为 10<i>N</i><sub>A</sub>"],
+      ["D", "常温下，1 L pH = 9 的 CH<sub>3</sub>COONa 溶液中，水电离出的 OH<sup>-</sup> 数目为 10<sup>-5</sup><i>N</i><sub>A</sub>"]
+    ],
+    "correct": "B",
+    "analyze": "【考查点】阿伏加德罗常数的应用。<br>1 个 CaH<sub>2</sub> 中含 1 个 Ca<sup>2+</sup>、2 个 H<sup>-</sup>，则 1 mol CaH<sub>2</sub> 固体含有的离子数目为 3<i>N</i><sub>A</sub>，A 项正确；<br>CH<sub>3</sub>Cl 的中心原子 C 的孤电子对数为 (1/2) × (4 - 3×1 - 1) = 0，B 项错误；<br>1 个 D（<sup>2</sup><sub>1</sub>H）含 1 个质子、1 个中子，1 个 D<sub>2</sub>O 中质子数和中子数均为 10，20 g（1 mol）D<sub>2</sub>O 所含质子数和中子数均为 10<i>N</i><sub>A</sub>，C 项正确；<br>常温下，1 L pH = 9 的 CH<sub>3</sub>COONa 溶液中，水电离出的 OH<sup>-</sup> 的数目为 10<sup>-5</sup> mol·L<sup>-1</sup> × 1 L × <i>N</i><sub>A</sub> mol<sup>-1</sup> = 10<sup>-5</sup><i>N</i><sub>A</sub>，D 项正确。"
+  },
+  {
+    "code": "双练高考·专题二综合·第2题",
+    "source": "2025·四川巴中考试｜高考基础练P020｜解析P077",
+    "question_type": 1,
+    "title": "已知反应：2Al + NO<sub>2</sub><sup>-</sup> + OH<sup>-</sup> + 5H<sub>2</sub>O === NH<sub>3</sub>↑ + 2[Al(OH)<sub>4</sub>]<sup>-</sup>，<i>N</i><sub>A</sub> 为阿伏加德罗常数的值，若消耗 1 mol NO<sub>2</sub><sup>-</sup>，则下列叙述错误的是（　　）",
+    "items": [
+      ["A", "转移电子数为 6<i>N</i><sub>A</sub>"],
+      ["B", "还原产物微粒数为 <i>N</i><sub>A</sub>"],
+      ["C", "含 N 微粒中 N 原子均采取 sp<sup>3</sup> 杂化"],
+      ["D", "2 mol [Al(OH)<sub>4</sub>]<sup>-</sup> 中 σ 键的数目为 16<i>N</i><sub>A</sub>"]
+    ],
+    "correct": "C",
+    "analyze": "【考查点】结合化学反应考查阿伏加德罗常数的应用。<br>NO<sub>2</sub><sup>-</sup> 中氮元素化合价为 +3，NH<sub>3</sub> 中氮元素化合价为 -3，则消耗 1 mol NO<sub>2</sub><sup>-</sup> 转移电子数为 6<i>N</i><sub>A</sub>，A 项正确；<br>该反应中氮元素化合价降低，还原产物为 NH<sub>3</sub>，消耗 1 mol NO<sub>2</sub><sup>-</sup> 生成 1 mol NH<sub>3</sub>，即还原产物微粒数为 <i>N</i><sub>A</sub>，B 项正确；<br>NO<sub>2</sub><sup>-</sup> 的中心原子 N 的价层电子对数为 2 + (1/2) × (5 + 1 - 2×2) = 3，N 原子采取 sp<sup>2</sup> 杂化，NH<sub>3</sub> 的中心原子 N 的价层电子对数为 4，N 原子采取 sp<sup>3</sup> 杂化，C 项错误；<br>[Al(OH)<sub>4</sub>]<sup>-</sup> 中 O、H 之间存在 4 个共价单键，Al 与 O 之间存在 4 个共价单键（其中 1 个是配位键），2 mol [Al(OH)<sub>4</sub>]<sup>-</sup> 中 σ 键的数目为 16<i>N</i><sub>A</sub>，D 项正确。"
+  },
+  {
+    "code": "双练高考·专题二综合·第3题",
+    "source": "2024·福建卷·6｜高考基础练P020｜解析P077",
+    "question_type": 1,
+    "title": "我国科学家预测了稳定的氮单质分子 N<sub>8</sub>（结构如图）。设 <i>N</i><sub>A</sub> 为阿伏加德罗常数的值（相对原子质量：N—14）。下列说法错误的是（　　）",
+    "items": [
+      ["A", "1.0 mol N<sub>8</sub> 的 σ 键电子数为 16<i>N</i><sub>A</sub>"],
+      ["B", "1.0 mol N<sub>8</sub> 的（价层）孤电子对数为 7<i>N</i><sub>A</sub>"],
+      ["C", "1.0 mol N<sub>8</sub> 的 sp<sup>2</sup> 杂化 N 原子数为 6<i>N</i><sub>A</sub>"],
+      ["D", "112.0 g N<sub>8</sub> 完全分解，产生的 N<sub>2</sub> 分子数为 4<i>N</i><sub>A</sub>"]
+    ],
+    "correct": "B",
+    "analyze": "【考查点】结合 N<sub>8</sub> 结构考查阿伏加德罗常数的应用。<br>由 N<sub>8</sub> 分子结构可知，其中每 2 个 N 之间均存在 1 个 σ 键，则 1 个 N<sub>8</sub> 分子中共有 8 个 σ 键（16 个 σ 键电子），A 项正确；<br>该分子为平面结构，2、3、4、5、6、8 号 N 原子的价层各有 1 个孤电子对（7 号 N 原子的 1 对电子参与形成大 π 键，1 号 N 原子未参与杂化的 p 轨道中的 1 对电子参与形成大 π 键），故 1 个 N<sub>8</sub> 分子中孤电子对数为 6，B 项错误；<br>除形成氮氮三键的 2 个 N（7、8 号）为 sp 杂化外，其他 6 个 N 均为 sp<sup>2</sup> 杂化，C 项正确；<br>N<sub>8</sub> → 4N<sub>2</sub>，<i>n</i>(N<sub>8</sub>) = 112 g / (112 g·mol<sup>-1</sup>) = 1 mol，故 112 g（1 mol）N<sub>8</sub> 完全分解生成 4 mol N<sub>2</sub>，D 项正确。",
+    "crop": ["p181.jpg", [0.185, 0.560, 0.390, 0.640]],
+    "analyze_crops": [
+      ["p400.jpg", [0.515, 0.308, 0.928, 0.415]]
+    ]
+  },
+  {
+    "code": "双练高考·专题二综合·第4题",
+    "source": "2025·云南调研｜高考基础练P020｜解析P077",
+    "question_type": 1,
+    "title": "制备 Cu<sub>2</sub>O 的离子方程式为 4Cu<sup>2+</sup> + 8OH<sup>-</sup> + N<sub>2</sub>H<sub>4</sub> === 2Cu<sub>2</sub>O↓ + N<sub>2</sub>↑ + 6H<sub>2</sub>O，设 <i>N</i><sub>A</sub> 为阿伏加德罗常数的值（相对原子质量：O—16，Cu—64），下列说法正确的是（　　）",
+    "items": [
+      ["A", "1 L 0.1 mol·L<sup>-1</sup> 的 CuSO<sub>4</sub> 溶液中 Cu<sup>2+</sup> 数目为 0.1<i>N</i><sub>A</sub>"],
+      ["B", "标准状况下，22.4 L N<sub>2</sub> 所含 π 键数为 2<i>N</i><sub>A</sub>"],
+      ["C", "生成 1.44 g Cu<sub>2</sub>O 转移电子数为 0.01<i>N</i><sub>A</sub>"],
+      ["D", "1 mol N<sub>2</sub>H<sub>4</sub> 所含质子数为 14<i>N</i><sub>A</sub>"]
+    ],
+    "correct": "B",
+    "analyze": "【考查点】结合 Cu<sub>2</sub>O 的制备反应考查阿伏加德罗常数的应用。<br>CuSO<sub>4</sub> 溶液中 Cu<sup>2+</sup> 会发生水解，故 1 L 0.1 mol·L<sup>-1</sup> 的 CuSO<sub>4</sub> 溶液中 Cu<sup>2+</sup> 数目少于 0.1<i>N</i><sub>A</sub>，A 项错误；<br>N<sub>2</sub> 中含有氮氮三键，1 个氮氮三键中有 1 个 σ 键，2 个 π 键，标准状况下，22.4 L N<sub>2</sub> 为 1 mol，所含 π 键数为 2<i>N</i><sub>A</sub>，B 项正确；<br>该反应中生成 2 mol Cu<sub>2</sub>O 转移 4 mol 电子，则生成 1.44 g（0.01 mol）Cu<sub>2</sub>O 转移 0.02 mol 电子，故 C 项错误；<br>1 mol N<sub>2</sub>H<sub>4</sub> 所含质子数为 18<i>N</i><sub>A</sub>，D 项错误。"
+  },
+  {
+    "code": "双练高考·专题二综合·第5题",
+    "source": "2024·四川成都部分学校考试｜高考基础练P020｜解析P077",
+    "question_type": 1,
+    "title": "如图所示，气缸的总体积一定，内部被活塞隔成 Ⅰ、Ⅱ 两部分，活塞可以自由移动，也可以固定。25 ℃ 时向 Ⅰ 中充入 8 g SO<sub>2</sub>，Ⅱ 中充入 8 g O<sub>2</sub>（相对原子质量：O—16，S—32），则下列说法正确的是（　　）",
+    "items": [
+      ["A", "当活塞不再移动时，Ⅰ、Ⅱ 两部分体积比为 1∶2"],
+      ["B", "当活塞不再移动时，Ⅰ、Ⅱ 两部分密度比为 1∶1"],
+      ["C", "若活塞固定在气缸中间，则 Ⅰ、Ⅱ 两部分压强比为 1∶1"],
+      ["D", "若活塞固定在气缸中间，则 Ⅰ、Ⅱ 两部分原子数比为 2∶1"]
+    ],
+    "correct": "A",
+    "analyze": "【考查点】阿伏加德罗定律的应用。<br>【解题关键】Ⅰ 中 <i>n</i>(SO<sub>2</sub>) = 8 g / (64 g·mol<sup>-1</sup>) = 1/8 mol，Ⅱ 中 <i>n</i>(O<sub>2</sub>) = 8 g / (32 g·mol<sup>-1</sup>) = 1/4 mol，结合 <i>pV</i> = <i>nRT</i> 进行分析。<br>当活塞不再移动时，Ⅰ、Ⅱ 两部分压强相同，在同温同压条件下，气体的体积之比等于物质的量之比，故当活塞不再移动时，Ⅰ、Ⅱ 两部分体积比 <i>V</i>(SO<sub>2</sub>)∶<i>V</i>(O<sub>2</sub>) = 1∶2，A 项正确；<br>当活塞不再移动时，Ⅰ、Ⅱ 两部分压强相同，同温同压条件下，气体密度之比等于相对分子质量之比，则 <i>ρ</i>(SO<sub>2</sub>)∶<i>ρ</i>(O<sub>2</sub>) = 64∶32 = 2∶1，B 项错误；<br>若活塞固定在气缸中间，则 Ⅰ、Ⅱ 体积相同，同温同容条件下，气体的压强之比等于物质的量之比，即 <i>p</i>(SO<sub>2</sub>)∶<i>p</i>(O<sub>2</sub>) = 1∶2，C 项错误；<br>1 个 SO<sub>2</sub> 分子中含有 3 个原子，1 个 O<sub>2</sub> 分子中含有 2 个原子，Ⅰ、Ⅱ 两部分原子个数比为 <i>N</i>(SO<sub>2</sub>)∶<i>N</i>(O<sub>2</sub>) = (1/8 mol × 3)∶(1/4 mol × 2) = 3∶4，D 项错误。",
+    "crop": ["p181.jpg", [0.675, 0.220, 0.818, 0.268]]
+  },
+  {
+    "code": "双练高考·专题二综合·第6题",
+    "source": "2025·湖北武汉江汉区摸底｜高考基础练P020｜解析P078",
+    "question_type": 1,
+    "title": "甲硅烷（SiH<sub>4</sub>）是一种无色的气体，其分子结构类似于甲烷。其制备原理如图。下列说法正确的是（　　）",
+    "items": [
+      ["A", "1 mol SiO<sub>2</sub> 中含有 Si—O 键的数目为 2<i>N</i><sub>A</sub>"],
+      ["B", "生成 0.5 mol Mg<sub>2</sub>Si 转移的电子数为 4<i>N</i><sub>A</sub>"],
+      ["C", "0.1 mol·L<sup>-1</sup> HCl 溶液中 H<sup>+</sup> 数目为 0.1<i>N</i><sub>A</sub>"],
+      ["D", "甲硅烷的稳定性强于甲烷"]
+    ],
+    "correct": "B",
+    "analyze": "【考查点】以甲硅烷的制备原理为载体考查阿伏加德罗常数的应用。<br>SiO<sub>2</sub> 中每个 Si 原子与 4 个 O 原子相连，所以 1 mol SiO<sub>2</sub> 中含有 4<i>N</i><sub>A</sub> 个 Si—O 键，A 项错误；<br>由 SiO<sub>2</sub> + 4Mg ===（高温）Mg<sub>2</sub>Si + 2MgO 可知，生成 0.5 mol Mg<sub>2</sub>Si 转移的电子数为 4<i>N</i><sub>A</sub>，B 项正确；<br>溶液体积未知，无法计算溶液中 H<sup>+</sup> 的数目，C 项错误；<br>C 的非金属性强于 Si，所以 C—H 键比 Si—H 键稳定，甲烷比甲硅烷稳定，D 项错误。",
+    "crop": ["p181.jpg", [0.625, 0.453, 0.870, 0.493]]
+  },
+  {
+    "code": "双练高考·专题二综合·第7题",
+    "source": "2024·重庆渝北中学质检｜高考基础练P020｜解析P078",
+    "question_type": 1,
+    "title": "如图是某同学用 500 mL 容量瓶配制 0.10 mol·L<sup>-1</sup> NaOH 溶液的过程：该同学的错误步骤有（　　）",
+    "items": [
+      ["A", "1 处"],
+      ["B", "2 处"],
+      ["C", "3 处"],
+      ["D", "4 处"]
+    ],
+    "correct": "B",
+    "analyze": "【考查点】一定物质的量浓度 NaOH 溶液的配制。<br>第①步：不能把 NaOH 固体放在称量纸上称量，应放在小烧杯中称量；第⑤步：定容时应平视刻度线。错误有 2 处，选 B。",
+    "crop": ["p181.jpg", [0.545, 0.663, 0.948, 0.888]]
+  },
+  {
+    "code": "双练高考·专题二综合·第8题",
+    "source": "2024·安徽卷·6｜高考基础练P021｜解析P078",
+    "question_type": 1,
+    "title": "【新题型·阅读材料题】地球上的生物氮循环涉及多种含氮物质，转化关系之一如图所示（X、Y 均为氮氧化物），羟胺（NH<sub>2</sub>OH）以中间产物的形式参与循环。常温常压下，羟胺易潮解，水溶液呈碱性，与盐酸反应的产物盐酸羟胺（[NH<sub>3</sub>OH]Cl）广泛用于药品、香料等的合成。<br>已知 25 ℃ 时，<i>K</i><sub>a</sub>(HNO<sub>2</sub>) = 7.2×10<sup>-4</sup>，<i>K</i><sub>b</sub>(NH<sub>3</sub>·H<sub>2</sub>O) = 1.8×10<sup>-5</sup>，<i>K</i><sub>b</sub>(NH<sub>2</sub>OH) = 8.7×10<sup>-9</sup>。（相对原子质量：H—1，N—14，O—16）<br><i>N</i><sub>A</sub> 是阿伏加德罗常数的值。下列说法正确的是（　　）",
+    "items": [
+      ["A", "标准状况下，2.24 L X 和 Y 混合气体中氧原子数为 0.1<i>N</i><sub>A</sub>"],
+      ["B", "1 L 0.1 mol·L<sup>-1</sup> NaNO<sub>2</sub> 溶液中 Na<sup>+</sup> 和 NO<sub>2</sub><sup>-</sup> 数均为 0.1<i>N</i><sub>A</sub>"],
+      ["C", "3.3 g NH<sub>2</sub>OH 完全转化为 NO<sub>2</sub><sup>-</sup> 时，转移的电子数为 0.6<i>N</i><sub>A</sub>"],
+      ["D", "2.8 g N<sub>2</sub> 中含有的价电子总数为 0.6<i>N</i><sub>A</sub>"]
+    ],
+    "correct": "A",
+    "analyze": "【考查点】阿伏加德罗常数的应用。<br>NO<sub>2</sub><sup>-</sup> 中 N 为 +3 价，X、Y 均为氮氧化物，由题图可知，NO<sub>2</sub><sup>-</sup> 经三步还原转化为 N<sub>2</sub>，则 X 为 NO，Y 为 N<sub>2</sub>O，标准状况下 2.24 L NO 和 N<sub>2</sub>O 混合气体的物质的量为 0.1 mol，故氧原子数为 0.1<i>N</i><sub>A</sub>，A 项正确；<br>由 HNO<sub>2</sub> 的电离常数知，HNO<sub>2</sub> 为弱酸，1 L 0.1 mol·L<sup>-1</sup> NaNO<sub>2</sub> 溶液中，由于 NO<sub>2</sub><sup>-</sup> 发生水解，故 NO<sub>2</sub><sup>-</sup> 数小于 0.1<i>N</i><sub>A</sub>，B 项错误；<br>NH<sub>2</sub>OH 转化为 NO<sub>2</sub><sup>-</sup> 时，N 由 -1 价升高为 +3 价，3.3 g NH<sub>2</sub>OH 的物质的量为 0.1 mol，完全转化为 NO<sub>2</sub><sup>-</sup> 时，转移的电子数为 0.4<i>N</i><sub>A</sub>，C 项错误；<br>1 个 N<sub>2</sub> 分子中含有 10 个价电子，2.8 g N<sub>2</sub> 的物质的量为 0.1 mol，含有的价电子数为 <i>N</i><sub>A</sub>，D 项错误。",
+    "crop": ["p182.jpg", [0.065, 0.305, 0.460, 0.448]]
+  },
+  {
+    "code": "双练高考·专题二综合·第9题",
+    "source": "2024·安徽卷·7｜高考基础练P021｜解析P078",
+    "question_type": 1,
+    "title": "【新题型·阅读材料题】地球上的生物氮循环涉及多种含氮物质，转化关系之一如图所示（X、Y 均为氮氧化物），羟胺（NH<sub>2</sub>OH）以中间产物的形式参与循环。常温常压下，羟胺易潮解，水溶液呈碱性，与盐酸反应的产物盐酸羟胺（[NH<sub>3</sub>OH]Cl）广泛用于药品、香料等的合成。<br>已知 25 ℃ 时，<i>K</i><sub>a</sub>(HNO<sub>2</sub>) = 7.2×10<sup>-4</sup>，<i>K</i><sub>b</sub>(NH<sub>3</sub>·H<sub>2</sub>O) = 1.8×10<sup>-5</sup>，<i>K</i><sub>b</sub>(NH<sub>2</sub>OH) = 8.7×10<sup>-9</sup>。<br>下列有关物质结构或性质的比较中，正确的是（　　）",
+    "items": [
+      ["A", "键角：NH<sub>3</sub> &gt; NO<sub>3</sub><sup>-</sup>"],
+      ["B", "熔点：NH<sub>2</sub>OH &gt; [NH<sub>3</sub>OH]Cl"],
+      ["C", "25 ℃ 同浓度水溶液的 pH：[NH<sub>3</sub>OH]Cl &gt; NH<sub>4</sub>Cl"],
+      ["D", "羟胺分子间氢键的强弱：O—H···O &gt; N—H···N"]
+    ],
+    "correct": "D",
+    "analyze": "【考查点】含氮物质结构或性质的比较。<br>NH<sub>3</sub> 中 N 为 sp<sup>3</sup> 杂化，NO<sub>3</sub><sup>-</sup> 中 N 为 sp<sup>2</sup> 杂化，则键角：NH<sub>3</sub> &lt; NO<sub>3</sub><sup>-</sup>，A 项错误；<br>NH<sub>2</sub>OH 为分子晶体，[NH<sub>3</sub>OH]Cl 为离子晶体，则熔点：NH<sub>2</sub>OH &lt; [NH<sub>3</sub>OH]Cl，B 项错误；<br>由题可知，NH<sub>2</sub>OH 的碱性比 NH<sub>3</sub>·H<sub>2</sub>O 弱，根据“越弱越水解”，知 [NH<sub>3</sub>OH]<sup>+</sup> 的水解程度大于 NH<sub>4</sub><sup>+</sup> 的水解程度，且二者水解均使溶液显酸性，则同浓度水溶液的 pH：[NH<sub>3</sub>OH]Cl &lt; NH<sub>4</sub>Cl，C 项错误；<br>O 的电负性大于 N，则 O 与 H 的结合能力更强，故羟胺分子间氢键的强弱：O—H···O &gt; N—H···N，D 项正确。",
+    "crop": ["p182.jpg", [0.065, 0.305, 0.460, 0.448]]
+  },
+  {
+    "code": "双练高考·专题二综合·第10题",
+    "source": "2025·贵州贵阳摸底｜高考基础练P021｜解析P078",
+    "question_type": 5,
+    "title": "（14 分）一水硫酸四氨合铜晶体（[Cu(NH<sub>3</sub>)<sub>4</sub>]SO<sub>4</sub>·H<sub>2</sub>O）是安全、高效的广谱杀菌剂。某化学兴趣小组在实验室制备一水硫酸四氨合铜晶体并对其含氨量进行探究。（相对原子质量：H—1，N—14，O—16，S—32，Cu—64）<br>Ⅰ. 配制 240 mL 0.10 mol·L<sup>-1</sup> 的 CuSO<sub>4</sub> 溶液<br>（1）计算所需胆矾（CuSO<sub>4</sub>·5H<sub>2</sub>O）的质量为<u>　　　　</u> g；配制该溶液需要使用的玻璃仪器除烧杯、量筒、玻璃棒、胶头滴管外，还有<u>　　　　　　</u>。<br>（2）下列实验操作会导致所配溶液浓度偏高的是<u>　　　　</u>（填序号）。<br>a. 称取已失去部分结晶水的晶体<br>b. 未用蒸馏水洗涤烧杯和玻璃棒<br>c. 定容时俯视刻度线<br>d. 摇匀后液面低于刻度线，继续滴加蒸馏水<br>Ⅱ. 制备 [Cu(NH<sub>3</sub>)<sub>4</sub>]SO<sub>4</sub>·H<sub>2</sub>O（过程如图 1 所示）<br>（3）步骤①中生成蓝色沉淀的离子方程式为<u>　　　　　　　　　　　　</u>。<br>（4）步骤③中加入 95% 乙醇的目的是<u>　　　　　　　　　　　　</u>。<br>Ⅲ. 样品中含氨量的测定<br>准确称取 <i>m</i> g 晶体，加适量水溶解，注入如图 2 所示的三颈烧瓶中，然后逐滴加入足量 10% NaOH 溶液，加热，通入水蒸气，并用蒸馏水冲洗导管内壁，用 <i>V</i><sub>1</sub> mL 0.500 0 mol·L<sup>-1</sup> 的盐酸标准溶液完全吸收。取下锥形瓶，用 0.500 0 mol·L<sup>-1</sup> NaOH 标准溶液滴定过剩的 HCl，到终点时消耗 <i>V</i><sub>2</sub> mL NaOH 溶液。<br>（5）通入水蒸气的作用是<u>　　　　　　　　　　　　</u>。<br>（6）样品中氨的质量分数表达式为<u>　　　　　　　　　　</u>（用含 <i>m</i>、<i>V</i><sub>1</sub>、<i>V</i><sub>2</sub> 代数式表示）。",
+    "items": [],
+    "correct": "（每空 2 分）<br>（1）6.25　250 mL 容量瓶<br>（2）ac<br>（3）Cu<sup>2+</sup> + 2NH<sub>3</sub>·H<sub>2</sub>O === Cu(OH)<sub>2</sub>↓ + 2NH<sub>4</sub><sup>+</sup><br>（4）可降低溶剂的极性，利于晶体的析出<br>（5）将三颈烧瓶内的氨气全部吹出进入锥形瓶中<br>（6）[17 × 0.5(<i>V</i><sub>1</sub> - <i>V</i><sub>2</sub>) × 10<sup>-3</sup> / <i>m</i>] × 100%",
+    "analyze": "【命题立意】一水硫酸四氨合铜晶体的制备及含氨量的测定。<br>【解题思路】（1）配制 240 mL 0.10 mol·L<sup>-1</sup> 的 CuSO<sub>4</sub> 溶液，应选择 250 mL 容量瓶，则 <i>n</i>(CuSO<sub>4</sub>) = 250 mL × (1 L / 1 000 mL) × 0.10 mol·L<sup>-1</sup> = 0.025 mol，所需胆矾（CuSO<sub>4</sub>·5H<sub>2</sub>O）的质量为 0.025 mol × 250 g·mol<sup>-1</sup> = 6.25 g；配制该溶液需要使用的玻璃仪器除烧杯、量筒、玻璃棒、胶头滴管外，还有 250 mL 容量瓶。<br>（2）称取已失去部分结晶水的晶体，则样品中 CuSO<sub>4</sub> 的含量偏大，所配溶液的浓度偏高，a 正确；未用蒸馏水洗涤烧杯和玻璃棒，则 CuSO<sub>4</sub> 的含量偏小，所配溶液的浓度偏低，b 错误；定容时俯视刻度线，则定容时实际的溶液体积偏小，所配溶液的浓度偏高，c 正确；摇匀后液面低于刻度线，为正常现象，继续滴加蒸馏水，则溶液体积偏大，所配溶液的浓度偏低，d 错误。<br>（3）步骤①中 CuSO<sub>4</sub> 和 NH<sub>3</sub>·H<sub>2</sub>O 反应生成 Cu(OH)<sub>2</sub> 沉淀和硫酸铵，离子方程式为 Cu<sup>2+</sup> + 2NH<sub>3</sub>·H<sub>2</sub>O === Cu(OH)<sub>2</sub>↓ + 2NH<sub>4</sub><sup>+</sup>。<br>（4）步骤③中加入 95% 乙醇可降低溶剂的极性，使 [Cu(NH<sub>3</sub>)<sub>4</sub>]SO<sub>4</sub>·H<sub>2</sub>O 的溶解度减小，利于晶体的析出。<br>（5）通入水蒸气的作用是将三颈烧瓶内的氨气全部吹出进入锥形瓶中。<br>（6）消耗 NaOH 的物质的量为 0.500 0 mol·L<sup>-1</sup> × <i>V</i><sub>2</sub> × 10<sup>-3</sup> L = 0.5<i>V</i><sub>2</sub> × 10<sup>-3</sup> mol，则与 NaOH 反应的 HCl 的物质的量为 0.5<i>V</i><sub>2</sub> × 10<sup>-3</sup> mol；与氨气反应的 HCl 的物质的量为 0.500 0 mol·L<sup>-1</sup> × <i>V</i><sub>1</sub> × 10<sup>-3</sup> L - 0.5<i>V</i><sub>2</sub> × 10<sup>-3</sup> mol = 0.5(<i>V</i><sub>1</sub> - <i>V</i><sub>2</sub>) × 10<sup>-3</sup> mol，则生成氨气的物质的量为 0.5(<i>V</i><sub>1</sub> - <i>V</i><sub>2</sub>) × 10<sup>-3</sup> mol，故氨气的质量分数为 [17 g·mol<sup>-1</sup> × 0.5(<i>V</i><sub>1</sub> - <i>V</i><sub>2</sub>) × 10<sup>-3</sup> mol / (<i>m</i> g)] × 100% = [17 × 0.5(<i>V</i><sub>1</sub> - <i>V</i><sub>2</sub>) × 10<sup>-3</sup> / <i>m</i>] × 100%。",
+    "crops": [
+      ["p182.jpg", [0.575, 0.275, 0.918, 0.454]],
+      ["p182.jpg", [0.555, 0.720, 0.938, 0.862]]
+    ]
+  },
+  {
+    "code": "双练高考·考点6·经典第1题",
+    "source": "2025·山西晋城考试｜高考基础练P022｜解析P078",
+    "question_type": 1,
+    "title": "类推的思维方法在化学学习与研究中有时会产生错误结论，因此类推的结论最终要经过实践的检验，才能决定其正确与否。下列几种类推结论中，正确的是（　　）",
+    "items": [
+      ["A", "钠与水反应生成 NaOH 和 H<sub>2</sub>，则所有金属与水反应都生成碱和 H<sub>2</sub>"],
+      ["B", "铁露置在空气中一段时间后就会生锈，则性质更活泼的铝不能稳定存在于空气中"],
+      ["C", "化合物 NaCl 的焰色为黄色，则 Na<sub>2</sub>CO<sub>3</sub> 的焰色也为黄色"],
+      ["D", "密度为 1.1 g·cm<sup>-3</sup> 与密度为 1.2 g·cm<sup>-3</sup> 的 NaCl 溶液等体积混合，所得 NaCl 溶液的密度在 1.1 g·cm<sup>-3</sup> 与 1.2 g·cm<sup>-3</sup> 之间，则 Na—K 合金的熔点应在 Na 和 K 熔点之间"]
+    ],
+    "correct": "C",
+    "analyze": "【考查点】类推结论的正误判断。<br>金属铜不能与水反应，只有较活泼的金属才能与水反应生成碱和 H<sub>2</sub>，A 项错误；<br>铝常温下会与空气中的氧气反应，在表面形成一层致密的氧化膜，阻止反应继续进行，故铝能稳定存在于空气中，B 项错误；<br>钠及其化合物的焰色均为黄色，C 项正确；<br>合金的熔点一般低于成分金属，Na—K 合金的熔点低于 Na 和 K 的熔点，常温下呈液态，D 项错误。"
+  },
+  {
+    "code": "双练高考·考点6·经典第2题",
+    "source": "2025·浙江嘉兴测试｜高考基础练P022｜解析P078",
+    "question_type": 1,
+    "title": "宇航装置中常用超氧化钾（KO<sub>2</sub>）作 CO<sub>2</sub> 吸收剂和供氧剂，反应方程式为 KO<sub>2</sub> + CO<sub>2</sub> → K<sub>2</sub>CO<sub>3</sub> + O<sub>2</sub>（未配平），<i>N</i><sub>A</sub> 为阿伏加德罗常数的值（相对原子质量：O—16，K—39）。下列说法不正确的是（　　）",
+    "items": [
+      ["A", "7.1 g KO<sub>2</sub> 晶体中离子的数目为 0.2<i>N</i><sub>A</sub>"],
+      ["B", "可用 Na<sub>2</sub>O<sub>2</sub> 代替宇航装置中的 KO<sub>2</sub>"],
+      ["C", "氧化剂与还原剂的物质的量之比为 3∶1"],
+      ["D", "该反应生成 11.2 L（标准状况下）O<sub>2</sub> 时转移 0.5<i>N</i><sub>A</sub> 个电子"]
+    ],
+    "correct": "C",
+    "analyze": "【考查点】超氧化钾。<br>1 个 KO<sub>2</sub> 中含有 1 个 K<sup>+</sup> 和 1 个 O<sub>2</sub><sup>-</sup>，7.1 g KO<sub>2</sub> 的物质的量为 7.1 g / (71 g·mol<sup>-1</sup>) = 0.1 mol，含有离子的数目为 0.2<i>N</i><sub>A</sub>，A 项正确；<br>Na<sub>2</sub>O<sub>2</sub> 也能与 CO<sub>2</sub> 反应生成 O<sub>2</sub>，可用 Na<sub>2</sub>O<sub>2</sub> 代替宇航装置中的 KO<sub>2</sub>，B 项正确；<br>KO<sub>2</sub> 与 CO<sub>2</sub> 的反应中，KO<sub>2</sub> 的部分 O 元素由 -1/2 价下降到 -2 价，部分 O 元素由 -1/2 价上升到 0 价，KO<sub>2</sub> 既是氧化剂又是还原剂，根据得失电子守恒可知氧化剂与还原剂的物质的量之比为 1∶3，C 项错误；<br>KO<sub>2</sub> → O<sub>2</sub>，O 元素由 -1/2 价上升到 0 价，生成 1 mol O<sub>2</sub> 转移 1 mol 电子，该反应生成 11.2 L（标准状况下）O<sub>2</sub>，即 <i>n</i>(O<sub>2</sub>) = 0.5 mol，转移 0.5<i>N</i><sub>A</sub> 个电子，D 项正确。"
+  },
+  {
+    "code": "双练高考·考点6·经典第3题",
+    "source": "2025·北京四中考试｜高考基础练P022｜解析P078",
+    "question_type": 1,
+    "title": "研究金属钠的性质，实验如下（如图所示）：下列说法不正确的是（　　）",
+    "items": [
+      ["A", "实验 Ⅱ 中反应的离子方程式为 2Na + 2H<sup>+</sup> === 2Na<sup>+</sup> + H<sub>2</sub>↑"],
+      ["B", "实验 Ⅲ 中反应剧烈程度不如 Ⅱ 是因为浓盐酸中溶质 HCl 主要以分子形式存在，<i>c</i>(H<sup>+</sup>) 小"],
+      ["C", "实验 Ⅰ、Ⅱ、Ⅲ 均有白雾产生，说明 Na 与水或酸反应均放出大量热"],
+      ["D", "推测实验 Ⅲ 中烧杯底部白色固体为 NaCl"]
+    ],
+    "correct": "B",
+    "analyze": "【考查点】探究金属钠的性质。<br>实验 Ⅱ 中金属钠与盐酸反应，实质为金属钠失去电子生成 Na<sup>+</sup>，溶液中的 H<sup>+</sup> 得到电子生成氢气，离子方程式书写正确，A 项正确；<br>浓盐酸中溶质 HCl 主要以离子形式存在，实验 Ⅲ 中反应剧烈程度不如实验 Ⅱ 可能是因为 <i>c</i>(Cl<sup>-</sup>) 以及生成的 NaCl 固体对反应剧烈程度有影响，B 项错误；<br>Na 与水或酸反应放热，可以将溶液中的 H<sub>2</sub>O 或 HCl 蒸出到空气中，空气温度较低使水蒸气在空气中凝结形成白雾或 HCl 与水蒸气接触形成白雾，C 项正确；<br>实验 Ⅲ 中盐酸浓度较高，反应一段时间后烧杯底部有白色固体生成，推测该白色固体为 NaCl，D 项正确。",
+    "crop": ["p183.jpg", [0.540, 0.350, 0.960, 0.585]]
+  },
+  {
+    "code": "双练高考·考点6·经典第4题",
+    "source": "2025·广西部分学校联考｜高考基础练P022-P023｜解析P078",
+    "question_type": 1,
+    "title": "“价—类”二维图是学习元素化合物知识的重要模型和工具，图 1 为钠的“价—类”二维图，图 2 为比较甲、乙（甲、乙为 Na<sub>2</sub>CO<sub>3</sub> 或 NaHCO<sub>3</sub>）的热稳定性的实验装置。下列说法正确的是（　　）",
+    "items": [
+      ["A", "甲为 NaHCO<sub>3</sub>，可用于治疗胃酸过多"],
+      ["B", "等物质的量的 b 和 c，含有的离子总数不同"],
+      ["C", "Na 转化为 b 或 c，主要取决于反应温度和 O<sub>2</sub> 的量"],
+      ["D", "a 与水生成 NaOH 的反应中氧化产物与还原产物的物质的量之比为 1∶1"]
+    ],
+    "correct": "D",
+    "analyze": "【考查点】考查钠的“价—类”二维图等。<br>【信息转换】由图 1 可知 a 为 NaH，b、c 为 Na<sub>2</sub>O 或 Na<sub>2</sub>O<sub>2</sub>。由于热稳定性：Na<sub>2</sub>CO<sub>3</sub> &gt; NaHCO<sub>3</sub>，要验证热稳定性，需要 Na<sub>2</sub>CO<sub>3</sub> 靠近热源，NaHCO<sub>3</sub> 远离热源，故甲为 Na<sub>2</sub>CO<sub>3</sub>，乙为 NaHCO<sub>3</sub>。<br>甲为 Na<sub>2</sub>CO<sub>3</sub>，乙为 NaHCO<sub>3</sub>，NaHCO<sub>3</sub> 用于治疗胃酸过多，A 项错误；<br>1 个 Na<sub>2</sub>O 由 2 个 Na<sup>+</sup> 和 1 个 O<sup>2-</sup> 组成，1 个 Na<sub>2</sub>O<sub>2</sub> 由 2 个 Na<sup>+</sup> 和 1 个 O<sub>2</sub><sup>2-</sup> 组成，则等物质的量的 Na<sub>2</sub>O 和 Na<sub>2</sub>O<sub>2</sub>，含有的离子总数相同，B 项错误；<br>Na 转化为 Na<sub>2</sub>O 还是 Na<sub>2</sub>O<sub>2</sub>，主要取决于温度高低，与反应物的用量无关，C 项错误；<br>NaH 与 H<sub>2</sub>O 的反应为 NaH + H<sub>2</sub>O === NaOH + H<sub>2</sub>↑，该反应的氧化产物与还原产物均为 H<sub>2</sub>，且物质的量之比为 1∶1，D 项正确。",
+    "crops": [
+      ["p184.jpg", [0.070, 0.052, 0.475, 0.205]],
+      ["p184.jpg", [0.135, 0.212, 0.420, 0.340]]
+    ]
+  },
+  {
+    "code": "双练高考·考点6·经典第5题",
+    "source": "2025·山东潍坊调研｜高考基础练P023｜解析P079",
+    "question_type": 1,
+    "title": "某化学学习小组模拟侯氏制碱法制备纯碱并测定其含量。<br>实验一：模拟侯氏制碱法制备纯碱（流程如图）。<br>实验二：测定纯碱纯度。取 <i>m</i> g 产品，用 <i>c</i> mol·L<sup>-1</sup> 盐酸滴定测量 Na<sub>2</sub>CO<sub>3</sub> 的含量，Na<sub>2</sub>CO<sub>3</sub> 与 HCl 的滴定过程分两阶段，第一阶段消耗盐酸 <i>V</i><sub>1</sub> L，第二阶段消耗盐酸 <i>V</i><sub>2</sub> L。相关物质溶解度如表所示：<br><table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>盐＼溶解度/(g·L<sup>-1</sup>)＼温度/℃</th><th>0</th><th>10</th><th>20</th><th>30</th><th>40</th></tr><tr><td>NH<sub>4</sub>HCO<sub>3</sub></td><td>11.9</td><td>15.8</td><td>21.0</td><td>27.0</td><td>分解</td></tr><tr><td>NaHCO<sub>3</sub></td><td>6.9</td><td>8.15</td><td>9.6</td><td>11.1</td><td>12.7</td></tr><tr><td>NH<sub>4</sub>Cl</td><td>29.4</td><td>33.3</td><td>37.2</td><td>41.1</td><td>45.8</td></tr></table>下列说法错误的是（　　）",
+    "items": [
+      ["A", "为了促进 NaHCO<sub>3</sub> 沉淀析出，NaCl 溶液应为饱和溶液"],
+      ["B", "水浴加热的温度为 30~35 ℃，目的是增大 NH<sub>4</sub>HCO<sub>3</sub> 的溶解度"],
+      ["C", "滴定第二阶段所用的指示剂为甲基橙，滴定终点的现象为橙色变为红色，且半分钟内不恢复"],
+      ["D", "产品 Na<sub>2</sub>CO<sub>3</sub> 纯度为 [<i>c</i> × <i>M</i><sub>r</sub>(Na<sub>2</sub>CO<sub>3</sub>) × <i>V</i><sub>1</sub> / <i>m</i>] × 100%"]
+    ],
+    "correct": "C",
+    "analyze": "【考查点】侯氏制碱法制备纯碱及纯碱含量测定实验。<br>实验一模拟侯氏制碱法的原理：NaCl + NH<sub>4</sub>HCO<sub>3</sub> === NaHCO<sub>3</sub>↓ + NH<sub>4</sub>Cl，增大 NaCl 浓度，可以促进反应正向进行，故为了促进 NaHCO<sub>3</sub> 沉淀析出，NaCl 溶液应为饱和溶液，A 项正确；<br>由表格中的数据可知，随着温度升高，NH<sub>4</sub>HCO<sub>3</sub> 的溶解度增大，但 40 ℃ 时，NH<sub>4</sub>HCO<sub>3</sub> 分解，故控制水浴加热的温度为 30~35 ℃，目的是增大 NH<sub>4</sub>HCO<sub>3</sub> 的溶解度，B 项正确；<br>滴定第二阶段是 NaHCO<sub>3</sub> 转化为 NaCl，而 NaHCO<sub>3</sub> 溶液显碱性，碱性时甲基橙为黄色，滴定终点溶液为橙色，故滴定终点的现象为黄色变为橙色，且半分钟内不恢复原色，C 项错误；<br>滴定第一阶段发生反应：Na<sub>2</sub>CO<sub>3</sub> + HCl === NaHCO<sub>3</sub> + NaCl，故 <i>n</i>(Na<sub>2</sub>CO<sub>3</sub>) = <i>n</i>(HCl) = <i>cV</i><sub>1</sub> mol，故 Na<sub>2</sub>CO<sub>3</sub> 纯度为 [<i>c</i> × <i>M</i><sub>r</sub>(Na<sub>2</sub>CO<sub>3</sub>) × <i>V</i><sub>1</sub> / <i>m</i>] × 100%，D 项正确。",
+    "crop": ["p184.jpg", [0.070, 0.548, 0.468, 0.662]]
+  },
+  {
+    "code": "双练高考·考点6·经典第6题",
+    "source": "2022·天津卷·13｜高考基础练P023｜解析P079",
+    "question_type": 5,
+    "title": "（14 分）金属钠及其化合物在人类生产生活中起着重要作用。回答下列问题（相对原子质量：C—12，O—16，Na—23）：<br>（1）基态 Na 原子的价层电子轨道表示式为<u>　　　　</u>。<br>（2）NaCl 熔点为 800.8 ℃，工业上采用电解熔融 NaCl 制备金属 Na。电解反应方程式如下：<br>2NaCl(l) ===（580 ℃ 电解，CaCl<sub>2</sub>(l)）2Na(l) + Cl<sub>2</sub>(g)<br>加入 CaCl<sub>2</sub> 的目的是<u>　　　　　　　　　　　　</u>。<br>（3）Na<sub>2</sub>O<sub>2</sub> 的电子式为<u>　　　　　　</u>。在 25 ℃ 和 101 kPa 时，Na 与 O<sub>2</sub> 反应生成 1 mol Na<sub>2</sub>O<sub>2</sub> 放热 510.9 kJ，写出该反应的热化学方程式：<u>　　　　　　　　　　　　</u>。<br>（4）采用空气和 Na 为原料可直接制备 Na<sub>2</sub>O<sub>2</sub>。空气与熔融金属 Na 反应前，需依次通过<u>　　　　</u>、<u>　　　　</u>（填序号）。<br>a. 浓硫酸　　b. 饱和食盐水　　c. NaOH 溶液　　d. KMnO<sub>4</sub> 溶液<br>（5）钠的某氧化物晶胞如图，图中所示钠离子全部位于晶胞内。由晶胞图判断该氧化物的化学式为<u>　　　　</u>。<br>（6）天然碱的主要成分为 Na<sub>2</sub>CO<sub>3</sub>·NaHCO<sub>3</sub>·2H<sub>2</sub>O，1 mol Na<sub>2</sub>CO<sub>3</sub>·NaHCO<sub>3</sub>·2H<sub>2</sub>O 经充分加热得到 Na<sub>2</sub>CO<sub>3</sub> 的质量为<u>　　　　</u> g。",
+    "items": [],
+    "correct": "（除标明外，每空 2 分）<br>（1）3s [<span style=\"border:1px solid #333;padding:0 3px;\">↑</span>]<br>（2）作助熔剂，降低 NaCl 的熔点，节省能耗<br>（3）Na<sup>+</sup>[:O:O:]<sup>2-</sup>Na<sup>+</sup>（每个 O 原子上下各有一对孤电子对，详见解析图示）　2Na(s) + O<sub>2</sub>(g) === Na<sub>2</sub>O<sub>2</sub>(s)　Δ<i>H</i> = -510.9 kJ·mol<sup>-1</sup><br>（4）c（1 分）　a（1 分）<br>（5）Na<sub>2</sub>O<br>（6）159",
+    "analyze": "【命题立意】考查金属钠及其化合物的相关性质及计算。<br>【解题思路】（1）基态 Na 原子的价层电子排布式为 3s<sup>1</sup>，价层电子轨道表示式见解析图。<br>（2）NaCl 的熔点为 800.8 ℃，加入 CaCl<sub>2</sub> 时电解温度为 580 ℃，因此加入 CaCl<sub>2</sub> 的目的是降低 NaCl 熔点，从而节省能耗。<br>（3）Na<sub>2</sub>O<sub>2</sub> 为离子化合物，电子式见解析图。2Na(s) + O<sub>2</sub>(g) === Na<sub>2</sub>O<sub>2</sub>(s)，生成 1 mol Na<sub>2</sub>O<sub>2</sub> 放热 510.9 kJ，则其 Δ<i>H</i> = -510.9 kJ·mol<sup>-1</sup>。<br>（4）空气中的水和二氧化碳能与 Na<sub>2</sub>O<sub>2</sub> 反应，所以与熔融金属 Na 反应前，需依次通过氢氧化钠溶液和浓硫酸除去二氧化碳和水。<br>（5）O 位于晶胞的顶点和面心，个数为 8 × 1/8 + 6 × 1/2 = 4，Na 位于晶胞体内，个数为 8，则该氧化物的化学式为 Na<sub>2</sub>O。<br>（6）根据钠元素守恒，1 mol Na<sub>2</sub>CO<sub>3</sub>·NaHCO<sub>3</sub>·2H<sub>2</sub>O 经充分加热得到 1.5 mol Na<sub>2</sub>CO<sub>3</sub>，其质量为 106 g·mol<sup>-1</sup> × 1.5 mol = 159 g。",
+    "crop": ["p184.jpg", [0.625, 0.788, 0.855, 0.892]],
+    "analyze_crops": [
+      ["p402.jpg", [0.295, 0.252, 0.358, 0.285]],
+      ["p402.jpg", [0.205, 0.284, 0.402, 0.308]]
+    ]
+  },
+  {
+    "code": "双练高考·考点6·创新第1题",
+    "source": "2025·江苏扬州部分学校考试｜高考基础练P024｜解析P079",
+    "question_type": 1,
+    "title": "【新角度·钠在液氨中溶剂化】宏观辨识与微观探析相结合是化学特有的认识物质的科学方法。钠在液氨中溶剂化速度极快，如图 1 为钠投入液氨中的溶剂化过程。钠沉入液氨中，快速得到蓝色溶液，并慢慢产生气泡，随反应的进行，溶液颜色逐渐变浅。下列说法错误的是（　　）",
+    "items": [
+      ["A", "钠的密度比液氨大"],
+      ["B", "溶液呈蓝色是因为产生了 e<sup>-</sup>(NH<sub>3</sub>)<sub><i>x</i></sub>"],
+      ["C", "钠和液氨可发生反应：2NH<sub>3</sub> + 2Na === 2NaNH<sub>2</sub> + H<sub>2</sub>↑"],
+      ["D", "氨合电子 e<sup>-</sup>(NH<sub>3</sub>)<sub><i>x</i></sub> 也可类似 Na<sup>+</sup>(NH<sub>3</sub>)<sub><i>x</i></sub> 表示为如图 2 所示（NH<sub>3</sub> 指向中心 e<sup>-</sup>）"]
+    ],
+    "correct": "D",
+    "analyze": "【考查点】钠在液氨中溶剂化的过程。<br>钠能沉入液氨，说明钠的密度比液氨大，A 项正确；<br>钠投入液氨中产生了蓝色的氨合电子 e<sup>-</sup>(NH<sub>3</sub>)<sub><i>x</i></sub>，B 项正确；<br>Na 和液氨反应生成 NaNH<sub>2</sub> 和 H<sub>2</sub>，化学方程式为 2NH<sub>3</sub> + 2Na === 2NaNH<sub>2</sub> + H<sub>2</sub>↑，C 项正确；<br>Na<sup>+</sup> 有空轨道，电子无空轨道，所以氨合电子 e<sup>-</sup>(NH<sub>3</sub>)<sub><i>x</i></sub> 不能类似 Na<sup>+</sup>(NH<sub>3</sub>)<sub><i>x</i></sub> 的表示，D 项错误。",
+    "crops": [
+      ["p185.jpg", [0.308, 0.203, 0.495, 0.312]],
+      ["p185.jpg", [0.105, 0.410, 0.245, 0.453]]
+    ]
+  },
+  {
+    "code": "双练高考·考点6·创新第2题",
+    "source": "2024·山西太原诊断｜高考基础练P024｜解析P079",
+    "question_type": 5,
+    "title": "【新情境·“鱼浮灵”】（15 分）“鱼浮灵”是一种常用的化学增氧剂，其主要成分是过碳酸钠（2Na<sub>2</sub>CO<sub>3</sub>·3H<sub>2</sub>O<sub>2</sub>），也被称作“固体双氧水”，具有 Na<sub>2</sub>CO<sub>3</sub> 和 H<sub>2</sub>O<sub>2</sub> 的双重性质，50 ℃ 开始分解，溶解度随温度的升高而增大，在乙醇中溶解度较低。（相对原子质量：H—1，C—12，O—16，Na—23）<br>Ⅰ. 过碳酸钠的合成<br>某学习小组用 Na<sub>2</sub>CO<sub>3</sub> 与稳定剂的混合溶液和 H<sub>2</sub>O<sub>2</sub> 化合制备过碳酸钠。称取 2.0 g Na<sub>2</sub>CO<sub>3</sub>(s) 配制成饱和溶液后加入三颈烧瓶中，加入稳定剂，搅拌使其溶解。接着加入 11 mL 乙醇搅匀，再加入 30 mL 30% H<sub>2</sub>O<sub>2</sub> 溶液搅匀。然后将盛有反应混合物的三颈烧瓶置于冰水浴中，搅拌反应 30 min，装置如图 1 所示。<br>（1）仪器 X 的名称为<u>　　　　　　</u>。反应过程中冰水浴的目的是<u>　　　　　　　　　　　　</u>。<br>（2）写出生成过碳酸钠的化学方程式：<u>　　　　　　　　　　　　</u>。<br>（3）反应生成物用减压抽滤装置过滤，其优点是<u>　　　　　　　　　　　　</u>。<br>（4）为了获得更纯的过碳酸钠固体，最后进行静置、过滤、洗涤、低温烘干，洗涤应选用的试剂是<u>　　　　</u>。<br>A. 热水　　B. 碳酸钠溶液　　C. 乙醇<br>Ⅱ. 过碳酸钠含量的测定<br>取 0.14 g 过碳酸钠样品和少量二氧化锰倒入气囊 Q（Q 为弹性良好的气球，气囊内外气压差可忽略，导管内气体体积可忽略不计）中进行测定，装置如图 2。<br>（5）下列分析错误的是<u>　　　　</u>。<br>A. 气囊 Q 中产生的气体主要成分为 O<sub>2</sub>、CO<sub>2</sub><br>B. 测定气体总体积必须关闭 K<sub>1</sub>、K<sub>2</sub>，打开 K<sub>3</sub><br>C. 量筒 Ⅰ 用于测二氧化碳的量，干燥管 b 中装入碱石灰，量筒 Ⅱ 用于测氧气的量<br>D. 测完气体总体积后，关闭 K<sub>3</sub>，缓慢打开 K<sub>1</sub>、K<sub>2</sub>，可观察到气囊 Q 慢慢缩小<br>（6）若无其他杂质，同温同压下量筒 Ⅰ 与量筒 Ⅱ 所测气体的体积比理论上为<u>　　　　</u>。若测得量筒 Ⅱ 中气体的体积为 11.2 mL（已折算成标准状况），则样品中过碳酸钠的含量为<u>　　　　</u>%（保留两位有效数字）。",
+    "items": [],
+    "correct": "（除标明外，每空 2 分）<br>（1）恒压滴液漏斗（1 分）　反应放热，防止温度过高使 H<sub>2</sub>O<sub>2</sub> 分解，不利于产品的生成（或其他合理答案）<br>（2）2Na<sub>2</sub>CO<sub>3</sub> + 3H<sub>2</sub>O<sub>2</sub> === 2Na<sub>2</sub>CO<sub>3</sub>·3H<sub>2</sub>O<sub>2</sub><br>（3）过滤速度快，液体和固体易分离，所得固体较干燥<br>（4）C<br>（5）C<br>（6）7∶3　75",
+    "analyze": "【命题立意】过碳酸钠的制备和含量测定实验。<br>【解题思路】（1）由仪器 X 的构造特点可知其名称是恒压滴液漏斗；冰水浴可以提供低于环境温度的环境，Na<sub>2</sub>CO<sub>3</sub> 与 H<sub>2</sub>O<sub>2</sub> 生成 2Na<sub>2</sub>CO<sub>3</sub>·3H<sub>2</sub>O<sub>2</sub> 的反应为放热反应，冰水浴可防止温度过高，使反应物 H<sub>2</sub>O<sub>2</sub> 分解。<br>（3）减压抽滤体系内气压低于大气压强，故该过滤方法的速度快，有利于液体和固体分离，且分离后固体中水分少。<br>（4）因 2Na<sub>2</sub>CO<sub>3</sub>·3H<sub>2</sub>O<sub>2</sub> 可溶于水，而在乙醇中的溶解度较低，为了减少产物的损失，应采用乙醇作为洗涤液，C 项正确。<br>（5）向气囊 Q 中加入稀硫酸，其中 Na<sub>2</sub>CO<sub>3</sub> 与硫酸反应生成 CO<sub>2</sub>，在 MnO<sub>2</sub> 的催化作用下，H<sub>2</sub>O<sub>2</sub> 分解生成 O<sub>2</sub>，A 项正确；测定气体总体积的原理：气囊 Q 中产生的 CO<sub>2</sub>、O<sub>2</sub> 使气囊膨胀，排出广口瓶中的空气，进入洗气瓶中，量筒 Ⅰ 收集的水的体积即为气体总体积，故需关闭 K<sub>1</sub>、K<sub>2</sub>，打开 K<sub>3</sub>，B 项正确；量筒 Ⅰ 测定 CO<sub>2</sub>、O<sub>2</sub> 的总体积，干燥管 b 除去 CO<sub>2</sub>，则量筒 Ⅱ 中收集的是 O<sub>2</sub>，C 项错误；测完气体总体积后，关闭 K<sub>3</sub>，打开 K<sub>1</sub>、K<sub>2</sub>，广口瓶中涌入空气，将气囊 Q 压缩，气体被逼入到干燥管中，从而可观察到气囊 Q 在缩小，D 项正确。<br>（6）反应的化学方程式是 2Na<sub>2</sub>CO<sub>3</sub>·3H<sub>2</sub>O<sub>2</sub> + 2H<sub>2</sub>SO<sub>4</sub> === 2Na<sub>2</sub>SO<sub>4</sub> + 5H<sub>2</sub>O + 1.5O<sub>2</sub>↑ + 2CO<sub>2</sub>↑（易错：2Na<sub>2</sub>CO<sub>3</sub>·3H<sub>2</sub>O<sub>2</sub> 中第一个“2”不是该反应中的化学计量数），则量筒 Ⅰ 与量筒 Ⅱ 中气体的体积比为 (1.5 + 2)∶1.5 = 7∶3；生成的 <i>n</i>(O<sub>2</sub>) = (11.2×10<sup>-3</sup> L) / (22.4 L·mol<sup>-1</sup>) = 5×10<sup>-4</sup> mol，则 <i>n</i>(2Na<sub>2</sub>CO<sub>3</sub>·3H<sub>2</sub>O<sub>2</sub>) = <i>n</i>(O<sub>2</sub>) / 1.5 = (10<sup>-3</sup> / 3) mol，<i>m</i>(2Na<sub>2</sub>CO<sub>3</sub>·3H<sub>2</sub>O<sub>2</sub>) = (10<sup>-3</sup> / 3) mol × 314 g·mol<sup>-1</sup> ≈ 0.105 g，故该样品中 2Na<sub>2</sub>CO<sub>3</sub>·3H<sub>2</sub>O<sub>2</sub> 的含量为 (0.105 g / 0.14 g) × 100% = 75%。",
+    "crops": [
+      ["p185.jpg", [0.075, 0.798, 0.500, 0.958]],
+      ["p185.jpg", [0.576, 0.490, 0.920, 0.625]]
+    ],
+    "analyze_crops": [
+      ["p402.jpg", [0.025, 0.812, 0.482, 0.950]]
+    ]
+  }
+]

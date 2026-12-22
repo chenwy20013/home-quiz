@@ -1,0 +1,34 @@
+# Local runtime, database data, binaries, logs and secret config
+/xzs-local/*
+!/xzs-local/Start-Xzs.cmd
+!/xzs-local/Start-Xzs.ps1
+
+# Upstream xzs-mysql checkout (separate Git repository / external dependency)
+/xzs-mysql/
+
+# Raw source material and database backups (large, read-only assets)
+/源题库PDF/
+/backups/
+
+# Scratch: version only import scripts and reviewed batch JSON outputs
+/scratch/*
+!/scratch/import_chem_pilot.py
+!/scratch/import_chem_batch.py
+!/scratch/bio_1000_batches/
+/scratch/bio_1000_batches/*
+!/scratch/bio_1000_batches/bio_*.json
+!/scratch/chem_choice_batches/
+/scratch/chem_choice_batches/*
+!/scratch/chem_choice_batches/batch_*.json
+!/scratch/chem_double_batches/
+/scratch/chem_double_batches/*
+!/scratch/chem_double_batches/db_*.json
+!/scratch/chem_double_batches/gb_*.json
+
+# Python, OS and editor noise
+__pycache__/
+*.pyc
+.venv/
+*.log
+.DS_Store
+Thumbs.db

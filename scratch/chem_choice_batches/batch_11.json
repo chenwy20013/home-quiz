@@ -1,0 +1,307 @@
+[
+  {
+    "code": "进阶训练1·第1题",
+    "source": "2025·河南郑州模拟｜书本P070｜深度解析P47",
+    "title": "我国有许多手工创作物件，它承载了我国的历史文明。下列有关说法正确的是",
+    "items": [
+      ["A", "孔明灯的燃料是煤油，煤油是通过石油减压蒸馏获得的一种纯净物"],
+      ["B", "皮影的原料主要是牛羊皮，牛羊皮的主要成分是天然高分子"],
+      ["C", "吹糖画的原料是麦芽糖，麦芽糖在酸或碱性条件下均能水解生成葡萄糖"],
+      ["D", "粗布麻衣的原料是富含纤维素的麻等作物，经处理得到的长纤维称为人造棉"]
+    ],
+    "correct": "B",
+    "analyze": "煤油是通过石油常压蒸馏得到的馏分，且不是纯净物，A错误。皮影原料主要为牛羊皮，牛羊皮主要成分是蛋白质，属于天然高分子，B正确。麦芽糖在酸或酶的条件下均能水解生成葡萄糖，C错误。麻秆中的纤维素属于天然纤维，直接处理得到的是天然纤维；“人造棉”指再生纤维素纤维，需通过化学处理制得，并非直接来自麻，D错误。<br><b>【速解】</b>套用结论！高中常见的天然高分子有淀粉、纤维素、蛋白质、天然橡胶，B正确。"
+  },
+  {
+    "code": "进阶训练1·第2题",
+    "source": "2025·北京海淀区模拟改编｜书本P070｜深度解析P47",
+    "title": "下列化学用语或图示不正确的是",
+    "items": [
+      ["A", "1-丁烯的实验式为CH<sub>2</sub>"],
+      ["B", "SO<sub>3</sub><sup>2-</sup>的VSEPR模型为四面体形"],
+      ["C", "基态Cr原子的价层电子排布式为3d<sup>5</sup>4s<sup>1</sup>"],
+      ["D", "SF<sub>6</sub>中S与F之间的共用电子对偏向S"]
+    ],
+    "correct": "D",
+    "analyze": "1-丁烯的结构简式为CH<sub>2</sub>=CH—CH<sub>2</sub>CH<sub>3</sub>，分子式为C<sub>4</sub>H<sub>8</sub>，其实验式为CH<sub>2</sub>，A正确。SO<sub>3</sub><sup>2-</sup>的中心原子S的价层电子对数为3+1/2×(6+2-3×2)=4，含有1个孤电子对，故其VSEPR模型为四面体形，B正确。Cr为24号元素，基态Cr原子的核外有24个电子，价层电子排布式为3d<sup>5</sup>4s<sup>1</sup>，C正确。由于F的电负性比S的大，则S与F之间的共用电子对偏向F，D错误。<br><b>【巧解】</b>结合性质！F是电负性最大的元素，在与其他任何元素形成共价化合物时，共用电子对均会偏向F，使得F在化合物中呈现负价（F无正价），D错误。"
+  },
+  {
+    "code": "进阶训练1·第3题",
+    "source": "试题调研原创｜书本P070｜深度解析P47",
+    "title": "<i>N</i><sub>A</sub>为阿伏加德罗常数的值（可能用到的相对原子质量：H—1 C—12 O—16），下列说法正确的是",
+    "items": [
+      ["A", "标准状况下，11.2 L NH<sub>3</sub>与11.2 L HF均含有5<i>N</i><sub>A</sub>个质子"],
+      ["B", "常温下，1 L pH=9的CH<sub>3</sub>COONa溶液中，水电离出的OH<sup>-</sup>数目为10<sup>-9</sup><i>N</i><sub>A</sub>"],
+      ["C", "1 L 1 mol·L<sup>-1</sup>的NH<sub>4</sub>Br溶液中通入适量氨气后呈中性，此时溶液中NH<sub>4</sub><sup>+</sup>的数目小于<i>N</i><sub>A</sub>"],
+      ["D", "6 g甲酸甲酯中，采取sp<sup>3</sup>杂化的原子数目为0.2<i>N</i><sub>A</sub>"]
+    ],
+    "correct": "D",
+    "analyze": "标准状况下，HF为液体，无法计算其物质的量，A错误。1 L pH=9的CH<sub>3</sub>COONa溶液中OH<sup>-</sup>来源于水的电离，<i>n</i>(OH<sup>-</sup>)=1 L×10<sup>-5</sup> mol·L<sup>-1</sup>=10<sup>-5</sup> mol，则水电离出的OH<sup>-</sup>数目为10<sup>-5</sup><i>N</i><sub>A</sub>，B错误。1 L 1 mol·L<sup>-1</sup>的NH<sub>4</sub>Br溶液中通入适量氨气后呈中性，则<i>c</i>(H<sup>+</sup>)=<i>c</i>(OH<sup>-</sup>)，由电荷守恒可知<i>c</i>(NH<sub>4</sub><sup>+</sup>)+<i>c</i>(H<sup>+</sup>)=<i>c</i>(OH<sup>-</sup>)+<i>c</i>(Br<sup>-</sup>)，可得<i>c</i>(NH<sub>4</sub><sup>+</sup>)=<i>c</i>(Br<sup>-</sup>)，即<i>n</i>(NH<sub>4</sub><sup>+</sup>)=<i>n</i>(Br<sup>-</sup>)，<i>n</i>(Br<sup>-</sup>)=1 L×1 mol·L<sup>-1</sup>=1 mol，故<i>n</i>(NH<sub>4</sub><sup>+</sup>)=1 mol，即此时溶液中NH<sub>4</sub><sup>+</sup>的数目等于<i>N</i><sub>A</sub>，C错误。6 g甲酸甲酯（HCOOCH<sub>3</sub>）的物质的量为0.1 mol，其中甲基碳原子及与甲基相连的氧原子均为sp<sup>3</sup>杂化，则其中采取sp<sup>3</sup>杂化的原子数目为0.2<i>N</i><sub>A</sub>，D正确。<br><b>【巧解】</b>根据口诀“标况条件非气体”可知，HF在标准状况下不是气体，不能根据标准状况下气体摩尔体积计算其物质的量，A错误。"
+  },
+  {
+    "code": "进阶训练1·第4题",
+    "source": "2025·江苏南京模拟｜书本P071｜深度解析P47",
+    "title": "【阅读材料】元素周期表中ⅦA族元素及其化合物应用广泛。氢氟酸可用于雕刻玻璃；SOCl<sub>2</sub>可溶于苯、CCl<sub>4</sub>等有机溶剂，极易水解；加碘盐中主要添加的是KIO<sub>3</sub>；卤素互化物（如ICl、IF<sub>3</sub>）具有强氧化性；卤化银具有感光性。<br>下列说法正确的是",
+    "items": [
+      ["A", "ClO<sub>3</sub><sup>-</sup>的键角大于ClO<sub>4</sub><sup>-</sup>的键角"],
+      ["B", "IF<sub>3</sub>是由极性键构成的非极性分子"],
+      ["C", "HCl、HBr、HI的熔、沸点依次升高"],
+      ["D", "SOCl<sub>2</sub>的中心原子S采用sp<sup>2</sup>杂化"]
+    ],
+    "correct": "C",
+    "analyze": "ClO<sub>3</sub><sup>-</sup>的中心原子Cl的价层电子对数为4，孤电子对数为1，ClO<sub>4</sub><sup>-</sup>的中心原子Cl的价层电子对数为4，孤电子对数为0，孤电子对数越多，排斥力越大，键角越小，则ClO<sub>3</sub><sup>-</sup>的键角小于ClO<sub>4</sub><sup>-</sup>的键角，A错误。IF<sub>3</sub>的中心原子I的价层电子对数为3+1/2×(7-3×1)=5，孤电子对数为2，分子空间结构为T形，则IF<sub>3</sub>分子是极性分子，B错误。HCl、HBr、HI是结构相似的共价化合物，分子中均不存在氢键，相对分子质量越大，熔、沸点越高，则HCl、HBr、HI的熔、沸点依次升高，C正确。SOCl<sub>2</sub>的中心原子S的σ键数目为3，孤电子对数为1/2×(6-2-2×1)=1，价层电子对数为4，采用sp<sup>3</sup>杂化，D错误。<br><b>【巧解】</b>套用结论！一般情况下，若中心原子的化合价的绝对值等于该元素所在的主族序数，则该分子为非极性分子，否则为极性分子。IF<sub>3</sub>中I为+3价，但I元素为第ⅦA族元素，I元素化合价的绝对值不等于其所在的主族序数，则IF<sub>3</sub>分子是极性分子，B错误。"
+  },
+  {
+    "code": "进阶训练1·第5题",
+    "source": "2025·江苏南京模拟｜书本P071｜深度解析P47",
+    "title": "【阅读材料】元素周期表中ⅦA族元素及其化合物应用广泛。氢氟酸可用于雕刻玻璃；SOCl<sub>2</sub>可溶于苯、CCl<sub>4</sub>等有机溶剂，极易水解；加碘盐中主要添加的是KIO<sub>3</sub>；卤素互化物（如ICl、IF<sub>3</sub>）具有强氧化性；卤化银具有感光性。<br>下列化学反应表示正确的是",
+    "items": [
+      ["A", "Cl<sub>2</sub>溶于水：Cl<sub>2</sub>+H<sub>2</sub>O⇌2H<sup>+</sup>+ClO<sup>-</sup>+Cl<sup>-</sup>"],
+      ["B", "ICl溶于NaOH溶液：ICl+2OH<sup>-</sup>=Cl<sup>-</sup>+IO<sup>-</sup>+H<sub>2</sub>O"],
+      ["C", "SOCl<sub>2</sub>水解：SOCl<sub>2</sub>+2H<sub>2</sub>O=4H<sup>+</sup>+SO<sub>4</sub><sup>2-</sup>+2Cl<sup>-</sup>"],
+      ["D", "Br<sub>2</sub>气体用Na<sub>2</sub>CO<sub>3</sub>溶液吸收：3Br<sub>2</sub>+CO<sub>3</sub><sup>2-</sup>=5Br<sup>-</sup>+BrO<sub>3</sub><sup>-</sup>+CO<sub>2</sub>"]
+    ],
+    "correct": "B",
+    "analyze": "Cl<sub>2</sub>溶于水生成HCl和HClO，HClO为弱酸，不能写成离子形式，离子方程式应为Cl<sub>2</sub>+H<sub>2</sub>O⇌H<sup>+</sup>+Cl<sup>-</sup>+HClO，A错误。ICl中I为+1价，Cl为-1价，溶于NaOH溶液生成NaIO和NaCl，离子方程式为ICl+2OH<sup>-</sup>=Cl<sup>-</sup>+IO<sup>-</sup>+H<sub>2</sub>O，B正确。SOCl<sub>2</sub>水解生成亚硫酸和氯化氢，亚硫酸分解为二氧化硫和水，离子方程式应为SOCl<sub>2</sub>+H<sub>2</sub>O=2H<sup>+</sup>+2Cl<sup>-</sup>+SO<sub>2</sub>↑，C错误。Na<sub>2</sub>CO<sub>3</sub>溶液作为吸收剂吸收Br<sub>2</sub>时，Br<sub>2</sub>转化为BrO<sub>3</sub><sup>-</sup>和Br<sup>-</sup>，根据质量守恒可知同时生成二氧化碳，其离子方程式为3Br<sub>2</sub>+3CO<sub>3</sub><sup>2-</sup>=5Br<sup>-</sup>+BrO<sub>3</sub><sup>-</sup>+3CO<sub>2</sub>，D错误。<br><b>【巧解】</b>排除法！离子方程式中，难电离的物质写化学式，易电离的物质写离子形式，次氯酸是弱电解质，应写化学式，A错误。SOCl<sub>2</sub>水解反应中不涉及电子转移，S的化合价不变，C错误。式子中电荷不守恒、氧原子不守恒，D错误。"
+  },
+  {
+    "code": "进阶训练1·第6题",
+    "source": "2025·江苏南京模拟｜书本P071｜深度解析P47-48",
+    "title": "【阅读材料】元素周期表中ⅦA族元素及其化合物应用广泛。氢氟酸可用于雕刻玻璃；SOCl<sub>2</sub>可溶于苯、CCl<sub>4</sub>等有机溶剂，极易水解；加碘盐中主要添加的是KIO<sub>3</sub>；卤素互化物（如ICl、IF<sub>3</sub>）具有强氧化性；卤化银具有感光性。<br>下列物质性质与用途具有对应关系的是",
+    "items": [
+      ["A", "HF具有酸性，可用于雕刻玻璃"],
+      ["B", "KIO<sub>3</sub>受热可分解，可用作食盐碘添加剂"],
+      ["C", "AgI具有感光性，可用于人工降雨"],
+      ["D", "ClO<sub>2</sub>有强氧化性，可用作水体杀菌、消毒剂"]
+    ],
+    "correct": "D",
+    "analyze": "HF为弱酸，但能与二氧化硅反应，则氢氟酸可用于雕刻玻璃，与氢氟酸具有酸性无关，A错误。KIO<sub>3</sub>中含有I元素，不易被氧化，可用作食盐碘添加剂，与KIO<sub>3</sub>受热可分解无关，B错误。碘化银用于人工降雨的原理是碘化银受热后就会在空气中形成极多极细的碘化银粒子，在人工降雨中，用作冰核形成剂可以促使云层中的水蒸气凝结，与其感光性无关，C错误。ClO<sub>2</sub>具有强氧化性，能杀死细菌，可以用于自来水消毒、杀菌，D正确。"
+  },
+  {
+    "code": "进阶训练1·第7题",
+    "source": "教材溯源题（链接人教版选择性必修3 P16“科学·技术·社会”）｜书本P071｜深度解析P48",
+    "title": "下列装置可以完成相应实验的是（装置如图所示）",
+    "items": [
+      ["A", "色谱法分离、提纯有机物"],
+      ["B", "标准碱溶液滴定未知浓度酸溶液"],
+      ["C", "熔融KOH固体"],
+      ["D", "测量氨气的体积"]
+    ],
+    "correct": "A",
+    "analyze": "色谱法主要是利用物质在固定相和流动相之间的分配、吸附等作用来实现混合物的分离，该装置可以用来分离、提纯有机物，A正确。标准碱溶液滴定未知浓度酸溶液，碱液需要装在碱式滴定管中，B错误。KOH会和瓷坩埚中的二氧化硅反应，不能用瓷坩埚来熔融KOH固体，C错误。氨气易溶于水，量气管中不能加水来量取氨气的体积，D错误。<br><b>【巧解】</b>套用结论！酸式滴定管下端是玻璃活塞，用于盛装酸性溶液和强氧化性溶液，碱式滴定管下端是橡皮管，用于盛装碱性溶液，根据仪器区别直接判断B错误。为准确测量气体体积，量气管内封闭液不能与待测气体发生化学反应，且待测气体在其中的溶解度应极小，对于氨气，应选择如煤油等不与氨气反应且氨气在其中难溶的液体作为封闭液，D错误。",
+    "crop": ["p068.jpg", [0.068, 0.448, 0.728, 0.648]]
+  },
+  {
+    "code": "进阶训练1·第8题",
+    "source": "新形式·以合成反应为载体考查有机物结构与性质·试题调研原创｜书本P071｜深度解析P48",
+    "title": "可利用如下反应（图1）合成某新型有机太阳能电池材料的中间体。下列说法正确的是",
+    "items": [
+      ["A", "Y的分子式为C<sub>9</sub>H<sub>6</sub>O<sub>2</sub>Br"],
+      ["B", "Y与物质M（结构简式见图2）互为同分异构体"],
+      ["C", "X分子中碳原子有2种杂化方式"],
+      ["D", "类比上述反应，可生成图3所示产物"]
+    ],
+    "correct": "D",
+    "analyze": "【Step 1 计算不饱和度】根据结构简式计算，Y分子中含有2个环（其中1个为苯环）、1个碳碳双键、1个碳氧双键，不饱和度为7；根据分子式计算，A项给出的分子式的不饱和度为9+1-(6+1)/2=6.5；根据结构简式计算，B项，物质M分子中含有1个苯环、1个碳碳双键和1个碳氧双键，不饱和度为6。<br>【Step 2 判断对应选项】A项，不饱和度不同，则给出的分子式错误；B项，不饱和度不同，则Y与物质M不互为同分异构体，错误。<br>X分子中苯环为平面形结构，键角为120°，醛基为平面形结构，键角约为120°，则苯环上和醛基上的碳原子都采用sp<sup>2</sup>杂化，碳原子杂化方式只有1种，C错误。类比题图所示反应，酚羟基转化成酯基、醛基转化成碳碳双键，则类比上述反应可生成图3所示产物，D正确。<br><b>【巧解】</b>奇偶判定法！分子中只有C、H、O、X（X=F、Cl、Br、I）时，可将卤素原子X按氢原子处理，即氢原子和卤素原子的数目之和一定为偶数，而题给分子式中氢原子和卤素原子的数目之和为奇数，A项错误。<br>结论判断法！根据C的成键方式直接判断：碳原子形成4个单键时采取sp<sup>3</sup>杂化，形成1个双键和2个单键时采取sp<sup>2</sup>杂化，形成2个双键或1个三键和1个单键时采取sp杂化，则X分子中的碳原子均采取sp<sup>2</sup>杂化，C项错误。",
+    "crops": [
+      ["p068.jpg", [0.235, 0.695, 0.605, 0.782]],
+      ["p068.jpg", [0.212, 0.798, 0.362, 0.855]],
+      ["p068.jpg", [0.225, 0.880, 0.750, 0.946]]
+    ]
+  },
+  {
+    "code": "进阶训练1·第9题",
+    "source": "新素材·硅锰电池·2025·安徽合肥八中模拟｜书本P072｜深度解析P48",
+    "title": "一种在酸性条件下具有高能量密度、低电解液消耗并可长期保存的硅锰电池的原理如图所示（可能用到的相对原子质量：O—16 Si—28）。下列说法正确的是",
+    "items": [
+      ["A", "M电极为电池的正极"],
+      ["B", "H<sup>+</sup>通过离子交换膜从N电极向M电极移动"],
+      ["C", "N电极的电极反应式为MnO<sub>2</sub>+4H<sup>+</sup>+2e<sup>-</sup>=Mn<sup>2+</sup>+2H<sub>2</sub>O"],
+      ["D", "生成6 g SiO<sub>2</sub>时，正极消耗0.4 mol H<sup>+</sup>"]
+    ],
+    "correct": "C",
+    "analyze": "【Step 1 定类型】题中装置外接用电器，为原电池。<br>【Step 2 判电极】M电极上Si转化为SiO<sub>2</sub>，Si的化合价升高，发生失电子的氧化反应，则M电极为负极，N电极为正极，A项错误。<br>【Step 3 对口诀】B项与口诀有关，考查离子迁移方向，根据“正正负负”可知，H<sup>+</sup>通过离子交换膜从M电极（负极）向N电极（正极）移动，B项错误。<br>C项，N电极上MnO<sub>2</sub>转化为Mn<sup>2+</sup>，Mn的化合价降低，发生得电子的还原反应，电极反应式为MnO<sub>2</sub>+4H<sup>+</sup>+2e<sup>-</sup>=Mn<sup>2+</sup>+2H<sub>2</sub>O，正确。D项，M电极为负极，电极反应式为Si-4e<sup>-</sup>+2H<sub>2</sub>O=SiO<sub>2</sub>+4H<sup>+</sup>，生成6 g SiO<sub>2</sub>（0.1 mol）时，电路中转移0.4 mol电子，则正极消耗0.8 mol H<sup>+</sup>，错误。<br><b>【速解】</b>逻辑选择法！观察四个选项，选项A、B传达的信息均是M电极作正极，由于该题是单选题，选择正确选项，则这两个选项均错误。选项C传达的信息是N电极作正极，发生还原反应，且电极反应式书写符合要求，与选项A、B矛盾，则直接判断选项C正确。",
+    "crop": ["p069.jpg", [0.735, 0.148, 0.945, 0.275]]
+  },
+  {
+    "code": "进阶训练1·第10题",
+    "source": "新形式·以配合物结构为载体考查元素推断·高考溯源题（链接2024年广东卷T12）｜书本P072｜深度解析P48",
+    "title": "X、Y、Z、W为原子序数依次增大的短周期主族元素，其中Y、Z、W在第二周期且相邻；M的基态原子3d轨道上有2个未成对电子，且价层电子的空间运动状态有6种。由该五种元素形成的一种配合物的结构如图所示，其中Y、Z、W原子的最外层均达到8电子稳定结构。下列说法正确的是",
+    "items": [
+      ["A", "该配合物中存在的化学键有共价键、配位键、氢键"],
+      ["B", "1 mol该配合物中含有4 mol配体，且M的化合价为+2"],
+      ["C", "X、Y、Z三种元素可以形成盐"],
+      ["D", "ZX<sub>3</sub>形成的晶体中配位数为12"]
+    ],
+    "correct": "C",
+    "analyze": "M的基态原子3d轨道上有2个未成对电子，即3d<sup>2</sup>或者3d<sup>8</sup>，且价层电子的空间运动状态有6种，即占有6个轨道，为3d<sup>8</sup>4s<sup>2</sup>，则M为Ni；X、Y、Z、W为原子序数依次增大的短周期主族元素，Y、Z、W在第二周期且相邻，且原子的最外层均达到8电子稳定结构，Y形成4个共价键，Z形成4个共价键（含1个配位键），W形成2个共价键且能形成氢键，则W为O，Z为N，Y为C；X只形成1个共价键，且原子序数小于C，则X为H。<br>氢键是一种分子间作用力，则该配合物中存在的化学键有共价键、配位键，A项错误。由题中配合物的结构可知，1 mol该配合物中含有2 mol配体[<sup>-</sup>ON=C(CH<sub>3</sub>)—C(CH<sub>3</sub>)=NOH]，且M的化合价为+2，B项错误。由上述分析可知，X为H，Y为C，Z为N，故X、Y、Z三种元素可以形成盐，如NH<sub>4</sub>CN，C项正确。由上述分析可知，X为H，Z为N，由于NH<sub>3</sub>分子间存在氢键，即ZX<sub>3</sub>形成的晶体不能形成面心立方，故其配位数不为12，D项错误。<br><b>【巧解】</b>排除法！对于A项，牢记氢键不属于化学键，无须深入分析其他键型，直接判定错误。直接观察配合物的结构简式，可以看到围绕中心原子Ni的配体是相同的两个部分，快速判定B项中关于配体数量的说法错误。在常见晶体中，NH<sub>3</sub>或NH<sub>4</sub><sup>+</sup>的配位数通常不是12，D项错误。",
+    "crop": ["p069.jpg", [0.485, 0.395, 0.720, 0.492]]
+  },
+  {
+    "code": "进阶训练1·第11题",
+    "source": "教材溯源题（链接人教版必修第二册P80“酯化反应”）｜书本P072｜深度解析P49",
+    "title": "药物贝诺酯有消炎、镇痛、解热的作用，其制备原理见图1和图2。在实验室可用以下装置（图3，夹持和水浴加热装置略）制备贝诺酯（沸点453 ℃），实验中利用环己烷-水的共沸体系（沸点69 ℃）带出水分。已知体系中沸点最低的有机物是环己烷（沸点81 ℃）。下列说法错误的是",
+    "items": [
+      ["A", "盛装环己烷的仪器可起到平衡压强，使液体顺利流下的作用"],
+      ["B", "该装置中温度计应插入反应混合液中，以便更好地控制溶液温度"],
+      ["C", "反应达到最大限度时，锥形瓶中水的液面高度保持不变"],
+      ["D", "不能用氢氧化钠除去贝诺酯中混杂的有机酸"]
+    ],
+    "correct": "B",
+    "analyze": "由实验装置图可知，盛装环己烷的仪器名称为恒压滴液漏斗，其左侧玻璃管可起到平衡压强，使液体顺利流下的作用，A项正确。由题意可知，该装置为蒸馏装置，温度计的液泡应位于支管口处，B项错误。蒸出的是共沸体系，环己烷与水不混溶，锥形瓶中液体会出现分层现象，根据环己烷带出水的体积，结合反应方程式，可估算出反应进度，则当水的体积不再变化时，即水的液面高度保持不变时，反应达到最大限度，C项正确。贝诺酯、有机酸均可以和氢氧化钠反应，则不可以用氢氧化钠除去其中混杂的有机酸，D项正确。<br><b>【易错警示】</b>酯的制备实验中，用碳酸钠而不用氢氧化钠除去有机酸，因为氢氧化钠碱性很强，会使酯彻底水解。",
+    "crops": [
+      ["p069.jpg", [0.788, 0.598, 0.940, 0.635]],
+      ["p069.jpg", [0.258, 0.635, 0.915, 0.703]],
+      ["p069.jpg", [0.688, 0.775, 0.945, 0.892]]
+    ]
+  },
+  {
+    "code": "进阶训练1·第12题",
+    "source": "2025·安徽合肥模拟｜书本P073｜深度解析P49",
+    "title": "“双碳”目标背景下，CH<sub>4</sub>和CO<sub>2</sub>的减排和转化利用受到普遍关注，已知CH<sub>4</sub>和CO<sub>2</sub>催化重整的主反应为CH<sub>4</sub>(g)+CO<sub>2</sub>(g)⇌2CO(g)+2H<sub>2</sub>(g) Δ<i>H</i><sub>1</sub>=+247 kJ·mol<sup>-1</sup>。其他条件一定，在Ar作为辅助气体时，CH<sub>4</sub>与CO<sub>2</sub>的物质的量之比以及气体总流量对重整反应的影响分别如图1、2所示。下列说法错误的是",
+    "items": [
+      ["A", "恒温恒压时，充入气体Ar有利于提高CH<sub>4</sub>和CO<sub>2</sub>的平衡转化率"],
+      ["B", "主反应的正反应的活化能大于逆反应的活化能"],
+      ["C", "CH<sub>4</sub>与CO<sub>2</sub>的物质的量之比达1:2后CO<sub>2</sub>转化率有所下降，H<sub>2</sub>的产率提升并不明显，可能是过量的CO<sub>2</sub>发生了反应CO<sub>2</sub>(g)+H<sub>2</sub>(g)⇌CO(g)+H<sub>2</sub>O(g)"],
+      ["D", "随气体流量增加，原料气转化率和目标产物产率逐渐降低，所以气体流量越低越好"]
+    ],
+    "correct": "D",
+    "analyze": "主反应CH<sub>4</sub>(g)+CO<sub>2</sub>(g)⇌2CO(g)+2H<sub>2</sub>(g)为反应前后气体分子数增大的反应，恒温恒压时充入Ar，体系体积增大，相当于减压，平衡正向移动，有利于提高CH<sub>4</sub>和CO<sub>2</sub>的平衡转化率，A项正确。主反应的Δ<i>H</i>&gt;0，反应为吸热反应，正反应的活化能大于逆反应的活化能，B项正确。由题图1可知，CH<sub>4</sub>与CO<sub>2</sub>的物质的量之比达1:2后CO<sub>2</sub>转化率有所下降，H<sub>2</sub>的产率提升并不明显，可能是过量的CO<sub>2</sub>与H<sub>2</sub>发生了反应，C项正确。由题图2可知，随气体总流量增加，原料气转化率和目标产物产率逐渐降低，当流量过低时，反应速率慢，单位时间内的产量也低，并非气体流量越低越好，D项错误。",
+    "crop": ["p070.jpg", [0.110, 0.185, 0.755, 0.365]]
+  },
+  {
+    "code": "进阶训练1·第13题",
+    "source": "教材溯源题（链接人教版必修第二册P29“实验活动4”）｜书本P073｜深度解析P49",
+    "title": "实验小组设计实验除去粗盐溶液中的Ca<sup>2+</sup>、Mg<sup>2+</sup>、SO<sub>4</sub><sup>2-</sup>，制备电解用精制食盐水（流程如图所示）。已知：<i>K</i><sub>sp</sub>[Mg(OH)<sub>2</sub>]=5.6×10<sup>-12</sup>，<i>K</i><sub>sp</sub>(BaSO<sub>4</sub>)=1.1×10<sup>-10</sup>，<i>K</i><sub>sp</sub>(BaCO<sub>3</sub>)=2.6×10<sup>-9</sup>。下列说法不正确的是",
+    "items": [
+      ["A", "加入Na<sub>2</sub>CO<sub>3</sub>溶液发生的反应是Ba<sup>2+</sup>+CO<sub>3</sub><sup>2-</sup>=BaCO<sub>3</sub>↓、Ca<sup>2+</sup>+CO<sub>3</sub><sup>2-</sup>=CaCO<sub>3</sub>↓"],
+      ["B", "加入盐酸发生的反应是2H<sup>+</sup>+CO<sub>3</sub><sup>2-</sup>=CO<sub>2</sub>↑+H<sub>2</sub>O、H<sup>+</sup>+OH<sup>-</sup>=H<sub>2</sub>O"],
+      ["C", "调节溶液的pH&gt;12，可使滤液中<i>c</i>(Mg<sup>2+</sup>)&lt;1×10<sup>-5</sup> mol·L<sup>-1</sup>"],
+      ["D", "若不除去Ca<sup>2+</sup>、Mg<sup>2+</sup>，电解食盐水时在阴极区可能形成氢氧化物沉淀"]
+    ],
+    "correct": "A",
+    "analyze": "流程中：①发生反应Ba<sup>2+</sup>+SO<sub>4</sub><sup>2-</sup>=BaSO<sub>4</sub>↓，除去SO<sub>4</sub><sup>2-</sup>；②发生反应Mg<sup>2+</sup>+2OH<sup>-</sup>=Mg(OH)<sub>2</sub>↓，除去Mg<sup>2+</sup>；③发生反应Ba<sup>2+</sup>+CO<sub>3</sub><sup>2-</sup>=BaCO<sub>3</sub>↓、Ca<sup>2+</sup>+CO<sub>3</sub><sup>2-</sup>=CaCO<sub>3</sub>↓，除去Ca<sup>2+</sup>和过量的Ba<sup>2+</sup>；④将BaSO<sub>4</sub>、Mg(OH)<sub>2</sub>、BaCO<sub>3</sub>、CaCO<sub>3</sub>除去，滤液含NaCl、NaOH和Na<sub>2</sub>CO<sub>3</sub>；⑤加入盐酸发生反应2H<sup>+</sup>+CO<sub>3</sub><sup>2-</sup>=CO<sub>2</sub>↑+H<sub>2</sub>O、H<sup>+</sup>+OH<sup>-</sup>=H<sub>2</sub>O，将NaOH和Na<sub>2</sub>CO<sub>3</sub>除去，B正确。<br>由题给已知条件知，加入过量饱和BaCl<sub>2</sub>溶液后存在平衡BaSO<sub>4</sub>(s)⇌Ba<sup>2+</sup>(aq)+SO<sub>4</sub><sup>2-</sup>(aq)，故加入过量饱和Na<sub>2</sub>CO<sub>3</sub>溶液会存在部分Ba<sup>2+</sup>转化为BaCO<sub>3</sub>，还存在反应BaSO<sub>4</sub>+CO<sub>3</sub><sup>2-</sup>⇌BaCO<sub>3</sub>+SO<sub>4</sub><sup>2-</sup>，A错误。调节溶液的pH&gt;12，则<i>c</i>(OH<sup>-</sup>)&gt;10<sup>-2</sup> mol·L<sup>-1</sup>，则滤液中<i>c</i>(Mg<sup>2+</sup>)=<i>K</i><sub>sp</sub>[Mg(OH)<sub>2</sub>]/<i>c</i><sup>2</sup>(OH<sup>-</sup>)=(5.6×10<sup>-12</sup>)/10<sup>-4</sup> mol·L<sup>-1</sup>=5.6×10<sup>-8</sup> mol·L<sup>-1</sup>&lt;1×10<sup>-5</sup> mol·L<sup>-1</sup>，C正确。电解食盐水时，阴极反应为2H<sub>2</sub>O+2e<sup>-</sup>=H<sub>2</sub>↑+2OH<sup>-</sup>，若溶液中存在Ca<sup>2+</sup>、Mg<sup>2+</sup>，会在阴极与OH<sup>-</sup>反应生成氢氧化物沉淀，D正确。",
+    "crop": ["p070.jpg", [0.105, 0.548, 0.760, 0.612]]
+  },
+  {
+    "code": "进阶训练1·第14题",
+    "source": "高考溯源题（链接2024年湖南卷T13）｜书本P073｜深度解析P49",
+    "title": "常温下，等浓度的氨水和醋酸溶液互相滴定过程中，溶液中pH与pX[pX=-lg(<i>c</i>(CH<sub>3</sub>COOH)/<i>c</i>(CH<sub>3</sub>COO<sup>-</sup>))或-lg(<i>c</i>(NH<sub>3</sub>·H<sub>2</sub>O)/<i>c</i>(NH<sub>4</sub><sup>+</sup>))]的关系如图所示。下列说法错误的是",
+    "items": [
+      ["A", "常温下，<i>K</i><sub>a</sub>(CH<sub>3</sub>COOH)=10<sup>-4.76</sup>"],
+      ["B", "水的电离程度：f&lt;e&lt;g"],
+      ["C", "曲线Ⅱ代表pH随-lg(<i>c</i>(CH<sub>3</sub>COOH)/<i>c</i>(CH<sub>3</sub>COO<sup>-</sup>))变化的曲线"],
+      ["D", "g点<i>c</i>(CH<sub>3</sub>COO<sup>-</sup>)=<i>c</i>(NH<sub>4</sub><sup>+</sup>)&gt;<i>c</i>(CH<sub>3</sub>COOH)=<i>c</i>(NH<sub>3</sub>·H<sub>2</sub>O)"]
+    ],
+    "correct": "B",
+    "analyze": "溶液中<i>c</i>(CH<sub>3</sub>COOH)/<i>c</i>(CH<sub>3</sub>COO<sup>-</sup>)=<i>c</i>(H<sup>+</sup>)/<i>K</i><sub>a</sub>，向醋酸中滴加氨水，溶液中<i>c</i>(H<sup>+</sup>)减小，电离常数不变，则滴定过程中溶液的pH增大，-lg[<i>c</i>(CH<sub>3</sub>COOH)/<i>c</i>(CH<sub>3</sub>COO<sup>-</sup>)]增大，则曲线Ⅱ代表pH随-lg[<i>c</i>(CH<sub>3</sub>COOH)/<i>c</i>(CH<sub>3</sub>COO<sup>-</sup>)]的变化，曲线Ⅰ代表pH随-lg[<i>c</i>(NH<sub>3</sub>·H<sub>2</sub>O)/<i>c</i>(NH<sub>4</sub><sup>+</sup>)]的变化，C正确。<br>-lg[<i>c</i>(CH<sub>3</sub>COOH)/<i>c</i>(CH<sub>3</sub>COO<sup>-</sup>)]=0时，溶液pH为4.76，则醋酸的电离常数<i>K</i><sub>a</sub>(CH<sub>3</sub>COOH)=10<sup>-4.76</sup>，A正确；-lg[<i>c</i>(NH<sub>3</sub>·H<sub>2</sub>O)/<i>c</i>(NH<sub>4</sub><sup>+</sup>)]=0时，溶液pH为9.24，NH<sub>3</sub>·H<sub>2</sub>O的电离常数<i>K</i><sub>b</sub>(NH<sub>3</sub>·H<sub>2</sub>O)=10<sup>-9.24</sup>（注：应为10<sup>-4.76</sup>，原书印作10<sup>-9.24</sup>，以pOH=4.76计<i>K</i><sub>b</sub>=10<sup>-4.76</sup>）。<br>g点对应溶液中-lg[<i>c</i>(NH<sub>3</sub>·H<sub>2</sub>O)/<i>c</i>(NH<sub>4</sub><sup>+</sup>)]=-lg[<i>c</i>(CH<sub>3</sub>COOH)/<i>c</i>(CH<sub>3</sub>COO<sup>-</sup>)]，氨水和醋酸溶液互滴恰好反应得到醋酸铵溶液，溶液呈中性，则<i>c</i>(H<sup>+</sup>)=<i>c</i>(OH<sup>-</sup>)，溶液中存在电荷守恒<i>c</i>(H<sup>+</sup>)+<i>c</i>(NH<sub>4</sub><sup>+</sup>)=<i>c</i>(OH<sup>-</sup>)+<i>c</i>(CH<sub>3</sub>COO<sup>-</sup>)，可得<i>c</i>(NH<sub>4</sub><sup>+</sup>)=<i>c</i>(CH<sub>3</sub>COO<sup>-</sup>)，故g点对应溶液中存在<i>c</i>(NH<sub>4</sub><sup>+</sup>)=<i>c</i>(CH<sub>3</sub>COO<sup>-</sup>)&gt;<i>c</i>(CH<sub>3</sub>COOH)=<i>c</i>(NH<sub>3</sub>·H<sub>2</sub>O)，D正确。<br>由题图可知，g点对应溶液呈中性，在f、e、g三点对应溶液中水的电离程度最大，e点对应溶液中-lg[<i>c</i>(CH<sub>3</sub>COOH)/<i>c</i>(CH<sub>3</sub>COO<sup>-</sup>)]小于f点对应溶液中-lg[<i>c</i>(NH<sub>3</sub>·H<sub>2</sub>O)/<i>c</i>(NH<sub>4</sub><sup>+</sup>)]，说明e点溶液中<i>c</i>(H<sup>+</sup>)大于f点溶液中<i>c</i>(OH<sup>-</sup>)，e点抑制水的电离程度大于f点，则水的电离程度：e&lt;f&lt;g，B错误。<br><b>【多解】</b>曲线Ⅰ对应溶液开始显碱性，代表向氨水中滴加醋酸，随着醋酸的滴加，即溶液的pH减小，<i>c</i>(NH<sub>3</sub>·H<sub>2</sub>O)/<i>c</i>(NH<sub>4</sub><sup>+</sup>)减小，-lg[<i>c</i>(NH<sub>3</sub>·H<sub>2</sub>O)/<i>c</i>(NH<sub>4</sub><sup>+</sup>)]增大，则曲线Ⅰ代表pH随-lg[<i>c</i>(NH<sub>3</sub>·H<sub>2</sub>O)/<i>c</i>(NH<sub>4</sub><sup>+</sup>)]的变化，曲线Ⅱ代表pH随-lg[<i>c</i>(CH<sub>3</sub>COOH)/<i>c</i>(CH<sub>3</sub>COO<sup>-</sup>)]的变化，C正确。",
+    "crop": ["p070.jpg", [0.558, 0.818, 0.768, 0.935]]
+  },
+  {
+    "code": "进阶训练2·第1题",
+    "source": "教材溯源题（链接人教版必修第一册P31“复习与提高”）｜书本P074｜深度解析P49-50",
+    "title": "明朝宋应星所著的《天工开物》是世界上第一部关于农业和手工业生产的综合性著作，其中介绍了锌的冶炼方法：把炉甘石（ZnCO<sub>3</sub>）和煤炭饼装入炼锌罐（如图所示），泥封，“其底铺薪，发火煅红”，“冷定毁罐取出”。已知：锌的熔点为419 ℃，沸点为907 ℃（可能用到的相对原子质量：Zn—65）。下列说法不正确的是",
+    "items": [
+      ["A", "冷凝过程中，锌由气态转化为液态，理论上该过程中温度控制在419～907 ℃"],
+      ["B", "“冷定”后“毁罐”取锌的原因是防止Zn在较高的温度下被氧化成ZnO"],
+      ["C", "反应区中，每生成65 g锌，转移4 mol电子"],
+      ["D", "该冶炼金属的方法属于热分解法"]
+    ],
+    "correct": "D",
+    "analyze": "锌的熔点为419 ℃，沸点为907 ℃，冷凝过程中，锌由气态转化为液态，理论上该过程中温度控制在419～907 ℃，A正确。Zn在加热时易被氧化，冷却为固体后，“毁罐”取锌是防止Zn在较高的温度下被氧化成ZnO，B正确。反应区中，ZnCO<sub>3</sub>与碳在高温下反应生成Zn和CO，化学方程式为ZnCO<sub>3</sub>+2C=(高温)Zn↑+3CO↑，则每生成65 g（1 mol）锌，转移4 mol电子，C正确。由上述分析可知，锌的冶炼原理为ZnCO<sub>3</sub>+2C=(高温)Zn↑+3CO↑，属于热还原法，D错误。<br><b>【速解】</b>套用结论！根据金属活动性顺序可知，K、Ca、Na、Mg、Al常利用电解法进行冶炼；Zn、Fe、Sn、Pb(H)、Cu常利用热还原法进行冶炼；Hg、Ag常利用热分解法进行冶炼，D错误。",
+    "crop": ["p071.jpg", [0.780, 0.408, 0.948, 0.540]]
+  },
+  {
+    "code": "进阶训练2·第2题",
+    "source": "2025·山东省实验中学一模｜书本P074｜深度解析P50",
+    "title": "下列化学用语正确的是（各选项图示见下图）",
+    "items": [
+      ["A", "见上图 A 项：系统命名 2-甲基-3-苯基丙酸"],
+      ["B", "见上图 B 项：邻羟基苯甲醛中的氢键表示"],
+      ["C", "见上图 C 项：甲烷的空间填充模型"],
+      ["D", "见上图 D 项：N<sub>2</sub>分子中σ键的形成"]
+    ],
+    "correct": "A",
+    "analyze": "A项物质中含有的官能团为羧基，命名时，羧基上的碳原子的编号为1，连接甲基和羧基的主链碳原子编号为2，连接苯基的主链碳原子的编号为3，则名称为2-甲基-3-苯基丙酸，A正确。在化合物中，通常连接H的N、O、F原子可与连接在N、O、F原子上的H原子间形成氢键，图中所画虚线右侧的H原子连在C原子上，不能形成氢键，B错误。甲烷为正四面体结构，H原子半径小于C原子半径，图示为球棍模型而非空间填充模型，C错误。图中所示重叠为N原子的2p轨道“肩并肩”重叠，形成π键，σ键应是“头碰头”重叠形成，D错误。<br><b>【巧解】</b>关键点法！C项，图示为球棍模型，不是空间填充模型，错误。",
+    "crop": ["p071.jpg", [0.255, 0.573, 0.825, 0.788]]
+  },
+  {
+    "code": "进阶训练2·第3题",
+    "source": "2025·广东广州模拟｜书本P074｜深度解析P50",
+    "title": "下列实验事故的处理方法不合理的是",
+    "items": [
+      ["A", "实验事故：NaOH溶液不慎沾在皮肤上；处理方法：先用大量水冲洗，再用硼酸溶液洗涤"],
+      ["B", "实验事故：硫黄不慎撒在实验台上；处理方法：用适量的汞覆盖"],
+      ["C", "实验事故：吸入少量H<sub>2</sub>S气体；处理方法：立即在室外呼吸新鲜空气"],
+      ["D", "实验事故：白磷不慎沾在手上；处理方法：用稀CuSO<sub>4</sub>溶液冲洗"]
+    ],
+    "correct": "B",
+    "analyze": "硼酸（H<sub>3</sub>BO<sub>3</sub>）是弱酸，可中和微量的NaOH溶液，NaOH溶液不慎沾在皮肤上，先用大量水冲洗，再用硼酸溶液洗涤，A正确。硫黄无毒，汞具有剧毒，可以用硫黄覆盖处理汞，不能用汞处理硫黄；硫黄粉直接收集处理即可，B错误。硫化氢有毒，吸入少量硫化氢后，在室外呼吸新鲜空气，可缓解中毒，C正确。白磷有毒，如果不慎将白磷沾到皮肤上，可以用稀的硫酸铜溶液冲洗来解毒，发生反应的化学方程式为2P+5CuSO<sub>4</sub>+8H<sub>2</sub>O=5Cu+2H<sub>3</sub>PO<sub>4</sub>+5H<sub>2</sub>SO<sub>4</sub>，D正确。<br><b>【速解】</b>结合常识！汞俗称水银，有剧毒，因此不用适量的汞覆盖硫黄，B错误。"
+  },
+  {
+    "code": "进阶训练2·第4题",
+    "source": "高考溯源题（链接2024年福建卷T6）｜书本P075｜深度解析P50",
+    "title": "已知2-氯-1-丙醇的结构为CH<sub>3</sub>CH(Cl)CH<sub>2</sub>OH，设<i>N</i><sub>A</sub>为阿伏加德罗常数的值（可能用到的相对原子质量：H—1 C—12 O—16 Cl—35.5）。下列说法错误的是",
+    "items": [
+      ["A", "1 mol该物质中含有σ键的数目为11<i>N</i><sub>A</sub>"],
+      ["B", "9.45 g该物质中含有手性碳原子的数目为0.1<i>N</i><sub>A</sub>"],
+      ["C", "该物质与足量金属钠反应，转移的电子数为<i>N</i><sub>A</sub>"],
+      ["D", "在NaOH溶液中水解生成1 mol 1,2-丙二醇时，该物质断裂的共价键总数为<i>N</i><sub>A</sub>"]
+    ],
+    "correct": "C",
+    "analyze": "由2-氯-1-丙醇的结构简式可知，1分子该有机物中含有2个C—C、6个C—H、1个C—Cl、1个C—O和1个O—H，均为σ键，故1 mol该物质中含有σ键的数目为11<i>N</i><sub>A</sub>，A正确。同时连有4个不同原子或原子团的碳原子为手性碳原子，结合2-氯-1-丙醇的结构简式可知，分子中只有与Cl相连的碳原子为手性碳原子，故9.45 g该物质中含有手性碳原子的数目为(9.45 g)/(94.5 g·mol<sup>-1</sup>)×<i>N</i><sub>A</sub> mol<sup>-1</sup>=0.1<i>N</i><sub>A</sub>，B正确。由2-氯-1-丙醇的结构简式可知，分子中—OH能够与钠反应，但题干未告知有机物的物质的量，故该物质与足量金属钠反应，转移的电子数无法计算，C错误。由2-氯-1-丙醇的结构简式可知，在NaOH溶液中水解生成1 mol 1,2-丙二醇时，只有碳氯键断裂，即该物质断裂的共价键总数为<i>N</i><sub>A</sub>，D正确。<br><b>【速解】</b>抓关键点！C选项没有说明有机物的物质的量，所以无法计算转移电子数，错误。"
+  },
+  {
+    "code": "进阶训练2·第5题",
+    "source": "教材溯源题（链接人教版选择性必修1 P38“实验2-2”）｜书本P075｜深度解析P50",
+    "title": "下列实验装置及药品能达到相应实验目的是（装置如图所示）",
+    "items": [
+      ["A", "利用甲装置在实验室中吸收尾气氨气"],
+      ["B", "利用乙装置在实验室中制备乙烯"],
+      ["C", "利用丙装置可验证压强对化学平衡的影响"],
+      ["D", "利用丁装置验证石蜡油受热分解产生乙烯"]
+    ],
+    "correct": "C",
+    "analyze": "氨气直接通入水中，会产生倒吸，A错误。实验室制备乙烯需控制温度在170 ℃，温度计应该插入反应液中，B错误。体系中NO<sub>2</sub>存在平衡2NO<sub>2</sub>⇌N<sub>2</sub>O<sub>4</sub>，向右推活塞，压强增大，可看到气体颜色先变深后变浅，但还是比原来深，说明平衡向右移动，C正确。酸性高锰酸钾溶液逐渐褪色，可知石蜡油加热分解生成不饱和烃，但生成的气体不一定为乙烯，D错误。<br><b>【速解】</b>氨气极易溶于水，A错误。实验室制备乙烯要用到温度计且温度计应插入反应液中，B错误。能使酸性高锰酸钾溶液逐渐褪色的不一定是乙烯，D错误。根据排除法可知C正确。",
+    "crop": ["p072.jpg", [0.175, 0.250, 0.670, 0.356]]
+  },
+  {
+    "code": "进阶训练2·第6题",
+    "source": "2025·江苏部分学校调研｜书本P075｜深度解析P50",
+    "title": "【阅读材料】钒(Ⅴ)有金属“维生素”之称。将NH<sub>4</sub>VO<sub>3</sub>溶液加热水解得到气体和H<sub>3</sub>VO<sub>4</sub>沉淀。H<sub>3</sub>VO<sub>4</sub>热分解可制V<sub>2</sub>O<sub>5</sub>。V<sub>2</sub>O<sub>5</sub>是强氧化剂，与盐酸反应生成VO<sup>2+</sup>和黄绿色气体，也可用作SO<sub>2</sub>氧化的催化剂，SO<sub>2</sub>(g)与O<sub>2</sub>(g)反应生成1 mol SO<sub>3</sub>(g)释放98.3 kJ的热量。一种V<sub>2</sub>O<sub>5</sub>催化NH<sub>3</sub>脱除烟气中的NO的反应为4NH<sub>3</sub>(g)+6NO(g)=5N<sub>2</sub>(g)+6H<sub>2</sub>O(g)。碱性硼化钒(VB<sub>2</sub>)-空气电池是一种高性能电池，放电时的总反应为4VB<sub>2</sub>+11O<sub>2</sub>+20OH<sup>-</sup>+6H<sub>2</sub>O=4VO<sub>4</sub><sup>3-</sup>+8B(OH)<sub>4</sub><sup>-</sup>。<br>下列说法正确的是",
+    "items": [
+      ["A", "<sup>50</sup><sub>23</sub>V、<sup>51</sup><sub>23</sub>V是钒的两种同素异形体"],
+      ["B", "NH<sub>4</sub><sup>+</sup>中含有离子键和共价键"],
+      ["C", "1 mol B(OH)<sub>4</sub><sup>-</sup>中含有4 mol σ键"],
+      ["D", "SO<sub>2</sub>中的键角小于SO<sub>3</sub>中的键角"]
+    ],
+    "correct": "D",
+    "analyze": "<sup>50</sup><sub>23</sub>V、<sup>51</sup><sub>23</sub>V质子数相同，中子数不同，是钒的两种同位素，A错误。NH<sub>4</sub><sup>+</sup>是阳离子，含有N—H极性共价键，离子键是阴阳离子之间的相互作用力，NH<sub>4</sub><sup>+</sup>不含有离子键，B错误。1 mol B(OH)<sub>4</sub><sup>-</sup>中含有(4+4) mol=8 mol σ键，C错误。SO<sub>2</sub>中，中心S原子的孤电子对数=(6-2×2)/2=1，价层电子对数=2+1=3，故其采取sp<sup>2</sup>杂化，空间结构为V形；SO<sub>3</sub>中，中心S原子的孤电子对数=(6-3×2)/2=0，价层电子对数=3+0=3，故其采取sp<sup>2</sup>杂化，空间结构为平面正三角形，孤电子对和成键电子对之间的排斥力大于成键电子对之间的排斥力，则SO<sub>2</sub>分子中的键角小于SO<sub>3</sub>分子中的键角，D正确。<br><b>【巧解】</b>套用定义！同素异形体所指对象是单质，而<sup>50</sup><sub>23</sub>V、<sup>51</sup><sub>23</sub>V属于原子，A错误。"
+  },
+  {
+    "code": "进阶训练2·第7题",
+    "source": "2025·江苏部分学校调研｜书本P075｜深度解析P50-51",
+    "title": "【阅读材料】钒(Ⅴ)有金属“维生素”之称。将NH<sub>4</sub>VO<sub>3</sub>溶液加热水解得到气体和H<sub>3</sub>VO<sub>4</sub>沉淀。H<sub>3</sub>VO<sub>4</sub>热分解可制V<sub>2</sub>O<sub>5</sub>。V<sub>2</sub>O<sub>5</sub>是强氧化剂，与盐酸反应生成VO<sup>2+</sup>和黄绿色气体，也可用作SO<sub>2</sub>氧化的催化剂，SO<sub>2</sub>(g)与O<sub>2</sub>(g)反应生成1 mol SO<sub>3</sub>(g)释放98.3 kJ的热量。一种V<sub>2</sub>O<sub>5</sub>催化NH<sub>3</sub>脱除烟气中的NO的反应为4NH<sub>3</sub>(g)+6NO(g)=5N<sub>2</sub>(g)+6H<sub>2</sub>O(g)。碱性硼化钒(VB<sub>2</sub>)-空气电池是一种高性能电池，放电时的总反应为4VB<sub>2</sub>+11O<sub>2</sub>+20OH<sup>-</sup>+6H<sub>2</sub>O=4VO<sub>4</sub><sup>3-</sup>+8B(OH)<sub>4</sub><sup>-</sup>。<br>关于反应4NH<sub>3</sub>(g)+6NO(g)=5N<sub>2</sub>(g)+6H<sub>2</sub>O(g) Δ<i>H</i>&lt;0，下列说法正确的是",
+    "items": [
+      ["A", "该反应能自发进行"],
+      ["B", "该反应的平衡常数<i>K</i>=<i>c</i><sup>5</sup>(N<sub>2</sub>)/[<i>c</i><sup>4</sup>(NH<sub>3</sub>)·<i>c</i><sup>6</sup>(NO)]"],
+      ["C", "反应物所含键能总和大于生成物所含键能总和"],
+      ["D", "上述反应中生成1 mol N<sub>2</sub>，转移电子数目约为6×6.02×10<sup>23</sup>"]
+    ],
+    "correct": "A",
+    "analyze": "此反应的Δ<i>H</i>&lt;0，Δ<i>S</i>&gt;0，根据吉布斯自由能Δ<i>G</i>=Δ<i>H</i>-<i>T</i>Δ<i>S</i>&lt;0可知，该反应在任何温度条件下都能自发进行，A正确。该反应的平衡常数<i>K</i>=[<i>c</i><sup>5</sup>(N<sub>2</sub>)·<i>c</i><sup>6</sup>(H<sub>2</sub>O)]/[<i>c</i><sup>4</sup>(NH<sub>3</sub>)·<i>c</i><sup>6</sup>(NO)]，B错误。Δ<i>H</i>=反应物的键能总和-生成物的键能总和&lt;0，可得反应物的键能总和小于生成物的键能总和，C错误。该反应每生成5个氮气分子，有4个NH<sub>3</sub>分子中的氮元素由-3价升高到0价，转移12个电子，由此可得到关系式5N<sub>2</sub>~12e<sup>-</sup>，生成1 mol N<sub>2</sub>，转移电子数目约为2.4×6.02×10<sup>23</sup>，D错误。"
+  },
+  {
+    "code": "进阶训练2·第8题",
+    "source": "2025·江苏部分学校调研｜书本P075-076｜深度解析P51",
+    "title": "【阅读材料】钒(Ⅴ)有金属“维生素”之称。将NH<sub>4</sub>VO<sub>3</sub>溶液加热水解得到气体和H<sub>3</sub>VO<sub>4</sub>沉淀。H<sub>3</sub>VO<sub>4</sub>热分解可制V<sub>2</sub>O<sub>5</sub>。V<sub>2</sub>O<sub>5</sub>是强氧化剂，与盐酸反应生成VO<sup>2+</sup>和黄绿色气体，也可用作SO<sub>2</sub>氧化的催化剂，SO<sub>2</sub>(g)与O<sub>2</sub>(g)反应生成1 mol SO<sub>3</sub>(g)释放98.3 kJ的热量。一种V<sub>2</sub>O<sub>5</sub>催化NH<sub>3</sub>脱除烟气中的NO的反应为4NH<sub>3</sub>(g)+6NO(g)=5N<sub>2</sub>(g)+6H<sub>2</sub>O(g)。碱性硼化钒(VB<sub>2</sub>)-空气电池是一种高性能电池，放电时的总反应为4VB<sub>2</sub>+11O<sub>2</sub>+20OH<sup>-</sup>+6H<sub>2</sub>O=4VO<sub>4</sub><sup>3-</sup>+8B(OH)<sub>4</sub><sup>-</sup>。<br>下列化学反应表示不正确的是",
+    "items": [
+      ["A", "NH<sub>4</sub>VO<sub>3</sub>溶液加热充分水解的化学方程式：NH<sub>4</sub>VO<sub>3</sub>+H<sub>2</sub>O=(△)H<sub>3</sub>VO<sub>4</sub>↓+NH<sub>3</sub>↑"],
+      ["B", "V<sub>2</sub>O<sub>5</sub>与盐酸反应的离子方程式：V<sub>2</sub>O<sub>5</sub>+2Cl<sup>-</sup>+6H<sup>+</sup>=2VO<sup>2+</sup>+Cl<sub>2</sub>↑+3H<sub>2</sub>O"],
+      ["C", "碱性硼化钒-空气电池的负极反应式：VB<sub>2</sub>-11e<sup>-</sup>+12H<sub>2</sub>O=VO<sub>4</sub><sup>3-</sup>+2B(OH)<sub>4</sub><sup>-</sup>+16H<sup>+</sup>"],
+      ["D", "SO<sub>2</sub>催化氧化的热化学方程式：2SO<sub>2</sub>(g)+O<sub>2</sub>(g)⇌(V<sub>2</sub>O<sub>5</sub>/△)2SO<sub>3</sub>(g) Δ<i>H</i>=-196.6 kJ·mol<sup>-1</sup>"]
+    ],
+    "correct": "C",
+    "analyze": "由题干信息可知，NH<sub>4</sub>VO<sub>3</sub>溶液加热水解得到气体和H<sub>3</sub>VO<sub>4</sub>沉淀，根据元素守恒可知，该气体为氨气，则该化学方程式为NH<sub>4</sub>VO<sub>3</sub>+H<sub>2</sub>O=(△)H<sub>3</sub>VO<sub>4</sub>↓+NH<sub>3</sub>↑，A正确。V<sub>2</sub>O<sub>5</sub>是强氧化剂，与盐酸反应生成VO<sup>2+</sup>和黄绿色气体氯气，离子方程式为V<sub>2</sub>O<sub>5</sub>+2Cl<sup>-</sup>+6H<sup>+</sup>=2VO<sup>2+</sup>+Cl<sub>2</sub>↑+3H<sub>2</sub>O，B正确。由碱性硼化钒(VB<sub>2</sub>)-空气电池放电时的总反应为4VB<sub>2</sub>+11O<sub>2</sub>+20OH<sup>-</sup>+6H<sub>2</sub>O=4VO<sub>4</sub><sup>3-</sup>+8B(OH)<sub>4</sub><sup>-</sup>可知，VB<sub>2</sub>失电子，发生氧化反应，则VB<sub>2</sub>电极为负极，负极反应式为VB<sub>2</sub>-11e<sup>-</sup>+16OH<sup>-</sup>=VO<sub>4</sub><sup>3-</sup>+2B(OH)<sub>4</sub><sup>-</sup>+4H<sub>2</sub>O，C错误。SO<sub>2</sub>(g)与O<sub>2</sub>(g)反应生成1 mol SO<sub>3</sub>(g)释放98.3 kJ的热量，则生成2 mol SO<sub>3</sub>(g)释放196.6 kJ的热量，则SO<sub>2</sub>催化氧化的热化学方程式为2SO<sub>2</sub>(g)+O<sub>2</sub>(g)⇌(V<sub>2</sub>O<sub>5</sub>/△)2SO<sub>3</sub>(g) Δ<i>H</i>=-196.6 kJ·mol<sup>-1</sup>，D正确。<br><b>【速解】</b>碱性条件下，电极反应式中不能存在氢离子，C错误。"
+  }
+]

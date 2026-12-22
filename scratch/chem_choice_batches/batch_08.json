@@ -1,0 +1,244 @@
+[
+  {
+    "code": "巩固训练5·第9题",
+    "source": "试题调研原创｜书本P052｜深度解析P35",
+    "title": "草酸亚铁晶体（化学式为FeC<sub>2</sub>O<sub>4</sub>·2H<sub>2</sub>O，黄色结晶粉末）受热分解的化学方程式为FeC<sub>2</sub>O<sub>4</sub>·2H<sub>2</sub>O=(△)FeO+CO<sub>2</sub>↑+CO↑+2H<sub>2</sub>O↑。某化学活动小组探究草酸亚铁晶体的热分解产物的实验装置如图所示。下列说法正确的是",
+    "items": [
+      ["A", "装置A中黄色粉末变为红棕色粉末"],
+      ["B", "仪器a中的无水硫酸铜可以用碱石灰代替"],
+      ["C", "装置B、F中盛装的澄清石灰水的作用相同"],
+      ["D", "装置E中黑色固体变为红色，可说明CO具有还原性"]
+    ],
+    "correct": "D",
+    "analyze": "通入N<sub>2</sub>的目的：排尽装置中的空气，排除空气中O<sub>2</sub>、CO<sub>2</sub>等对实验的干扰。装置A为草酸亚铁晶体受热分解装置，根据题给化学方程式可知，分解产物为黑色的FeO，即装置A中黄色粉末变为黑色粉末，A错误。仪器a中的物质用于检验产物中的水蒸气，碱石灰可吸收水蒸气和二氧化碳，会影响后续实验，且碱石灰吸收水蒸气后无明显现象，故仪器a中的无水硫酸铜不可以用碱石灰代替，B错误。装置B的作用是检验装置A中生成的CO<sub>2</sub>；装置C的作用是吸收装置A中生成的CO<sub>2</sub>，防止干扰后续对CO的检验；装置D的作用是干燥气体；装置F的作用是检验装置E中反应生成的CO<sub>2</sub>，进而验证装置A中CO的生成，故装置B、F中盛装的澄清石灰水的作用不同，C错误。通入装置E中的气体为CO，黑色固体变为红色，说明发生反应CO+CuO=(△)CO<sub>2</sub>+Cu，证明CO具有还原性（装置F后缺少处理CO尾气的装置），D正确。<br><b>【巧解】</b>红棕色的是Fe<sub>2</sub>O<sub>3</sub>，黑色的是FeO，A错误。",
+    "crop": ["p051.jpg", [0.355, 0.185, 0.835, 0.288]]
+  },
+  {
+    "code": "巩固训练5·第10题",
+    "source": "2025·辽宁丹东一模改编｜书本P052｜深度解析P35",
+    "title": "实验室以CeO<sub>2</sub>废渣为原料制备Ce<sub>2</sub>(CO<sub>3</sub>)<sub>3</sub>，其部分实验过程如图所示。已知：Ce<sup>3+</sup>能被有机萃取剂（简称HA）萃取，其萃取原理可表示为Ce<sup>3+</sup>(水层)+3HA(有机层)⇌Ce(A)<sub>3</sub>(有机层)+3H<sup>+</sup>(水层)。下列说法正确的是",
+    "items": [
+      ["A", "“酸浸”过程中H<sub>2</sub>O<sub>2</sub>作氧化剂"],
+      ["B", "加氨水“中和”除去过量盐酸的目的是提高Ce<sup>3+</sup>的萃取率"],
+      ["C", "试剂a一定是盐酸"],
+      ["D", "“沉淀”时反应的离子方程式为2Ce<sup>3+</sup>+6HCO<sub>3</sub><sup>-</sup>=Ce<sub>2</sub>(CO<sub>3</sub>)<sub>3</sub>↓+3CO<sub>2</sub>↑+3H<sub>2</sub>O"]
+    ],
+    "correct": "B",
+    "analyze": "“酸浸”过程发生反应2CeO<sub>2</sub>+6H<sup>+</sup>+H<sub>2</sub>O<sub>2</sub>=2Ce<sup>3+</sup>+4H<sub>2</sub>O+O<sub>2</sub>↑，Ce化合价降低、作氧化剂，H<sub>2</sub>O<sub>2</sub>中氧元素化合价升高、作还原剂，A错误。加氨水“中和”除去过量稀盐酸，溶液中<i>c</i>(H<sup>+</sup>)减小，结合已知反应原理可知，平衡Ce<sup>3+</sup>(水层)+3HA(有机层)⇌Ce(A)<sub>3</sub>(有机层)+3H<sup>+</sup>(水层)正向移动，从而提高Ce<sup>3+</sup>的萃取率，B正确。根据已知萃取原理可知，“反萃取”中通过增大<i>c</i>(H<sup>+</sup>)使平衡逆向移动，使Ce(A)<sub>3</sub>(有机层)转变为Ce<sup>3+</sup>(水层)，试剂a可为稀盐酸或稀硝酸等，C错误。“沉淀”时发生反应的离子方程式为2Ce<sup>3+</sup>+3HCO<sub>3</sub><sup>-</sup>+3NH<sub>3</sub>·H<sub>2</sub>O=Ce<sub>2</sub>(CO<sub>3</sub>)<sub>3</sub>↓+3NH<sub>4</sub><sup>+</sup>+3H<sub>2</sub>O，D错误。<br><b>【巧解】</b>关键点法！当选项中出现“一定”“不可能”等绝对性表述时，要特别注意，该选项大概率是错误的。结合萃取原理可知，要实现反萃取，需要增大溶液中<i>c</i>(H<sup>+</sup>)，故试剂a能提供大量的H<sup>+</sup>即可，C错误。",
+    "crop": ["p051.jpg", [0.285, 0.506, 0.920, 0.558]]
+  },
+  {
+    "code": "巩固训练5·第11题",
+    "source": "2025·河北石家庄模拟｜书本P052｜深度解析P35",
+    "title": "某含Cu<sup>2+</sup>晶体的晶胞结构如图所示。该晶胞中阴离子为CN<sup>-</sup>，CN<sup>-</sup>连接着每一对相邻的Fe<sup>3+</sup>与Cu<sup>2+</sup>（部分示例位置已用箭头标出）。已知该晶胞参数为<i>a</i> nm，<i>N</i><sub>A</sub>为阿伏加德罗常数的值，下列说法错误的是",
+    "items": [
+      ["A", "该物质的化学式为KFeCu(CN)<sub>6</sub>"],
+      ["B", "S、T粒子之间的距离为(√10/4)<i>a</i> nm"],
+      ["C", "该晶体的密度为(1.26×10<sup>24</sup>)/(<i>a</i><sup>3</sup><i>N</i><sub>A</sub>) g·cm<sup>-3</sup>"],
+      ["D", "该晶胞中距Cu<sup>2+</sup>最近且等距的K<sup>+</sup>有4个"]
+    ],
+    "correct": "B",
+    "analyze": "由题图可知，Cu<sup>2+</sup>位于该晶胞的体心和棱上，1个晶胞中Cu<sup>2+</sup>的个数为12×(1/4)+1=4；Fe<sup>3+</sup>位于该晶胞的顶角和面心，1个晶胞中Fe<sup>3+</sup>的个数为8×(1/8)+6×(1/2)=4；K<sup>+</sup>位于该晶胞的体内，1个晶胞中K<sup>+</sup>的个数为4。根据化合物中各元素化合价的代数和为零可知，1个晶胞中CN<sup>-</sup>的个数为2×4+3×4+1×4=24，其化学式为KCuFe(CN)<sub>6</sub>，A项正确。S粒子和T粒子的原子分数坐标可分别定义为(3/4, 1/4, 3/4)和(1/2, 1, 1/2)，因此S、T粒子之间的距离为<i>a</i>×√[(3/4-1/2)<sup>2</sup>+(1/4-1)<sup>2</sup>+(3/4-1/2)<sup>2</sup>] nm=(√11/4)<i>a</i> nm，B项错误。结合上述分析可知，该晶胞的质量为[4×(39+64+56+6×26)]/<i>N</i><sub>A</sub> g=1260/<i>N</i><sub>A</sub> g，晶胞体积为<i>a</i><sup>3</sup>×10<sup>-21</sup> cm<sup>3</sup>，因此该晶体的密度<i>ρ</i>=<i>m</i>/<i>V</i>=(1260/<i>N</i><sub>A</sub>)/(<i>a</i><sup>3</sup>×10<sup>-21</sup>) g·cm<sup>-3</sup>=(1.26×10<sup>24</sup>)/(<i>a</i><sup>3</sup><i>N</i><sub>A</sub>) g·cm<sup>-3</sup>，C项正确。由题图中晶胞结构可知，以体心的Cu<sup>2+</sup>为例，与Cu<sup>2+</sup>距离相等且最近的K<sup>+</sup>位于小立方体的体心，共4个，D项正确。",
+    "crop": ["p051.jpg", [0.690, 0.795, 0.945, 0.915]]
+  },
+  {
+    "code": "巩固训练5·第12题",
+    "source": "试题调研原创｜书本P053｜深度解析P35",
+    "title": "甘油(C<sub>3</sub>H<sub>8</sub>O<sub>3</sub>)高选择性转化为甲酸盐与制氢的酸碱双电解液电化学原理如图所示。下列说法错误的是",
+    "items": [
+      ["A", "Pt/C/CC电极的电势低于NiCo<sub>2</sub>O<sub>4</sub>/NF电极的"],
+      ["B", "K<sup>+</sup>通过阳离子交换膜由右侧移向左侧"],
+      ["C", "NiCo<sub>2</sub>O<sub>4</sub>/NF电极的电极反应式为C<sub>3</sub>H<sub>8</sub>O<sub>3</sub>+11OH<sup>-</sup>-8e<sup>-</sup>=3HCOO<sup>-</sup>+8H<sub>2</sub>O"],
+      ["D", "当电路中转移4 mol电子时，Pt/C/CC电极区溶液质量增重152 g"]
+    ],
+    "correct": "B",
+    "analyze": "通电时，Pt/C/CC电极上H<sup>+</sup>转化为H<sub>2</sub>，H的化合价降低，发生还原反应，电极反应式为2H<sup>+</sup>+2e<sup>-</sup>=H<sub>2</sub>↑，则Pt/C/CC电极为阴极，NiCo<sub>2</sub>O<sub>4</sub>/NF电极为阳极。阳极的电势高于阴极的电势，则Pt/C/CC的电极电势低于NiCo<sub>2</sub>O<sub>4</sub>/NF电极的，A正确。电解池中阳离子移向阴极，阴离子移向阳极，即K<sup>+</sup>通过阳离子交换膜由左侧（阳极区）移向右侧（阴极区），B错误。NiCo<sub>2</sub>O<sub>4</sub>/NF电极上甘油转化为HCOO<sup>-</sup>，发生氧化反应，电极反应式为C<sub>3</sub>H<sub>8</sub>O<sub>3</sub>+11OH<sup>-</sup>-8e<sup>-</sup>=3HCOO<sup>-</sup>+8H<sub>2</sub>O，C正确。结合上述分析可知，当电路中转移4 mol电子时，产生2 mol H<sub>2</sub>，同时有4 mol K<sup>+</sup>通过阳离子交换膜由左侧移向右侧，则Pt/C/CC电极区溶液增加的质量为4 mol×39 g·mol<sup>-1</sup>-2 mol×2 g·mol<sup>-1</sup>=152 g，D正确。<br><b>【巧解】</b>逻辑选择法！观察四个选项，选项A传达的信息是Pt/C/CC电极为阴极，NiCo<sub>2</sub>O<sub>4</sub>/NF电极为阳极；选项B传达的信息是右侧区、左侧区分别为阳极区、阴极区，二者矛盾，必然有一项是错误的。选项C传达的信息是NiCo<sub>2</sub>O<sub>4</sub>/NF电极上发生氧化反应，且电极反应式书写符合要求，得出该电极为阳极，和选项A一致，则直接判断选项B错误。",
+    "crop": ["p052.jpg", [0.530, 0.125, 0.775, 0.282]]
+  },
+  {
+    "code": "巩固训练5·第13题",
+    "source": "2025·湖南名校联考｜书本P053｜深度解析P35",
+    "title": "乙烷裂解制乙烯的主反应为C<sub>2</sub>H<sub>6</sub>(g)⇌C<sub>2</sub>H<sub>4</sub>(g)+H<sub>2</sub>(g) Δ<i>H</i>&gt;0，副反应为2C<sub>2</sub>H<sub>6</sub>(g)⇌C<sub>2</sub>H<sub>4</sub>(g)+2CH<sub>4</sub>(g) Δ<i>H</i>&gt;0。分别在100 kPa和200 kPa时，向同一恒压密闭容器中充入一定量的C<sub>2</sub>H<sub>6</sub>(g)，平衡时C<sub>2</sub>H<sub>6</sub>(g)和C<sub>2</sub>H<sub>4</sub>(g)的物质的量分数随温度的变化如图所示。<i>T</i> ℃反应达到平衡时C<sub>2</sub>H<sub>6</sub>(g)的转化率为60%，H<sub>2</sub>与CH<sub>4</sub>的体积比为2∶1。下列说法正确的是",
+    "items": [
+      ["A", "曲线Y表示200 kPa时平衡体系中乙烯的物质的量分数"],
+      ["B", "<i>T</i> ℃，反应达到平衡时C<sub>2</sub>H<sub>4</sub>(g)的体积分数近似为26.7%"],
+      ["C", "在<i>T</i> ℃、100 kPa下，达到平衡时，再通入一定量的Ar，反应速率增大"],
+      ["D", "为提高H<sub>2</sub>(g)的产率，实际生产中可使用主反应的选择性催化剂"]
+    ],
+    "correct": "D",
+    "analyze": "主、副反应的正反应均为吸热反应，升高温度，平衡均正向移动，则C<sub>2</sub>H<sub>6</sub>(g)的物质的量减小，C<sub>2</sub>H<sub>4</sub>(g)的物质的量增大；主、副反应的正反应均为反应前后气体分子数增大的反应，增大压强，平衡均逆向移动，即C<sub>2</sub>H<sub>6</sub>(g)的物质的量增大，C<sub>2</sub>H<sub>4</sub>(g)的物质的量减小，所以Z、X分别代表压强为100 kPa、200 kPa时C<sub>2</sub>H<sub>6</sub>(g)的物质的量分数变化的曲线，Y、W分别代表压强为100 kPa、200 kPa时C<sub>2</sub>H<sub>4</sub>(g)的物质的量分数变化的曲线，A错误。<i>T</i> ℃反应达到平衡时C<sub>2</sub>H<sub>6</sub>(g)的转化率为60%，恒温恒压下，气体的体积之比等于其物质的量之比，H<sub>2</sub>与CH<sub>4</sub>的体积比为2∶1，即H<sub>2</sub>与CH<sub>4</sub>的物质的量之比为2∶1，假设生成2 mol H<sub>2</sub>与1 mol CH<sub>4</sub>，需消耗3 mol C<sub>2</sub>H<sub>6</sub>(g)，生成2.5 mol C<sub>2</sub>H<sub>4</sub>(g)，则起始投入<i>n</i>(C<sub>2</sub>H<sub>6</sub>)=3 mol/60%=5 mol，平衡时<i>n</i>(C<sub>2</sub>H<sub>6</sub>)=5 mol-3 mol=2 mol，平衡时总物质的量为7.5 mol，故平衡时C<sub>2</sub>H<sub>4</sub>(g)的体积分数即物质的量分数为(2.5/7.5)×100%≈33.3%，B错误。恒温恒压条件下，向恒压密闭容器中通入一定量的Ar，容器容积增大，反应物浓度减小，则反应速率减小，C错误。为提高H<sub>2</sub>(g)的产率，可提高主反应的反应速率，则实际生产中可使用主反应的选择性催化剂，D正确。",
+    "crop": ["p052.jpg", [0.482, 0.452, 0.778, 0.620]]
+  },
+  {
+    "code": "巩固训练5·第14题",
+    "source": "2025·山东齐鲁名校联考｜书本P053｜深度解析P36",
+    "title": "溶液中各含氮（或碳）微粒的分布系数<i>δ</i>是指某含氮（或碳）微粒的浓度占各含氮（或碳）微粒浓度之和的分数。25 ℃时，向0.1 mol·L<sup>-1</sup>的NH<sub>4</sub>HCO<sub>3</sub>溶液（pH=7.8）中滴加适量的盐酸或NaOH溶液，溶液中各含氮（或碳）微粒的分布系数<i>δ</i>与pH的关系如图所示（不考虑溶液中的CO<sub>2</sub>和NH<sub>3</sub>分子）。下列说法正确的是",
+    "items": [
+      ["A", "<i>K</i><sub>b</sub>(NH<sub>3</sub>·H<sub>2</sub>O)·<i>K</i><sub>a1</sub>(H<sub>2</sub>CO<sub>3</sub>)&gt;<i>K</i><sub>w</sub>"],
+      ["B", "n点时，溶液中：3<i>c</i>(HCO<sub>3</sub><sup>-</sup>)+<i>c</i>(OH<sup>-</sup>)=<i>c</i>(NH<sub>4</sub><sup>+</sup>)+<i>c</i>(H<sup>+</sup>)"],
+      ["C", "m点时，<i>c</i>(NH<sub>3</sub>·H<sub>2</sub>O)&lt;<i>c</i>(CO<sub>3</sub><sup>2-</sup>)"],
+      ["D", "反应HCO<sub>3</sub><sup>-</sup>+NH<sub>3</sub>·H<sub>2</sub>O⇌NH<sub>4</sub><sup>+</sup>+CO<sub>3</sub><sup>2-</sup>+H<sub>2</sub>O的平衡常数为<i>K</i>，则lg <i>K</i>=0.9"]
+    ],
+    "correct": "A",
+    "analyze": "pH=6.4时，<i>c</i>(H<sub>2</sub>CO<sub>3</sub>)=<i>c</i>(HCO<sub>3</sub><sup>-</sup>)，<i>K</i><sub>a1</sub>(H<sub>2</sub>CO<sub>3</sub>)=[<i>c</i>(H<sup>+</sup>)·<i>c</i>(HCO<sub>3</sub><sup>-</sup>)]/<i>c</i>(H<sub>2</sub>CO<sub>3</sub>)=10<sup>-6.4</sup>；pH=10.2时，<i>c</i>(CO<sub>3</sub><sup>2-</sup>)=<i>c</i>(HCO<sub>3</sub><sup>-</sup>)，<i>K</i><sub>a2</sub>(H<sub>2</sub>CO<sub>3</sub>)=[<i>c</i>(H<sup>+</sup>)·<i>c</i>(CO<sub>3</sub><sup>2-</sup>)]/<i>c</i>(HCO<sub>3</sub><sup>-</sup>)=10<sup>-10.2</sup>；pH=9.3时，<i>c</i>(NH<sub>4</sub><sup>+</sup>)=<i>c</i>(NH<sub>3</sub>·H<sub>2</sub>O)，<i>K</i><sub>b</sub>(NH<sub>3</sub>·H<sub>2</sub>O)=[<i>c</i>(NH<sub>4</sub><sup>+</sup>)·<i>c</i>(OH<sup>-</sup>)]/<i>c</i>(NH<sub>3</sub>·H<sub>2</sub>O)=10<sup>-(14-9.3)</sup>=10<sup>-4.7</sup>，则<i>K</i><sub>b</sub>(NH<sub>3</sub>·H<sub>2</sub>O)·<i>K</i><sub>a1</sub>(H<sub>2</sub>CO<sub>3</sub>)=10<sup>-4.7</sup>×10<sup>-6.4</sup>=10<sup>-11.1</sup>&gt;<i>K</i><sub>w</sub>，A正确。向溶液中加入NaOH，n点时，pH=10.2，<i>c</i>(CO<sub>3</sub><sup>2-</sup>)=<i>c</i>(HCO<sub>3</sub><sup>-</sup>)，根据电荷守恒可得，<i>c</i>(Na<sup>+</sup>)+<i>c</i>(NH<sub>4</sub><sup>+</sup>)+<i>c</i>(H<sup>+</sup>)=2<i>c</i>(CO<sub>3</sub><sup>2-</sup>)+<i>c</i>(HCO<sub>3</sub><sup>-</sup>)+<i>c</i>(OH<sup>-</sup>)，即<i>c</i>(Na<sup>+</sup>)+<i>c</i>(NH<sub>4</sub><sup>+</sup>)+<i>c</i>(H<sup>+</sup>)=3<i>c</i>(HCO<sub>3</sub><sup>-</sup>)+<i>c</i>(OH<sup>-</sup>)，B错误。由图可知，m点时，<i>c</i>(NH<sub>3</sub>·H<sub>2</sub>O)&gt;<i>c</i>(NH<sub>4</sub><sup>+</sup>)=<i>c</i>(CO<sub>3</sub><sup>2-</sup>)，C错误。反应HCO<sub>3</sub><sup>-</sup>+NH<sub>3</sub>·H<sub>2</sub>O⇌NH<sub>4</sub><sup>+</sup>+CO<sub>3</sub><sup>2-</sup>+H<sub>2</sub>O的平衡常数<i>K</i>=[<i>c</i>(NH<sub>4</sub><sup>+</sup>)·<i>c</i>(CO<sub>3</sub><sup>2-</sup>)]/[<i>c</i>(NH<sub>3</sub>·H<sub>2</sub>O)·<i>c</i>(HCO<sub>3</sub><sup>-</sup>)]=[<i>K</i><sub>b</sub>(NH<sub>3</sub>·H<sub>2</sub>O)·<i>K</i><sub>a2</sub>(H<sub>2</sub>CO<sub>3</sub>)]/<i>K</i><sub>w</sub>=(10<sup>-4.7</sup>×10<sup>-10.2</sup>)/10<sup>-14</sup>=10<sup>-0.9</sup>，则lg <i>K</i>=lg 10<sup>-0.9</sup>=-0.9，D错误。",
+    "crop": ["p052.jpg", [0.482, 0.775, 0.775, 0.922]]
+  },
+  {
+    "code": "巩固训练6·第1题",
+    "source": "2025·河北唐山模拟｜书本P054｜深度解析P36",
+    "title": "物质性质决定用途，下列对应关系错误的是",
+    "items": [
+      ["A", "FeO为黑色粉末状固体，可用于制作打印机的墨粉"],
+      ["B", "SiO<sub>2</sub>具有良好的光学性能，可用于制作光导纤维"],
+      ["C", "NaN<sub>3</sub>受到撞击时能迅速产生大量N<sub>2</sub>，可用于汽车安全气囊的气体发生剂"],
+      ["D", "抗坏血酸具有还原性，可用作水果罐头中的抗氧化剂"]
+    ],
+    "correct": "A",
+    "analyze": "FeO为黑色粉末状固体，但不具有磁性，不可用于制作打印机的墨粉，A错误。SiO<sub>2</sub>具有良好的光学性能，可用于制作光导纤维，用于通信，B正确。NaN<sub>3</sub>受到撞击时能迅速产生大量N<sub>2</sub>，在汽车安全气囊中作气体发生剂，C正确。抗坏血酸具有还原性，可用作水果罐头中的抗氧化剂，防止食物氧化变质，D正确。<br><b>【速解】</b>结合性质！具有磁性的物质是Fe<sub>3</sub>O<sub>4</sub>而非FeO，Fe<sub>3</sub>O<sub>4</sub>可用于制作打印机的墨粉，A错误。"
+  },
+  {
+    "code": "巩固训练6·第2题",
+    "source": "2025·北京石景山区模拟改编｜书本P054｜深度解析P36",
+    "title": "下列化学用语或图示表达错误的是（各选项图示见下图）",
+    "items": [
+      ["A", "NaCl的电子式（见上图A项）"],
+      ["B", "SO<sub>3</sub>的VSEPR模型（见上图B项）"],
+      ["C", "N<sub>2</sub>H<sub>4</sub>的结构式（见上图C项）"],
+      ["D", "基态Si原子的价层电子轨道表示式（见上图D项）"]
+    ],
+    "correct": "C",
+    "analyze": "NaCl是离子化合物，由Na<sup>+</sup>和Cl<sup>-</sup>构成，其电子式正确，A正确。SO<sub>3</sub>中S的价层电子对数为3+(6-3×2)/2=3，且不含孤电子对，其VSEPR模型为平面三角形，B正确。N<sub>2</sub>H<sub>4</sub>中N与N之间应为单键而非双键，结构式为H—N(H)—N(H)—H，C错误。基态Si原子的价层电子排布式为3s<sup>2</sup>3p<sup>2</sup>，其轨道表示式正确，D正确。<br><b>【速解】</b>结合性质！N<sub>2</sub>H<sub>4</sub>是饱和化合物，N<sub>2</sub>H<sub>4</sub>相当于NH<sub>3</sub>分子中1个氢原子被氨基取代，分子中不存在不饱和键，N形成的是三个共价键，C错误。",
+    "crop": ["p053.jpg", [0.250, 0.404, 0.730, 0.562]]
+  },
+  {
+    "code": "巩固训练6·第3题",
+    "source": "2025·广东深圳模拟改编｜书本P054｜深度解析P36",
+    "title": "宏观辨识与微观探析是化学学科核心素养之一。设<i>N</i><sub>A</sub>为阿伏加德罗常数的值（相对原子质量：H—1 C—12）。下列说法正确的是",
+    "items": [
+      ["A", "pH=2的硫酸溶液中H<sup>+</sup>数目为0.01<i>N</i><sub>A</sub>"],
+      ["B", "在常温常压下，11.2 L CO<sub>2</sub>分子中氧原子数目小于<i>N</i><sub>A</sub>"],
+      ["C", "21 g C<sub>3</sub>H<sub>6</sub>分子中含σ键数目一定是4<i>N</i><sub>A</sub>"],
+      ["D", "反应KClO<sub>3</sub>+6HCl(浓)=KCl+3Cl<sub>2</sub>↑+3H<sub>2</sub>O中，每生成3 mol Cl<sub>2</sub>，转移的电子数为6<i>N</i><sub>A</sub>"]
+    ],
+    "correct": "B",
+    "analyze": "pH=2的硫酸溶液中，<i>c</i>(H<sup>+</sup>)=0.01 mol·L<sup>-1</sup>，题中未给出硫酸溶液的体积，无法计算H<sup>+</sup>的数目，A项错误。在常温常压下，<i>V</i><sub>m</sub>=24.5 L·mol<sup>-1</sup>，则11.2 L CO<sub>2</sub>的物质的量小于0.5 mol，则氧原子数目小于<i>N</i><sub>A</sub>，B项正确。C<sub>3</sub>H<sub>6</sub>有两种结构：丙烯(CH<sub>3</sub>CH=CH<sub>2</sub>)和环丙烷，1个CH<sub>3</sub>CH=CH<sub>2</sub>中含有8个σ键，1个环丙烷中含有9个σ键，21 g C<sub>3</sub>H<sub>6</sub>分子的物质的量为0.5 mol，则0.5 mol C<sub>3</sub>H<sub>6</sub>分子中含σ键数目不一定是4<i>N</i><sub>A</sub>，C项错误。反应KClO<sub>3</sub>+6HCl(浓)=KCl+3Cl<sub>2</sub>↑+3H<sub>2</sub>O中，KClO<sub>3</sub>中Cl的化合价由+5降低为0，6个HCl中有5个Cl的化合价由-1升高为0，故每生成3 mol Cl<sub>2</sub>，转移的电子数为5<i>N</i><sub>A</sub>，D项错误。<br><b>【巧解】</b>口诀法！根据“浓度体积二缺一”可知，未给出硫酸溶液的体积，无法计算硫酸溶液中H<sup>+</sup>的数目，A错误。"
+  },
+  {
+    "code": "巩固训练6·第4题",
+    "source": "教材溯源题（链接人教版选择性必修1 P115）｜书本P054｜深度解析P36",
+    "title": "下列实验装置能达到实验目的的是",
+    "items": [
+      ["A", "用图甲装置观察钠的燃烧"],
+      ["B", "用图乙装置测定NaClO溶液的pH"],
+      ["C", "用图丙装置验证SO<sub>2</sub>的还原性"],
+      ["D", "用图丁装置通过牺牲阳极法保护钢铁设备"]
+    ],
+    "correct": "C",
+    "analyze": "链接人教版选择性必修1 P115“图4-28”。钠的燃烧实验应在坩埚中进行，A错误。NaClO溶液有漂白性，不能用pH试纸测其pH，B错误。将SO<sub>2</sub>通入滴有KSCN的Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>溶液中，SO<sub>2</sub>将Fe<sup>3+</sup>还原为Fe<sup>2+</sup>，溶液红色褪去，可以验证SO<sub>2</sub>的还原性，C正确。将钢闸门与电源的负极相连，属于外加电流法，D错误。<br><b>【巧解】</b>结合常识！表面皿是用玻璃制造的，钠燃烧实验过程中放出大量的热量，表面皿会炸裂，A错误。",
+    "crop": ["p053.jpg", [0.250, 0.733, 0.930, 0.850]]
+  },
+  {
+    "code": "巩固训练6·第5题",
+    "source": "2025·湖南长沙模拟｜书本P055｜深度解析P37",
+    "title": "焦亚硫酸钠(Na<sub>2</sub>S<sub>2</sub>O<sub>5</sub>)在医药、橡胶、印染、食品等方面应用广泛。利用烟道气中SO<sub>2</sub>生产Na<sub>2</sub>S<sub>2</sub>O<sub>5</sub>的工艺流程如图所示。下列对Ⅰ、Ⅱ、Ⅲ中主要发生反应的离子方程式判断错误的是<br><table><thead><tr><th>弱电解质</th><th>电离常数</th></tr></thead><tbody><tr><td>H<sub>2</sub>CO<sub>3</sub></td><td><i>K</i><sub>a1</sub>(H<sub>2</sub>CO<sub>3</sub>)=4.5×10<sup>-7</sup>、<i>K</i><sub>a2</sub>(H<sub>2</sub>CO<sub>3</sub>)=4.7×10<sup>-11</sup></td></tr><tr><td>H<sub>2</sub>SO<sub>3</sub></td><td><i>K</i><sub>a1</sub>(H<sub>2</sub>SO<sub>3</sub>)=1.4×10<sup>-2</sup>、<i>K</i><sub>a2</sub>(H<sub>2</sub>SO<sub>3</sub>)=6.0×10<sup>-8</sup></td></tr></tbody></table>",
+    "items": [
+      ["A", "Ⅰ中CO<sub>3</sub><sup>2-</sup>+2SO<sub>2</sub>+H<sub>2</sub>O=CO<sub>2</sub>+2HSO<sub>3</sub><sup>-</sup>"],
+      ["B", "Ⅱ中CO<sub>3</sub><sup>2-</sup>+2HSO<sub>3</sub><sup>-</sup>=CO<sub>2</sub>↑+H<sub>2</sub>O+2SO<sub>3</sub><sup>2-</sup>"],
+      ["C", "Ⅲ中SO<sub>3</sub><sup>2-</sup>+SO<sub>2</sub>+H<sub>2</sub>O=2HSO<sub>3</sub><sup>-</sup>"],
+      ["D", "Ⅲ中HCO<sub>3</sub><sup>-</sup>+SO<sub>2</sub>=CO<sub>2</sub>+HSO<sub>3</sub><sup>-</sup>"]
+    ],
+    "correct": "B",
+    "analyze": "Ⅰ、Ⅲ中所得溶液显酸性（pH=4.1），则溶液中一定有HSO<sub>3</sub><sup>-</sup>。Ⅰ中生成HSO<sub>3</sub><sup>-</sup>，发生反应CO<sub>3</sub><sup>2-</sup>+2SO<sub>2</sub>+H<sub>2</sub>O=CO<sub>2</sub>+2HSO<sub>3</sub><sup>-</sup>，A正确。结合题表信息可知，<i>K</i><sub>a2</sub>(H<sub>2</sub>SO<sub>3</sub>)&gt;<i>K</i><sub>a2</sub>(H<sub>2</sub>CO<sub>3</sub>)，则在Ⅱ中HSO<sub>3</sub><sup>-</sup>与Na<sub>2</sub>CO<sub>3</sub>发生反应HSO<sub>3</sub><sup>-</sup>+CO<sub>3</sub><sup>2-</sup>=SO<sub>3</sub><sup>2-</sup>+HCO<sub>3</sub><sup>-</sup>，又因为<i>K</i><sub>a2</sub>(H<sub>2</sub>SO<sub>3</sub>)&lt;<i>K</i><sub>a1</sub>(H<sub>2</sub>CO<sub>3</sub>)，则不易发生题给反应，B错误。在Ⅲ中SO<sub>2</sub>可以把Na<sub>2</sub>SO<sub>3</sub>转化为NaHSO<sub>3</sub>，离子方程式为SO<sub>3</sub><sup>2-</sup>+SO<sub>2</sub>+H<sub>2</sub>O=2HSO<sub>3</sub><sup>-</sup>，SO<sub>2</sub>还可以与HCO<sub>3</sub><sup>-</sup>发生反应HCO<sub>3</sub><sup>-</sup>+SO<sub>2</sub>=CO<sub>2</sub>+HSO<sub>3</sub><sup>-</sup>，C、D均正确。<br><b>【速解】</b>结合数据！根据题给数据<i>K</i><sub>a2</sub>(H<sub>2</sub>SO<sub>3</sub>)&lt;<i>K</i><sub>a1</sub>(H<sub>2</sub>CO<sub>3</sub>)可得，Ⅱ中HSO<sub>3</sub><sup>-</sup>与CO<sub>3</sub><sup>2-</sup>反应的产物不可能是H<sub>2</sub>CO<sub>3</sub>(CO<sub>2</sub>+H<sub>2</sub>O)，B错误。",
+    "crop": ["p054.jpg", [0.200, 0.174, 0.655, 0.246]]
+  },
+  {
+    "code": "巩固训练6·第6题",
+    "source": "2025·山东潍坊一模｜书本P055｜深度解析P37",
+    "title": "“超级炸药”八硝基立方烷的结构模型如图。下列说法正确的是",
+    "items": [
+      ["A", "灰色双层圆球代表氢原子"],
+      ["B", "所有C原子所处的化学环境相同"],
+      ["C", "键角：—NO<sub>2</sub>&gt;NO<sub>2</sub><sup>+</sup>"],
+      ["D", "第一电离能：O&gt;N&gt;C"]
+    ],
+    "correct": "B",
+    "analyze": "由八硝基立方烷的结构模型可知，外围的灰色双层圆球代表O原子，A错误。八硝基立方烷是对称结构，所有C原子所处的化学环境相同，B正确。—NO<sub>2</sub>中N原子价层电子对数为3+(1/2)×(5-2×2-1)=3，杂化类型为sp<sup>2</sup>，NO<sub>2</sub><sup>+</sup>中N原子价层电子对数为2+(1/2)×(5-1-2-2)=2，杂化类型为sp，则键角：—NO<sub>2</sub>&lt;NO<sub>2</sub><sup>+</sup>，C错误。同一周期元素的第一电离能总体随着原子序数的增大而呈增大的趋势，但第ⅡA族和第ⅤA族元素的第一电离能大于相邻元素，则第一电离能：N&gt;O&gt;C，D错误。",
+    "crop": ["p054.jpg", [0.625, 0.492, 0.772, 0.594]]
+  },
+  {
+    "code": "巩固训练6·第7题",
+    "source": "试题调研原创｜书本P055｜深度解析P37",
+    "title": "已知有一种烃的结构类似自行车，简称“自行车烃”，如图所示。下列有关说法正确的是",
+    "items": [
+      ["A", "常温常压下为气体"],
+      ["B", "分子中存在s-sp<sup>3</sup> σ键"],
+      ["C", "分子中含有3个手性碳原子"],
+      ["D", "核磁共振氢谱有16组峰"]
+    ],
+    "correct": "B",
+    "analyze": "该环烷烃分子中含有16个碳原子，推测常温常压下不为气体，A错误。该分子中碳原子均为sp<sup>3</sup>杂化，C—H均为s-sp<sup>3</sup> σ键，B正确。1个该环烷烃分子中含有4个手性碳原子，C错误。该分子中有15种不同化学环境的H原子，则其核磁共振氢谱有15组峰，D错误。<br><b>【巧解】</b>套用结论！常温常压下，C原子数为1～4的直链烷烃呈气态，A错误。",
+    "crop": ["p054.jpg", [0.562, 0.644, 0.692, 0.706]]
+  },
+  {
+    "code": "巩固训练6·第8题",
+    "source": "教材溯源题（链接人教版选择性必修2 P88）｜书本P055｜深度解析P37",
+    "title": "我国科学家开发出一种离子液体(EMIES)，该物质由原子序数依次增大的短周期元素X、Y、Z、R、W组成，结构如图所示，只有Y、Z、R位于同一周期，R、W原子的最外层电子数相等。下列说法正确的是",
+    "items": [
+      ["A", "原子半径：Y&gt;Z&gt;R&gt;W&gt;X"],
+      ["B", "W的氧化物对应的水化物一定是强酸"],
+      ["C", "EMIES中，Z、R原子的最外层都达到8电子结构"],
+      ["D", "由X、Z、R三种元素组成的化合物只有两种"]
+    ],
+    "correct": "C",
+    "analyze": "【元素推断】形成1个键的有H、F、Cl，且X的原子序数最小，则X为H；形成4个键的有C、Si，只有Y、Z、R位于同一周期，则Y为C；形成4个键（在阳离子中）的有N、P，Z的原子序数小于R(O)，则Z为N；形成2个键的有O、S，R、W原子的最外层电子数相等，R与S同主族，则R为O；W形成6个键，为S。<br>【选项分析】同一周期主族元素从左向右原子半径逐渐减小，同一主族元素从上向下原子半径逐渐增大，则原子半径：S&gt;C&gt;N&gt;O&gt;H，A错误。S的氧化物对应的水化物可以是硫酸，也可以是亚硫酸，亚硫酸为弱酸，B错误。N原子的最外层有5个电子，由题图中物质结构可知，N失去一个电子后形成4个共价键，最外层达到8电子结构；O原子的最外层有6个电子，其形成2个共价键，最外层达到8电子结构，C正确。H、N、O能组成NH<sub>4</sub>NO<sub>3</sub>、HNO<sub>2</sub>、HNO<sub>3</sub>等物质，D错误。<br><b>【巧解】</b>口诀法！根据“氧稳最酸化非右（上）”中最高价氧化物对应水化物的酸性最强，亚硫酸不是强酸，B错误。",
+    "crop": ["p054.jpg", [0.428, 0.822, 0.775, 0.896]]
+  },
+  {
+    "code": "巩固训练6·第9题",
+    "source": "试题调研原创｜书本P056｜深度解析P37",
+    "title": "将苯甲醛与苯胺混合，加入少量稀盐酸并加热，可观察到溶液逐渐变浑浊，最终析出黄色固体。醛生成亚胺的反应机理如图所示（图1），R代表苯基，下列说法错误的是",
+    "items": [
+      ["A", "若将苯胺换为CH<sub>3</sub>NHCl，不可生成亚胺"],
+      ["B", "苯甲醛与苯胺反应的中间产物见上图（图2）"],
+      ["C", "若改用对硝基苯甲醛与苯胺反应，反应速率会加快"],
+      ["D", "稀盐酸能提供H<sup>+</sup>参与反应，所以盐酸浓度越高越好"]
+    ],
+    "correct": "D",
+    "analyze": "—NH<sub>2</sub>中氮原子的孤电子对“进攻”—CHO中的碳原子得到中间体，在H<sup>+</sup>作用下，—OH质子化转化为更易离去的基团—OH<sub>2</sub><sup>+</sup>，在步骤④中以水分子的形式脱去，氮上的孤电子对与羰基碳原子形成双键，生成亚胺。由上述分析可知，CH<sub>3</sub>NHCl无法生成亚胺，A正确。苯甲醛与苯胺反应生成亚胺的过程中生成中间体（见图2），B正确。对硝基苯甲醛中—NO<sub>2</sub>为吸电子基团，其吸电子效应能增强羰基碳原子的正电性，加快反应速率，C正确。适量H<sup>+</sup>能促进羟基的质子化，有利于脱水生成亚胺，但亚胺作为醛与胺缩合的产物，在水中容易发生水解反应转化为相应的醛，酸性条件会促进亚胺的水解，故盐酸浓度不能过高，D错误。<br><b>【巧解】</b>锁定关键词！“酸浓度越高越好”类似的表述通常错误，需考虑逆反应或副反应，应为“酸浓度需适中”，D错误。<br><b>【结论速记】</b>吸电子基团（—NO<sub>2</sub>、—Cl等）会增强羰基碳原子的正电性，加速亲核加成反应；给电子基团（—CH<sub>3</sub>、—OCH<sub>3</sub>等）会减弱羰基碳原子的正电性，减缓亲核加成反应。",
+    "crops": [
+      ["p055.jpg", [0.275, 0.140, 0.915, 0.214]],
+      ["p055.jpg", [0.562, 0.238, 0.765, 0.302]]
+    ]
+  },
+  {
+    "code": "巩固训练6·第10题",
+    "source": "高考溯源题（链接2022年辽宁卷T18）｜书本P056｜深度解析P37-38",
+    "title": "工业上用炭粉在高温条件下还原CaSO<sub>4</sub>可以生产脱毛剂、杀虫剂CaS，反应的化学方程式为C+CaSO<sub>4</sub>→(高温)CaS+CaO+SO<sub>2</sub>↑+CO↑+CO<sub>2</sub>↑（未配平）。下列说法错误的是",
+    "items": [
+      ["A", "两种含硫产物均属于还原产物"],
+      ["B", "改变炭粉用量可能使产物与上述产物不同"],
+      ["C", "若有6 mol C、4 mol CaSO<sub>4</sub>恰好完全反应，会生成4 mol气体"],
+      ["D", "用图示装置可检验三种气体产物（试剂均足量）"]
+    ],
+    "correct": "C",
+    "analyze": "硫元素化合价降低，CaS、SO<sub>2</sub>均属于还原产物，A正确。若炭粉过量时，在高温条件下C与CO<sub>2</sub>反应生成CO，产物可能只有四种，B正确。根据反应的化学方程式2CaSO<sub>4</sub>+3C=(高温)CaS+CaO+SO<sub>2</sub>↑+2CO<sub>2</sub>↑+CO↑可知，若参与反应的<i>n</i>(C)=6 mol，<i>n</i>(CaSO<sub>4</sub>)=4 mol，则生成8 mol气体，C错误。通入N<sub>2</sub>排尽装置中空气，SO<sub>2</sub>使酸性KMnO<sub>4</sub>溶液颜色变浅，Ba(OH)<sub>2</sub>溶液与CO<sub>2</sub>反应生成白色沉淀，浓硫酸干燥CO后，CO还原CuO使固体由黑色变为红色，产生的CO<sub>2</sub>使澄清石灰水变浑浊，故图示装置可检验三种气体产物，D正确。<br><b>【速解】</b>C项只给出了反应物的比例关系，没有给出参与反应的物质的具体的量，不能确定生成气体的量，错误。",
+    "crop": ["p055.jpg", [0.392, 0.424, 0.812, 0.530]]
+  },
+  {
+    "code": "巩固训练6·第11题",
+    "source": "试题调研原创｜书本P056｜深度解析P38",
+    "title": "以钛铁矿（主要成分为FeTiO<sub>3</sub>，含有Fe<sub>2</sub>O<sub>3</sub>、SiO<sub>2</sub>等杂质）为原料制取二氧化钛的工艺流程如图1所示。FeTiO<sub>3</sub>的晶胞结构如图2所示。已知：TiO<sup>2+</sup>易水解，只能存在于强酸性溶液中。下列说法错误的是",
+    "items": [
+      ["A", "基态钛原子核外电子的空间运动状态有12种"],
+      ["B", "浸渣的主要成分为SiO<sub>2</sub>，试剂X为Fe"],
+      ["C", "上述流程中可得到副产品硫酸铵"],
+      ["D", "FeTiO<sub>3</sub>晶胞中Fe与Ti原子之间的最短距离为(√2/2)<i>a</i>"]
+    ],
+    "correct": "D",
+    "analyze": "钛的原子序数为22，其核外电子排布式为1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup>3d<sup>2</sup>4s<sup>2</sup>或[Ar]3d<sup>2</sup>4s<sup>2</sup>，核外电子共占据12个轨道，则基态钛原子核外电子的空间运动状态有12种，A项正确。加入硫酸，将FeTiO<sub>3</sub>转化为FeSO<sub>4</sub>、TiOSO<sub>4</sub>，将Fe<sub>2</sub>O<sub>3</sub>转化为Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>，浸渣的主要成分为SiO<sub>2</sub>；由后续经一系列操作得到FeSO<sub>4</sub>·7H<sub>2</sub>O可知，为避免引入杂质，应加入过量的Fe将Fe<sup>3+</sup>还原为Fe<sup>2+</sup>，发生反应2Fe<sup>3+</sup>+Fe=3Fe<sup>2+</sup>，则试剂X为Fe，B项正确。加入NH<sub>3</sub>·H<sub>2</sub>O沉淀时，SO<sub>4</sub><sup>2-</sup>与NH<sub>4</sub><sup>+</sup>结合得到硫酸铵，C项正确。根据题图2中FeTiO<sub>3</sub>的晶胞结构可知，Ti位于晶胞顶角，Fe位于晶胞体心，则Fe与Ti原子之间的最短距离为该晶胞体对角线长度的一半，即Fe与Ti原子之间的最短距离为(√3/2)<i>a</i>，D项错误。",
+    "crops": [
+      ["p055.jpg", [0.282, 0.712, 0.775, 0.830]],
+      ["p055.jpg", [0.790, 0.712, 0.925, 0.830]]
+    ]
+  }
+]

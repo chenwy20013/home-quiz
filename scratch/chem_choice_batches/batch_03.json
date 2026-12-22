@@ -1,0 +1,184 @@
+[
+  {
+    "code": "热考易错5·第1题",
+    "source": "2025·陕西西安三模｜书本P023｜深度解析P14",
+    "title": "[2025·陕西西安三模]铁红颜料跟某些油料混合，可以制成防锈油漆。以黄铁矿为原料制硫酸产生的硫酸渣中含 Fe<sub>2</sub>O<sub>3</sub>、SiO<sub>2</sub>、Al<sub>2</sub>O<sub>3</sub>、MgO 等，用硫酸渣制备铁红(Fe<sub>2</sub>O<sub>3</sub>)的过程如图所示，已知还原过程中 1 mol FeS<sub>2</sub> 被氧化时转移电子数为 14<i>N</i><sub>A</sub>。下列说法不正确的是",
+    "items": [
+      ["A", "滤渣 A 的主要成分为 SiO<sub>2</sub>"],
+      ["B", "滤液 B 中含有的硫酸盐为硫酸镁、硫酸铝和硫酸钠"],
+      ["C", "“还原”过程中会有硫酸生成"],
+      ["D", "“氧化”过程中发生反应：4Fe<sup>2+</sup> + O<sub>2</sub> + 10H<sub>2</sub>O === 4Fe(OH)<sub>3</sub>↓ + 8H<sup>+</sup>"]
+    ],
+    "correct": "D",
+    "analyze": "硫酸渣（含 Fe<sub>2</sub>O<sub>3</sub>、SiO<sub>2</sub>、Al<sub>2</sub>O<sub>3</sub>、MgO）加 H<sub>2</sub>SO<sub>4</sub> 酸溶，SiO<sub>2</sub> 不与硫酸反应，过滤所得滤渣 A 的主要成分为 SiO<sub>2</sub>，A 正确；酸溶后溶液中阳离子主要有 Fe<sup>3+</sup>、Al<sup>3+</sup>、Mg<sup>2+</sup>。<br>“还原”过程中加入 FeS<sub>2</sub> 粉，发生反应 FeS<sub>2</sub> + 14Fe<sup>3+</sup> + 8H<sub>2</sub>O === 15Fe<sup>2+</sup> + 2SO<sub>4</sub><sup>2-</sup> + 16H<sup>+</sup>，有硫酸生成，C 正确；过滤后溶液中阳离子主要有 Fe<sup>2+</sup>、Al<sup>3+</sup>、Mg<sup>2+</sup>。<br>“氧化”过程中先加 NaOH 再通空气，发生反应 4Fe<sup>2+</sup> + O<sub>2</sub> + 8OH<sup>-</sup> + 2H<sub>2</sub>O === 4Fe(OH)<sub>3</sub>↓，D 错误；过滤后滤液 B 中含有的硫酸盐为硫酸镁、硫酸铝和硫酸钠，B 正确。<br><b>【易错警示】</b>容易忽略“氧化”过程中，先加 NaOH 再通氧气，因此发生的反应是在碱性条件下进行的，产物不可能含有 H<sup>+</sup>。",
+    "crop": ["p025.jpg", [0.19, 0.280, 0.65, 0.368]]
+  },
+  {
+    "code": "热考易错5·第2题",
+    "source": "教材溯源题｜书本P023｜深度解析P14-P15",
+    "title": "[教材溯源题]从锂离子电池正极材料 LiCoO<sub>2</sub>（含少量金属 Cu）中提取 Li 和 Co，得到的 Co(OH)<sub>2</sub> 和 Li<sub>2</sub>CO<sub>3</sub> 在空气中煅烧，可实现 LiCoO<sub>2</sub> 的再生。一种现行回收的工艺流程如图所示。已知：<i>K</i><sub>sp</sub>[Co(OH)<sub>2</sub>] = 6×10<sup>-15</sup>，<i>K</i><sub>sp</sub>[Cu(OH)<sub>2</sub>] = 2×10<sup>-20</sup>。下列说法正确的是",
+    "items": [
+      ["A", "“浸取”反应中，正极材料成分为还原剂"],
+      ["B", "“浸取”时 LiCoO<sub>2</sub> 转化为 Li<sub>2</sub>SO<sub>4</sub> 和 CoSO<sub>4</sub>"],
+      ["C", "“滤液 2”中 Cu<sup>2+</sup> 的浓度比 Co<sup>2+</sup> 的浓度大"],
+      ["D", "LiCoO<sub>2</sub> 再生：2Co(OH)<sub>2</sub> + Li<sub>2</sub>CO<sub>3</sub> ==(高温)== 2LiCoO<sub>2</sub> + CO↑ + 2H<sub>2</sub>O"]
+    ],
+    "correct": "B",
+    "analyze": "链接人教版选择性必修 1 P99“资料卡片”。<br>“浸取”时发生反应 Cu + H<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O<sub>2</sub> === CuSO<sub>4</sub> + 2H<sub>2</sub>O、2LiCoO<sub>2</sub> + 3H<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O<sub>2</sub> === 2CoSO<sub>4</sub> + Li<sub>2</sub>SO<sub>4</sub> + O<sub>2</sub>↑ + 4H<sub>2</sub>O，LiCoO<sub>2</sub> 转化为 Li<sub>2</sub>SO<sub>4</sub> 和 CoSO<sub>4</sub>，Co 元素的化合价降低，所以该正极材料成分作氧化剂，A 错误，B 正确。<br>加入 NaOH，根据 <i>K</i><sub>sp</sub>[Cu(OH)<sub>2</sub>] = 2×10<sup>-20</sup>、<i>K</i><sub>sp</sub>[Co(OH)<sub>2</sub>] = 6×10<sup>-15</sup> 可知，Cu(OH)<sub>2</sub> 的溶度积远小于 Co(OH)<sub>2</sub> 的溶度积，在相同条件下 Cu<sup>2+</sup> 更易沉淀，所以“滤液 2”中 Cu<sup>2+</sup> 的浓度比 Co<sup>2+</sup> 的浓度小，C 错误。<br>由题意可知，Co(OH)<sub>2</sub> 和 Li<sub>2</sub>CO<sub>3</sub> 在空气中煅烧生成 LiCoO<sub>2</sub>，Co 元素化合价升高，Co(OH)<sub>2</sub> 作还原剂，空气中氧气作氧化剂参与反应，反应的化学方程式应为 4Co(OH)<sub>2</sub> + 2Li<sub>2</sub>CO<sub>3</sub> + O<sub>2</sub> ==(高温)== 4LiCoO<sub>2</sub> + 2CO<sub>2</sub> + 4H<sub>2</sub>O，D 错误。<br><b>【易错警示】</b>H<sub>2</sub>O<sub>2</sub> 常作强氧化剂，而容易忽视其还具有弱还原性，可作还原剂，直接根据“浸取”时加入 H<sub>2</sub>O<sub>2</sub>，就思维定式认为 H<sub>2</sub>O<sub>2</sub> 作氧化剂，正极材料成分作还原剂。",
+    "crop": ["p025.jpg", [0.15, 0.538, 0.70, 0.632]]
+  },
+  {
+    "code": "热考易错5·第3题",
+    "source": "高考溯源题｜书本P023-P024｜深度解析P15",
+    "title": "[高考溯源题]硼化钛常用于制备导电陶瓷材料和 PTC 材料。工业上以高钛渣（主要成分为 TiO<sub>2</sub>、SiO<sub>2</sub>、Al<sub>2</sub>O<sub>3</sub> 和 CaO，另有少量 MgO、Fe<sub>2</sub>O<sub>3</sub>）为原料制取 TiB<sub>2</sub> 的流程如图所示。<br>已知：①电弧炉是由石墨电极和石墨坩埚组成的高温加热装置；②B<sub>2</sub>O<sub>3</sub> 高温下易挥发；③TiO<sub>2</sub> 可溶于热的浓硫酸形成 TiO<sup>2+</sup>。<br>下列说法不正确的是",
+    "items": [
+      ["A", "滤渣的主要成分为 SiO<sub>2</sub>"],
+      ["B", "该工艺中，经处理可循环利用的物质为 H<sub>2</sub>SO<sub>4</sub>"],
+      ["C", "“水解”需在冷水中进行"],
+      ["D", "B<sub>2</sub>O<sub>3</sub> 的实际用量超过了理论化学计量所要求的用量"]
+    ],
+    "correct": "C",
+    "analyze": "链接 2021 年全国乙卷 T26 从含钛废渣中回收钛的工艺流程。<br>高钛渣中 Al<sub>2</sub>O<sub>3</sub>、CaO、MgO、Fe<sub>2</sub>O<sub>3</sub> 溶于稀盐酸，转化为相应的盐进入滤液，TiO<sub>2</sub>、SiO<sub>2</sub> 不溶解；再经浓硫酸酸解，TiO<sub>2</sub> 溶于热的浓硫酸形成 TiOSO<sub>4</sub>，SiO<sub>2</sub> 不溶成为滤渣，故滤渣的主要成分为 SiO<sub>2</sub>，A 正确。<br>水解反应为吸热反应，温度升高，促进 TiO<sup>2+</sup> 水解生成 TiO<sub>2</sub>·<i>x</i>H<sub>2</sub>O，因此水解需要在热水中进行，该过程的化学方程式为 TiOSO<sub>4</sub> + (<i>x</i>+1)H<sub>2</sub>O === TiO<sub>2</sub>·<i>x</i>H<sub>2</sub>O + H<sub>2</sub>SO<sub>4</sub>，生成的 H<sub>2</sub>SO<sub>4</sub> 可在“酸解”步骤循环利用，B 正确，C 错误。<br>由已知信息②可知，B<sub>2</sub>O<sub>3</sub> 高温下易挥发，则“电热弧热还原”过程中，只有部分 B<sub>2</sub>O<sub>3</sub> 参加了反应，因此 B<sub>2</sub>O<sub>3</sub> 的实际用量超过了理论化学计量所要求的用量，D 正确。<br><b>【易错警示】</b>容易忽略“酸解”步骤使用浓硫酸而推断不出该工艺中可循环利用的物质。",
+    "crop": ["p025.jpg", [0.165, 0.788, 0.680, 0.942]]
+  },
+  {
+    "code": "热考易错5·第4题",
+    "source": "2025·河南郑州二模｜书本P024｜深度解析P15",
+    "title": "[2025·河南郑州二模]氰化法从金矿料提取黄金的简易工艺流程如图所示（已知：通常情况下，电负性较小的原子易提供孤电子对）。下列说法不正确的是",
+    "items": [
+      ["A", "“氰浸”中，NaCN 作络合剂且 C 原子为配位原子"],
+      ["B", "“氰浸”反应：4Au + 8CN<sup>-</sup> + O<sub>2</sub> + 2H<sub>2</sub>O === 4[Au(CN)<sub>2</sub>]<sup>-</sup> + 4OH<sup>-</sup>"],
+      ["C", "“除锌”中，试剂 X 宜选择 NaOH 溶液、稀硫酸等"],
+      ["D", "“还原”中，除生成两种配合物外，还产生一种助燃剂"]
+    ],
+    "correct": "D",
+    "analyze": "“氰浸”中发生反应 4Au + 8CN<sup>-</sup> + O<sub>2</sub> + 2H<sub>2</sub>O === 4[Au(CN)<sub>2</sub>]<sup>-</sup> + 4OH<sup>-</sup>，B 正确；N 的电负性大于 C 的，由题意可知，通常情况下，电负性较小的原子易提供孤电子对，故 CN<sup>-</sup> 作配体时，C 为配位原子，A 正确。<br>“还原”中发生反应 Zn + 2[Au(CN)<sub>2</sub>]<sup>-</sup> === [Zn(CN)<sub>4</sub>]<sup>2-</sup> + 2Au、Zn + 2H<sub>2</sub>O + 2OH<sup>-</sup> === [Zn(OH)<sub>4</sub>]<sup>2-</sup> + H<sub>2</sub>↑，产生 H<sub>2</sub>，其常作还原剂或燃料，D 错误。<br>Au 与 NaOH 溶液、稀硫酸不反应，锌能与 NaOH 溶液或稀硫酸反应，故“除锌”试剂 X 宜选择 NaOH 溶液、稀硫酸等，C 正确。<br><b>【速解】</b>套用性质！“还原”时，溶液中含有 NaOH，Zn 的性质类似于金属铝，可与强碱溶液反应放出 H<sub>2</sub>，H<sub>2</sub> 常作还原剂或燃料，常见的助燃剂有 O<sub>2</sub>，D 错误。<br><b>【易错警示】</b>切勿认为 Zn 只和硫酸反应而不与 NaOH 反应，试剂 X 不能是 NaOH 而错选 C；该流程“还原”步骤中有 Na<sub>2</sub>[Zn(OH)<sub>4</sub>] 的生成，说明 Zn 也能和 NaOH 溶液反应。",
+    "crop": ["p026.jpg", [0.27, 0.298, 0.88, 0.400]]
+  },
+  {
+    "code": "热考易错5·第5题",
+    "source": "试题调研原创｜书本P024｜深度解析P15",
+    "title": "[试题调研原创]一种利用水钴矿[主要成分为 Co<sub>2</sub>O<sub>3</sub>、Co(OH)<sub>3</sub>，含少量 Fe<sub>2</sub>O<sub>3</sub>、Al<sub>2</sub>O<sub>3</sub>、MnO]制取 CoCl<sub>2</sub>·6H<sub>2</sub>O 的工艺流程如图所示。<br>已知：①“溶浸”工序后溶液中含有的阳离子主要有 H<sup>+</sup>、Co<sup>2+</sup>、Fe<sup>2+</sup>、Mn<sup>2+</sup>、Al<sup>3+</sup>、Na<sup>+</sup>。<br>②流程中部分阳离子以氢氧化物形式沉淀时溶液的 pH 如下表所示。<br><table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;text-align:center;margin:6px 0;\"><tr><th>沉淀物</th><td>Fe(OH)<sub>3</sub></td><td>Fe(OH)<sub>2</sub></td><td>Co(OH)<sub>2</sub></td><td>Al(OH)<sub>3</sub></td><td>Mn(OH)<sub>2</sub></td></tr><tr><th>开始沉淀的 pH</th><td>2.7</td><td>7.6</td><td>7.6</td><td>4.0</td><td>7.7</td></tr><tr><th>完全沉淀的 pH</th><td>3.7</td><td>9.6</td><td>9.2</td><td>5.2</td><td>9.8</td></tr></table>③CoCl<sub>2</sub>·6H<sub>2</sub>O 的熔点为 86 ℃，加热至 110～120 ℃ 时，失去结晶水生成 CoCl<sub>2</sub>。<br>下列说法错误的是",
+    "items": [
+      ["A", "“溶浸”工序时，有 3 种物质发生还原反应"],
+      ["B", "“氧化”工序时，发生反应 ClO<sub>3</sub><sup>-</sup> + 6Fe<sup>2+</sup> + 6H<sup>+</sup> === Cl<sup>-</sup> + 6Fe<sup>3+</sup> + 3H<sub>2</sub>O"],
+      ["C", "加 Na<sub>2</sub>CO<sub>3</sub> 调 pH 至 5.2，所得“滤渣”的主要成分是 Fe(OH)<sub>3</sub>、Al(OH)<sub>3</sub>"],
+      ["D", "“系列操作”是蒸发结晶、过滤、洗涤、加热烘干"]
+    ],
+    "correct": "D",
+    "analyze": "“溶浸”工序主要发生的氧化还原反应有 Co<sub>2</sub>O<sub>3</sub> + SO<sub>3</sub><sup>2-</sup> + 4H<sup>+</sup> === 2Co<sup>2+</sup> + SO<sub>4</sub><sup>2-</sup> + 2H<sub>2</sub>O、2Co(OH)<sub>3</sub> + SO<sub>3</sub><sup>2-</sup> + 4H<sup>+</sup> === 2Co<sup>2+</sup> + SO<sub>4</sub><sup>2-</sup> + 5H<sub>2</sub>O、Fe<sub>2</sub>O<sub>3</sub> + SO<sub>3</sub><sup>2-</sup> + 4H<sup>+</sup> === 2Fe<sup>2+</sup> + SO<sub>4</sub><sup>2-</sup> + 2H<sub>2</sub>O，可知 Co<sub>2</sub>O<sub>3</sub>、Co(OH)<sub>3</sub>、Fe<sub>2</sub>O<sub>3</sub> 均是氧化剂，均可发生还原反应，A 项正确；“氧化”工序时 NaClO<sub>3</sub> 将 Fe<sup>2+</sup> 氧化为 Fe<sup>3+</sup>，发生反应 ClO<sub>3</sub><sup>-</sup> + 6Fe<sup>2+</sup> + 6H<sup>+</sup> === Cl<sup>-</sup> + 6Fe<sup>3+</sup> + 3H<sub>2</sub>O，再加入 Na<sub>2</sub>CO<sub>3</sub> 调节溶液 pH 至 5.2，结合已知信息②可知，Fe<sup>3+</sup>、Al<sup>3+</sup> 分别转化为 Fe(OH)<sub>3</sub>、Al(OH)<sub>3</sub> 沉淀，B、C 项正确；通过“系列操作”得到 CoCl<sub>2</sub>·6H<sub>2</sub>O，结合已知信息③可知，CoCl<sub>2</sub>·6H<sub>2</sub>O 的熔点为 86 ℃，加热至 110～120 ℃ 时，失去结晶水生成 CoCl<sub>2</sub>，因此“系列操作”为蒸发浓缩、冷却结晶、过滤、洗涤、减压烘干，D 项错误。<br><b>【巧解】</b>对比法！对比已知信息①中的阳离子和水钴矿中含有的物质可知，Co<sub>2</sub>O<sub>3</sub>、Co(OH)<sub>3</sub> 中 Co 元素的化合价降低，发生还原反应，Fe<sub>2</sub>O<sub>3</sub> 中 Fe 元素的化合价降低，发生还原反应，故“溶浸”工序时，有 3 种物质发生还原反应，A 项正确。<br><b>【易错警示】</b>注意“系列操作”得到 CoCl<sub>2</sub>·6H<sub>2</sub>O，带有结晶水，CoCl<sub>2</sub>·6H<sub>2</sub>O 在温度较高时易失去结晶水，所以应降低烘干温度，防止产品熔化或失去结晶水。",
+    "crop": ["p026.jpg", [0.305, 0.535, 0.920, 0.628]]
+  },
+  {
+    "code": "热考易错6·第1题",
+    "source": "新考法·微生物催化有机物电池｜教材溯源题｜书本P025｜深度解析P15",
+    "title": "[新考法·微生物催化有机物电池▶教材溯源题]我国科技工作者设计工作原理如图所示的原电池，实现对废水中有机物的无害化处理。下列说法错误的是",
+    "items": [
+      ["A", "M 极的电势低于 N 极的电势"],
+      ["B", "N 极上的电极反应式为 CrO<sub>4</sub><sup>2-</sup> + 3e<sup>-</sup> + 4H<sub>2</sub>O === Cr(OH)<sub>3</sub> + 5OH<sup>-</sup>"],
+      ["C", "该装置工作时，Ⅰ 区电解质溶液 pH 会减小"],
+      ["D", "该装置工作时，Ⅱ 区溶液中 <i>n</i>(Na<sup>+</sup>)、<i>n</i>(Cl<sup>-</sup>) 不变"]
+    ],
+    "correct": "D",
+    "analyze": "链接人教版选择性必修 1 P120“复习与提高第 8 题·有机物电池工作原理及应用”。<br>N 极上 Cr 的化合价由 +6 降低到 +3，得电子，则 N 极是电池的正极，M 极是电池的负极。正极电势高于负极电势，即 N 极电势高于 M 极电势，A 正确。N 极上 CrO<sub>4</sub><sup>2-</sup> + 3e<sup>-</sup> → Cr(OH)<sub>3</sub>，由产物信息可知，Ⅲ 区溶液呈碱性，则 N 极上的电极反应式为 CrO<sub>4</sub><sup>2-</sup> + 3e<sup>-</sup> + 4H<sub>2</sub>O === Cr(OH)<sub>3</sub> + 5OH<sup>-</sup>，B 正确。<br>M 极是电池的负极。M 极上 C<sub><i>x</i></sub>H<sub><i>y</i></sub>O<sub><i>z</i></sub> 转化为 CO<sub>2</sub>，发生“得氧去氢”的氧化反应，电极产物中有 CO<sub>2</sub>，则溶液呈酸性，电极反应还生成 H<sup>+</sup>，则 Ⅰ 区电解质溶液 pH 可能减小，C 正确。<br>原电池中，阳离子移向正极，阴离子移向负极，由题图中离子交换膜类型可知，Ⅱ 区中 Cl<sup>-</sup> 移向 Ⅰ 区（负极区），Na<sup>+</sup> 移向 Ⅲ 区（正极区），则 Ⅱ 区溶液中 <i>n</i>(Na<sup>+</sup>)、<i>n</i>(Cl<sup>-</sup>) 减小，D 错误。<br><b>【巧解】</b>逻辑判断法！先分析相关选项，A、B 项均需要判断电极类型，可一起分析，由 A 项得出 M 极、N 极分别为负极、正极，由 B 项得出 N 极发生还原反应，为正极，且电极反应式书写正确，这两项得出结论一致，该题为单选题，则 A、B 均正确。剩下选项中先分析简单的 C 项，Ⅰ 区生成 CO<sub>2</sub> 的同时会生成 H<sup>+</sup>，得出 C 正确，故选 D。<br><b>【易错警示】</b>书写电极反应式时，根据元素守恒和电荷守恒补项并配平，要遵循原则：在水溶液中进行的反应，添加的物质常为 H<sub>2</sub>O、H<sup>+</sup> 或 H<sub>2</sub>O、OH<sup>-</sup>；在酸性溶液中不添加 OH<sup>-</sup>，在碱性溶液中不添加 H<sup>+</sup>。",
+    "crop": ["p027.jpg", [0.200, 0.245, 0.645, 0.368]]
+  },
+  {
+    "code": "热考易错6·第2题",
+    "source": "2025·湖北武汉模拟改编｜书本P025｜深度解析P16",
+    "title": "[2025·湖北武汉模拟改编]用金属钴和不锈钢作电极材料，通过电渗析法制备 Co(H<sub>2</sub>PO<sub>2</sub>)<sub>2</sub> 的原理如图所示。下列有关说法正确的是",
+    "items": [
+      ["A", "b 极是电源正极"],
+      ["B", "M 极的电极材料为不锈钢"],
+      ["C", "Co<sup>2+</sup> 从 N 极移向产品室"],
+      ["D", "膜 Ⅰ 为阳离子交换膜，膜 Ⅱ、膜 Ⅲ 为阴离子交换膜"]
+    ],
+    "correct": "D",
+    "analyze": "【突破口】从制备物质出发分析离子移动方向及交换膜类型，为制备 Co(H<sub>2</sub>PO<sub>2</sub>)<sub>2</sub>，H<sub>2</sub>PO<sub>2</sub><sup>-</sup> 需要通过膜 Ⅲ、膜 Ⅱ 从原料室进入产品室，故膜 Ⅱ、膜 Ⅲ 为阴离子交换膜，Co<sup>2+</sup> 通过膜 Ⅰ 进入产品室，故膜 Ⅰ 为阳离子交换膜，C 错误，D 正确。<br>金属钴作阳极（M 极），电极反应为 Co - 2e<sup>-</sup> === Co<sup>2+</sup>，B 错误；不锈钢作阴极（N 极），电极反应为 2H<sub>2</sub>O + 2e<sup>-</sup> === H<sub>2</sub>↑ + 2OH<sup>-</sup>，与阴极相连的即 b 极为电源负极，A 错误。<br><b>【易错警示】</b>离子交换膜具有选择性。阳离子交换膜只允许阳离子通过；阴离子交换膜只允许阴离子通过；质子交换膜只允许 H<sup>+</sup> 通过；双极膜（BP）是阴、阳复合膜，能解离出 H<sup>+</sup> 和 OH<sup>-</sup>。",
+    "crop": ["p027.jpg", [0.495, 0.506, 0.735, 0.635]]
+  },
+  {
+    "code": "热考易错6·第3题",
+    "source": "2025·四川成都外国语学校模拟｜书本P025｜深度解析P16",
+    "title": "[2025·四川成都外国语学校模拟]利用下图所示装置可合成己二腈[NC(CH<sub>2</sub>)<sub>4</sub>CN]。充电时生成己二腈，放电时生成 O<sub>2</sub>，其中 a、b 是互为反置的双极膜，双极膜中的 H<sub>2</sub>O 会解离出 H<sup>+</sup> 和 OH<sup>-</sup> 向两极移动。下列说法正确的是",
+    "items": [
+      ["A", "放电时，N 极的电势高于 M 极的电势"],
+      ["B", "放电时，双极膜中 H<sup>+</sup> 向 N 极移动"],
+      ["C", "充电时，N 极的电极反应式为 2CH<sub>2</sub>==CHCN + 2e<sup>-</sup> + 2H<sup>+</sup> === NC(CH<sub>2</sub>)<sub>4</sub>CN"],
+      ["D", "若充电时制得 1 mol NC(CH<sub>2</sub>)<sub>4</sub>CN，则放电时需生成 1 mol O<sub>2</sub> 才能使左室溶液恢复至初始状态"]
+    ],
+    "correct": "C",
+    "analyze": "放电时，N 极为负极，M 极为正极，原电池中，正极电势高于负极，则 N 极的电势低于 M 极的电势，A 错误。放电时，阳离子向正极移动，M 极为正极，则双极膜中 H<sup>+</sup> 向 M 极移动，B 错误。充电时，N 极为阴极，CH<sub>2</sub>==CHCN 得到电子，生成 NC(CH<sub>2</sub>)<sub>4</sub>CN，依据得失电子守恒、电荷守恒和元素守恒，可得出电极反应式为 2CH<sub>2</sub>==CHCN + 2e<sup>-</sup> + 2H<sup>+</sup> === NC(CH<sub>2</sub>)<sub>4</sub>CN，C 正确。若充电时制得 1 mol NC(CH<sub>2</sub>)<sub>4</sub>CN，依据电极反应式 2CH<sub>2</sub>==CHCN + 2e<sup>-</sup> + 2H<sup>+</sup> === NC(CH<sub>2</sub>)<sub>4</sub>CN，转移 2 mol 电子，放电时负极反应为 2H<sub>2</sub>O - 4e<sup>-</sup> === O<sub>2</sub>↑ + 4H<sup>+</sup>，放电时生成 1 mol O<sub>2</sub>，转移 4 mol e<sup>-</sup>，则不能使左室溶液恢复至初始状态，D 错误。<br><b>【巧解】</b>逻辑判断法！观察选项，A 项得出 N 极、M 极分别为正极、负极，B 项根据离子移动口诀“正正负负”得出 N 极为正极，这两项得出结论一致，该题为单选题，则 A、B 均错误。剩下选项中先分析简单的 C 项，充电和放电互为逆过程，则充电时 N 极为阴极，发生得电子的还原反应，C 正确，故选 C。<br><b>【易错警示】</b>电路中转移的电子数 = 参与电极反应的物质得（失）电子数 = 溶液中迁移的阴离子（阳离子）所带的电荷数（即离子迁移数目×离子所带电荷数）。",
+    "crop": ["p027.jpg", [0.235, 0.708, 0.615, 0.822]]
+  },
+  {
+    "code": "热考易错6·第4题",
+    "source": "2025·江苏南京金陵中学模拟｜书本P026｜深度解析P16",
+    "title": "[2025·江苏南京金陵中学模拟]镍离子（Ni<sup>2+</sup>）和钴离子（Co<sup>2+</sup>）性质相似，可用如图所示装置实现二者分离。图中的双极膜中间层中的 H<sub>2</sub>O 解离为 H<sup>+</sup> 和 OH<sup>-</sup>，并在直流电场作用下分别向两极迁移，Co<sup>2+</sup> 与乙酰丙酮不反应。下列说法正确的是",
+    "items": [
+      ["A", "电流方向：n→N→M→m"],
+      ["B", "石墨 M 电极的电极反应式为 Co<sup>2+</sup> + 2e<sup>-</sup> === Co"],
+      ["C", "水解离出的 OH<sup>-</sup> 可以抑制 Ⅱ 室中的转化反应"],
+      ["D", "导线中通过 1 mol 电子时，Ⅰ 室与 Ⅲ 室溶液质量变化之差约为 65 g"]
+    ],
+    "correct": "D",
+    "analyze": "【突破口】根据双极膜中 H<sub>2</sub>O 解离生成的 OH<sup>-</sup>、H<sup>+</sup> 的迁移方向，阴离子移向阳极，阳离子移向阴极，可以判断石墨 M 是阳极，石墨 N 是阴极，与石墨 M 相连的电极为正极（m 极），与石墨 N 相连的电极为负极（n 极），则电流方向为 m→M→N→n，A 错误。<br>M 电极为阳极，电极反应为 2Cl<sup>-</sup> - 2e<sup>-</sup> === Cl<sub>2</sub>↑，B 错误。<br>Ⅱ 室中发生转化：Ni<sup>2+</sup> + 2CH<sub>3</sub>COCH<sub>2</sub>COCH<sub>3</sub> ⇌ Ni(CH<sub>3</sub>COCHCOCH<sub>3</sub>)<sub>2</sub> + 2H<sup>+</sup>，水解离出的 OH<sup>-</sup> 与 H<sup>+</sup> 反应，促进 Ni<sup>2+</sup> 的转化，C 错误。<br>由原理可知，导线中流过 1 mol 电子，Ⅰ 室移入 Ⅱ 室 Ni<sup>2+</sup> 和 Co<sup>2+</sup> 总物质的量为 0.5 mol，同时有 0.5 mol 氯气生成，镍、钴的相对原子质量均为 59，Ⅰ 室质量减少 0.5 mol×71 g·mol<sup>-1</sup> + 0.5 mol×59 g·mol<sup>-1</sup> = 65 g，Ⅲ 室中阴极反应消耗的 H<sup>+</sup> 由水解离出的 H<sup>+</sup> 等量补充，溶液质量不变，故两室溶液质量变化之差约为 65 g，D 正确。<br><b>【巧解】</b>由题图知，Ni<sup>2+</sup> 与乙酰丙酮反应，则 Ni<sup>2+</sup> 向石墨 N 方向迁移，则石墨 M 电极为阳极，发生氧化反应，B 错误。<br><b>【易错警示】</b>切勿混淆原电池和电解池中离子移动方向。电解池中离子移动方向为阴离子移向阳极，阳离子移向阴极，简记为“阴阳相吸”；原电池中离子移动方向为阴离子移向负极，阳离子移向正极，简记为“正正负负”。",
+    "crop": ["p028.jpg", [0.410, 0.155, 0.825, 0.338]]
+  },
+  {
+    "code": "热考易错6·第5题",
+    "source": "高考溯源题｜书本P026｜深度解析P16",
+    "title": "[高考溯源题]我国科研人员将单独脱除 SO<sub>2</sub> 的反应与单独制备 H<sub>2</sub>O<sub>2</sub> 的反应相结合，实现协同转化。协同转化装置如图所示（在电场作用下，双极膜中间层的 H<sub>2</sub>O 解离为 OH<sup>-</sup> 和 H<sup>+</sup>，并向两极迁移）。<br>已知：反应①单独制备 H<sub>2</sub>O<sub>2</sub>，2H<sub>2</sub>O + O<sub>2</sub> === 2H<sub>2</sub>O<sub>2</sub>，不能自发进行；<br>反应②单独脱除 SO<sub>2</sub>，4OH<sup>-</sup> + 2SO<sub>2</sub> + O<sub>2</sub> === 2SO<sub>4</sub><sup>2-</sup> + 2H<sub>2</sub>O，能自发进行。<br>下列说法错误的是",
+    "items": [
+      ["A", "反应②为放热反应"],
+      ["B", "正极电极反应式：O<sub>2</sub> + 2e<sup>-</sup> + 2H<sup>+</sup> === H<sub>2</sub>O<sub>2</sub>"],
+      ["C", "当消耗 0.1 mol SO<sub>2</sub> 时，正极区溶液质量增加 3.4 g"],
+      ["D", "一段时间后，负极区 NaOH 溶液碱性减弱，正极区 H<sub>2</sub>SO<sub>4</sub> 溶液酸性减弱"]
+    ],
+    "correct": "D",
+    "analyze": "链接 2024 年湖北卷 T14 协同转化电池装置的工作原理及应用。<br>【突破口】该电池为原电池，左侧电极上 SO<sub>2</sub> 溶于水生成的 SO<sub>3</sub><sup>2-</sup> 发生氧化反应转化为 SO<sub>4</sub><sup>2-</sup>，电极反应式为 SO<sub>2</sub> - 2e<sup>-</sup> + 4OH<sup>-</sup> === SO<sub>4</sub><sup>2-</sup> + 2H<sub>2</sub>O，左侧电极为负极；右侧电极为正极，发生还原反应，O<sub>2</sub> 转化为 H<sub>2</sub>O<sub>2</sub>，电极反应式为 O<sub>2</sub> + 2e<sup>-</sup> + 2H<sup>+</sup> === H<sub>2</sub>O<sub>2</sub>，B 正确。<br>由负极反应式可知，负极区每消耗 4 mol OH<sup>-</sup> 生成 2 mol H<sub>2</sub>O，同时双极膜中间层的 H<sub>2</sub>O 解离出的 2 mol OH<sup>-</sup> 进入负极区，负极区 NaOH 溶液碱性减弱；由正极反应式可知，正极区每消耗 2 mol H<sup>+</sup>，同时双极膜中间层的 H<sub>2</sub>O 解离出的 2 mol H<sup>+</sup> 进入正极区，正极区 H<sub>2</sub>SO<sub>4</sub> 溶液酸性不变，D 错误。<br>A 项，由已知信息可知，反应②为熵减过程，且自发进行，因此反应②为放热反应，正确。C 项，由上述分析可知，当消耗 0.1 mol SO<sub>2</sub> 时，转移 0.2 mol 电子，根据转移电子守恒可知，正极上消耗 0.1 mol O<sub>2</sub>，同时双极膜中间层的 H<sub>2</sub>O 解离出的 0.2 mol H<sup>+</sup> 进入正极区，故正极区溶液质量增加 0.1 mol×32 g·mol<sup>-1</sup> + 0.2 mol×1 g·mol<sup>-1</sup> = 3.4 g，正确。<br><b>【易错警示】</b>注意计算溶液质量变化时，要考虑气体的排出或吸收、离子的迁移等。",
+    "crop": ["p028.jpg", [0.675, 0.535, 0.955, 0.656]]
+  },
+  {
+    "code": "热考易错6·第6题",
+    "source": "新情境·新型 Zn—NO2 电池｜试题调研原创｜书本P026｜深度解析P17",
+    "title": "[新情境·新型 Zn—NO<sub>2</sub> 电池▶试题调研原创]西北工业大学推出一种新型 Zn—NO<sub>2</sub> 电池，通过自供电实现 NO<sub>2</sub><sup>-</sup> 向 NH<sub>3</sub> 的转化，装置如图所示。下列说法正确的是",
+    "items": [
+      ["A", "b 电极的电势低于 a 电极的电势"],
+      ["B", "该装置由 NO<sub>2</sub> 生成 NH<sub>3</sub> 的过程是将电能转化为化学能的过程"],
+      ["C", "d 电极的电极反应式为 NO<sub>2</sub><sup>-</sup> + 6e<sup>-</sup> + 6H<sub>2</sub>O === NH<sub>3</sub>·H<sub>2</sub>O + 7OH<sup>-</sup>"],
+      ["D", "该装置工作时，若得到 0.1 mol NH<sub>3</sub>，理论上消耗 19.5 g Zn"]
+    ],
+    "correct": "D",
+    "analyze": "Zn 为活泼金属，失去电子，发生氧化反应，故 Zn（a 电极）作负极，b 电极为正极，正极电势高于负极电势，A 错误；b 电极反应式为 NO<sub>2</sub> + e<sup>-</sup> === NO<sub>2</sub><sup>-</sup>。c 电极连接电源正极，c 电极为阳极，电极反应式为 2H<sub>2</sub>O - 4e<sup>-</sup> === O<sub>2</sub>↑ + 4H<sup>+</sup>；d 电极连接电源负极，d 电极为阴极，NO<sub>2</sub><sup>-</sup> → NH<sub>3</sub>，电极反应式为 NO<sub>2</sub><sup>-</sup> + 6e<sup>-</sup> + 7H<sup>+</sup> === NH<sub>3</sub>↑ + 2H<sub>2</sub>O，C 错误。<br>由上述分析可知，左侧装置（原电池）中 NO<sub>2</sub> → NO<sub>2</sub><sup>-</sup>，化学能转化为电能，右侧装置（电解池）中 NO<sub>2</sub><sup>-</sup> → NH<sub>3</sub>，电能转化为化学能，故该装置由 NO<sub>2</sub> 生成 NH<sub>3</sub> 的过程中能量转化形式为化学能→电能→化学能，B 错误。由上述分析可知，d 电极的电极反应式为 NO<sub>2</sub><sup>-</sup> + 6e<sup>-</sup> + 7H<sup>+</sup> === NH<sub>3</sub>↑ + 2H<sub>2</sub>O，则得到 0.1 mol NH<sub>3</sub> 时，电路中转移 0.6 mol 电子，a 电极的电极反应式为 Zn - 2e<sup>-</sup> === Zn<sup>2+</sup>，则理论上消耗 0.3 mol Zn，即消耗 19.5 g Zn，D 正确。<br><b>【速解】</b>根据题给装置为二次电池可知，该装置中 NO<sub>2</sub> 转化为 NH<sub>3</sub> 的过程中存在充、放电过程，能量转化包括化学能→电能，电能→化学能的过程，B 错误。<br><b>【易错警示】</b>书写电极反应式时需要注意介质环境及产物，容易把 d 电极的产物 NH<sub>3</sub> 溶于水形成的 NH<sub>3</sub>·H<sub>2</sub>O 当成产物而误认为 C 正确。",
+    "crop": ["p028.jpg", [0.450, 0.718, 0.785, 0.852]]
+  },
+  {
+    "code": "疑难压轴1·第4题",
+    "source": "新图像·双纵轴图像｜试题调研原创｜书本P028｜深度解析P17-P18",
+    "title": "[新图像·双纵轴图像▶试题调研原创]在一个容积恒为 1 L 的恒温密闭容器中充入 2 mol CO<sub>2</sub> 和 4 mol NH<sub>3</sub>，发生反应① 2NH<sub>3</sub>(g) + CO<sub>2</sub>(g) ⇌ NH<sub>2</sub>COONH<sub>4</sub>(s) Δ<i>H</i><sub>1</sub> < 0 和反应② NH<sub>2</sub>COONH<sub>4</sub>(s) ⇌ CO(NH<sub>2</sub>)<sub>2</sub>(s) + H<sub>2</sub>O(g) Δ<i>H</i><sub>2</sub> > 0，混合气体中氨气的体积分数及气体总浓度随时间的变化关系如图所示。下列说法正确的是",
+    "items": [
+      ["A", "混合气体的密度不变不能说明反应达到平衡状态"],
+      ["B", "升高温度，反应①的平衡常数减小"],
+      ["C", "NH<sub>3</sub>(g) 在 a 点的正反应速率与在 b 点的逆反应速率大小：<i>v</i><sub>a</sub>(正) < <i>v</i><sub>b</sub>(逆)"],
+      ["D", "b 点时氨气的转化率为 50%"]
+    ],
+    "correct": "B",
+    "analyze": "容器容积始终不变，气体质量随着反应的进行发生改变，则混合气体的密度不变说明反应已达到平衡状态，A 错误。反应①是放热反应，升高温度，平衡逆向移动，平衡常数减小，B 正确。由题图可知，a 点时反应正向进行，<i>v</i>(正) > <i>v</i>(逆)，b 点时反应达到平衡状态，<i>v</i>(正) = <i>v</i>(逆)，a 点到 b 点过程中正反应速率逐渐减小，则 <i>v</i><sub>a</sub>(正) > <i>v</i><sub>b</sub>(正) = <i>v</i><sub>b</sub>(逆)，C 错误。由题图可知，b 点时氨气的体积分数为 50%，气体的总浓度为 2 mol·L<sup>-1</sup>，则平衡时氨气的浓度为 50%×2 mol·L<sup>-1</sup> = 1 mol·L<sup>-1</sup>，消耗氨气的浓度为 3 mol·L<sup>-1</sup>，则 b 点时氨气的转化率为 (3 mol·L<sup>-1</sup> / 4 mol·L<sup>-1</sup>)×100% = 75%，D 错误。<br><b>【巧解】</b>套用结论！存在非气体物质时，恒容体系中，混合气体的密度不变可作为反应达到平衡状态的标志，A 错误。",
+    "crop": ["p029.jpg", [0.650, 0.525, 0.945, 0.655]]
+  },
+  {
+    "code": "疑难压轴1·第5题",
+    "source": "2025·湖南岳阳二模｜书本P028-P029｜深度解析P18",
+    "title": "[2025·湖南岳阳二模]乙烯可由 CO<sub>2</sub> 和 H<sub>2</sub> 制取：2CO<sub>2</sub>(g) + 6H<sub>2</sub>(g) ⇌ C<sub>2</sub>H<sub>4</sub>(g) + 4H<sub>2</sub>O(g)。在 0.1 MPa，反应起始 <i>n</i>(CO<sub>2</sub>)∶<i>n</i>(H<sub>2</sub>) = 1∶3 的条件，不同温度下达到平衡时，CO<sub>2</sub>、H<sub>2</sub>、C<sub>2</sub>H<sub>4</sub>、H<sub>2</sub>O 四种组分的物质的量分数如图所示。<br>下列说法错误的是",
+    "items": [
+      ["A", "该反应的 Δ<i>H</i> < 0"],
+      ["B", "曲线 b 表示平衡时 H<sub>2</sub>O 的物质的量分数随温度的变化"],
+      ["C", "440 K 时 H<sub>2</sub> 的平衡转化率为 50%"],
+      ["D", "在 440 K 恒容条件下反应已达平衡时，继续通入与起始等比例的 CO<sub>2</sub> 和 H<sub>2</sub>，可以提高 H<sub>2</sub> 和 CO<sub>2</sub> 的平衡转化率"]
+    ],
+    "correct": "C",
+    "analyze": "由题图可知，升高温度，二氧化碳的物质的量分数增大，说明平衡逆向移动，该反应为放热反应，Δ<i>H</i> < 0，A 正确。由于 Δ<i>H</i> < 0，升高温度，平衡逆向移动，氢气的物质的量分数增大，C<sub>2</sub>H<sub>4</sub>、H<sub>2</sub>O 的物质的量分数均减小，故曲线 a 表示平衡时氢气的物质的量分数随温度的变化，由化学方程式可知，水蒸气与乙烯的化学计量数之比为 4∶1，则曲线 b、c 分别表示平衡时水蒸气和乙烯的物质的量分数随温度的变化，B 正确。440 K 时，氢气和水蒸气的物质的量分数都为 0.39，设起始时二氧化碳、氢气的物质的量分别为 1 mol、3 mol，设平衡时生成乙烯的物质的量为 <i>a</i> mol，则平衡时 <i>n</i>(H<sub>2</sub>) = (3 - 6<i>a</i>) mol，<i>n</i>(H<sub>2</sub>O) = 4<i>a</i> mol，由 3 - 6<i>a</i> = 4<i>a</i> 可得 <i>a</i> = 0.3，氢气的平衡转化率为 (0.3 mol×6 / 3 mol)×100% = 60%，C 错误。恒温恒容条件下，继续通入等比例的 CO<sub>2</sub> 和 H<sub>2</sub>，相当于加压，平衡正向移动，可以提高 H<sub>2</sub> 和 CO<sub>2</sub> 的平衡转化率，D 正确。",
+    "crop": ["p029.jpg", [0.430, 0.725, 0.775, 0.915]]
+  }
+]

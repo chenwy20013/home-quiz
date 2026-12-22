@@ -1,0 +1,197 @@
+[
+  {
+    "code": "进阶训练9·第1题",
+    "source": "2025·北京顺义区检测｜书本P102｜深度解析P70",
+    "title": "下列对生活、生产中的事实解释不正确的是<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;width:100%;\"><thead><tr><th>选项</th><th>事实</th><th>解释</th></tr></thead><tbody><tr><td>A</td><td>铁盐用作净水剂</td><td>Fe<sup>3+</sup>水解生成的Fe(OH)<sub>3</sub>胶体具有吸附、絮凝作用</td></tr><tr><td>B</td><td>工业合成氨反应温度控制在700 K左右[N<sub>2</sub>(g)＋3H<sub>2</sub>(g)⇌2NH<sub>3</sub>(g)　Δ<i>H</i>＜0]</td><td>700 K时，H<sub>2</sub>的平衡转化率最高</td></tr><tr><td>C</td><td>铁制锅炉内壁焊上锌片</td><td>利用牺牲阳极法延长锅炉的使用寿命</td></tr><tr><td>D</td><td>保暖贴的主要成分是铁粉、水、食盐、活性炭等</td><td>形成原电池加速铁粉氧化，放出热量</td></tr></tbody></table>",
+    "items": [
+      ["A", "A（铁盐用作净水剂）"],
+      ["B", "B（工业合成氨温度控制在700 K左右）"],
+      ["C", "C（铁制锅炉内壁焊上锌片）"],
+      ["D", "D（保暖贴的主要成分及放热）"]
+    ],
+    "correct": "B",
+    "analyze": "A项，铁离子在溶液中发生水解反应生成氢氧化铁胶体，氢氧化铁胶体具有吸附、絮凝作用，能使水中悬浮杂质聚沉而达到净水的作用，正确。<br>B项，合成氨反应为放热反应，升高温度，平衡向逆反应方向移动，氢气的转化率减小，所以温度在700 K时氢气的平衡转化率不是最高，错误。<br>C项，铁和锌在溶液中构成原电池，金属性强于铁的锌作原电池的负极被损耗，铁作正极被保护，正确。<br>D项，铁和碳在食盐水中构成原电池，原电池反应加快铁粉氧化腐蚀的速率，有利于快速放出热量达到使周围环境升温的目的，正确。"
+  },
+  {
+    "code": "进阶训练9·第2题",
+    "source": "新形式·教材溯源题｜书本P102｜深度解析P70",
+    "title": "（可能用到的相对原子质量：H—1　C—12　O—16　S—32）羰基硫(COS)是一种粮食熏蒸剂，能防止某些害虫和真菌的危害。由CO和H<sub>2</sub>S反应可制COS：H<sub>2</sub>S＋CO⇌COS＋H<sub>2</sub>。设<i>N</i><sub>A</sub>为阿伏加德罗常数的值，下列说法正确的是",
+    "items": [
+      ["A", "17 g H<sub>2</sub>S与CO充分反应，生成COS分子的数目为0.5<i>N</i><sub>A</sub>"],
+      ["B", "22.4 L CO参与反应，转移电子的数目为2<i>N</i><sub>A</sub>"],
+      ["C", "30 g COS中含有σ键的数目为<i>N</i><sub>A</sub>"],
+      ["D", "1 mol H<sub>2</sub>和D<sub>2</sub>的混合气体中含有中子的数目为1.5<i>N</i><sub>A</sub>"]
+    ],
+    "correct": "C",
+    "analyze": "链接人教版选择性必修1 P53“复习与提高T6”。17 g H<sub>2</sub>S的物质的量为0.5 mol，但该反应是可逆的，0.5 mol H<sub>2</sub>S无法完全转化为COS，故实际生成的COS分子的数目小于0.5<i>N</i><sub>A</sub>，A错误。题目未明确温度和压强，因此无法确定体积与物质的量的关系，无法进行计算，B错误。COS的结构式为O=C=S，每个双键(C=O和C=S)含有1个σ键，故每个COS分子中含有2个σ键；30 g COS的物质的量为30 g / (60 g·mol<sup>-1</sup>)＝0.5 mol，σ键数目为<i>N</i><sub>A</sub>，C正确。H<sub>2</sub>分子无中子，D<sub>2</sub>分子含2个中子，若H<sub>2</sub>和D<sub>2</sub>混合，中子数取决于H<sub>2</sub>和D<sub>2</sub>的比例，但题目未给出具体的比例，故无法确定中子数是否为1.5<i>N</i><sub>A</sub>，D错误。<br><b>【巧解】</b>口诀法！A项，利用口诀“可逆反应不到底，微粒数目无法计”可定性排除；B项，利用口诀“气体物质非标况，微粒数目无法计”可定性排除。"
+  },
+  {
+    "code": "进阶训练9·第3题",
+    "source": "高考溯源题｜书本P102｜深度解析P70",
+    "title": "利用下列装置(夹持装置略)进行实验，能达到实验目的的是",
+    "crop": ["p096.jpg", [0.25, 0.665, 0.905, 0.768]],
+    "items": [
+      ["A", "用甲装置可分离CH<sub>2</sub>Cl<sub>2</sub>和CCl<sub>4</sub>"],
+      ["B", "用乙装置证明苯与溴发生了取代反应"],
+      ["C", "用丙装置制备少量的Fe(OH)<sub>3</sub>胶体"],
+      ["D", "用丁装置探究温度对化学反应速率的影响"]
+    ],
+    "correct": "D",
+    "analyze": "链接2020年山东卷T5，利用多个实验装置考查实验方案的设计与评价。蒸馏分离CH<sub>2</sub>Cl<sub>2</sub>和CCl<sub>4</sub>时，温度计的水银球应该置于蒸馏烧瓶的支管口处，A不能达到实验目的。乙装置中的液溴会挥发，液溴也能与硝酸银溶液反应产生淡黄色沉淀，B不能达到实验目的。将FeCl<sub>3</sub>固体用蒸馏水溶解且加热、搅拌，会生成Fe(OH)<sub>3</sub>沉淀，得不到Fe(OH)<sub>3</sub>胶体，C不能达到实验目的。可通过观察出现浑浊现象的先后顺序来判断反应速率的快慢，D能达到实验目的。<br><b>【速解】</b>排除法！A项，温度计水银球位置错误（注：原书速解处错印为“比较非金属性时，一般是非金属单质与非金属氢化物的反应”）；B项，液溴会挥发，错误；C项，结合实验室制Fe(OH)<sub>3</sub>胶体的操作可知，不能一次性加入过多FeCl<sub>3</sub>，错误。排除可知D正确。"
+  },
+  {
+    "code": "进阶训练9·第4题",
+    "source": "试题调研原创｜书本P102-103｜深度解析P70",
+    "title": "下列离子方程式书写正确的是",
+    "items": [
+      ["A", "向CuSO<sub>4</sub>溶液中加入Ba(OH)<sub>2</sub>溶液：Ba<sup>2+</sup>＋SO<sub>4</sub><sup>2-</sup>===BaSO<sub>4</sub>↓"],
+      ["B", "向Na[Al(OH)<sub>4</sub>]溶液中通入过量CO<sub>2</sub>：[Al(OH)<sub>4</sub>]<sup>-</sup>＋CO<sub>2</sub>===Al(OH)<sub>3</sub>↓＋HCO<sub>3</sub><sup>-</sup>"],
+      ["C", "用足量氨水吸收SO<sub>2</sub>气体：2OH<sup>-</sup>＋SO<sub>2</sub>===SO<sub>3</sub><sup>2-</sup>＋H<sub>2</sub>O"],
+      ["D", "向H<sub>2</sub><sup>18</sup>O<sub>2</sub>中加入H<sub>2</sub>SO<sub>4</sub>酸化的KMnO<sub>4</sub>溶液：5H<sub>2</sub><sup>18</sup>O<sub>2</sub>＋2MnO<sub>4</sub><sup>-</sup>＋6H<sup>+</sup>===5O<sub>2</sub>↑＋2Mn<sup>2+</sup>＋8H<sub>2</sub><sup>18</sup>O"]
+    ],
+    "correct": "B",
+    "analyze": "向CuSO<sub>4</sub>溶液中加入Ba(OH)<sub>2</sub>溶液，生成氢氧化铜和硫酸钡两种沉淀，正确的离子方程式为2OH<sup>-</sup>＋Ba<sup>2+</sup>＋Cu<sup>2+</sup>＋SO<sub>4</sub><sup>2-</sup>===BaSO<sub>4</sub>↓＋Cu(OH)<sub>2</sub>↓，A错误。CO<sub>2</sub>过量，应该生成HCO<sub>3</sub><sup>-</sup>，离子方程式为[Al(OH)<sub>4</sub>]<sup>-</sup>＋CO<sub>2</sub>===Al(OH)<sub>3</sub>↓＋HCO<sub>3</sub><sup>-</sup>，B正确。NH<sub>3</sub>·H<sub>2</sub>O为弱电解质，不能拆分，正确的离子方程式为2NH<sub>3</sub>·H<sub>2</sub>O＋SO<sub>2</sub>===2NH<sub>4</sub><sup>+</sup>＋SO<sub>3</sub><sup>2-</sup>＋H<sub>2</sub>O，C错误。KMnO<sub>4</sub>中Mn元素的化合价从＋7降低为＋2，H<sub>2</sub><sup>18</sup>O<sub>2</sub>中O元素的化合价从－1升高到0，则KMnO<sub>4</sub>作氧化剂，H<sub>2</sub><sup>18</sup>O<sub>2</sub>作还原剂，且二者物质的量之比为2∶5，<sup>18</sup>O应该出现在产物氧气中，D错误。<br><b>【巧解】</b>排除法！OH<sup>-</sup>与Cu<sup>2+</sup>反应生成Cu(OH)<sub>2</sub>沉淀，A错误。NH<sub>3</sub>·H<sub>2</sub>O为弱电解质，书写离子方程式时应写化学式，C错误。KMnO<sub>4</sub>作氧化剂氧化H<sub>2</sub><sup>18</sup>O<sub>2</sub>，所以<sup>18</sup>O应该出现在氧气中，D错误。"
+  },
+  {
+    "code": "进阶训练9·第5题",
+    "source": "教材溯源题｜书本P103｜深度解析P70",
+    "title": "纯碱在生产、生活中有广泛应用。比如可用足量的纯碱溶液吸收含氯气的尾气，生成三种盐(反应1)；工业上也可用纯碱溶液从海水中提取溴，其主要原理如下：<br>反应2　3Br<sub>2</sub>＋3Na<sub>2</sub>CO<sub>3</sub>===NaBrO<sub>3</sub>＋5NaBr＋3CO<sub>2</sub>↑；<br>反应3　NaBrO<sub>3</sub>＋5NaBr＋3H<sub>2</sub>SO<sub>4</sub>===3Na<sub>2</sub>SO<sub>4</sub>＋3Br<sub>2</sub>＋3H<sub>2</sub>O。<br>下列说法正确的是",
+    "items": [
+      ["A", "反应2中氧化剂与还原剂的质量之比为1∶5"],
+      ["B", "标准状况下，22.4 L Br<sub>2</sub>中含有2 mol溴原子"],
+      ["C", "反应1中生成的三种盐是NaClO、NaClO<sub>3</sub>和NaHCO<sub>3</sub>"],
+      ["D", "反应2中的Br<sub>2</sub>与反应1中的Cl<sub>2</sub>表现出了相似的化学性质"]
+    ],
+    "correct": "D",
+    "analyze": "链接鲁科版必修第二册P36“项目活动2”。反应2中Br<sub>2</sub>既是氧化剂又是还原剂，其中氧化剂与还原剂的质量之比为5∶1，A错误。标准状况下，Br<sub>2</sub>呈液态，B错误。根据氧化还原反应原理及纯碱足量，氯元素一部分化合价升高，另一部分化合价降低，生成的三种盐是NaClO、NaCl、NaHCO<sub>3</sub>，C错误。反应2中的Br<sub>2</sub>和反应1中的Cl<sub>2</sub>都是既作氧化剂又作还原剂，化学性质相似，D正确。<br><b>【速解】</b>类比法！同族元素形成的单质性质相似，Cl<sub>2</sub>和Br<sub>2</sub>分别与Na<sub>2</sub>CO<sub>3</sub>溶液反应，均发生歧化反应，Cl<sub>2</sub>和Br<sub>2</sub>表现出了相似的化学性质，D正确。"
+  },
+  {
+    "code": "进阶训练9·第6题",
+    "source": "新形式·试题调研原创｜书本P103｜深度解析P70",
+    "title": "有机物B是合成某种治疗白内障的药物的中间体，有机物A→有机物B的转化如图所示，这是该药物合成路线中重要的一步。下列说法不正确的是",
+    "crops": [
+      ["p097.jpg", [0.185, 0.402, 0.655, 0.518]],
+      ["p097.jpg", [0.285, 0.578, 0.395, 0.618]]
+    ],
+    "items": [
+      ["A", "有机物A的分子式为C<sub>10</sub>H<sub>5</sub>NO<sub>6</sub>"],
+      ["B", "有机物B中所有碳原子的杂化方式均为sp<sup>2</sup>"],
+      ["C", "试剂b的结构简式见上图（图2）"],
+      ["D", "在一定条件下，有机物B可发生取代反应、加成反应，不可发生缩聚反应"]
+    ],
+    "correct": "D",
+    "analyze": "对比有机物A、B的结构可知，有机物B中新增的苯并噁唑结构有一部分来源于试剂b，且有机物A和试剂b反应，脱水生成有机物B，说明试剂b中含有苯环、氨基和羟基，即试剂b为邻氨基苯酚（结构简式见题图2），C正确。根据有机物A的结构简式可知，该有机物的分子式为C<sub>10</sub>H<sub>5</sub>NO<sub>6</sub>，A正确。有机物B中碳原子均形成3个σ键，故所有碳原子的杂化方式均为sp<sup>2</sup>，B正确。有机物B中羧基、羟基、苯环上的氢原子均可发生取代反应；碳碳双键、碳氮双键、羰基均可发生加成反应；羟基、羧基在一定条件下能发生缩聚反应，D错误。"
+  },
+  {
+    "code": "进阶训练9·第7题",
+    "source": "2025·江西南昌检测改编｜书本P103｜深度解析P70-71",
+    "title": "某钙钛矿型太阳能光伏电池的有机半导体材料的晶胞如图所示，其中A为CH<sub>3</sub>NH<sub>3</sub><sup>+</sup>，另两种离子为I<sup>-</sup>和Pb<sup>2+</sup>。下列说法错误的是",
+    "crop": ["p097.jpg", [0.60, 0.695, 0.768, 0.778]],
+    "items": [
+      ["A", "B代表的离子为I<sup>-</sup>"],
+      ["B", "晶胞中与每个A紧邻的X有12个"],
+      ["C", "CH<sub>3</sub>NH<sub>3</sub><sup>+</sup>中含配位键"],
+      ["D", "若以B为晶胞的顶角，则X位于棱的中点"]
+    ],
+    "correct": "A",
+    "analyze": "由题图可知，A、B、X分别位于晶胞的顶角、体心、面心，根据均摊法可以确定该晶胞中A的个数为8×(1/8)＝1，B的个数为1，X的个数为6×(1/2)＝3。结合离子所带电荷和化合物中各元素正、负化合价代数和为零判断，B为Pb<sup>2+</sup>，X为I<sup>-</sup>，A错误。由题图可知，A位于顶角，与邻近的3个面的面心上的X紧邻，每个顶角参与形成8个晶胞，每个面参与形成2个晶胞，故与每个A紧邻的X有(3×8)/2＝12个，B正确。类比NH<sub>4</sub><sup>+</sup>可知，CH<sub>3</sub>NH<sub>3</sub><sup>+</sup>中含有配位键，C正确。若以B为晶胞顶角，则X位于棱的中点，D正确。<br><b>【多解】</b>反推法！容易判断该物质的化学式为ABX<sub>3</sub>，如果B为I<sup>-</sup>，显然离子所带电荷数的代数和不是零，则A错误。"
+  },
+  {
+    "code": "进阶训练9·第8题",
+    "source": "高考溯源题｜书本P103-104｜深度解析P71",
+    "title": "短周期主族元素W、X、Y、Z的原子序数依次增大，Y原子的电子数比X原子电子数的2倍还多3，Z原子的最外层电子数等于W、X原子的电子数之和，四种元素形成的某类抗菌活性物质的结构如图所示。下列说法正确的是",
+    "crop": ["p097.jpg", [0.21, 0.858, 0.625, 0.935]],
+    "items": [
+      ["A", "原子半径：W＜X＜Y＜Z"],
+      ["B", "最高价氧化物对应水化物的酸性：Z＞Y＞X"],
+      ["C", "常温常压下，W、Y、Z的单质均为气态"],
+      ["D", "W与X形成的化合物均属于清洁能源"]
+    ],
+    "correct": "B",
+    "analyze": "链接2023年福建卷T3，以某物质的结构为载体考查最高价氧化物对应的水化物酸性。由活性物质结构图可知，X可形成四个键，可推断出X最外层电子数为4，则X为C或Si，由于短周期主族元素Y原子的电子数比X原子电子数的2倍还多3，所以X不能是Si，只能是C，则Y原子的电子数＝2×6＋3＝15，Y为P；由于W与X形成—XW<sub>3</sub>结构，且W原子序数小于X，则W只能是H；Z原子的最外层电子数为6＋1＝7，且原子序数比Y大，则Z为Cl。同周期主族元素的原子半径从左至右依次减小，所以P的原子半径大于Cl的，A错误。由于非金属性：Cl＞P＞C，所以最高价氧化物对应的水化物酸性：HClO<sub>4</sub>＞H<sub>3</sub>PO<sub>4</sub>＞H<sub>2</sub>CO<sub>3</sub>，B正确。常温常压下单质P为固态，C错误。苯等化合物不属于清洁能源，D错误。<br><b>【多解】</b>经验规律！一般含氧酸分子结构中含非羟基氧原子数越多，该含氧酸的酸性越强。高氯酸分子中非羟基氧原子数在三者中最多，则其酸性最强，磷酸为中强酸，碳酸为弱酸，则酸性：HClO<sub>4</sub>＞H<sub>3</sub>PO<sub>4</sub>＞H<sub>2</sub>CO<sub>3</sub>，B正确。"
+  },
+  {
+    "code": "进阶训练9·第9题",
+    "source": "2025·广东广州检测改编｜书本P104｜深度解析P71",
+    "title": "Cl<sub>2</sub>O是具有强烈刺激性气味的黄棕色气体，是一种强氧化剂，易溶于水且会与水反应生成次氯酸，与有机物、还原剂接触或加热时会发生燃烧并爆炸。某研究小组利用HgO与Cl<sub>2</sub>制备Cl<sub>2</sub>O，装置如图所示(夹持装置略)。已知Cl<sub>2</sub>O的沸点为3.8 ℃；Cl<sub>2</sub>的沸点为－34.6 ℃。下列说法正确的是",
+    "crop": ["p098.jpg", [0.42, 0.265, 0.785, 0.388]],
+    "items": [
+      ["A", "装置①制备Cl<sub>2</sub>的化学方程式为MnO<sub>2</sub>＋4HCl =(△)= Cl<sub>2</sub>↑＋2MnCl<sub>2</sub>＋2H<sub>2</sub>O"],
+      ["B", "装置②、③中盛装的试剂分别是浓硫酸、饱和食盐水"],
+      ["C", "装置④、⑤之间可以使用橡胶管连接"],
+      ["D", "从装置⑤中逸出气体的主要成分是Cl<sub>2</sub>和干燥空气，故末端应该有尾气处理装置"]
+    ],
+    "correct": "D",
+    "analyze": "【气体发生装置】用于制备Cl<sub>2</sub>，无需加热，故发生反应2KMnO<sub>4</sub>＋16HCl(浓)===5Cl<sub>2</sub>↑＋2MnCl<sub>2</sub>＋2KCl＋8H<sub>2</sub>O，A错误。<br>【除杂装置】制备的Cl<sub>2</sub>中混有HCl气体和水蒸气，结合题干信息可知，Cl<sub>2</sub>O易溶于水，故装置②中盛装饱和食盐水用于除去HCl气体，装置③中盛装浓硫酸用于干燥氯气，B错误。<br>【物质制备装置】用于制备Cl<sub>2</sub>O，发生反应HgO＋2Cl<sub>2</sub> =(18~20 ℃)= Cl<sub>2</sub>O＋HgCl<sub>2</sub>。装置④、⑤中均含有Cl<sub>2</sub>O，已知Cl<sub>2</sub>O与有机物或还原剂接触会发生燃烧并爆炸，橡胶是有机物，则装置④、⑤之间不能用橡胶管连接，C错误。<br>【收集装置】用于收集Cl<sub>2</sub>O，由Cl<sub>2</sub>、Cl<sub>2</sub>O的沸点可知，通过在装置⑤中冷却，最后分离出来的气体为空气及过量的Cl<sub>2</sub>，Cl<sub>2</sub>有毒，不能直接排放到大气中，故末端应该有尾气处理装置，D正确。<br><b>【速解】</b>假设推理法！获取高纯度产品是制备实验的核心目的，分析装置时要紧扣这一目的。若Cl<sub>2</sub>在装置⑤中冷凝，则产品不纯，据此推测尾气为Cl<sub>2</sub>和干燥空气；再结合绿色化学的思想，Cl<sub>2</sub>有毒，故装置⑤末端需要接尾气处理装置，D正确。"
+  },
+  {
+    "code": "进阶训练9·第10题",
+    "source": "2025·吉林长春检测改编｜书本P104｜深度解析P71",
+    "title": "以铝土矿粉(主要含Al<sub>2</sub>O<sub>3</sub>、Fe<sub>2</sub>O<sub>3</sub>、SiO<sub>2</sub>，还含有少量FeS<sub>2</sub>和金属硫酸盐)为原料生产Al<sub>2</sub>O<sub>3</sub>和Fe<sub>3</sub>O<sub>4</sub>的部分流程如下。下列说法正确的是",
+    "crop": ["p098.jpg", [0.33, 0.568, 0.88, 0.642]],
+    "items": [
+      ["A", "“焙烧Ⅰ”时，加入少量CaO可提高矿粉中硫的去除率"],
+      ["B", "用NaOH溶液吸收过量SO<sub>2</sub>的离子方程式为2OH<sup>-</sup>＋SO<sub>2</sub>===SO<sub>3</sub><sup>2-</sup>＋H<sub>2</sub>O"],
+      ["C", "“滤液”中通入足量CO<sub>2</sub>，过滤后可得到Al<sub>2</sub>O<sub>3</sub>"],
+      ["D", "无氧条件下进行“焙烧Ⅱ”时，理论上消耗的<i>n</i>(FeS<sub>2</sub>)∶<i>n</i>(Fe<sub>2</sub>O<sub>3</sub>)＝1∶16"]
+    ],
+    "correct": "D",
+    "analyze": "“焙烧Ⅰ”发生反应：4FeS<sub>2</sub>＋11O<sub>2</sub> =(焙烧)= 2Fe<sub>2</sub>O<sub>3</sub>＋8SO<sub>2</sub>。CaO会和SO<sub>2</sub>、O<sub>2</sub>反应生成CaSO<sub>4</sub>留在矿粉中，导致硫的去除率下降，A错误。NaOH溶液吸收过量SO<sub>2</sub>生成亚硫酸氢钠：OH<sup>-</sup>＋SO<sub>2</sub>===HSO<sub>3</sub><sup>-</sup>，B错误。“碱浸”发生反应：SiO<sub>2</sub>＋2NaOH===Na<sub>2</sub>SiO<sub>3</sub>＋H<sub>2</sub>O，Al<sub>2</sub>O<sub>3</sub>＋3H<sub>2</sub>O＋2NaOH===2Na[Al(OH)<sub>4</sub>]，“滤液”中含SiO<sub>3</sub><sup>2-</sup>、[Al(OH)<sub>4</sub>]<sup>-</sup>等，“滤液”中通入足量CO<sub>2</sub>，四羟基合铝酸钠和二氧化碳反应生成氢氧化铝沉淀，硅酸钠和二氧化碳反应生成硅酸沉淀，得不到Al<sub>2</sub>O<sub>3</sub>，C错误。无氧条件下进行“焙烧Ⅱ”发生反应：FeS<sub>2</sub>＋16Fe<sub>2</sub>O<sub>3</sub> =(焙烧)= 2SO<sub>2</sub>↑＋11Fe<sub>3</sub>O<sub>4</sub>，理论上消耗的<i>n</i>(FeS<sub>2</sub>)∶<i>n</i>(Fe<sub>2</sub>O<sub>3</sub>)＝1∶16，D正确。<br><b>【速解】</b>排除法！SO<sub>2</sub>少量时生成SO<sub>3</sub><sup>2-</sup>，SO<sub>2</sub>过量时生成HSO<sub>3</sub><sup>-</sup>，B错误。由氢氧化物得到氧化物一般经过煅烧，C错误。"
+  },
+  {
+    "code": "进阶训练9·第11题",
+    "source": "2025·广东深圳检测改编｜书本P104-105｜深度解析P71",
+    "title": "我国科学家实现了在铜作催化剂条件下将DMF[(CH<sub>3</sub>)<sub>2</sub>NCHO]转化为三甲胺[N(CH<sub>3</sub>)<sub>3</sub>]。计算机模拟单个DMF分子在铜催化剂表面的反应历程如图所示。下列说法正确的是",
+    "crop": ["p098.jpg", [0.395, 0.79, 0.825, 0.922]],
+    "items": [
+      ["A", "反应历程中C、N原子的杂化方式均未发生改变"],
+      ["B", "该历程中能垒最小的反应的化学方程式为(CH<sub>3</sub>)<sub>2</sub>NCH<sub>2</sub>OH<sup>*</sup>＋H<sup>*</sup>===N(CH<sub>3</sub>)<sub>3</sub>＋OH<sup>*</sup>"],
+      ["C", "反应物的键能总和大于生成物的键能总和"],
+      ["D", "增大压强或加入催化剂均能加快反应速率，并增大DMF的平衡转化率"]
+    ],
+    "correct": "B",
+    "analyze": "—CHO中C原子采取sp<sup>2</sup>杂化，其在铜催化剂作用下转化成—CH<sub>3</sub>，碳原子的杂化方式变为sp<sup>3</sup>，A错误。从题图中可以看出，反应历程中的能垒分别为[－1.23－(－2.16)] eV＝0.93 eV、[－1.55－(－1.77)] eV＝0.22 eV、[－1.02－(－2.21)] eV＝1.19 eV，则该历程中最小能垒为0.22 eV，对应反应的化学方程式为(CH<sub>3</sub>)<sub>2</sub>NCH<sub>2</sub>OH<sup>*</sup>＋H<sup>*</sup>===N(CH<sub>3</sub>)<sub>3</sub>＋OH<sup>*</sup>，B正确。由题图可知，总反应是放热反应，反应物的键能总和小于生成物的键能总和，C错误。催化剂不能改变DMF的平衡转化率，D错误。<br><b>【速解】</b>口诀法！根据梯形反应历程图中“左高右低为放热、左低右高为吸热”“Δ<i>H</i>＝反应物的总键能－生成物的总键能”可知，总反应为放热反应，反应物的总键能小于生成物的，C错误。催化剂可以改变反应历程，降低反应的活化能，加快反应速率，但不能改变反应热的大小、平衡的移动方向和平衡转化率，D错误。"
+  },
+  {
+    "code": "进阶训练9·第12题",
+    "source": "高考溯源题｜书本P105｜深度解析P72",
+    "title": "含磷有机物用途广泛。电解法可实现由白磷直接制备Li[P(CN)<sub>2</sub>]，过程如图所示(已知—Me为甲基)。下列说法错误的是",
+    "crop": ["p099.jpg", [0.435, 0.205, 0.768, 0.326]],
+    "items": [
+      ["A", "石墨电极连接电源正极"],
+      ["B", "HCN在铂电极放电，电极反应式为2HCN＋2e<sup>-</sup>===2CN<sup>-</sup>＋H<sub>2</sub>↑"],
+      ["C", "电解过程中电子流向：b电极→铂电极→石墨电极→a电极"],
+      ["D", "每生成1 mol Li[P(CN)<sub>2</sub>]同时有0.5 mol H<sub>2</sub>生成"]
+    ],
+    "correct": "C",
+    "analyze": "链接2022年湖北卷T14，利用电解装置实现由白磷制备Li[P(CN)<sub>2</sub>]。<br>【突破口】根据元素化合价的变化判断电极。P<sub>4</sub>→Li[P(CN)<sub>2</sub>]中P的化合价升高，发生氧化反应，所以石墨电极为阳极，电极反应式为P<sub>4</sub>＋8CN<sup>-</sup>－4e<sup>-</sup>===4[P(CN)<sub>2</sub>]<sup>-</sup>，阳极连接电源正极，A正确。HCN在铂电极放电，电极反应式为2HCN＋2e<sup>-</sup>===2CN<sup>-</sup>＋H<sub>2</sub>↑，B正确。电解过程中电子不能通过电解质溶液，C错误。由电极反应式P<sub>4</sub>＋8CN<sup>-</sup>－4e<sup>-</sup>===4[P(CN)<sub>2</sub>]<sup>-</sup>、2HCN＋2e<sup>-</sup>===2CN<sup>-</sup>＋H<sub>2</sub>↑可知Li[P(CN)<sub>2</sub>]～e<sup>-</sup>～(1/2)H<sub>2</sub>，每生成1 mol Li[P(CN)<sub>2</sub>]同时有0.5 mol H<sub>2</sub>生成，D正确。<br><b>【速解】</b>口诀法！根据口诀“电子不下水，离子不上岸”，即离子只在电解质溶液中移动，电子只在导线中移动，不会进入溶液中，可快速判断C错误。"
+  },
+  {
+    "code": "进阶训练9·第13题",
+    "source": "新信息·教材溯源题｜书本P105｜深度解析P72",
+    "title": "CO<sub>2</sub>催化加氢合成甲醇的过程中发生下列反应：<br>反应Ⅰ：CO<sub>2</sub>(g)＋3H<sub>2</sub>(g)===CH<sub>3</sub>OH(g)＋H<sub>2</sub>O(g)　Δ<i>H</i>＝－49.5 kJ·mol<sup>-1</sup><br>反应Ⅱ：CO<sub>2</sub>(g)＋H<sub>2</sub>(g)===CO(g)＋H<sub>2</sub>O(g)　Δ<i>H</i>＝＋41.2 kJ·mol<sup>-1</sup><br>在0.5 MPa条件下，将<i>n</i>(CO<sub>2</sub>)∶<i>n</i>(H<sub>2</sub>)＝1∶3的混合气体以一定流速通过装有催化剂的反应器，实验测得CO<sub>2</sub>的转化率、CH<sub>3</sub>OH的收率与温度的关系如图所示。<br>已知：①CH<sub>3</sub>OH的选择性＝[<i>n</i><sub>生成</sub>(CH<sub>3</sub>OH)/<i>n</i><sub>总转化</sub>(CO<sub>2</sub>)]×100%；<br>②CH<sub>3</sub>OH收率＝CO<sub>2</sub>的转化率×CH<sub>3</sub>OH的选择性。<br>下列说法不正确的是",
+    "crop": ["p099.jpg", [0.425, 0.562, 0.765, 0.718]],
+    "items": [
+      ["A", "反应CO(g)＋2H<sub>2</sub>(g)===CH<sub>3</sub>OH(g)　Δ<i>H</i>＝－90.7 kJ·mol<sup>-1</sup>"],
+      ["B", "在210～290 ℃之间，随着温度升高，CH<sub>3</sub>OH的选择性先增大后减小"],
+      ["C", "270 ℃时，CO的收率为14.7%"],
+      ["D", "为高效生产CH<sub>3</sub>OH，需研发低温下CO<sub>2</sub>转化率高和CH<sub>3</sub>OH选择性高的催化剂"]
+    ],
+    "correct": "B",
+    "analyze": "链接鲁科版选择性必修1 P90“微项目”。根据盖斯定律可知，目标反应CO(g)＋2H<sub>2</sub>(g)===CH<sub>3</sub>OH(g)的Δ<i>H</i>＝－49.5 kJ·mol<sup>-1</sup>－41.2 kJ·mol<sup>-1</sup>＝－90.7 kJ·mol<sup>-1</sup>，A正确。根据CH<sub>3</sub>OH收率＝CO<sub>2</sub>的转化率×CH<sub>3</sub>OH的选择性，可得CH<sub>3</sub>OH的选择性＝CH<sub>3</sub>OH的收率 / CO<sub>2</sub>的转化率，在210～290 ℃之间，CO<sub>2</sub>的转化率上升程度大于CH<sub>3</sub>OH收率，故在210～290 ℃之间，随着温度升高，CH<sub>3</sub>OH的选择性逐渐减小，B错误。270 ℃时，CO<sub>2</sub>的转化率为21%，CH<sub>3</sub>OH收率为6.3%，则CH<sub>3</sub>OH的选择性＝6.3% / 21%＝30%，CO的收率＝21%×(1－30%)＝14.7%，C正确。反应Ⅰ为放热反应，低温利于CO<sub>2</sub>转化为CH<sub>3</sub>OH，CH<sub>3</sub>OH选择性高，故为高效生产CH<sub>3</sub>OH，需研发低温下CO<sub>2</sub>转化率高和CH<sub>3</sub>OH选择性高的催化剂，D正确。"
+  },
+  {
+    "code": "进阶训练9·第14题",
+    "source": "试题调研原创｜书本P105｜深度解析P72",
+    "title": "25 ℃某溶液中含HA(一元酸)、Pb<sup>2+</sup>、Co<sup>2+</sup>，用NaOH调节溶液pH，p<i>X</i>[p<i>X</i>＝－lg <i>X</i>，<i>X</i>表示<i>c</i>(A<sup>-</sup>)/<i>c</i>(HA)、<i>c</i>(Pb<sup>2+</sup>)、<i>c</i>(Co<sup>2+</sup>)]随pH的变化关系如图所示。已知<i>K</i><sub>sp</sub>[Pb(OH)<sub>2</sub>]＜<i>K</i><sub>sp</sub>[Co(OH)<sub>2</sub>]。下列说法错误的是",
+    "crop": ["p099.jpg", [0.545, 0.818, 0.765, 0.902]],
+    "items": [
+      ["A", "直线②代表－lg <i>c</i>(Co<sup>2+</sup>)与pH的关系"],
+      ["B", "常温下，<i>K</i><sub>a</sub>(HA)＝10<sup>-4</sup>"],
+      ["C", "Co(OH)<sub>2</sub>、Pb(OH)<sub>2</sub>均能完全溶于HA溶液"],
+      ["D", "当Co(OH)<sub>2</sub>、Pb(OH)<sub>2</sub>共存时，<i>c</i>(Pb<sup>2+</sup>)/<i>c</i>(Co<sup>2+</sup>)＝10<sup>-5</sup>"]
+    ],
+    "correct": "C",
+    "analyze": "随溶液pH升高，<i>c</i>(Pb<sup>2+</sup>)、<i>c</i>(Co<sup>2+</sup>)减小，二者对应的p<i>X</i>增大，又<i>K</i><sub>sp</sub>[Pb(OH)<sub>2</sub>]＜<i>K</i><sub>sp</sub>[Co(OH)<sub>2</sub>]，则直线①代表－lg <i>c</i>(Pb<sup>2+</sup>)与pH的关系，直线②代表－lg <i>c</i>(Co<sup>2+</sup>)与pH的关系，直线③代表－lg[<i>c</i>(A<sup>-</sup>)/<i>c</i>(HA)]与pH的关系，A正确。P点对应溶液的pH＝4，即<i>c</i>(H<sup>+</sup>)＝10<sup>-4</sup> mol·L<sup>-1</sup>，此时－lg[<i>c</i>(A<sup>-</sup>)/<i>c</i>(HA)]＝0，<i>c</i>(A<sup>-</sup>)/<i>c</i>(HA)＝1，故<i>K</i><sub>a</sub>(HA)＝<i>c</i>(H<sup>+</sup>)·<i>c</i>(A<sup>-</sup>)/<i>c</i>(HA)＝10<sup>-4</sup>，B正确。根据M点坐标可知<i>K</i><sub>sp</sub>[Pb(OH)<sub>2</sub>]＝10<sup>-2</sup>×(10<sup>-9</sup>)<sup>2</sup>＝10<sup>-20</sup>，Pb(OH)<sub>2</sub>溶于HA溶液的反应为Pb(OH)<sub>2</sub>＋2HA⇌Pb<sup>2+</sup>＋2A<sup>-</sup>＋2H<sub>2</sub>O，<i>K</i>＝<i>c</i>(Pb<sup>2+</sup>)·<i>c</i><sup>2</sup>(A<sup>-</sup>)/<i>c</i><sup>2</sup>(HA)＝[<i>c</i>(Pb<sup>2+</sup>)·<i>c</i><sup>2</sup>(A<sup>-</sup>)·<i>c</i><sup>2</sup>(OH<sup>-</sup>)·<i>c</i><sup>2</sup>(H<sup>+</sup>)]/[<i>c</i><sup>2</sup>(HA)·<i>c</i><sup>2</sup>(OH<sup>-</sup>)·<i>c</i><sup>2</sup>(H<sup>+</sup>)]＝<i>K</i><sub>sp</sub>[Pb(OH)<sub>2</sub>]·<i>K</i><sub>a</sub><sup>2</sup>(HA)/<i>K</i><sub>w</sub><sup>2</sup>＝10<sup>-20</sup>×(10<sup>-4</sup>)<sup>2</sup>/(10<sup>-14</sup>)<sup>2</sup>＝1，说明Pb(OH)<sub>2</sub>不能完全溶于HA溶液；根据N点坐标可知<i>K</i><sub>sp</sub>[Co(OH)<sub>2</sub>]＝10<sup>-2</sup>×(10<sup>-6.5</sup>)<sup>2</sup>＝10<sup>-15</sup>，Co(OH)<sub>2</sub>溶于HA溶液的反应为Co(OH)<sub>2</sub>＋2HA⇌Co<sup>2+</sup>＋2A<sup>-</sup>＋2H<sub>2</sub>O，<i>K</i>＝<i>K</i><sub>sp</sub>[Co(OH)<sub>2</sub>]·<i>K</i><sub>a</sub><sup>2</sup>(HA)/<i>K</i><sub>w</sub><sup>2</sup>＝10<sup>-15</sup>×(10<sup>-4</sup>)<sup>2</sup>/(10<sup>-14</sup>)<sup>2</sup>＝10<sup>5</sup>，说明Co(OH)<sub>2</sub>基本能完全溶于HA溶液，C错误。当Co(OH)<sub>2</sub>、Pb(OH)<sub>2</sub>共存时，<i>c</i>(Pb<sup>2+</sup>)/<i>c</i>(Co<sup>2+</sup>)＝<i>K</i><sub>sp</sub>[Pb(OH)<sub>2</sub>]/<i>K</i><sub>sp</sub>[Co(OH)<sub>2</sub>]＝10<sup>-5</sup>，D正确。<br><b>【多解】</b>直接代入法！C项，Pb(OH)<sub>2</sub>溶于HA溶液的反应的<i>K</i>＝<i>c</i>(Pb<sup>2+</sup>)·<i>c</i><sup>2</sup>(A<sup>-</sup>)/<i>c</i><sup>2</sup>(HA)，当pH＝4时，<i>c</i>(Pb<sup>2+</sup>)＝<i>c</i>(A<sup>-</sup>)/<i>c</i>(HA)＝1，则<i>K</i>＝<i>c</i><sup>3</sup>(Pb<sup>2+</sup>)＝1，说明Pb(OH)<sub>2</sub>不能完全溶于HA溶液，C错误。"
+  }
+]

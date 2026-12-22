@@ -1,0 +1,268 @@
+[
+  {
+    "code": "双练高考·考点9·第7题",
+    "source": "2025·湖南娄底质检｜高考基础练P037｜解析P086",
+    "question_type": 1,
+    "title": "碘酸钙［Ca(IO<sub>3</sub>)<sub>2</sub>］是一种新型食品添加剂。一种制备流程如下：<br>已知：HIO<sub>3</sub> 易溶于水，不溶于有机溶剂；Ca(IO<sub>3</sub>)<sub>2</sub> 不溶于乙醇，在水中溶解度随温度升高而增大。<br>下列叙述错误的是",
+    "items": [
+      ["A", "“氧化”中生成 0.4 mol HIO<sub>3</sub> 至少需要 71 g Cl<sub>2</sub>"],
+      ["B", "完成“操作 X”需要分液漏斗、烧杯、铁架台"],
+      ["C", "“冰水浴”的作用是提高 Ca(IO<sub>3</sub>)<sub>2</sub> 产率"],
+      ["D", "用 KI-淀粉试纸可检验“合成”母液中的 Ca(IO<sub>3</sub>)<sub>2</sub>"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>制备碘酸钙的流程<br>“氧化”中发生反应 I<sub>2</sub> + 5Cl<sub>2</sub> + 6H<sub>2</sub>O === 2HIO<sub>3</sub> + 10HCl，如果没有副反应且反应物不损失，生成 0.4 mol HIO<sub>3</sub> 需要 1 mol（71 g）Cl<sub>2</sub>，考虑其他因素，则至少需要 71 g Cl<sub>2</sub>，A 项正确；HIO<sub>3</sub> 不溶于四氯化碳，液体分层，操作 X 为分液，需要分液漏斗、烧杯和铁架台，B 项正确；“冰水浴”降低溶液温度，可降低碘酸钙的溶解度，提高产率，C 项正确；KI 和 Ca(IO<sub>3</sub>)<sub>2</sub> 在碱性溶液中不反应，不能生成 I<sub>2</sub>，用 KI-淀粉试纸不能检验“合成”母液中的碘酸钙，D 项错误。",
+    "crop": ["p198.jpg", [0.068, 0.256, 0.490, 0.335]]
+  },
+  {
+    "code": "双练高考·考点9·第8题",
+    "source": "2025·江苏南京六校联合体调研｜高考基础练P037｜解析P086-P087",
+    "question_type": 5,
+    "title": "（16分）NaClO<sub>2</sub> 是重要漂白剂和消毒剂，主要用于水、砂糖、油脂的漂白杀菌。实验室制备 NaClO<sub>2</sub> 装置如图 1 所示。<br>已知：NaClO<sub>2</sub> 的溶解度曲线如图 2 所示；若溶液温度高于 60 ℃，NaClO<sub>2</sub> 发生分解。<br>装置 A 中发生的主要反应：2NaClO<sub>3</sub> + Na<sub>2</sub>SO<sub>3</sub> + H<sub>2</sub>SO<sub>4</sub>(浓) === 2ClO<sub>2</sub>↑ + 2Na<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O。<br>（1）下列实验操作一定能提高 ClO<sub>2</sub> 吸收效率的有________。（填序号）<br>A. 装置 C 采用热水浴<br>B. 加快滴加浓硫酸的速率<br>C. 适当提高 H<sub>2</sub>O<sub>2</sub> 的浓度<br>D. 通过多孔球泡向 C 的混合溶液中通 ClO<sub>2</sub><br>（2）C 的试管中发生反应的离子方程式是________。获得的产品往往混有 Na<sub>2</sub>SO<sub>4</sub> 杂质，其原因是________。<br>（3）反应结束后，补充完整制取 NaClO<sub>2</sub> 晶体的实验方案：取 C 的试管中的溶液，________，低温干燥，得到 NaClO<sub>2</sub> 晶体。（实验中需使用稀盐酸、BaCl<sub>2</sub> 溶液、蒸馏水）<br>（4）产品中 NaClO<sub>2</sub> 质量分数的测定：称取 5.000 g 产品配成 250 mL 溶液；取 25.00 mL 所配溶液，加入足量 KI 溶液和稀硫酸，发生反应：I<sup>-</sup> + H<sup>+</sup> + ClO<sub>2</sub><sup>-</sup> → I<sub>2</sub> + Cl<sup>-</sup> + H<sub>2</sub>O（未配平）；向充分反应后的混合物中逐滴加入 0.900 0 mol·L<sup>-1</sup> Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 溶液至恰好完全反应：Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> + I<sub>2</sub> → Na<sub>2</sub>S<sub>4</sub>O<sub>6</sub> + NaI（未配平），消耗 Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 溶液 20.00 mL。<br>①若用淀粉溶液作指示剂，判断达到滴定终点的标志为________。<br>②已知产品中的杂质不与 KI、NaClO<sub>2</sub> 发生反应。产品中 NaClO<sub>2</sub> 的质量分数为________。（写出计算过程）",
+    "items": [],
+    "correct": "（1）CD（2分）<br>（2）2ClO<sub>2</sub> + H<sub>2</sub>O<sub>2</sub> + 2OH<sup>-</sup> === 2ClO<sub>2</sub><sup>-</sup> + O<sub>2</sub>↑ + 2H<sub>2</sub>O（3分）；Na<sub>2</sub>SO<sub>3</sub> 与浓硫酸反应生成 SO<sub>2</sub> 进入 C 的试管中被氧化（2分）<br>（3）在略低于 60 ℃（减压）蒸发至有大量晶体析出（1分），38 ℃（以上）趁热过滤（1分），38～60 ℃热蒸馏水洗涤晶体（1分），取最后一次洗涤液滴加 HCl、BaCl<sub>2</sub> 溶液无沉淀产生（1分）<br>（4）①加入最后半滴 Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 溶液，溶液蓝色褪去，且半分钟内不变色（2分）<br>②81.45%［25.00 mL：<i>n</i>(Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>) = 0.900 0 mol·L<sup>-1</sup> × 20.00 × 10<sup>-3</sup> L = 0.018 mol（1分），NaClO<sub>2</sub> ～ 2I<sub>2</sub> ～ 4Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>，<i>n</i>(NaClO<sub>2</sub>) = (1/4) × <i>n</i>(Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>) = 0.004 5 mol；250 mL：<i>m</i>(NaClO<sub>2</sub>) = 0.004 5 mol × 10 × 90.5 g·mol<sup>-1</sup> = 4.072 5 g（1分），产品中 NaClO<sub>2</sub> 的质量分数为 4.072 5 ÷ 5.000 × 100% = 81.45%（1分）］",
+    "analyze": "<b>【命题意图】</b>考查 NaClO<sub>2</sub> 的制备及纯度测定实验。<br><b>【解题思路】</b>（1）装置 C 采用热水浴，H<sub>2</sub>O<sub>2</sub>、NaClO<sub>2</sub> 均会分解，ClO<sub>2</sub> 的吸收效率降低，A 项错误；加快滴加浓硫酸的速率，产生 ClO<sub>2</sub> 的速率变快，ClO<sub>2</sub> 不能充分反应，ClO<sub>2</sub> 的吸收效率降低，B 项错误；适当提高 H<sub>2</sub>O<sub>2</sub> 的浓度，可以加快反应速率，提高 ClO<sub>2</sub> 的吸收效率，C 项正确；通过多孔球泡向 C 的混合溶液中通 ClO<sub>2</sub>，增大了气体和液体的接触面积，可以加快反应速率，提高 ClO<sub>2</sub> 的吸收效率，D 项正确。<br>（2）C 的试管中 ClO<sub>2</sub> 被还原为 NaClO<sub>2</sub>，H<sub>2</sub>O<sub>2</sub> 被氧化为 O<sub>2</sub>，ClO<sub>2</sub> → ClO<sub>2</sub><sup>-</sup> 得 e<sup>-</sup>、H<sub>2</sub>O<sub>2</sub> → O<sub>2</sub> 失 2e<sup>-</sup>，根据得失电子守恒可得，ClO<sub>2</sub>、H<sub>2</sub>O<sub>2</sub> 的化学计量数分别为 2、1，再根据电荷守恒、原子守恒配平离子方程式为 2ClO<sub>2</sub> + H<sub>2</sub>O<sub>2</sub> + 2OH<sup>-</sup> === 2ClO<sub>2</sub><sup>-</sup> + O<sub>2</sub>↑ + 2H<sub>2</sub>O。装置 A 中 Na<sub>2</sub>SO<sub>3</sub> 与浓硫酸反应生成的 SO<sub>2</sub> 进入 C 的试管中被氧化生成 Na<sub>2</sub>SO<sub>4</sub>，所以获得的产品往往混有 Na<sub>2</sub>SO<sub>4</sub> 杂质。<br>（3）由图 2 及溶液温度高于 60 ℃，NaClO<sub>2</sub> 发生分解可知，反应结束后，得到 NaClO<sub>2</sub> 溶液，在略低于 60 ℃（减压）蒸发至有大量晶体析出，防止蒸发时 NaClO<sub>2</sub> 发生分解，同时 38 ℃以上趁热过滤；38～60 ℃热蒸馏水洗涤晶体，防止生成带有结晶水的产物，最后用酸化的氯化钡溶液检验 SO<sub>4</sub><sup>2-</sup>，从而确定是否洗涤干净。<br>（4）①若用淀粉溶液作指示剂，达到滴定终点时 I<sub>2</sub> 被完全消耗，溶液蓝色褪去，且半分钟内不变色。②25.00 mL 溶液消耗的 <i>n</i>(Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>) = 0.900 0 mol·L<sup>-1</sup> × 20.00 × 10<sup>-3</sup> L = 0.018 mol，根据滴定原理：4I<sup>-</sup> + 4H<sup>+</sup> + ClO<sub>2</sub><sup>-</sup> === 2I<sub>2</sub> + Cl<sup>-</sup> + 2H<sub>2</sub>O、2Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> + I<sub>2</sub> === Na<sub>2</sub>S<sub>4</sub>O<sub>6</sub> + 2NaI，可得关系式：NaClO<sub>2</sub> ～ 2I<sub>2</sub> ～ 4Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>，则 <i>n</i>(NaClO<sub>2</sub>) = (1/4) × <i>n</i>(Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>) = 0.004 5 mol，则 5.000 g 产品中 <i>m</i>(NaClO<sub>2</sub>) = 0.004 5 mol × (250 mL / 25.00 mL) × 90.5 g·mol<sup>-1</sup> = 4.072 5 g，产品中 NaClO<sub>2</sub> 的质量分数为 (4.072 5 g / 5.000 g) × 100% = 81.45%。",
+    "crops": [
+      ["p198.jpg", [0.068, 0.708, 0.495, 0.896]],
+      ["p198.jpg", [0.610, 0.048, 0.870, 0.214]]
+    ]
+  },
+  {
+    "code": "双练高考·考点9·创新1",
+    "source": "2025·广东惠州调研｜高考基础练P038｜解析P087",
+    "question_type": 1,
+    "title": "（新趋势·回归教材）用强光照射新制氯水时，溶液的 pH 和压强变化如图。下列说法不正确的是",
+    "items": [
+      ["A", "曲线 a 表示溶液 pH 的变化"],
+      ["B", "次氯酸分解是一个熵增的过程"],
+      ["C", "光照后溶液导电性增强"],
+      ["D", "光照过程中可能存在 <i>c</i>(Cl<sup>-</sup>) &gt; <i>c</i>(H<sup>+</sup>)"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>新制氯水的组成和性质<br>用强光照射新制氯水，发生反应 2HClO =(光照)= 2HCl + O<sub>2</sub>↑，溶液酸性增强，pH 变小，故曲线 a 表示溶液 pH 的变化，A 项正确；次氯酸分解产生气体，是熵增的过程，B 项正确；光照后，HClO（弱电解质）变为 HCl（强电解质），溶液中离子浓度增大，导电性增强，C 项正确；无论 HClO 是否完全分解，根据电荷守恒可得，<i>c</i>(H<sup>+</sup>) = <i>c</i>(Cl<sup>-</sup>) + <i>c</i>(ClO<sup>-</sup>) + <i>c</i>(OH<sup>-</sup>)，则 <i>c</i>(H<sup>+</sup>) &gt; <i>c</i>(Cl<sup>-</sup>)，D 项错误。",
+    "crop": ["p199.jpg", [0.095, 0.165, 0.470, 0.316]]
+  },
+  {
+    "code": "双练高考·考点9·创新2",
+    "source": "2025·浙南名校联盟联考｜高考基础练P038｜解析P087",
+    "question_type": 1,
+    "title": "（新素材·正高碘酸）正高碘酸（H<sub>5</sub>IO<sub>6</sub>）为五元酸，具有强氧化性，弱酸性，易脱水。下列说法正确的是（A 项结构式见附图）",
+    "items": [
+      ["A", "正高碘酸的结构如附图所示"],
+      ["B", "正高碘酸脱水可得到偏高碘酸 HIO<sub>4</sub>，同浓度 HIO<sub>4</sub> 的酸性强于 HBrO<sub>4</sub>"],
+      ["C", "正高碘酸与 Mn<sup>2+</sup> 反应后溶液呈紫红色，反应为 8Mn<sup>2+</sup> + 5H<sub>5</sub>IO<sub>6</sub> + 2H<sub>2</sub>O === 8MnO<sub>4</sub><sup>-</sup> + 5I<sup>-</sup> + 29H<sup>+</sup>"],
+      ["D", "正高碘酸隔绝空气加热分解仅生成 I<sub>2</sub>O<sub>5</sub>、H<sub>2</sub>O"]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>正高碘酸的结构与性质<br>正高碘酸为五元酸，分子中含有 5 个羟基，结构如附图所示（中心 I 原子连接 1 个 =O 和 5 个 —OH），A 项正确；元素非金属性越强，最高价含氧酸的酸性越强，非金属性 Br &gt; I，所以 HBrO<sub>4</sub> 的酸性强于 HIO<sub>4</sub>，B 项错误；正高碘酸与 Mn<sup>2+</sup> 反应后溶液呈紫红色，说明 Mn<sup>2+</sup> 被氧化为 MnO<sub>4</sub><sup>-</sup>，MnO<sub>4</sub><sup>-</sup> 氧化性大于 I<sup>-</sup>，所以还原产物不是 I<sup>-</sup>，C 项错误；根据氧化还原反应规律，正高碘酸隔绝空气加热分解生成 I<sub>2</sub>O<sub>5</sub>、H<sub>2</sub>O、O<sub>2</sub>，D 项错误。",
+    "crop": ["p199.jpg", [0.278, 0.506, 0.392, 0.583]]
+  },
+  {
+    "code": "双练高考·考点9·创新3",
+    "source": "2024·河北卷·15｜高考基础练P038｜解析P087",
+    "question_type": 5,
+    "title": "（新角度·利用氧化还原反应原理制备高纯度的溴）（15分）市售的溴（纯度 99%）中含有少量的 Cl<sub>2</sub> 和 I<sub>2</sub>，某化学兴趣小组利用氧化还原反应原理，设计实验制备高纯度的溴。<br>回答下列问题：<br>（1）装置如图（夹持装置等略），将市售的溴滴入盛有浓 CaBr<sub>2</sub> 溶液的 B 中，水浴加热至不再有红棕色液体馏出。仪器 C 的名称为________；CaBr<sub>2</sub> 溶液的作用为________；D 中发生的主要反应的化学方程式为________。<br>（2）将 D 中溶液转移至________（填仪器名称）中，边加热边向其中滴加酸化的 KMnO<sub>4</sub> 溶液至出现红棕色气体，继续加热将溶液蒸干得固体 R。该过程中生成 I<sub>2</sub> 的离子方程式为________。<br>（3）利用图示相同装置，将 R 和 K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 固体混合均匀放入 B 中，D 中加入冷的蒸馏水。由 A 向 B 中滴加适量浓 H<sub>2</sub>SO<sub>4</sub>，水浴加热蒸馏。然后将 D 中的液体分液、干燥、蒸馏，得到高纯度的溴。D 中蒸馏水的作用为________和________。<br>（4）为保证溴的纯度，步骤（3）中 K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 固体的用量按理论所需量的 3/4 计算，若固体 R 质量为 <i>m</i> 克（以 KBr 计），则需称取________ g K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>（<i>M</i> = 294 g·mol<sup>-1</sup>）（用含 <i>m</i> 的代数式表示）。<br>（5）本实验所用钾盐试剂均经重结晶的方法纯化。其中趁热过滤的具体操作：漏斗下端管口紧靠烧杯内壁，转移溶液时用________，滤液沿烧杯壁流下。",
+    "items": [],
+    "correct": "（除标明外，每空2分）<br>（1）直形冷凝管（1分）；抑制液溴与水反应；除去 Cl<sub>2</sub>；K<sub>2</sub>C<sub>2</sub>O<sub>4</sub> + Br<sub>2</sub> =(△)= 2CO<sub>2</sub>↑ + 2KBr<br>（2）蒸馏烧瓶；2MnO<sub>4</sub><sup>-</sup> + 16H<sup>+</sup> + 10I<sup>-</sup> === 2Mn<sup>2+</sup> + 5I<sub>2</sub> + 8H<sub>2</sub>O<br>（3）冷凝（1分）；减少溴的挥发（1分）<br>（4）21<i>m</i>/68<br>（5）玻璃棒引流",
+    "analyze": "<b>【命题意图】</b>利用氧化还原反应原理制备高纯度的溴。<br><b>【解题思路】</b>（1）由仪器 C 的构造特点及在实验中的作用可知，仪器 C 为直形冷凝管。CaBr<sub>2</sub> 溶液中的 Br<sup>-</sup> 可抑制液溴与水反应，并可将 Cl<sub>2</sub> 还原为 Cl<sup>-</sup>，蒸馏时增大液溴的馏出量。仪器 D 中 K<sub>2</sub>C<sub>2</sub>O<sub>4</sub> 溶液吸收蒸馏出的 Br<sub>2</sub> 和 I<sub>2</sub>，发生氧化还原反应，溴和碘分别转化为 -1 价，碳被氧化为 CO<sub>2</sub>，由于馏分中的 I<sub>2</sub> 含量少，故 D 中发生的主要反应的化学方程式是 K<sub>2</sub>C<sub>2</sub>O<sub>4</sub> + Br<sub>2</sub> =(△)= 2CO<sub>2</sub>↑ + 2KBr。<br>（2）由（1）中分析可知，D 中有 I<sup>-</sup> 生成，则将仪器 D 中接收的溶液转移至蒸馏烧瓶中，边加热边向其中滴加酸性 KMnO<sub>4</sub> 溶液，KMnO<sub>4</sub> 将 I<sup>-</sup> 氧化生成单质碘，离子方程式是 2MnO<sub>4</sub><sup>-</sup> + 16H<sup>+</sup> + 10I<sup>-</sup> === 2Mn<sup>2+</sup> + 5I<sub>2</sub> + 8H<sub>2</sub>O。<br>（3）第（2）小题中所得固体 R 的主要成分为 KBr，蒸馏装置中 KBr 被 K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 氧化为溴蒸气，进入装置 D 中遇冷的蒸馏水液化，沉入蒸馏水底部，蒸馏水起到冷凝和减少溴的挥发的作用。<br>（4）由氧化还原反应得失电子守恒可得关系式：6KBr ～ K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>，KBr 全部反应，则 <i>n</i>(K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>) = (1/6)<i>n</i>(KBr) = (1/6) × (<i>m</i>/119) mol，故称取的 K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 为 (1/6) × (<i>m</i>/119) mol × 294 g·mol<sup>-1</sup> × (3/4) = 21<i>m</i>/68 g。<br>（5）转移滤液时要用玻璃棒引流，使滤液沿着烧杯内壁流下。",
+    "crop": ["p199.jpg", [0.580, 0.246, 0.915, 0.405]]
+  },
+  {
+    "code": "双练高考·考点10·第1题",
+    "source": "2025·浙江Z20名校联盟联考｜高考基础练P039｜解析P087",
+    "question_type": 1,
+    "title": "下列物质性质与用途具有对应关系的是",
+    "items": [
+      ["A", "浓硫酸具有难挥发性，可用于制备 HCl 气体"],
+      ["B", "SO<sub>2</sub> 具有氧化性，工业上可用氨水吸收除去"],
+      ["C", "Na<sub>2</sub>S 具有还原性，可用于除去工业废水中的 Hg<sup>2+</sup>"],
+      ["D", "BaSO<sub>4</sub> 难溶于水且不被 X 射线透过，可用作钡餐"]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>硫及其化合物的性质与用途<br>浓硫酸具有难挥发性，可与 NaCl 固体加热制备 HCl 气体，A 项符合题意；SO<sub>2</sub> 是酸性氧化物，工业上可用氨水（溶液呈碱性）吸收除去，B 项不符合题意；Na<sub>2</sub>S 中的 S<sup>2-</sup> 能与 Hg<sup>2+</sup> 生成难溶物 HgS，可用于除去工业废水中的 Hg<sup>2+</sup>，C 项不符合题意；BaSO<sub>4</sub> 难溶于胃酸（胃酸的主要成分是盐酸）且不被 X 射线透过，可用作钡餐，D 项不符合题意。"
+  },
+  {
+    "code": "双练高考·考点10·第2题",
+    "source": "2024·湖北卷·7｜高考基础练P039｜解析P087",
+    "question_type": 1,
+    "title": "过量 SO<sub>2</sub> 与以下 0.1 mol·L<sup>-1</sup> 的溶液反应，下列总反应方程式错误的是<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>选项</th><th>溶液</th><th>现象</th><th>化学方程式</th></tr><tr><td>A</td><td>Na<sub>2</sub>S</td><td>产生淡黄色沉淀</td><td>3SO<sub>2</sub> + 2Na<sub>2</sub>S === 3S↓ + 2Na<sub>2</sub>SO<sub>3</sub></td></tr><tr><td>B</td><td>FeCl<sub>3</sub></td><td>溶液由棕黄色变浅绿色</td><td>2FeCl<sub>3</sub> + SO<sub>2</sub> + 2H<sub>2</sub>O === 2FeCl<sub>2</sub> + H<sub>2</sub>SO<sub>4</sub> + 2HCl</td></tr><tr><td>C</td><td>CuCl<sub>2</sub></td><td>溶液褪色，产生白色沉淀</td><td>SO<sub>2</sub> + 2CuCl<sub>2</sub> + 2H<sub>2</sub>O === 2CuCl↓ + H<sub>2</sub>SO<sub>4</sub> + 2HCl</td></tr><tr><td>D</td><td>Na<sub>2</sub>CO<sub>3</sub>（含酚酞）</td><td>溶液由红色变无色</td><td>2SO<sub>2</sub> + Na<sub>2</sub>CO<sub>3</sub> + H<sub>2</sub>O === CO<sub>2</sub> + 2NaHSO<sub>3</sub></td></tr></table>",
+    "items": [
+      ["A", "Na<sub>2</sub>S：产生淡黄色沉淀，3SO<sub>2</sub> + 2Na<sub>2</sub>S === 3S↓ + 2Na<sub>2</sub>SO<sub>3</sub>"],
+      ["B", "FeCl<sub>3</sub>：溶液由棕黄色变浅绿色，2FeCl<sub>3</sub> + SO<sub>2</sub> + 2H<sub>2</sub>O === 2FeCl<sub>2</sub> + H<sub>2</sub>SO<sub>4</sub> + 2HCl"],
+      ["C", "CuCl<sub>2</sub>：溶液褪色，产生白色沉淀，SO<sub>2</sub> + 2CuCl<sub>2</sub> + 2H<sub>2</sub>O === 2CuCl↓ + H<sub>2</sub>SO<sub>4</sub> + 2HCl"],
+      ["D", "Na<sub>2</sub>CO<sub>3</sub>（含酚酞）：溶液由红色变无色，2SO<sub>2</sub> + Na<sub>2</sub>CO<sub>3</sub> + H<sub>2</sub>O === CO<sub>2</sub> + 2NaHSO<sub>3</sub>"]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>与二氧化硫有关的化学方程式的判断<br>硫化钠溶液与过量二氧化硫反应的产物应为亚硫酸氢钠和单质硫，A 错误。"
+  },
+  {
+    "code": "双练高考·考点10·第3题",
+    "source": "2023·广东卷·9｜高考基础练P039｜解析P087",
+    "question_type": 1,
+    "title": "按如图装置进行实验。将稀硫酸全部加入Ⅰ中的试管，关闭活塞。下列说法正确的是",
+    "items": [
+      ["A", "Ⅰ中试管内的反应，体现 H<sup>+</sup> 的氧化性"],
+      ["B", "Ⅱ中品红溶液褪色，体现 SO<sub>2</sub> 的还原性"],
+      ["C", "在Ⅰ和Ⅲ的试管中，都出现了浑浊现象"],
+      ["D", "撤掉水浴，重做实验，Ⅳ中红色更快褪去"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>二氧化硫的制备和性质验证<br>Ⅰ中试管内发生反应 Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> + H<sub>2</sub>SO<sub>4</sub> === Na<sub>2</sub>SO<sub>4</sub> + SO<sub>2</sub>↑ + S↓ + H<sub>2</sub>O，该反应中只有 Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 中硫元素的化合价发生变化，硫酸只体现酸性，没有体现 H<sup>+</sup> 氧化性，A 项错误；二氧化硫使品红溶液褪色，体现 SO<sub>2</sub> 的漂白性，B 项错误；由上述分析可知，Ⅰ和Ⅲ中都反应生成硫沉淀，都会出现浑浊，C 项正确；升高温度能加快反应速率，撤掉水浴，重做实验，温度降低，反应速率减慢，生成二氧化硫的速率减慢，Ⅳ中红色褪去减慢，D 项错误。",
+    "crop": ["p200.jpg", [0.085, 0.752, 0.475, 0.865]]
+  },
+  {
+    "code": "双练高考·考点10·拓展变式3-1",
+    "source": "2025·广东六校联考｜高考基础练P039｜解析P088",
+    "question_type": 1,
+    "title": "（变情境·硫代硫酸钠制备 SO<sub>2</sub> 变为连四硫酸钠制备 SO<sub>2</sub>）连四硫酸钠（Na<sub>2</sub>S<sub>4</sub>O<sub>6</sub>）是生物酶的修复剂，能与盐酸反应生成 SO<sub>2</sub>。按如图装置制备足量 SO<sub>2</sub> 并探究其性质，下列表述不正确的是",
+    "items": [
+      ["A", "Ⅱ中溶液由紫色变成无色能证明 SO<sub>2</sub> 有漂白性"],
+      ["B", "Ⅲ中溶液褪色说明 SO<sub>2</sub> 有还原性"],
+      ["C", "Ⅳ中溶液有白色沉淀生成"],
+      ["D", "Ⅳ装置后需连接尾气处理装置"]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>SO<sub>2</sub> 的制备和性质探究实验<br>SO<sub>2</sub> 的漂白作用具有选择性，不能使石蕊褪色，SO<sub>2</sub> 通入Ⅱ的紫色石蕊溶液中，溶液只变红（SO<sub>2</sub> 溶于水生成 H<sub>2</sub>SO<sub>3</sub>），不褪色，A 项错误；高锰酸钾具有强氧化性，SO<sub>2</sub> 通入酸性高锰酸钾溶液，Ⅲ中溶液紫色褪去，说明 SO<sub>2</sub> 具有还原性，B 项正确；SO<sub>2</sub> 通入 Ba(NO<sub>3</sub>)<sub>2</sub> 溶液，NO<sub>3</sub><sup>-</sup> 将 SO<sub>2</sub> 氧化为 SO<sub>4</sub><sup>2-</sup>，因此Ⅳ中溶液有 BaSO<sub>4</sub> 白色沉淀生成，C 项正确；SO<sub>2</sub> 是大气污染物，装置Ⅳ后需连接尾气处理装置，D 项正确。",
+    "crop": ["p200.jpg", [0.525, 0.248, 0.945, 0.410]]
+  },
+  {
+    "code": "双练高考·考点10·第4题",
+    "source": "2024·浙江A9协作体联考｜高考基础练P039-P040｜解析P088",
+    "question_type": 1,
+    "title": "探究硫及其化合物的性质，记录现象如下，下列方案设计和结论都正确的是<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>选项</th><th>实验方案</th><th>现象</th><th>结论</th></tr><tr><td>A</td><td>取某含氧酸盐溶液，加入稀硝酸酸化，若无明显现象，再加 BaCl<sub>2</sub> 溶液，观察现象</td><td>溶液中产生白色沉淀</td><td>说明该含氧酸盐溶液中有 SO<sub>4</sub><sup>2-</sup> 存在</td></tr><tr><td>B</td><td>将 SO<sub>2</sub> 分别通入品红的乙醇溶液和品红的水溶液中，观察现象</td><td>品红的乙醇溶液不褪色，品红的水溶液慢慢褪色</td><td>说明使品红褪色的不是 SO<sub>2</sub>，而是 SO<sub>2</sub> 与水反应后的某个产物</td></tr><tr><td>C</td><td>将乙醇与浓硫酸混合于试管中加热，产生的气体通入酸性 KMnO<sub>4</sub> 溶液中，观察现象</td><td>紫色溶液褪色</td><td>说明浓硫酸具有脱水性，将乙醇转化为乙烯</td></tr><tr><td>D</td><td>将硫黄与浓 KOH 溶液共热，待固体消失后，加入足量稀硫酸，观察现象</td><td>溶液变浑浊</td><td>说明硫黄与碱反应生成硫化物和硫酸盐</td></tr></table>",
+    "items": [
+      ["A", "取某含氧酸盐溶液，加入稀硝酸酸化，若无明显现象，再加 BaCl<sub>2</sub> 溶液，溶液中产生白色沉淀，说明该含氧酸盐溶液中有 SO<sub>4</sub><sup>2-</sup> 存在"],
+      ["B", "将 SO<sub>2</sub> 分别通入品红的乙醇溶液和品红的水溶液中，品红的乙醇溶液不褪色，品红的水溶液慢慢褪色，说明使品红褪色的不是 SO<sub>2</sub>，而是 SO<sub>2</sub> 与水反应后的某个产物"],
+      ["C", "将乙醇与浓硫酸混合于试管中加热，产生的气体通入酸性 KMnO<sub>4</sub> 溶液中，紫色溶液褪色，说明浓硫酸具有脱水性，将乙醇转化为乙烯"],
+      ["D", "将硫黄与浓 KOH 溶液共热，待固体消失后，加入足量稀硫酸，溶液变浑浊，说明硫黄与碱反应生成硫化物和硫酸盐"]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>探究硫及其化合物性质<br>A（×）：当原溶液中不存在 SO<sub>4</sub><sup>2-</sup>，而存在 SO<sub>3</sub><sup>2-</sup> 时，SO<sub>3</sub><sup>2-</sup> 被稀硝酸氧化为 SO<sub>4</sub><sup>2-</sup>，加入 BaCl<sub>2</sub> 溶液后，会产生不溶于硝酸的 BaSO<sub>4</sub> 沉淀；当原溶液中存在银离子时，加氯化钡溶液也会生成白色沉淀。<br>B（√）：将 SO<sub>2</sub> 分别通入品红的乙醇溶液和品红的水溶液，观察到品红的乙醇溶液不褪色，而品红的水溶液慢慢褪色，可说明使品红褪色的不是 SO<sub>2</sub>，而是 SO<sub>2</sub> 与水反应后的某个产物。<br>C（×）：乙醇易挥发，且具有还原性，也能使酸性高锰酸钾溶液褪色，所以该实验中紫色溶液褪色不能证明乙醇转化为乙烯，故不能证明浓硫酸具有脱水性。<br>D（×）：3S + 6KOH(浓) =(△)= 2K<sub>2</sub>S + K<sub>2</sub>SO<sub>3</sub> + 3H<sub>2</sub>O，固体消失后，加入足量稀硫酸，发生反应 2S<sup>2-</sup> + SO<sub>3</sub><sup>2-</sup> + 6H<sup>+</sup> === 3S↓ + 3H<sub>2</sub>O，溶液变浑浊，所以硫黄与碱反应生成了硫化物和亚硫酸盐。（注意：硫化物和硫酸盐在稀酸性条件下不能发生归中反应。）"
+  },
+  {
+    "code": "双练高考·考点10·第5题",
+    "source": "2023·浙江卷6月·18｜高考基础练P040｜解析P088",
+    "question_type": 5,
+    "title": "（10分）工业上煅烧含硫矿物产生的 SO<sub>2</sub> 可以按如下流程脱除或利用。<br>请回答：<br>（1）富氧煅烧燃煤产生的低浓度的 SO<sub>2</sub>，可以在炉内添加 CaCO<sub>3</sub> 通过途径Ⅰ脱除，写出反应方程式________。<br>（2）煅烧含硫量高的矿物得到高浓度的 SO<sub>2</sub>，通过途径Ⅱ最终转化为化合物 A。<br>①下列说法正确的是________。<br>A. 燃煤中的有机硫主要呈正价<br>B. 化合物 A 具有酸性<br>C. 化合物 A 是一种无机酸酯<br>D. 工业上途径Ⅱ产生的 SO<sub>3</sub> 也可用浓 H<sub>2</sub>SO<sub>4</sub> 吸收<br>②一定压强下，化合物 A 的沸点低于硫酸的原因是________。<br>（3）设计实验验证化合物 A 中含有 S 元素________；写出实验过程中涉及的反应方程式________。",
+    "items": [],
+    "correct": "（每空2分）<br>（1）2SO<sub>2</sub> + 2CaCO<sub>3</sub> + O<sub>2</sub> =(高温)= 2CO<sub>2</sub> + 2CaSO<sub>4</sub><br>（2）①BCD；②化合物 A 分子间氢键数目少于 H<sub>2</sub>SO<sub>4</sub>，分子间作用力越弱，沸点越低<br>（3）取 A，加足量 NaOH 溶液（或水）共热，充分反应后用盐酸酸化，然后加入氯化钡溶液，产生白色沉淀；HO—SO<sub>2</sub>—OCH<sub>3</sub> + 2NaOH =(△)= Na<sub>2</sub>SO<sub>4</sub> + CH<sub>3</sub>OH + H<sub>2</sub>O、HCl + NaOH === NaCl + H<sub>2</sub>O、Na<sub>2</sub>SO<sub>4</sub> + BaCl<sub>2</sub> === BaSO<sub>4</sub>↓ + 2NaCl（结构式见解析配图）",
+    "analyze": "<b>【命题意图】</b>考查含硫矿物煅烧后产生的 SO<sub>2</sub> 的脱除或利用。<br><b>【解题思路】</b>（1）途径Ⅰ中 SO<sub>2</sub> 和 CaCO<sub>3</sub> 反应转化为 CaSO<sub>4</sub>，S 元素化合价升高，说明有 O<sub>2</sub> 参与反应，则反应的化学方程式为 2SO<sub>2</sub> + 2CaCO<sub>3</sub> + O<sub>2</sub> =(高温)= 2CO<sub>2</sub> + 2CaSO<sub>4</sub>。<br>（2）①S 的电负性大于 C，则燃煤中的有机硫主要呈负价，A 项错误；结合已知信息可推出化合物 A 为 HO—SO<sub>2</sub>—OCH<sub>3</sub>（结构式见附图），羟基能电离出 H<sup>+</sup>，故化合物 A 具有酸性，B 项正确；HO—SO<sub>2</sub>—OCH<sub>3</sub> 属于无机酸酯类，C 项正确；由工业制 H<sub>2</sub>SO<sub>4</sub> 的机理知，SO<sub>3</sub> 可与浓 H<sub>2</sub>SO<sub>4</sub> 反应生成发烟硫酸，故 D 项正确。②化合物 A 分子间氢键数目少于 H<sub>2</sub>SO<sub>4</sub>，分子间作用力越弱，沸点越低。<br>（3）由上述分析知，化合物 A 有酸性，属于酯类，则化合物 A 在 NaOH 溶液中会水解生成 CH<sub>3</sub>OH 和 Na<sub>2</sub>SO<sub>4</sub>，Na<sub>2</sub>SO<sub>4</sub> 和氯化钡溶液反应产生白色沉淀，从而可证明化合物 A 中含有硫元素，涉及的反应方程式见下图。",
+    "crop": ["p201.jpg", [0.075, 0.278, 0.480, 0.430]],
+    "analyze_crops": [
+      ["p411.jpg", [0.035, 0.718, 0.480, 0.802]]
+    ]
+  },
+  {
+    "code": "双练高考·考点10·第6题",
+    "source": "2024·甘肃卷·16｜高考基础练P040｜解析P088",
+    "question_type": 5,
+    "title": "（13分）某兴趣小组设计了利用 MnO<sub>2</sub> 和 H<sub>2</sub>SO<sub>3</sub> 生成 MnS<sub>2</sub>O<sub>6</sub>，再与 Na<sub>2</sub>CO<sub>3</sub> 反应制备 Na<sub>2</sub>S<sub>2</sub>O<sub>6</sub>·2H<sub>2</sub>O 的方案（流程见附图 1）：<br>（1）采用如图所示装置（附图 2）制备 SO<sub>2</sub>，仪器 a 的名称为________；步骤Ⅰ中采用冰水浴是为了________。<br>（2）步骤Ⅱ应分数次加入 MnO<sub>2</sub>，原因是________。<br>（3）步骤Ⅲ滴加饱和 Ba(OH)<sub>2</sub> 溶液的目的是________。<br>（4）步骤Ⅳ生成 MnCO<sub>3</sub> 沉淀，判断 Mn<sup>2+</sup> 已沉淀完全的操作是________。<br>（5）将步骤Ⅴ中正确操作或现象的标号填入相应括号中（见附图 3）。<br>A. 蒸发皿中出现少量晶体<br>B. 使用漏斗趁热过滤<br>C. 利用蒸发皿余热使溶液蒸干<br>D. 用玻璃棒不断搅拌<br>E. 等待蒸发皿冷却",
+    "items": [],
+    "correct": "（除标明外，每空2分）<br>（1）恒压滴液漏斗；增大 SO<sub>2</sub> 的溶解度、增大 H<sub>2</sub>SO<sub>3</sub> 的浓度，同时为步骤Ⅱ提供低温<br>（2）防止过多的 MnO<sub>2</sub> 与 H<sub>2</sub>SO<sub>3</sub> 反应生成 MnSO<sub>4</sub>，同时防止反应太快、放热太多，不利于控制温度低于 10 ℃<br>（3）除去过量的 SO<sub>2</sub>（或 H<sub>2</sub>SO<sub>3</sub>）<br>（4）静置，向上层清液中继续滴加几滴饱和 Na<sub>2</sub>CO<sub>3</sub> 溶液，若不再产生沉淀，说明 Mn<sup>2+</sup> 已沉淀完全<br>（5）D（1分）；A（1分）；E（1分）",
+    "analyze": "<b>【命题意图】</b>考查利用 MnO<sub>2</sub>、H<sub>2</sub>SO<sub>3</sub> 和 Na<sub>2</sub>CO<sub>3</sub> 制备 Na<sub>2</sub>S<sub>2</sub>O<sub>6</sub>·2H<sub>2</sub>O 的实验。<br><b>【解题思路】</b>（1）仪器 a 为恒压滴液漏斗；冰水浴可增大 SO<sub>2</sub> 在水中的溶解度，增大 H<sub>2</sub>SO<sub>3</sub> 的浓度，同时便于步骤Ⅱ中控制温度低于 10 ℃。<br>（2）由于 MnO<sub>2</sub> 氧化性较强，故分数次加入 MnO<sub>2</sub> 可防止 MnO<sub>2</sub> 与 H<sub>2</sub>SO<sub>3</sub> 反应，生成 S 价态更高的 MnSO<sub>4</sub>，且可避免反应过快、放热过多，利于控制反应温度。<br>（3）步骤Ⅲ中滴加饱和 Ba(OH)<sub>2</sub> 溶液可除去过量的 SO<sub>3</sub><sup>2-</sup>，防止后续步骤中 H<sub>2</sub>SO<sub>3</sub> 与 Na<sub>2</sub>CO<sub>3</sub> 溶液反应，增加 Na<sub>2</sub>CO<sub>3</sub> 溶液的用量，同时防止产品中混有杂质。<br>（4）若 Mn<sup>2+</sup> 已沉淀完全，则向上层清液中继续滴加几滴饱和 Na<sub>2</sub>CO<sub>3</sub> 溶液，不再产生沉淀。<br>（5）由实验方案可知，步骤Ⅴ为从溶液中得到含结晶水晶体的过程，用酒精灯加热时，需用玻璃棒不断搅拌，以防止液体飞溅，至蒸发皿中出现少量晶体，停止加热，等待冷却结晶，随后过滤、洗涤、干燥即可得到 Na<sub>2</sub>S<sub>2</sub>O<sub>6</sub>·2H<sub>2</sub>O。",
+    "crops": [
+      ["p201.jpg", [0.542, 0.130, 0.920, 0.278]],
+      ["p201.jpg", [0.695, 0.362, 0.810, 0.506]],
+      ["p201.jpg", [0.542, 0.752, 0.955, 0.825]]
+    ]
+  },
+  {
+    "code": "双练高考·考点10·创新1",
+    "source": "2025·山东潍坊调研｜高考基础练P041｜解析P088",
+    "question_type": 1,
+    "title": "（新探究·探究焦亚硫酸钠溶液的性质）某小组常温下取焦亚硫酸钠（Na<sub>2</sub>S<sub>2</sub>O<sub>5</sub>）样品溶于水，将溶液分成甲、乙、丙、丁四份，探究其溶液的性质。实验记录如表。<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>实验</th><th>操作</th><th>现象</th></tr><tr><td>Ⅰ</td><td>向甲中滴加石蕊试液</td><td>溶液显红色</td></tr><tr><td>Ⅱ</td><td>向淀粉溶液中滴加几滴碘水，然后再滴加适量的乙，振荡</td><td>淀粉溶液先变蓝后变为无色</td></tr><tr><td>Ⅲ</td><td>向丙中滴加 Ba(OH)<sub>2</sub> 溶液，过滤，将固体转移至足量稀盐酸中</td><td>产生白色沉淀，固体转移至盐酸中未完全溶解</td></tr><tr><td>Ⅳ</td><td>向丁中滴加 70% 浓硫酸</td><td>生成刺激性气味的气体</td></tr></table>已知：Na<sub>2</sub>S<sub>2</sub>O<sub>5</sub> 溶于水发生反应 Na<sub>2</sub>S<sub>2</sub>O<sub>5</sub> + H<sub>2</sub>O === 2NaHSO<sub>3</sub>。下列说法错误的是",
+    "items": [
+      ["A", "由实验Ⅰ可知，HSO<sub>3</sub><sup>-</sup> 的电离程度大于其水解程度"],
+      ["B", "由实验Ⅱ可知，Na<sub>2</sub>S<sub>2</sub>O<sub>5</sub> 溶液能使溴水褪色"],
+      ["C", "由实验Ⅲ可知，原固体样品已有部分被氧化"],
+      ["D", "由实验Ⅳ可知，Na<sub>2</sub>S<sub>2</sub>O<sub>5</sub> 溶液将浓 H<sub>2</sub>SO<sub>4</sub> 还原"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>焦亚硫酸钠溶液性质的探究实验<br>由已知信息可知，Na<sub>2</sub>S<sub>2</sub>O<sub>5</sub> 溶于水形成 NaHSO<sub>3</sub> 溶液，HSO<sub>3</sub><sup>-</sup> 存在水解和电离，而滴加石蕊试液，溶液显红色，说明溶液呈酸性，故 HSO<sub>3</sub><sup>-</sup> 的电离程度大于其水解程度，A 项正确；向淀粉溶液中滴加几滴碘水，溶液变蓝，再滴加 Na<sub>2</sub>S<sub>2</sub>O<sub>5</sub> 溶液，蓝色消失，说明 Na<sub>2</sub>S<sub>2</sub>O<sub>5</sub> 溶液将 I<sub>2</sub> 还原为 I<sup>-</sup>，而 Br<sub>2</sub> 的氧化性比 I<sub>2</sub> 强，故 Na<sub>2</sub>S<sub>2</sub>O<sub>5</sub> 溶液能使溴水褪色，B 项正确；NaHSO<sub>3</sub> 溶液与 Ba(OH)<sub>2</sub> 反应生成 BaSO<sub>3</sub> 沉淀，该沉淀能完全溶解在稀盐酸中，而实验Ⅲ中沉淀不能完全溶解（含有 BaSO<sub>4</sub>），则说明原固体样品已有部分被氧化，C 项正确；向丁中滴加 70% 浓硫酸，H<sup>+</sup> 与 HSO<sub>3</sub><sup>-</sup> 反应生成 SO<sub>2</sub>，该反应为非氧化还原反应，D 项错误。"
+  },
+  {
+    "code": "双练高考·考点10·创新2",
+    "source": "2025·天津八校联考｜高考基础练P041｜解析P088-P089",
+    "question_type": 5,
+    "title": "（新角度·探究 SO<sub>2</sub> 与新制 Cu(OH)<sub>2</sub> 悬浊液的反应）（15分）某小组同学在实验室制备 SO<sub>2</sub> 并探究 SO<sub>2</sub> 与新制 Cu(OH)<sub>2</sub> 悬浊液的反应。<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th rowspan=\"2\">序号</th><th rowspan=\"2\">物质 a</th><th colspan=\"2\">装置 C 中实验现象</th></tr><tr><th>通入 SO<sub>2</sub> 前</th><th>通入 SO<sub>2</sub> 后</th></tr><tr><td>Ⅰ</td><td>1 mol·L<sup>-1</sup> CuSO<sub>4</sub> 溶液</td><td>产生蓝色絮状沉淀</td><td>开始时有砖红色沉淀出现，一段时间后，砖红色沉淀消失，静置，试管底部有少量紫红色固体，溶液呈绿色</td></tr><tr><td>Ⅱ</td><td>1 mol·L<sup>-1</sup> CuCl<sub>2</sub> 溶液</td><td>产生蓝色絮状沉淀</td><td>开始时有黄色沉淀出现，一段时间后，黄色沉淀消失，静置，生成大量白色沉淀，溶液呈绿色</td></tr></table>资料：①CuCl 为白色固体，难溶于水，能溶于浓盐酸；②Cu<sub>2</sub>O 在酸性条件下可发生反应 Cu<sub>2</sub>O + 2H<sup>+</sup> === Cu<sup>2+</sup> + Cu + H<sub>2</sub>O。<br>（1）仪器 b 的名称是________。用 70% 硫酸溶液和 Na<sub>2</sub>SO<sub>3</sub> 固体反应制备 SO<sub>2</sub>，利用了硫酸的________性。<br>（2）装置 B 的作用是控制 SO<sub>2</sub> 气体的流速，则装置 B 中试剂可以是________（填序号）。<br>①饱和 NaHSO<sub>3</sub> 溶液　②饱和 NaHCO<sub>3</sub> 溶液　③饱和 Na<sub>2</sub>SO<sub>3</sub> 溶液　④浓硫酸<br>（3）室温下，1.5 mL 1 mol·L<sup>-1</sup> CuSO<sub>4</sub> 溶液与 3.5 mL 1 mol·L<sup>-1</sup> NaOH 溶液混合后，溶液的 pH 约为________［不考虑 Cu(OH)<sub>2</sub> 的溶解，忽略溶液体积变化］。<br>（4）已知通入 SO<sub>2</sub> 前，实验Ⅰ、Ⅱ中产生的蓝色絮状沉淀为 Cu(OH)<sub>2</sub>，请写出实验Ⅰ通入 SO<sub>2</sub> 后产生砖红色沉淀 Cu<sub>2</sub>O 的反应的离子方程式：________，分析实验Ⅰ中一段时间后砖红色沉淀消失的原因可能是________。<br>（5）某同学用一种方法证明了实验Ⅱ中的白色沉淀为 CuCl，实验方案：过滤，取样，________。<br>（6）若要证明实验Ⅱ中发生了氧化还原反应，除了检验有 CuCl 生成外，还可通过检验另一种离子以证实，检验该离子的试剂为________。<br>（7）该装置缺少尾气处理装置，请补充画出装置图并指明吸收试剂：________。",
+    "items": [],
+    "correct": "（1）恒压滴液漏斗（1分）；（强）酸（1分）<br>（2）①④（2分）<br>（3）13（2分）<br>（4）2Cu(OH)<sub>2</sub> + SO<sub>2</sub> + 2OH<sup>-</sup> === SO<sub>4</sub><sup>2-</sup> + Cu<sub>2</sub>O + 3H<sub>2</sub>O（2分）；溶液中溶解的 SO<sub>2</sub> 增多，溶液的酸性增强，Cu<sub>2</sub>O 溶解（2分）<br>（5）加浓盐酸，白色沉淀溶解，再加蒸馏水，又出现白色沉淀，则说明该白色沉淀是 CuCl（2分）<br>（6）稀盐酸、氯化钡溶液（1分）<br>（7）采用倒扣漏斗防倒吸装置，吸收试剂为 NaOH 溶液（装置图见解析配图，2分）",
+    "analyze": "<b>【命题意图】</b>制备 SO<sub>2</sub> 并探究 SO<sub>2</sub> 与新制 Cu(OH)<sub>2</sub> 悬浊液的反应。<br><b>【解题思路】</b>（1）仪器 b 的名称为恒压滴液漏斗。用 70% 硫酸溶液和 Na<sub>2</sub>SO<sub>3</sub> 固体反应制备 SO<sub>2</sub>，该过程中 S 元素化合价不变，利用了硫酸的酸性。<br>（2）由题意知，装置 B 的作用是控制 SO<sub>2</sub> 气体的流速，故装置 B 中试剂不能吸收 SO<sub>2</sub>，则装置 B 中试剂是饱和 NaHSO<sub>3</sub> 溶液或浓硫酸，选①④。<br>（3）根据化学方程式 CuSO<sub>4</sub> + 2NaOH === Cu(OH)<sub>2</sub>↓ + Na<sub>2</sub>SO<sub>4</sub> 可知，反应后剩余 <i>n</i>(NaOH) = 3.5 × 10<sup>-3</sup> L × 1 mol·L<sup>-1</sup> - 1.5 × 10<sup>-3</sup> L × 1 mol·L<sup>-1</sup> × 2 = 5 × 10<sup>-4</sup> mol，<i>c</i>(NaOH) = (5 × 10<sup>-4</sup> mol) / [(1.5 + 3.5) × 10<sup>-3</sup> L] = 0.1 mol·L<sup>-1</sup>，<i>c</i>(H<sup>+</sup>) = 1 × 10<sup>-13</sup> mol·L<sup>-1</sup>，则 pH = 13。<br>（4）实验Ⅰ通入 SO<sub>2</sub> 后产生砖红色沉淀 Cu<sub>2</sub>O，该过程中铜元素由 +2 价降低为 +1 价，S 元素由 +4 价升高为 +6 价，则该反应的离子方程式为 2Cu(OH)<sub>2</sub> + SO<sub>2</sub> + 2OH<sup>-</sup> === SO<sub>4</sub><sup>2-</sup> + Cu<sub>2</sub>O + 3H<sub>2</sub>O。由资料②可知，Cu<sub>2</sub>O 在酸性条件下转化为 Cu 和 Cu<sup>2+</sup>，实验Ⅰ中一段时间后砖红色沉淀消失的原因可能是溶液中溶解的 SO<sub>2</sub> 增多，溶液的酸性增强，Cu<sub>2</sub>O 溶解。<br>（5）由资料①可知，CuCl 为白色固体，难溶于水，能溶于浓盐酸。过滤出实验Ⅱ中的白色沉淀，取样，加浓盐酸，白色沉淀溶解，再加蒸馏水，又出现白色沉淀，则说明该白色沉淀是 CuCl。<br>（6）实验Ⅱ中发生了氧化还原反应生成 CuCl 和 SO<sub>4</sub><sup>2-</sup>，故还可通过检验 SO<sub>4</sub><sup>2-</sup> 以证实，检验 SO<sub>4</sub><sup>2-</sup> 需要先加稀盐酸酸化，再加氯化钡溶液。<br>（7）该装置缺少尾气处理装置来处理 SO<sub>2</sub>，可以选用 NaOH 溶液吸收 SO<sub>2</sub>，同时要做防倒吸处理，图示见下图。",
+    "crop": ["p202.jpg", [0.062, 0.822, 0.495, 0.955]],
+    "analyze_crops": [
+      ["p412.jpg", [0.366, 0.515, 0.480, 0.583]]
+    ]
+  },
+  {
+    "code": "双练高考·考点11·第1题",
+    "source": "2025·江苏南京六校联合体调研｜高考基础练P042｜解析P089",
+    "question_type": 1,
+    "title": "阅读下列材料，回答问题：<br>氮元素及其化合物在自然界中广泛存在且具有重要应用。氮的氧化物有 NO、NO<sub>2</sub> 等，氢化物有 NH<sub>3</sub>、N<sub>2</sub>H<sub>4</sub> 等，同时含氮的物质还包括 NH<sub>4</sub>Cl、NH<sub>4</sub>HCO<sub>3</sub>、CO(NH<sub>2</sub>)<sub>2</sub> 等。自然界中固氮主要生成氮氧化物。工业合成氨中，N<sub>2</sub>(g) 与足量的 H<sub>2</sub>(g) 反应生成 1 mol NH<sub>3</sub>(g) 放出 46.2 kJ 的热量。NH<sub>3</sub> 是重要的化工原料，通过催化氧化可以实现 NH<sub>3</sub> 转变为氮氧化物。柴油汽车中常需要补充 CO(NH<sub>2</sub>)<sub>2</sub> 来进行尾气处理，含 CO(NH<sub>2</sub>)<sub>2</sub> 的废水在碱性条件下可用电解法进行处理，N 与 Si 组成的 Si<sub>3</sub>N<sub>4</sub> 硬度媲美金刚石。<br>下列说法正确的是",
+    "items": [
+      ["A", "<sup>14</sup>N、<sup>15</sup>N、N<sup>3-</sup> 都属于氮元素"],
+      ["B", "NH<sub>3</sub> 和 H<sub>2</sub>O 的中心原子轨道杂化类型不同"],
+      ["C", "N<sub>2</sub>H<sub>4</sub> 中化学键均为极性共价键"],
+      ["D", "Si<sub>3</sub>N<sub>4</sub> 是分子晶体"]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>氮及其化合物的结构<br><sup>14</sup>N、<sup>15</sup>N、N<sup>3-</sup> 都属于氮元素，A 项正确；NH<sub>3</sub> 和 H<sub>2</sub>O 的中心原子的价层电子对数都为 4，杂化类型均为 sp<sup>3</sup> 杂化，B 项错误；N<sub>2</sub>H<sub>4</sub> 分子的结构式为 H<sub>2</sub>N—NH<sub>2</sub>，则化学键为极性共价键（N—H 键）和非极性共价键（N—N 键），C 项错误；结合 Si<sub>3</sub>N<sub>4</sub> 的硬度媲美金刚石可知，Si<sub>3</sub>N<sub>4</sub> 是共价晶体，D 项错误。"
+  },
+  {
+    "code": "双练高考·考点11·第2题",
+    "source": "2025·江苏南京六校联合体调研｜高考基础练P042｜解析P089",
+    "question_type": 1,
+    "title": "阅读下列材料，回答问题：<br>氮元素及其化合物在自然界中广泛存在且具有重要应用。氮的氧化物有 NO、NO<sub>2</sub> 等，氢化物有 NH<sub>3</sub>、N<sub>2</sub>H<sub>4</sub> 等，同时含氮的物质还包括 NH<sub>4</sub>Cl、NH<sub>4</sub>HCO<sub>3</sub>、CO(NH<sub>2</sub>)<sub>2</sub> 等。自然界中固氮主要生成氮氧化物。工业合成氨中，N<sub>2</sub>(g) 与足量的 H<sub>2</sub>(g) 反应生成 1 mol NH<sub>3</sub>(g) 放出 46.2 kJ 的热量。NH<sub>3</sub> 是重要的化工原料，通过催化氧化可以实现 NH<sub>3</sub> 转变为氮氧化物。柴油汽车中常需要补充 CO(NH<sub>2</sub>)<sub>2</sub> 来进行尾气处理，含 CO(NH<sub>2</sub>)<sub>2</sub> 的废水在碱性条件下可用电解法进行处理，N 与 Si 组成的 Si<sub>3</sub>N<sub>4</sub> 硬度媲美金刚石。<br>下列物质结构与性质或物质性质与用途具有对应关系的是",
+    "items": [
+      ["A", "NH<sub>3</sub> 分子之间形成氢键，NH<sub>3</sub>(g) 的热稳定性比 PH<sub>3</sub>(g) 的强"],
+      ["B", "NH<sub>4</sub>Cl 溶液显酸性，可用来除铁锈"],
+      ["C", "NH<sub>4</sub>HCO<sub>3</sub> 是离子晶体，受热易分解"],
+      ["D", "CO(NH<sub>2</sub>)<sub>2</sub> 具有碱性，可用于处理汽车尾气"]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>氮及其化合物的结构、性质及用途<br>NH<sub>3</sub>(g) 的热稳定性比 PH<sub>3</sub>(g) 的强，是因为 N 的非金属性强于 P（或 N—H 键的键能比 P—H 键的键能大），与氢键无关，A 项错误；NH<sub>4</sub>Cl 溶液中 NH<sub>4</sub><sup>+</sup> 水解使溶液显酸性，可用来除铁锈，B 项正确；NH<sub>4</sub>HCO<sub>3</sub> 受热易分解与其属于离子晶体无关，C 项错误；CO(NH<sub>2</sub>)<sub>2</sub> 用于处理汽车尾气的原理是 CO(NH<sub>2</sub>)<sub>2</sub> 可将汽车尾气中的氮氧化物转化为氮气，利用的是 CO(NH<sub>2</sub>)<sub>2</sub> 的还原性，D 项错误。"
+  },
+  {
+    "code": "双练高考·考点11·第3题",
+    "source": "2025·江苏南京六校联合体调研｜高考基础练P042｜解析P089",
+    "question_type": 1,
+    "title": "阅读下列材料，回答问题：<br>氮元素及其化合物在自然界中广泛存在且具有重要应用。氮的氧化物有 NO、NO<sub>2</sub> 等，氢化物有 NH<sub>3</sub>、N<sub>2</sub>H<sub>4</sub> 等，同时含氮的物质还包括 NH<sub>4</sub>Cl、NH<sub>4</sub>HCO<sub>3</sub>、CO(NH<sub>2</sub>)<sub>2</sub> 等。自然界中固氮主要生成氮氧化物。工业合成氨中，N<sub>2</sub>(g) 与足量的 H<sub>2</sub>(g) 反应生成 1 mol NH<sub>3</sub>(g) 放出 46.2 kJ 的热量。NH<sub>3</sub> 是重要的化工原料，通过催化氧化可以实现 NH<sub>3</sub> 转变为氮氧化物。柴油汽车中常需要补充 CO(NH<sub>2</sub>)<sub>2</sub> 来进行尾气处理，含 CO(NH<sub>2</sub>)<sub>2</sub> 的废水在碱性条件下可用电解法进行处理，N 与 Si 组成的 Si<sub>3</sub>N<sub>4</sub> 硬度媲美金刚石。<br>下列化学反应表示正确的是",
+    "items": [
+      ["A", "工业合成氨的热化学方程式：N<sub>2</sub>(g) + 3H<sub>2</sub>(g) === 2NH<sub>3</sub>(g)　Δ<i>H</i> = -46.2 kJ·mol<sup>-1</sup>"],
+      ["B", "NH<sub>3</sub> 催化氧化的反应：4NH<sub>3</sub> + 7O<sub>2</sub> =(催化剂、△)= 4NO<sub>2</sub> + 6H<sub>2</sub>O"],
+      ["C", "用惰性电极电解 CO(NH<sub>2</sub>)<sub>2</sub> 碱性溶液制 N<sub>2</sub> 的阳极反应：CO(NH<sub>2</sub>)<sub>2</sub> - 6e<sup>-</sup> + 8OH<sup>-</sup> === N<sub>2</sub>↑ + CO<sub>3</sub><sup>2-</sup> + 6H<sub>2</sub>O"],
+      ["D", "足量的 NaOH 溶液与 NH<sub>4</sub>HCO<sub>3</sub> 溶液反应：HCO<sub>3</sub><sup>-</sup> + OH<sup>-</sup> === H<sub>2</sub>O + CO<sub>3</sub><sup>2-</sup>"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>氮及其化合物有关反应方程式的正误判断<br>结合氮气与足量氢气反应生成 1 mol 氨气放出热量为 46.2 kJ 可知，合成氨反应的热化学方程式为 N<sub>2</sub>(g) + 3H<sub>2</sub>(g) === 2NH<sub>3</sub>(g)　Δ<i>H</i> = -92.4 kJ·mol<sup>-1</sup>，A 项错误；氨气与氧气发生催化氧化反应生成 NO 和水，化学方程式为 4NH<sub>3</sub> + 5O<sub>2</sub> =(催化剂、△)= 4NO + 6H<sub>2</sub>O，B 项错误；电解尿素溶液制备 N<sub>2</sub> 的阳极反应为碱性条件下尿素在阳极失去电子，发生氧化反应，电极反应式为 CO(NH<sub>2</sub>)<sub>2</sub> - 6e<sup>-</sup> + 8OH<sup>-</sup> === N<sub>2</sub>↑ + CO<sub>3</sub><sup>2-</sup> + 6H<sub>2</sub>O，C 项正确；足量的 NaOH 溶液与 NH<sub>4</sub>HCO<sub>3</sub> 溶液反应（解题技法：“以少定多”）的离子方程式为 NH<sub>4</sub><sup>+</sup> + HCO<sub>3</sub><sup>-</sup> + 2OH<sup>-</sup> === NH<sub>3</sub>·H<sub>2</sub>O + H<sub>2</sub>O + CO<sub>3</sub><sup>2-</sup>，D 项错误。"
+  },
+  {
+    "code": "双练高考·考点11·第4题",
+    "source": "2025·天星原创｜高考基础练P042｜解析P089",
+    "question_type": 1,
+    "title": "市政污水通常是工业废水、生活污水和径流污水的集合体。市政污水处理厂进水中的氮主要为有机氮，氮的循环转化过程如图所示。下列说法正确的是",
+    "items": [
+      ["A", "NO<sub>3</sub><sup>-</sup> 和 NO<sub>2</sub><sup>-</sup> 的空间结构相同"],
+      ["B", "反应过程①为氮的固定，氮元素被氧化"],
+      ["C", "1 L 0.1 mol·L<sup>-1</sup> NaNO<sub>2</sub> 溶液中 Na<sup>+</sup> 和 NO<sub>2</sub><sup>-</sup> 数目之和为 0.2<i>N</i><sub>A</sub>（<i>N</i><sub>A</sub> 为阿伏加德罗常数的值）"],
+      ["D", "若 6 mol NO 只转化为 NO<sub>2</sub><sup>-</sup> 和 N<sub>2</sub>，理论上得到产物 <i>n</i>(NO<sub>2</sub><sup>-</sup>) / <i>n</i>(N<sub>2</sub>) = 4"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>氮的循环转化过程<br>根据 VSEPR 模型计算公式可计算出，NO<sub>3</sub><sup>-</sup> 中 N 原子价层电子对数为 3 + (5 + 1 - 3×2)/2 = 3，无孤电子对，NO<sub>3</sub><sup>-</sup> 为平面三角形，NO<sub>2</sub><sup>-</sup> 中 N 原子价层电子对数为 2 + (5 + 1 - 2×2)/2 = 3，有 1 个孤电子对，NO<sub>2</sub><sup>-</sup> 为 V 形，A 错误；反应过程①为合成氨反应，为氮的固定，氮元素被还原，B 错误；NaNO<sub>2</sub> 为强碱弱酸盐，NO<sub>2</sub><sup>-</sup> 在溶液中会发生水解，1 L 0.1 mol·L<sup>-1</sup> NaNO<sub>2</sub> 溶液中 Na<sup>+</sup> 和 NO<sub>2</sub><sup>-</sup> 数目之和小于 0.2<i>N</i><sub>A</sub>，C 错误；NO → NO<sub>2</sub><sup>-</sup> 失 e<sup>-</sup>，2NO → N<sub>2</sub> 得 4e<sup>-</sup>，根据得失电子守恒可推出 <i>n</i>(NO<sub>2</sub><sup>-</sup>) / <i>n</i>(N<sub>2</sub>) = 4，D 正确。",
+    "crop": ["p203.jpg", [0.705, 0.188, 0.955, 0.398]]
+  },
+  {
+    "code": "双练高考·考点11·第5题",
+    "source": "2025·江苏南京调研｜高考基础练P042｜解析P089",
+    "question_type": 1,
+    "title": "水合肼（N<sub>2</sub>H<sub>4</sub>·H<sub>2</sub>O）具有强还原性，其制备原理为 NaClO + 2NH<sub>3</sub> === N<sub>2</sub>H<sub>4</sub>·H<sub>2</sub>O + NaCl。下列有关实验室制备水合肼的装置不能达到实验目的的是",
+    "items": [
+      ["A", "装置甲用于制取氨气"],
+      ["B", "装置乙作为制备过程的安全瓶"],
+      ["C", "装置丙用于制取水合肼"],
+      ["D", "装置丁用于吸收尾气中的氨气"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>实验室制备水合肼<br>实验室常采用氢氧化钙和氯化铵固体加热的方法制备氨气，A 不符合题意；装置乙起到缓冲作用，可作为制备过程的安全瓶，B 不符合题意；由题意可知，水合肼（N<sub>2</sub>H<sub>4</sub>·H<sub>2</sub>O）具有强还原性，而装置丙中的 NaClO 过量且 NaClO 具有较强的氧化性，可将生成的水合肼氧化，C 符合题意；氨气极易溶于水，可用装置丁吸收尾气中的氨气并同时防止倒吸，D 不符合题意。",
+    "crop": ["p203.jpg", [0.530, 0.742, 0.965, 0.855]]
+  }
+]

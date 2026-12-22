@@ -1,0 +1,747 @@
+[
+  {
+    "code": "双练高考·考点22创新·第1题",
+    "source": "2025·陕西部分学校联考｜高考基础练P091｜解析P116",
+    "question_type": 1,
+    "title": "25 ℃时，某混合溶液中 <i>c</i>(HCN) + <i>c</i>(CN<sup>-</sup>) = 0.1 mol·L<sup>-1</sup>，lg <i>c</i>(HCN)、lg <i>c</i>(CN<sup>-</sup>)、lg <i>c</i>(H<sup>+</sup>) 和 lg <i>c</i>(OH<sup>-</sup>) 随 pH 变化的关系如图所示，<i>K</i><sub>a</sub> 为 HCN 的电离常数。下列说法错误的是",
+    "items": [
+      [
+        "A",
+        "N 点时，<i>c</i>(H<sup>+</sup>) = √[<i>K</i><sub>a</sub> × <i>c</i>(HCN)]"
+      ],
+      [
+        "B",
+        "N 点→P 点过程中，水的电离程度逐渐增大"
+      ],
+      [
+        "C",
+        "P 点时，若溶液为 HCN 与 NaCN 的混合溶液，则此时 <i>c</i>(Na<sup>+</sup>) &lt; <i>c</i>(HCN)"
+      ],
+      [
+        "D",
+        "该溶液中，<i>c</i>(CN<sup>-</sup>) = 0.1<i>K</i><sub>a</sub> / [<i>c</i>(H<sup>+</sup>) + <i>K</i><sub>a</sub>] mol·L<sup>-1</sup>"
+      ]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>多曲线离子平衡图像分析<br><b>【图像分析】</b>随着 pH 的增大，lg <i>c</i>(HCN)、lg <i>c</i>(H<sup>+</sup>) 逐渐减小，lg <i>c</i>(CN<sup>-</sup>)、lg <i>c</i>(OH<sup>-</sup>) 逐渐增大，25 ℃、pH = 7 时，lg <i>c</i>(H<sup>+</sup>) = lg <i>c</i>(OH<sup>-</sup>)，故 M 点、O 点所在曲线代表 lg <i>c</i>(H<sup>+</sup>)，O 点、Q 点所在曲线代表 lg <i>c</i>(OH<sup>-</sup>)，N 点、P 点所在曲线代表 lg <i>c</i>(CN<sup>-</sup>)，P 点、Q 点所在曲线代表 lg <i>c</i>(HCN)。<br>N 点时，<i>c</i>(H<sup>+</sup>) = <i>c</i>(CN<sup>-</sup>)，<i>K</i><sub>a</sub> = [<i>c</i>(H<sup>+</sup>)·<i>c</i>(CN<sup>-</sup>)] / <i>c</i>(HCN) = <i>c</i><sup>2</sup>(H<sup>+</sup>) / <i>c</i>(HCN)，故 <i>c</i>(H<sup>+</sup>) = √[<i>K</i><sub>a</sub> × <i>c</i>(HCN)]，A 项正确；N 点→P 点过程中，<i>c</i>(CN<sup>-</sup>) 增大，CN<sup>-</sup> 水解促进水的电离，故水的电离程度逐渐增大，B 项正确；P 点时，<i>c</i>(HCN) = <i>c</i>(CN<sup>-</sup>)，<i>c</i>(H<sup>+</sup>) &lt; <i>c</i>(OH<sup>-</sup>)，若溶液为 HCN 与 NaCN 的混合溶液，根据电荷守恒，<i>c</i>(Na<sup>+</sup>) + <i>c</i>(H<sup>+</sup>) = <i>c</i>(CN<sup>-</sup>) + <i>c</i>(OH<sup>-</sup>)，即 <i>c</i>(Na<sup>+</sup>) + <i>c</i>(H<sup>+</sup>) = <i>c</i>(HCN) + <i>c</i>(OH<sup>-</sup>)，则此时 <i>c</i>(Na<sup>+</sup>) &gt; <i>c</i>(HCN)，C 项错误；该溶液中，<i>c</i>(HCN) + <i>c</i>(CN<sup>-</sup>) = 0.1 mol·L<sup>-1</sup>，又 <i>K</i><sub>a</sub> = [<i>c</i>(H<sup>+</sup>) × <i>c</i>(CN<sup>-</sup>)] / <i>c</i>(HCN)，联立两式并化简整理可得出 <i>c</i>(CN<sup>-</sup>) = 0.1<i>K</i><sub>a</sub> / [<i>c</i>(H<sup>+</sup>) + <i>K</i><sub>a</sub>] mol·L<sup>-1</sup>，D 项正确。",
+    "crop": [
+      "p252.jpg",
+      [
+        0.105,
+        0.225,
+        0.455,
+        0.365
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点22创新·第2题",
+    "source": "2024·江西卷·13｜高考基础练P091｜解析P116",
+    "question_type": 1,
+    "title": "废弃电池中锰可通过浸取回收。某温度下，MnSO<sub>4</sub> 在不同浓度的 KOH 水溶液中，若 Mn(Ⅱ) 的分布系数 δ 与 pH 的关系如图。下列说法正确的是<br>已知：δ(MnOH<sup>+</sup>) = <i>c</i>(MnOH<sup>+</sup>) / {<i>c</i>(Mn<sup>2+</sup>) + <i>c</i>(MnOH<sup>+</sup>) + <i>c</i>(HMnO<sub>2</sub><sup>-</sup>) + <i>c</i>[Mn(OH)<sub>4</sub><sup>2-</sup>] + <i>c</i>(MnO<sub>2</sub><sup>2-</sup>)}；Mn(OH)<sub>2</sub> 难溶于水，具有两性。",
+    "items": [
+      [
+        "A",
+        "曲线 z 为 δ(MnOH<sup>+</sup>)"
+      ],
+      [
+        "B",
+        "O 点，<i>c</i>(H<sup>+</sup>) = (2/3) × 10<sup>-10.2</sup> mol·L<sup>-1</sup>"
+      ],
+      [
+        "C",
+        "P 点，<i>c</i>(Mn<sup>2+</sup>) &lt; <i>c</i>(K<sup>+</sup>)"
+      ],
+      [
+        "D",
+        "Q 点，<i>c</i>(SO<sub>4</sub><sup>2-</sup>) = 2<i>c</i>(MnOH<sup>+</sup>) + 2<i>c</i>(MnO<sub>2</sub><sup>2-</sup>)"
+      ]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>Mn(Ⅱ) 的分布系数图像分析<br><b>【图像分析】</b>随着 pH 增大，<i>c</i>(OH<sup>-</sup>) 逐渐增大，Mn<sup>2+</sup> 逐步转化为 MnOH<sup>+</sup>、HMnO<sub>2</sub><sup>-</sup>、MnO<sub>2</sub><sup>2-</sup>、Mn(OH)<sub>4</sub><sup>2-</sup>，则曲线 x 表示 δ(Mn<sup>2+</sup>)，曲线 y 表示 δ(MnOH<sup>+</sup>)，曲线 z 表示 δ(HMnO<sub>2</sub><sup>-</sup>)。<br>由上述分析知，A 项错误；P 点 δ(Mn<sup>2+</sup>) = δ(MnOH<sup>+</sup>)，pH = 10.2，即 <i>c</i>(Mn<sup>2+</sup>) = <i>c</i>(MnOH<sup>+</sup>)，<i>c</i>(OH<sup>-</sup>) = 10<sup>-3.8</sup> mol·L<sup>-1</sup>，则 Mn<sup>2+</sup> + OH<sup>-</sup> ⇌ MnOH<sup>+</sup> 的 <i>K</i> = <i>c</i>(MnOH<sup>+</sup>) / [<i>c</i>(Mn<sup>2+</sup>)·<i>c</i>(OH<sup>-</sup>)] = 10<sup>3.8</sup>，O 点 δ(Mn<sup>2+</sup>) = 0.6，δ(MnOH<sup>+</sup>) = 0.4，代入平衡常数表达式得 <i>K</i> = <i>c</i>(MnOH<sup>+</sup>) / [<i>c</i>(Mn<sup>2+</sup>)·<i>c</i>(OH<sup>-</sup>)] = 0.4 / [0.6 × <i>c</i>(OH<sup>-</sup>)] = 10<sup>3.8</sup>，解得 <i>c</i>(OH<sup>-</sup>) = (2/3) × 10<sup>-3.8</sup> mol·L<sup>-1</sup>，则 <i>c</i>(H<sup>+</sup>) = (3/2) × 10<sup>-10.2</sup> mol·L<sup>-1</sup>，B 项错误；P 点溶液显碱性，δ(Mn<sup>2+</sup>) = δ(MnOH<sup>+</sup>)，结合 Mn<sup>2+</sup> + OH<sup>-</sup> ⇌ MnOH<sup>+</sup>，知 <i>c</i>(Mn<sup>2+</sup>) = <i>c</i>(MnOH<sup>+</sup>) = <i>c</i><sub>消耗</sub>(OH<sup>-</sup>)，而 <i>c</i>(K<sup>+</sup>) = <i>c</i><sub>消耗</sub>(OH<sup>-</sup>) + <i>c</i><sub>剩余</sub>(OH<sup>-</sup>)，所以 <i>c</i>(K<sup>+</sup>) &gt; <i>c</i>(Mn<sup>2+</sup>)，C 项正确；Q 点 <i>c</i>(MnOH<sup>+</sup>) = <i>c</i>(HMnO<sub>2</sub><sup>-</sup>)，根据物料守恒 <i>c</i>(SO<sub>4</sub><sup>2-</sup>) = <i>c</i>(Mn<sup>2+</sup>) + <i>c</i>(MnOH<sup>+</sup>) + <i>c</i>(HMnO<sub>2</sub><sup>-</sup>) + <i>c</i>(MnO<sub>2</sub><sup>2-</sup>) + <i>c</i>[Mn(OH)<sub>4</sub><sup>2-</sup>]，知 <i>c</i>(SO<sub>4</sub><sup>2-</sup>) = <i>c</i>(Mn<sup>2+</sup>) + 2<i>c</i>(MnOH<sup>+</sup>) + <i>c</i>(MnO<sub>2</sub><sup>2-</sup>) + <i>c</i>[Mn(OH)<sub>4</sub><sup>2-</sup>]，D 项错误。",
+    "crop": [
+      "p252.jpg",
+      [
+        0.06,
+        0.695,
+        0.492,
+        0.892
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点22创新·第3题",
+    "source": "2024·广东卷·19节选｜高考基础练P091｜解析P116",
+    "question_type": 5,
+    "title": "（7 分）在非水溶剂中研究弱酸的电离平衡具有重要科学价值。一定温度下，某研究组通过分光光度法测定了两种一元弱酸 HX（X 为 A 或 B）在某非水溶剂中的 <i>K</i><sub>a</sub>。<br>a. 选择合适的指示剂 HIn，<i>K</i><sub>a</sub>(HIn) = 3.6 × 10<sup>-20</sup>；其钾盐为 KIn。<br>b. 向 KIn 溶液中加入 HX，发生反应：In<sup>-</sup> + HX ⇌ X<sup>-</sup> + HIn。KIn 起始的物质的量为 <i>n</i><sub>0</sub>(KIn)，加入 HX 的物质的量为 <i>n</i>(HX)，平衡时，测得 <i>c</i><sub>平</sub>(In<sup>-</sup>)/<i>c</i><sub>平</sub>(HIn) 随 <i>n</i>(HX)/<i>n</i><sub>0</sub>(KIn) 的变化曲线如图。<br>已知：该溶剂本身不电离，钾盐在该溶剂中完全电离。<br>①计算 <i>K</i><sub>a</sub>(HA)。（写出计算过程，结果保留两位有效数字）<br>②在该溶剂中，<i>K</i><sub>a</sub>(HB) ______ <i>K</i><sub>a</sub>(HA)；<i>K</i><sub>a</sub>(HB) ______ <i>K</i><sub>a</sub>(HIn)。（填“&gt;”“&lt;”或“=”）",
+    "items": [],
+    "correct": "①由图可知，当 <i>n</i>(HA)/<i>n</i><sub>0</sub>(KIn) = 1.0 时，<i>c</i><sub>平</sub>(In<sup>-</sup>)/<i>c</i><sub>平</sub>(HIn) = 3.0，设起始时 <i>c</i>(KIn) = <i>c</i>(HA) = <i>c</i> mol·L<sup>-1</sup>，达到平衡时 HA 转化的浓度为 <i>x</i> mol·L<sup>-1</sup>，列三段式：<table><tr><th>In<sup>-</sup> + HA ⇌ A<sup>-</sup> + HIn</th><th>In<sup>-</sup></th><th>HA</th><th>A<sup>-</sup></th><th>HIn</th></tr><tr><td>起始浓度/(mol·L<sup>-1</sup>)</td><td><i>c</i></td><td><i>c</i></td><td>0</td><td>0</td></tr><tr><td>转化浓度/(mol·L<sup>-1</sup>)</td><td><i>x</i></td><td><i>x</i></td><td><i>x</i></td><td><i>x</i></td></tr><tr><td>平衡浓度/(mol·L<sup>-1</sup>)</td><td><i>c</i> - <i>x</i></td><td><i>c</i> - <i>x</i></td><td><i>x</i></td><td><i>x</i></td></tr></table>则 (<i>c</i> - <i>x</i>)/<i>x</i> = 3.0，解得 <i>x</i> = 0.25<i>c</i>，该反应的平衡常数 <i>K</i><sub>1</sub> = [<i>c</i>(A<sup>-</sup>)·<i>c</i>(HIn)] / [<i>c</i>(In<sup>-</sup>)·<i>c</i>(HA)] = [<i>c</i>(A<sup>-</sup>)·<i>c</i>(HIn)·<i>c</i>(H<sup>+</sup>)] / [<i>c</i>(In<sup>-</sup>)·<i>c</i>(HA)·<i>c</i>(H<sup>+</sup>)] = <i>K</i><sub>a</sub>(HA) / <i>K</i><sub>a</sub>(HIn)，代入数据得 <i>K</i><sub>1</sub> = (0.25<i>c</i> × 0.25<i>c</i>) / (0.75<i>c</i> × 0.75<i>c</i>) = 1/9 = <i>K</i><sub>a</sub>(HA) / <i>K</i><sub>a</sub>(HIn)，故 <i>K</i><sub>a</sub>(HA) = (1/9)<i>K</i><sub>a</sub>(HIn) = 4.0 × 10<sup>-21</sup>（3 分）<br>② &gt;（2 分）；&gt;（2 分）",
+    "analyze": "<b>【命题立意】</b>测定两种一元弱酸在某非水溶剂中的 <i>K</i><sub>a</sub>。<br><b>【解题思路】</b>②根据图像可知，当 <i>n</i>(HB)/<i>n</i><sub>0</sub>(KIn) = 1.0 时，<i>c</i><sub>平</sub>(In<sup>-</sup>)/<i>c</i><sub>平</sub>(HIn) &lt; 1.0，设起始时 KIn、HB 均为 <i>c</i> mol·L<sup>-1</sup>，达到平衡时 HB 转化的浓度为 <i>y</i> mol·L<sup>-1</sup>，列三段式：<table><tr><th>In<sup>-</sup> + HB ⇌ B<sup>-</sup> + HIn</th><th>In<sup>-</sup></th><th>HB</th><th>B<sup>-</sup></th><th>HIn</th></tr><tr><td>起始浓度/(mol·L<sup>-1</sup>)</td><td><i>c</i></td><td><i>c</i></td><td>0</td><td>0</td></tr><tr><td>转化浓度/(mol·L<sup>-1</sup>)</td><td><i>y</i></td><td><i>y</i></td><td><i>y</i></td><td><i>y</i></td></tr><tr><td>平衡浓度/(mol·L<sup>-1</sup>)</td><td><i>c</i> - <i>y</i></td><td><i>c</i> - <i>y</i></td><td><i>y</i></td><td><i>y</i></td></tr></table>则 (<i>c</i> - <i>y</i>)/<i>y</i> &lt; 1.0，<i>y</i> &gt; 0.5<i>c</i>，<i>K</i><sub>2</sub> = [<i>c</i>(B<sup>-</sup>)·<i>c</i>(HIn)] / [<i>c</i>(In<sup>-</sup>)·<i>c</i>(HB)] = [<i>c</i>(B<sup>-</sup>)·<i>c</i>(HIn)·<i>c</i>(H<sup>+</sup>)] / [<i>c</i>(In<sup>-</sup>)·<i>c</i>(HB)·<i>c</i>(H<sup>+</sup>)] = <i>K</i><sub>a</sub>(HB) / <i>K</i><sub>a</sub>(HIn)，<i>y</i> &gt; 0.5<i>c</i>，<i>c</i> - <i>y</i> &lt; 0.5<i>c</i>，代入数据得 <i>K</i><sub>2</sub> = <i>K</i><sub>a</sub>(HB) / <i>K</i><sub>a</sub>(HIn) &gt; 1，即 <i>K</i><sub>a</sub>(HB) &gt; <i>K</i><sub>a</sub>(HIn)，结合 <i>K</i><sub>a</sub>(HA) = (1/9)<i>K</i><sub>a</sub>(HIn)，知 <i>K</i><sub>a</sub>(HB) &gt; <i>K</i><sub>a</sub>(HA)。",
+    "crop": [
+      "p252.jpg",
+      [
+        0.6,
+        0.438,
+        0.88,
+        0.61
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点23·第1题",
+    "source": "2023·上海卷·19｜高考基础练P092｜解析P117",
+    "question_type": 1,
+    "title": "将 0.1 mol·L<sup>-1</sup> NaOH 溶液分别滴入 20 mL 0.1 mol·L<sup>-1</sup> HX 溶液与 20 mL 0.1 mol·L<sup>-1</sup> HCl 溶液中，其 pH 随滴入 NaOH 溶液体积变化的图像如图所示。下列说法正确的是",
+    "items": [
+      [
+        "A",
+        "b 点 <i>c</i>(X<sup>-</sup>)·<i>c</i>(OH<sup>-</sup>) = 10<sup>-12</sup> mol<sup>2</sup>·L<sup>-2</sup>"
+      ],
+      [
+        "B",
+        "c 点：<i>c</i>(X<sup>-</sup>) - <i>c</i>(HX) = <i>c</i>(OH<sup>-</sup>) - <i>c</i>(H<sup>+</sup>)"
+      ],
+      [
+        "C",
+        "a、d 点溶液混合后呈酸性"
+      ],
+      [
+        "D",
+        "水的电离程度：d &gt; c &gt; b &gt; a"
+      ]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>一元强碱滴定两种一元酸的 pH-<i>V</i> 图像分析<br>b 点为 HX 溶液，由 HX ⇌ H<sup>+</sup> + X<sup>-</sup> 知，溶液中 <i>c</i>(X<sup>-</sup>) ≈ <i>c</i>(H<sup>+</sup>)，由 <i>K</i><sub>w</sub> = <i>c</i>(H<sup>+</sup>)·<i>c</i>(OH<sup>-</sup>) = 10<sup>-14</sup> mol<sup>2</sup>·L<sup>-2</sup>，可知 <i>c</i>(X<sup>-</sup>)·<i>c</i>(OH<sup>-</sup>) = 10<sup>-14</sup> mol<sup>2</sup>·L<sup>-2</sup>，A 错误；c 点溶液为等物质的量的 HX 和 NaX 的混合溶液，根据电荷守恒，溶液中 <i>c</i>(X<sup>-</sup>) + <i>c</i>(OH<sup>-</sup>) = <i>c</i>(H<sup>+</sup>) + <i>c</i>(Na<sup>+</sup>)，根据物料守恒，溶液中 2<i>c</i>(Na<sup>+</sup>) = <i>c</i>(X<sup>-</sup>) + <i>c</i>(HX)，两式联立得 <i>c</i>(X<sup>-</sup>) + 2<i>c</i>(OH<sup>-</sup>) = 2<i>c</i>(H<sup>+</sup>) + <i>c</i>(HX)，B 错误；a 点溶液为等物质的量的 HCl 和 NaCl 的混合溶液，d 点溶液为 NaX 溶液，两点溶液混合得到 HX、NaX 和 NaCl 的混合溶液，且 HX 和 NaX 的物质的量相等，由 c 点溶液（等物质的量的 HX 和 NaX 的混合溶液）pH &gt; 7 可知，X<sup>-</sup> 的水解程度大于 HX 的电离程度，则 a、d 点溶液混合后呈碱性，C 错误；HCl 和 HX 电离出的 H<sup>+</sup> 抑制水的电离，电离出的 H<sup>+</sup> 越多，pH 越小，对水的电离抑制程度越大，随 NaOH 溶液的加入，H<sup>+</sup> 减少，水的电离程度增大，恰好完全中和时（加入的 NaOH 溶液为 20 mL），水的电离程度最大，对比各点对应的 pH 和 NaOH 溶液体积可知，水的电离程度 d &gt; c &gt; b &gt; a，D 正确。",
+    "crop": [
+      "p253.jpg",
+      [
+        0.145,
+        0.268,
+        0.435,
+        0.415
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点23·第1-1题",
+    "source": "2025·广东六校联考｜高考基础练P092｜解析P117",
+    "question_type": 1,
+    "title": "常温下，用 0.10 mol·L<sup>-1</sup> NaOH 溶液分别滴定 20.00 mL 0.10 mol·L<sup>-1</sup> 盐酸和 20.00 mL 0.10 mol·L<sup>-1</sup> CH<sub>3</sub>COOH 溶液，得到两条滴定曲线，如图所示。则下列说法正确的是",
+    "items": [
+      [
+        "A",
+        "图 2 是滴定盐酸的曲线"
+      ],
+      [
+        "B",
+        "<i>a</i> 与 <i>b</i> 的关系是 <i>a</i> &lt; <i>b</i>"
+      ],
+      [
+        "C",
+        "E 点对应离子浓度大小的顺序为 <i>c</i>(CH<sub>3</sub>COO<sup>-</sup>) &gt; <i>c</i>(Na<sup>+</sup>)"
+      ],
+      [
+        "D",
+        "这两次滴定都可以用甲基橙作为指示剂"
+      ]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>一元强碱滴定两种一元酸的 pH-<i>V</i> 图像分析<br>第一步，图像分析。结合图 1 可知，未加入氢氧化钠溶液时，酸溶液的 pH 为 1，浓度为 0.1 mol·L<sup>-1</sup>，则图 1 是滴定盐酸的曲线，图 2 是滴定 CH<sub>3</sub>COOH 溶液的曲线。<br>第二步，选项分析。结合上述分析可知，图 2 是滴定 CH<sub>3</sub>COOH 溶液的曲线，A 项错误；滴定盐酸时加入 NaOH 溶液 20.00 mL 时溶液呈中性，滴定 CH<sub>3</sub>COOH 溶液时加入 NaOH 溶液 20.00 mL 时，溶质为醋酸钠，醋酸钠为强碱弱酸盐，水解使溶液呈碱性，则溶液呈中性时加入 NaOH 溶液的体积小于 20.00 mL，则 <i>a</i> &gt; <i>b</i>，B 项错误；E 点为 CH<sub>3</sub>COOH 和 CH<sub>3</sub>COONa 的混合溶液，溶液呈酸性，则 <i>c</i>(H<sup>+</sup>) &gt; <i>c</i>(OH<sup>-</sup>)，根据电荷守恒 <i>c</i>(Na<sup>+</sup>) + <i>c</i>(H<sup>+</sup>) = <i>c</i>(CH<sub>3</sub>COO<sup>-</sup>) + <i>c</i>(OH<sup>-</sup>)，知 <i>c</i>(CH<sub>3</sub>COO<sup>-</sup>) &gt; <i>c</i>(Na<sup>+</sup>)，C 项正确；甲基橙的变色范围为 3.1～4.4，NaOH 溶液滴定盐酸时，滴定终点 pH 突变范围大，可选择酚酞或甲基橙作为指示剂，NaOH 溶液滴定醋酸溶液时，滴定终点溶液呈碱性，故不能使用甲基橙作指示剂，D 项错误。",
+    "crop": [
+      "p253.jpg",
+      [
+        0.085,
+        0.692,
+        0.475,
+        0.825
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点23·第2题",
+    "source": "2024·湖南卷·13｜高考基础练P092｜解析P117",
+    "question_type": 1,
+    "title": "常温下 <i>K</i><sub>a</sub>(HCOOH) = 1.8 × 10<sup>-4</sup>，向 20 mL 0.10 mol·L<sup>-1</sup> NaOH 溶液中缓慢滴入相同浓度的 HCOOH 溶液，混合溶液中某两种离子的浓度随加入 HCOOH 溶液体积的变化关系如图所示，下列说法错误的是",
+    "items": [
+      [
+        "A",
+        "水的电离程度：M &lt; N"
+      ],
+      [
+        "B",
+        "M 点：2<i>c</i>(OH<sup>-</sup>) = <i>c</i>(Na<sup>+</sup>) + <i>c</i>(H<sup>+</sup>)"
+      ],
+      [
+        "C",
+        "当 <i>V</i>(HCOOH) = 10 mL 时，<i>c</i>(OH<sup>-</sup>) = <i>c</i>(H<sup>+</sup>) + 2<i>c</i>(HCOOH) + <i>c</i>(HCOO<sup>-</sup>)"
+      ],
+      [
+        "D",
+        "N 点：<i>c</i>(Na<sup>+</sup>) &gt; <i>c</i>(HCOO<sup>-</sup>) &gt; <i>c</i>(OH<sup>-</sup>) &gt; <i>c</i>(H<sup>+</sup>) &gt; <i>c</i>(HCOOH)"
+      ]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>一元弱酸滴定一元强碱的 <i>c</i>-<i>V</i> 图像分析<br><b>【图像分析】</b>0.10 mol·L<sup>-1</sup> NaOH 溶液中，<i>c</i>(OH<sup>-</sup>) ≈ 0.1 mol·L<sup>-1</sup>，随着 HCOOH 的加入，OH<sup>-</sup> 不断被中和，<i>c</i>(OH<sup>-</sup>) 不断降低，<i>c</i>(HCOO<sup>-</sup>) 不断升高，完全中和[<i>V</i>(HCOOH) = 20 mL]时，<i>c</i>(OH<sup>-</sup>) 接近 0 mol·L<sup>-1</sup>，<i>c</i>(HCOO<sup>-</sup>) ≈ 0.05 mol·L<sup>-1</sup>，因此图中下降和上升的曲线分别为 <i>c</i>(OH<sup>-</sup>)、<i>c</i>(HCOO<sup>-</sup>)。<br>M 点处所加入的 HCOOH 的物质的量为原溶液中 NaOH 的物质的量的一半，所得溶液为 HCOONa 与 NaOH 物质的量之比为 1:1 的混合溶液，前者水解可促进水的电离，后者电离出的 OH<sup>-</sup> 会抑制水的电离，N 点处所加入的 HCOOH 的物质的量与原溶液中 NaOH 的物质的量相等（均为 2 mmol），溶液组成为 HCOONa，HCOO<sup>-</sup> 水解促进水的电离，因此水的电离程度：M &lt; N，A 项正确；M 点处 <i>c</i>(OH<sup>-</sup>) = <i>c</i>(HCOO<sup>-</sup>)，代入电荷守恒式 <i>c</i>(OH<sup>-</sup>) + <i>c</i>(HCOO<sup>-</sup>) = <i>c</i>(Na<sup>+</sup>) + <i>c</i>(H<sup>+</sup>) 得 2<i>c</i>(OH<sup>-</sup>) = <i>c</i>(Na<sup>+</sup>) + <i>c</i>(H<sup>+</sup>)，B 项正确；M 点处为 HCOONa 与 NaOH 物质的量之比为 1:1 的混合溶液，溶液中存在电荷守恒 <i>c</i>(OH<sup>-</sup>) + <i>c</i>(HCOO<sup>-</sup>) = <i>c</i>(Na<sup>+</sup>) + <i>c</i>(H<sup>+</sup>) 和物料守恒 <i>c</i>(Na<sup>+</sup>) = 2<i>c</i>(HCOO<sup>-</sup>) + 2<i>c</i>(HCOOH)，两式联立得 <i>c</i>(OH<sup>-</sup>) = <i>c</i>(HCOO<sup>-</sup>) + 2<i>c</i>(HCOOH) + <i>c</i>(H<sup>+</sup>)，C 项正确；N 点处为 0.05 mol·L<sup>-1</sup> 的 HCOONa 溶液，其中存在 HCOO<sup>-</sup> 的水解平衡 HCOO<sup>-</sup> + H<sub>2</sub>O ⇌ HCOOH + OH<sup>-</sup>，水解平衡常数 <i>K</i><sub>h</sub> = <i>K</i><sub>w</sub> / <i>K</i><sub>a</sub>(HCOOH) = (1.0 × 10<sup>-14</sup>) / (1.8 × 10<sup>-4</sup>) ≈ 10<sup>-10</sup>，忽略其他平衡，<i>c</i>(HCOOH) = <i>c</i>(OH<sup>-</sup>) ≈ √(0.05 × 10<sup>-10</sup>) mol·L<sup>-1</sup> ≈ 10<sup>-6</sup> mol·L<sup>-1</sup>，<i>c</i>(H<sup>+</sup>) = <i>K</i><sub>w</sub> / <i>c</i>(OH<sup>-</sup>) ≈ (1.0 × 10<sup>-14</sup>) / 10<sup>-6</sup> mol·L<sup>-1</sup> = 10<sup>-8</sup> mol·L<sup>-1</sup> &lt; <i>c</i>(HCOOH)，D 项错误。",
+    "crop": [
+      "p253.jpg",
+      [
+        0.625,
+        0.275,
+        0.875,
+        0.432
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点23·第2-1题",
+    "source": "2025·福建福州质检｜高考基础练P092｜解析P117",
+    "question_type": 1,
+    "title": "向 10 mL 0.5 mol·L<sup>-1</sup> 醋酸溶液中滴入等物质的量浓度的氢氧化钠溶液，滴定过程中混合溶液的温度变化如图所示（不考虑溶液与外界环境的热交换），下列有关说法正确的是",
+    "items": [
+      [
+        "A",
+        "<i>x</i> &lt; 10"
+      ],
+      [
+        "B",
+        "a 点时，<i>c</i>(Na<sup>+</sup>) = <i>c</i>(CH<sub>3</sub>COO<sup>-</sup>) + <i>c</i>(CH<sub>3</sub>COOH)"
+      ],
+      [
+        "C",
+        "c 点时，溶液中 <i>c</i>(Na<sup>+</sup>) &gt; <i>c</i>(CH<sub>3</sub>COO<sup>-</sup>) &gt; <i>c</i>(OH<sup>-</sup>)"
+      ],
+      [
+        "D",
+        "a、b、c 三点，溶液中水电离出的 <i>c</i>(OH<sup>-</sup>)：b &gt; a &gt; c"
+      ]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>一元强碱滴定一元弱酸的 <i>T</i>-<i>V</i> 图像分析<br>b 点温度最高，则 b 点为醋酸和 NaOH 恰好完全中和的点，<i>x</i> = 10，A 项错误；a 点为等物质的量的 CH<sub>3</sub>COOH 和 CH<sub>3</sub>COONa 的混合溶液，根据物料守恒可得，2<i>c</i>(Na<sup>+</sup>) = <i>c</i>(CH<sub>3</sub>COO<sup>-</sup>) + <i>c</i>(CH<sub>3</sub>COOH)，B 项错误；c 点为等物质的量的 CH<sub>3</sub>COONa 和 NaOH 的混合溶液，由于 CH<sub>3</sub>COO<sup>-</sup> 水解，则 <i>c</i>(Na<sup>+</sup>) &gt; <i>c</i>(OH<sup>-</sup>) &gt; <i>c</i>(CH<sub>3</sub>COO<sup>-</sup>)，C 项错误；b 点为 CH<sub>3</sub>COONa 溶液，CH<sub>3</sub>COO<sup>-</sup> 水解促进水的电离，a 点为物质的量浓度均为 (0.5/3) mol·L<sup>-1</sup> 的 CH<sub>3</sub>COOH 和 CH<sub>3</sub>COONa 的混合溶液，c 点为物质的量浓度均为 (0.5/3) mol·L<sup>-1</sup> 的 CH<sub>3</sub>COONa 和 NaOH 的混合溶液，a、c 两点水的电离均受到抑制，但 CH<sub>3</sub>COOH 电离出的 <i>c</i>(H<sup>+</sup>) 小于 NaOH 电离出的 <i>c</i>(OH<sup>-</sup>)，c 点水的电离受抑制程度更强，则水电离出的 <i>c</i>(OH<sup>-</sup>)：b &gt; a &gt; c，D 项正确。",
+    "crop": [
+      "p253.jpg",
+      [
+        0.595,
+        0.732,
+        0.89,
+        0.845
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点23·第3题",
+    "source": "2025·贵州贵阳摸底｜高考基础练P093｜解析P117",
+    "question_type": 1,
+    "title": "298 K 时，向 20.00 mL 0.10 mol·L<sup>-1</sup> H<sub>2</sub>A 溶液中滴加 0.10 mol·L<sup>-1</sup> NaOH 溶液，滴定曲线如图所示。下列说法正确的是",
+    "items": [
+      [
+        "A",
+        "该滴定过程应该选择石蕊溶液作指示剂"
+      ],
+      [
+        "B",
+        "Y 点对应的溶液中 <i>c</i>(Na<sup>+</sup>) + <i>c</i>(H<sup>+</sup>) = <i>c</i>(OH<sup>-</sup>) + 2<i>c</i>(A<sup>2-</sup>)"
+      ],
+      [
+        "C",
+        "反应 H<sub>2</sub>A + A<sup>2-</sup> ⇌ 2HA<sup>-</sup> 的平衡常数 <i>K</i> = 1.0 × 10<sup>7.4</sup>"
+      ],
+      [
+        "D",
+        "W 点到 X 点发生的主要反应的离子方程式为 H<sub>2</sub>A + 2OH<sup>-</sup> === A<sup>2-</sup> + 2H<sub>2</sub>O"
+      ]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>一元强碱滴定二元酸的图像分析<br>石蕊的变色范围在 pH 为 5～8 之间，第二反应终点的 pH 不在该变色范围内，不能选取石蕊作指示剂，A 项错误；Y 点对应的溶液中，根据电荷守恒有 <i>c</i>(Na<sup>+</sup>) + <i>c</i>(H<sup>+</sup>) = <i>c</i>(OH<sup>-</sup>) + <i>c</i>(HA<sup>-</sup>) + 2<i>c</i>(A<sup>2-</sup>)，已知 Y 点对应溶液中 <i>c</i>(HA<sup>-</sup>) = <i>c</i>(A<sup>2-</sup>)，则 <i>c</i>(Na<sup>+</sup>) + <i>c</i>(H<sup>+</sup>) = <i>c</i>(OH<sup>-</sup>) + 3<i>c</i>(A<sup>2-</sup>)，B 项错误；W 点对应溶液中 <i>c</i>(H<sup>+</sup>) = 1.0 × 10<sup>-2.3</sup> mol·L<sup>-1</sup>，<i>c</i>(H<sub>2</sub>A) = <i>c</i>(HA<sup>-</sup>)，故 <i>K</i><sub>a1</sub>(H<sub>2</sub>A) = [<i>c</i>(HA<sup>-</sup>)·<i>c</i>(H<sup>+</sup>)] / <i>c</i>(H<sub>2</sub>A) = 1.0 × 10<sup>-2.3</sup>，Y 点对应溶液中 <i>c</i>(H<sup>+</sup>) = 1.0 × 10<sup>-9.7</sup> mol·L<sup>-1</sup>，<i>c</i>(HA<sup>-</sup>) = <i>c</i>(A<sup>2-</sup>)，故 <i>K</i><sub>a2</sub>(H<sub>2</sub>A) = [<i>c</i>(A<sup>2-</sup>)·<i>c</i>(H<sup>+</sup>)] / <i>c</i>(HA<sup>-</sup>) = 1.0 × 10<sup>-9.7</sup>，反应 H<sub>2</sub>A + A<sup>2-</sup> ⇌ 2HA<sup>-</sup> 的平衡常数 <i>K</i> = <i>c</i><sup>2</sup>(HA<sup>-</sup>) / [<i>c</i>(H<sub>2</sub>A)·<i>c</i>(A<sup>2-</sup>)] = [<i>c</i><sup>2</sup>(HA<sup>-</sup>)·<i>c</i>(H<sup>+</sup>)] / [<i>c</i>(H<sub>2</sub>A)·<i>c</i>(A<sup>2-</sup>)·<i>c</i>(H<sup>+</sup>)] = <i>K</i><sub>a1</sub>(H<sub>2</sub>A) / <i>K</i><sub>a2</sub>(H<sub>2</sub>A) = (1.0 × 10<sup>-2.3</sup>) / (1.0 × 10<sup>-9.7</sup>) = 1.0 × 10<sup>7.4</sup>，C 项正确；W 点对应溶液中 <i>c</i>(H<sub>2</sub>A) = <i>c</i>(HA<sup>-</sup>)，第一反应终点溶质为 NaHA，则 W 点到 X 点发生的主要反应的离子方程式为 H<sub>2</sub>A + OH<sup>-</sup> === HA<sup>-</sup> + H<sub>2</sub>O，D 项错误。",
+    "crop": [
+      "p254.jpg",
+      [
+        0.09,
+        0.142,
+        0.445,
+        0.335
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点23·第4题",
+    "source": "2025·辽宁名校联考｜高考基础练P093｜解析P117-P118",
+    "question_type": 1,
+    "title": "室温条件下用 0.1 mol·L<sup>-1</sup> 的盐酸标准溶液滴定 25 mL 一定浓度的 ROH 溶液，溶液中水电离出的 <i>c</i>(OH<sup>-</sup>) 的负对数 pOH 与盐酸标准溶液体积的关系如图所示。下列说法错误的是",
+    "items": [
+      [
+        "A",
+        "a 点溶液中：<i>c</i>(R<sup>+</sup>) &gt; <i>c</i>(Cl<sup>-</sup>) &gt; <i>c</i>(OH<sup>-</sup>) &gt; <i>c</i>(H<sup>+</sup>)"
+      ],
+      [
+        "B",
+        "ROH 溶液的浓度为 0.1 mol·L<sup>-1</sup>"
+      ],
+      [
+        "C",
+        "<i>K</i><sub>b</sub>(ROH) 的数量级为 10<sup>-6</sup>"
+      ],
+      [
+        "D",
+        "c 点溶液中：<i>c</i>(Cl<sup>-</sup>) = 2<i>c</i>(R<sup>+</sup>) + 2<i>c</i>(ROH)"
+      ]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>滴定过程中水电离出的 <i>c</i>(OH<sup>-</sup>) 的负对数 pOH 与盐酸体积图像分析<br>由图可知，b 点水的电离程度最大，说明酸碱恰好完全反应，a 点水的电离被抑制，碱过量，则 a 点溶液中 <i>c</i>(R<sup>+</sup>) &gt; <i>c</i>(Cl<sup>-</sup>) &gt; <i>c</i>(OH<sup>-</sup>) &gt; <i>c</i>(H<sup>+</sup>)，A 正确；酸碱恰好完全反应时，溶液中水的电离程度最大，pOH 最小，<i>V</i>[HCl(aq)] = 25 mL 时，HCl 与 ROH 的物质的量相等，所以 ROH 溶液的浓度为 0.1 mol·L<sup>-1</sup>，B 正确；由图可知，未加入盐酸时，pOH = 11 知，pOH = -lg <i>c</i><sub>水</sub>(OH<sup>-</sup>) = 11，<i>c</i><sub>水</sub>(H<sup>+</sup>) = 1 × 10<sup>-11</sup> mol·L<sup>-1</sup>，因此 ROH 电离出的 <i>c</i>(OH<sup>-</sup>) = 0.001 mol·L<sup>-1</sup>，则 <i>K</i><sub>b</sub>(ROH) ≈ (0.001 × 0.001) / 0.1 = 10<sup>-5</sup>，数量级为 10<sup>-5</sup>，C 错误；c 点溶液中的溶质为等物质的量的 HCl 和 RCl，根据元素质量守恒得 <i>c</i>(Cl<sup>-</sup>) = 2<i>c</i>(R<sup>+</sup>) + 2<i>c</i>(ROH)，D 正确。",
+    "crop": [
+      "p254.jpg",
+      [
+        0.12,
+        0.618,
+        0.425,
+        0.735
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点23·第5题",
+    "source": "2024·陕西西安一中模拟｜高考基础练P093｜解析P118",
+    "question_type": 1,
+    "title": "为了更好地表示溶液的酸碱性，科学家提出了酸度（AG）的概念：AG = lg [<i>c</i>(H<sup>+</sup>) / <i>c</i>(OH<sup>-</sup>)]。常温下，用 0.1 mol·L<sup>-1</sup> NaOH 溶液滴定 20 mL 0.1 mol·L<sup>-1</sup> HCN 溶液，溶液的酸度（AG）随滴入的 NaOH 溶液体积的变化如图所示（滴定过程中温度的变化忽略不计），已知 10<sup>0.8</sup> ≈ 6.3，下列说法正确的是",
+    "items": [
+      [
+        "A",
+        "滴定过程中 <i>c</i>(H<sup>+</sup>) / <i>c</i>(OH<sup>-</sup>) 逐渐增大"
+      ],
+      [
+        "B",
+        "常温下，<i>K</i><sub>a</sub>(HCN) ≈ 6.3 × 10<sup>-10</sup>"
+      ],
+      [
+        "C",
+        "滴定过程中水电离出的 <i>c</i>(H<sup>+</sup>) 先减小后增大"
+      ],
+      [
+        "D",
+        "当 <i>V</i>(NaOH 溶液) = 10 mL 时，溶液中存在 2<i>c</i>(H<sup>+</sup>) + <i>c</i>(HCN) = <i>c</i>(OH<sup>-</sup>) + <i>c</i>(CN<sup>-</sup>)"
+      ]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>滴定过程中酸度（AG）-<i>V</i> 图像分析<br>由题图可知，滴定过程中 AG 逐渐减小，由 AG = lg [<i>c</i>(H<sup>+</sup>) / <i>c</i>(OH<sup>-</sup>)] 可知，<i>c</i>(H<sup>+</sup>) / <i>c</i>(OH<sup>-</sup>) 逐渐减小，A 错误。HCN ⇌ H<sup>+</sup> + CN<sup>-</sup>，<i>K</i><sub>a</sub>(HCN) = [<i>c</i>(H<sup>+</sup>)·<i>c</i>(CN<sup>-</sup>)] / <i>c</i>(HCN)，由题图可知，滴加 NaOH 溶液之前，0.1 mol·L<sup>-1</sup> 的 HCN 溶液的 AG = 3.8，则 <i>c</i>(H<sup>+</sup>) / <i>c</i>(OH<sup>-</sup>) = 10<sup>3.8</sup>，又 <i>K</i><sub>w</sub> = <i>c</i>(H<sup>+</sup>)·<i>c</i>(OH<sup>-</sup>) = 10<sup>-14</sup>，则 <i>c</i>(H<sup>+</sup>) = √(10<sup>3.8</sup> × 10<sup>-14</sup>) mol·L<sup>-1</sup> = 10<sup>-5.1</sup> mol·L<sup>-1</sup>，则 <i>K</i><sub>a</sub>(HCN) = [<i>c</i>(H<sup>+</sup>)·<i>c</i>(CN<sup>-</sup>)] / <i>c</i>(HCN) = (10<sup>-5.1</sup> × 10<sup>-5.1</sup>) / (0.1 - 10<sup>-5.1</sup>) ≈ 6.3 × 10<sup>-10</sup>，B 正确。滴定过程中 HCN 浓度逐渐减小，对水的电离的抑制程度减小，生成的 NaCN 促进水的电离，则 NaOH 与 HCN 恰好完全反应生成 NaCN 时水的电离程度最大，之后 NaOH 过量，又抑制水的电离，所以滴定过程中水电离出的 <i>c</i>(H<sup>+</sup>) 先增大后减小，C 错误。当 <i>V</i>(NaOH 溶液) = 10 mL 时，混合溶液中溶质为等物质的量的 HCN 与 NaCN，溶液中存在电荷守恒 <i>c</i>(H<sup>+</sup>) + <i>c</i>(Na<sup>+</sup>) = <i>c</i>(OH<sup>-</sup>) + <i>c</i>(CN<sup>-</sup>)，存在元素守恒 <i>c</i>(HCN) + <i>c</i>(CN<sup>-</sup>) = 2<i>c</i>(Na<sup>+</sup>)，两式联立可得 2<i>c</i>(H<sup>+</sup>) + <i>c</i>(HCN) = 2<i>c</i>(OH<sup>-</sup>) + <i>c</i>(CN<sup>-</sup>)，D 错误。",
+    "crop": [
+      "p254.jpg",
+      [
+        0.59,
+        0.17,
+        0.885,
+        0.312
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点23·第6题",
+    "source": "2025·山东部分学校联考改编｜高考基础练P093｜解析P118",
+    "question_type": 1,
+    "title": "谷氨酸[结构简式为 HOOC(CH<sub>2</sub>)<sub>2</sub>CH(NH<sub>2</sub>)COOH]用 H<sub>2</sub>A 表示，其盐酸盐（H<sub>3</sub>ACl）在水溶液中存在平衡：H<sub>3</sub>A<sup>+</sup> ⇌<sup><i>K</i><sub>1</sub></sup> H<sub>2</sub>A ⇌<sup><i>K</i><sub>2</sub></sup> HA<sup>-</sup> ⇌<sup><i>K</i><sub>3</sub></sup> A<sup>2-</sup>。常温下，向一定浓度的 H<sub>3</sub>ACl 溶液中滴加 NaOH 溶液，滴定过程中 pH 与溶液中 lg <i>X</i>[<i>X</i> = <i>c</i>(H<sub>2</sub>A)/<i>c</i>(H<sub>3</sub>A<sup>+</sup>) 或 <i>c</i>(HA<sup>-</sup>)/<i>c</i>(H<sub>2</sub>A) 或 <i>c</i>(A<sup>2-</sup>)/<i>c</i>(HA<sup>-</sup>)]的关系如图所示。下列说法错误的是",
+    "items": [
+      [
+        "A",
+        "滴定至溶液 pH = 3 时，继续加入少量 NaOH 溶液，主要发生反应 H<sub>2</sub>A + OH<sup>-</sup> === HA<sup>-</sup> + H<sub>2</sub>O"
+      ],
+      [
+        "B",
+        "当 pH = 7 时，<i>c</i>(Na<sup>+</sup>) = <i>c</i>(H<sub>2</sub>A) + 2<i>c</i>(HA<sup>-</sup>) + 3<i>c</i>(A<sup>2-</sup>)"
+      ],
+      [
+        "C",
+        "反应 H<sub>3</sub>A<sup>+</sup> + HA<sup>-</sup> ⇌ 2H<sub>2</sub>A 的平衡常数 <i>K</i> = 10<sup>-2.06</sup>"
+      ],
+      [
+        "D",
+        "Na<sub>2</sub>A 溶液中，<i>c</i>(Na<sup>+</sup>) &gt; <i>c</i>(A<sup>2-</sup>) &gt; <i>c</i>(OH<sup>-</sup>) &gt; <i>c</i>(HA<sup>-</sup>) &gt; <i>c</i>(H<sup>+</sup>)"
+      ]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>滴定过程中 pH-lg <i>X</i> 图像分析<br>当 lg <i>X</i> = 0 时，<i>X</i> = 1，对应的两种微粒浓度相等，可以求得对应的 <i>K</i> = 10<sup>-pH</sup>，又 <i>K</i><sub>1</sub> &gt; <i>K</i><sub>2</sub> &gt; <i>K</i><sub>3</sub>，则三条曲线由下到上分别代表 pH 与 lg [<i>c</i>(H<sub>2</sub>A)/<i>c</i>(H<sub>3</sub>A<sup>+</sup>)]、lg [<i>c</i>(HA<sup>-</sup>)/<i>c</i>(H<sub>2</sub>A)]、lg [<i>c</i>(A<sup>2-</sup>)/<i>c</i>(HA<sup>-</sup>)] 的变化关系，可得 <i>K</i><sub>1</sub> = 10<sup>-2.19</sup>，<i>K</i><sub>2</sub> = 10<sup>-4.25</sup>，<i>K</i><sub>3</sub> = 10<sup>-9.67</sup>。<br>由题图可知，溶液 pH = 3 时，lg [<i>c</i>(H<sub>2</sub>A)/<i>c</i>(H<sub>3</sub>A<sup>+</sup>)] 较大，lg [<i>c</i>(HA<sup>-</sup>)/<i>c</i>(H<sub>2</sub>A)]、lg [<i>c</i>(A<sup>2-</sup>)/<i>c</i>(HA<sup>-</sup>)] 较小，则 pH = 3 时溶液中主要存在的微粒为 H<sub>2</sub>A，故向溶液继续加入少量 NaOH 溶液，主要发生反应 H<sub>2</sub>A + OH<sup>-</sup> === HA<sup>-</sup> + H<sub>2</sub>O，A 正确。溶液中元素守恒式为 <i>c</i>(Cl<sup>-</sup>) = <i>c</i>(H<sub>2</sub>A) + <i>c</i>(HA<sup>-</sup>) + <i>c</i>(A<sup>2-</sup>) + <i>c</i>(H<sub>3</sub>A<sup>+</sup>)，电荷守恒式为 <i>c</i>(Na<sup>+</sup>) + <i>c</i>(H<sup>+</sup>) + <i>c</i>(H<sub>3</sub>A<sup>+</sup>) = <i>c</i>(Cl<sup>-</sup>) + <i>c</i>(OH<sup>-</sup>) + <i>c</i>(HA<sup>-</sup>) + 2<i>c</i>(A<sup>2-</sup>)，pH = 7 时，<i>c</i>(H<sup>+</sup>) = <i>c</i>(OH<sup>-</sup>)，则 <i>c</i>(Na<sup>+</sup>) + <i>c</i>(H<sub>3</sub>A<sup>+</sup>) = <i>c</i>(Cl<sup>-</sup>) + <i>c</i>(HA<sup>-</sup>) + 2<i>c</i>(A<sup>2-</sup>)，将元素守恒式代入该等式中可得 <i>c</i>(Na<sup>+</sup>) = <i>c</i>(H<sub>2</sub>A) + 2<i>c</i>(HA<sup>-</sup>) + 3<i>c</i>(A<sup>2-</sup>)，B 正确。反应 H<sub>3</sub>A<sup>+</sup> + HA<sup>-</sup> ⇌ 2H<sub>2</sub>A 的平衡常数 <i>K</i> = <i>c</i><sup>2</sup>(H<sub>2</sub>A) / [<i>c</i>(H<sub>3</sub>A<sup>+</sup>)·<i>c</i>(HA<sup>-</sup>)] = [<i>c</i><sup>2</sup>(H<sub>2</sub>A)·<i>c</i>(H<sup>+</sup>)] / [<i>c</i>(H<sub>3</sub>A<sup>+</sup>)·<i>c</i>(HA<sup>-</sup>)·<i>c</i>(H<sup>+</sup>)] = <i>K</i><sub>1</sub> / <i>K</i><sub>2</sub> = 10<sup>2.06</sup>，C 错误。Na<sub>2</sub>A 溶液中存在 A<sup>2-</sup> 的水解，所以 <i>c</i>(Na<sup>+</sup>) &gt; <i>c</i>(A<sup>2-</sup>) &gt; <i>c</i>(OH<sup>-</sup>) &gt; <i>c</i>(HA<sup>-</sup>) &gt; <i>c</i>(H<sup>+</sup>)，D 正确。",
+    "crop": [
+      "p254.jpg",
+      [
+        0.768,
+        0.682,
+        0.945,
+        0.822
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点23创新·第1题",
+    "source": "2025·天星原创｜高考基础练P094｜解析P118",
+    "question_type": 1,
+    "title": "298 K 时，向 20 mL 浓度均为 0.1 mol·L<sup>-1</sup> 的 HN<sub>3</sub> 和 HX 的混合溶液中滴加 0.1 mol·L<sup>-1</sup> 的 NH<sub>3</sub>·H<sub>2</sub>O 溶液，测得混合溶液电阻率（表示电阻特性的物理量，物质的电阻率越大，导电能力越弱）与加入 NH<sub>3</sub>·H<sub>2</sub>O 溶液的体积（<i>V</i>）的关系如图所示。已知 <i>K</i><sub>b</sub>(NH<sub>3</sub>·H<sub>2</sub>O) = 1.75 × 10<sup>-5</sup>，<i>K</i><sub>a</sub>(HN<sub>3</sub>) = 1.9 × 10<sup>-5</sup>。下列说法错误的是",
+    "items": [
+      [
+        "A",
+        "HX 的酸性比 HN<sub>3</sub> 的强"
+      ],
+      [
+        "B",
+        "b 点对应溶液中：<i>c</i>(NH<sub>4</sub><sup>+</sup>) &gt; <i>c</i>(HN<sub>3</sub>)"
+      ],
+      [
+        "C",
+        "c 点对应溶液中：<i>c</i>(NH<sub>4</sub><sup>+</sup>) &lt; <i>c</i>(N<sub>3</sub><sup>-</sup>) + <i>c</i>(X<sup>-</sup>)"
+      ],
+      [
+        "D",
+        "b 点～d 点过程中水电离出的 <i>c</i>(OH<sup>-</sup>) 先减小后增大"
+      ]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>滴定过程中电阻率与体积图像分析<br><b>【图像分析】</b>a 点→c 点过程中，电阻率先增大后减小，说明混合溶液中离子浓度先减小后增大。若 HX 和 HN<sub>3</sub> 都是弱酸，则随着 NH<sub>3</sub>·H<sub>2</sub>O 溶液的加入，酸碱反应生成盐，溶液导电性将增强、电阻率将减小，但图像中随着 NH<sub>3</sub>·H<sub>2</sub>O 溶液的加入，溶液电阻率先增大，即导电性先减弱，说明原混合溶液中离子浓度更大，则 HX 为强酸。a 点→b 点过程中发生反应 HX + NH<sub>3</sub>·H<sub>2</sub>O === NH<sub>4</sub>X + H<sub>2</sub>O，b→c 过程中发生反应 HN<sub>3</sub> + NH<sub>3</sub>·H<sub>2</sub>O === NH<sub>4</sub>N<sub>3</sub> + H<sub>2</sub>O。<br>HX 为强酸，HN<sub>3</sub> 为弱酸，故 HX 的酸性比 HN<sub>3</sub> 的强，A 正确。a 点→b 点过程中，HX 与 NH<sub>3</sub>·H<sub>2</sub>O 反应生成 NH<sub>4</sub>X，b 点对应溶液的溶质为等物质的量的 NH<sub>4</sub>X 和 HN<sub>3</sub>，<i>K</i><sub>h</sub>(NH<sub>4</sub><sup>+</sup>) = <i>K</i><sub>w</sub> / <i>K</i><sub>b</sub>(NH<sub>3</sub>·H<sub>2</sub>O) ≈ 5.71 × 10<sup>-10</sup>，<i>K</i><sub>h</sub>(NH<sub>4</sub><sup>+</sup>) &lt; <i>K</i><sub>a</sub>(HN<sub>3</sub>)，HN<sub>3</sub> 的电离程度大于 NH<sub>4</sub><sup>+</sup> 的水解程度，则 <i>c</i>(NH<sub>4</sub><sup>+</sup>) &gt; <i>c</i>(HN<sub>3</sub>)，B 正确。c 点对应溶液的溶质为等物质的量的 NH<sub>4</sub>X 和 NH<sub>4</sub>N<sub>3</sub>，溶液中存在电荷守恒 <i>c</i>(NH<sub>4</sub><sup>+</sup>) + <i>c</i>(H<sup>+</sup>) = <i>c</i>(N<sub>3</sub><sup>-</sup>) + <i>c</i>(X<sup>-</sup>) + <i>c</i>(OH<sup>-</sup>)，由于 <i>K</i><sub>a</sub>(HN<sub>3</sub>) &gt; <i>K</i><sub>b</sub>(NH<sub>3</sub>·H<sub>2</sub>O)，则 N<sub>3</sub><sup>-</sup> 的水解程度小于 NH<sub>4</sub><sup>+</sup> 的水解程度，溶液显酸性，<i>c</i>(H<sup>+</sup>) &gt; <i>c</i>(OH<sup>-</sup>)，结合电荷守恒可知 <i>c</i>(NH<sub>4</sub><sup>+</sup>) &lt; <i>c</i>(N<sub>3</sub><sup>-</sup>) + <i>c</i>(X<sup>-</sup>)，C 正确。b 点～c 点过程中弱酸和弱碱反应生成盐，水的电离程度逐渐增大，c 点后，NH<sub>3</sub>·H<sub>2</sub>O 过量（抑制水的电离），水的电离程度逐渐减小，则 b 点～d 点过程中水电离出的 <i>c</i>(OH<sup>-</sup>) 先增大后减小，D 错误。",
+    "crop": [
+      "p255.jpg",
+      [
+        0.15,
+        0.335,
+        0.435,
+        0.452
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点23创新·第2题",
+    "source": "2024·湖南长沙模拟｜高考基础练P094｜解析P118",
+    "question_type": 1,
+    "title": "乙二胺（H<sub>2</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub>）有类似于 NH<sub>3</sub> 的性质。25 ℃时，向 0.01 mol·L<sup>-1</sup> 乙二胺溶液中通入 HCl 气体，所得溶液（忽略溶液混合时引起的体积的变化）的 pH 与体系中含 N 微粒浓度的对数值（lg <i>c</i>）、反应物的物质的量之比 <i>t</i>[<i>t</i> = <i>n</i>(HCl) / <i>n</i>(H<sub>2</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub>)]的变化关系如图所示。下列有关说法错误的是",
+    "items": [
+      [
+        "A",
+        "曲线 Z 表示 lg <i>c</i>(H<sub>2</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub>) 与 pH 的变化关系"
+      ],
+      [
+        "B",
+        "乙二胺在水中第一步电离的化学方程式：H<sub>2</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub> + H<sub>2</sub>O ⇌ H<sub>2</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>3</sub><sup>+</sup> + OH<sup>-</sup>"
+      ],
+      [
+        "C",
+        "P<sub>4</sub> 点对应溶液中：<i>c</i>(H<sup>+</sup>) = <i>c</i>(OH<sup>-</sup>) + <i>c</i>(H<sub>2</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub>) + <i>c</i>(H<sub>2</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>3</sub><sup>+</sup>)"
+      ],
+      [
+        "D",
+        "<i>K</i><sub>b2</sub>(H<sub>2</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub>) 的数量级为 10<sup>-7</sup>"
+      ]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>滴定过程中双横轴图像分析<br>随着 HCl 的加入，pH 逐渐减小，发生转化 H<sub>2</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub> → H<sub>2</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>3</sub><sup>+</sup> → H<sub>3</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>3</sub><sup>2+</sup>，则曲线 Z、X、Y 分别代表 lg <i>c</i>(H<sub>2</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub>)、lg <i>c</i>(H<sub>2</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>3</sub><sup>+</sup>)、lg <i>c</i>(H<sub>3</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>3</sub><sup>2+</sup>) 与 pH 的变化关系，A 正确。类比 NH<sub>3</sub> + H<sub>2</sub>O ⇌ NH<sub>4</sub><sup>+</sup> + OH<sup>-</sup> 可知，乙二胺在水中第一步电离的化学方程式为 H<sub>2</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub> + H<sub>2</sub>O ⇌ H<sub>2</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>3</sub><sup>+</sup> + OH<sup>-</sup>，B 正确。由题图可知，P<sub>4</sub> 点对应的 <i>t</i> = 2.0，即 <i>n</i>(HCl) / <i>n</i>(H<sub>2</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub>) = 2.0，此时对应溶液的溶质为 ClH<sub>3</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>3</sub>Cl，根据电荷守恒有 <i>c</i>(H<sup>+</sup>) + <i>c</i>(H<sub>2</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>3</sub><sup>+</sup>) + 2<i>c</i>(H<sub>3</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>3</sub><sup>2+</sup>) = <i>c</i>(OH<sup>-</sup>) + <i>c</i>(Cl<sup>-</sup>)，根据元素守恒有 <i>c</i>(Cl<sup>-</sup>) = 2<i>c</i>(H<sub>2</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>3</sub><sup>+</sup>) + 2<i>c</i>(H<sub>3</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>3</sub><sup>2+</sup>) + 2<i>c</i>(H<sub>2</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub>)，联立两式得 <i>c</i>(H<sup>+</sup>) = <i>c</i>(OH<sup>-</sup>) + 2<i>c</i>(H<sub>2</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub>) + <i>c</i>(H<sub>2</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>3</sub><sup>+</sup>)（由质子守恒也可直接得到），C 错误。曲线 X 与曲线 Y 的交点对应溶液中 <i>c</i>(H<sub>2</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>3</sub><sup>+</sup>) = <i>c</i>(H<sub>3</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>3</sub><sup>2+</sup>)，pH = 7.8，<i>c</i>(OH<sup>-</sup>) = 10<sup>-6.2</sup> mol·L<sup>-1</sup>，故 <i>K</i><sub>b2</sub>(H<sub>2</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub>) = [<i>c</i>(H<sub>3</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>3</sub><sup>2+</sup>)·<i>c</i>(OH<sup>-</sup>)] / <i>c</i>(H<sub>2</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>3</sub><sup>+</sup>) = 10<sup>-6.2</sup>，其数量级为 10<sup>-7</sup>，D 正确。",
+    "crop": [
+      "p255.jpg",
+      [
+        0.09,
+        0.822,
+        0.5,
+        0.958
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点23创新·第3题",
+    "source": "2025·天星原创｜高考基础练P094｜解析P118-P119",
+    "question_type": 1,
+    "title": "电位滴定法是靠电极电位的突跃来指示滴定终点的，在滴定到达终点前后，溶液中的待测离子浓度往往连续变化 <i>n</i> 个数量级，引起电位的突跃，被测成分的含量仍然通过消耗滴定剂的量来计算。苹果酸是一种二元酸（用 H<sub>2</sub>A 表示），<i>K</i><sub>a1</sub> = 1.4 × 10<sup>-3</sup>、<i>K</i><sub>a2</sub> = 1.7 × 10<sup>-5</sup>。某实验小组用 0.20 mol·L<sup>-1</sup> 的 NaOH 溶液滴定 11.60 mL 苹果酸溶液，滴定时电位滴定曲线如图所示。下列说法错误的是",
+    "items": [
+      [
+        "A",
+        "a 点对应溶液中：<i>c</i>(Na<sup>+</sup>) &gt; <i>c</i>(A<sup>2-</sup>) &gt; <i>c</i>(H<sub>2</sub>A)"
+      ],
+      [
+        "B",
+        "水的电离度：α(a) &gt; α(b)"
+      ],
+      [
+        "C",
+        "b 点对应溶液中：<i>c</i>(Na<sup>+</sup>) &gt; <i>c</i>(A<sup>2-</sup>) &gt; <i>c</i>(OH<sup>-</sup>) &gt; <i>c</i>(HA<sup>-</sup>)"
+      ],
+      [
+        "D",
+        "b 点对应溶液中：<i>c</i>(Na<sup>+</sup>) &gt; <i>c</i>(HA<sup>-</sup>) + 2<i>c</i>(A<sup>2-</sup>)"
+      ]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>电位滴定曲线分析<br><b>【图像分析】</b>滴定过程中依次发生反应 H<sub>2</sub>A + OH<sup>-</sup> === HA<sup>-</sup> + H<sub>2</sub>O、HA<sup>-</sup> + OH<sup>-</sup> === A<sup>2-</sup> + H<sub>2</sub>O，由题图可知，a 点、b 点发生电位突跃，则 a 点对应溶液的溶质为 NaHA，b 点对应溶液的溶质为 Na<sub>2</sub>A。<br><i>K</i><sub>a1</sub> = 1.4 × 10<sup>-3</sup>，<i>K</i><sub>a2</sub> = 1.7 × 10<sup>-5</sup>，<i>K</i><sub>h</sub>(HA<sup>-</sup>) = [<i>c</i>(H<sub>2</sub>A)·<i>c</i>(OH<sup>-</sup>)] / <i>c</i>(HA<sup>-</sup>) = [<i>c</i>(H<sub>2</sub>A)·<i>c</i>(OH<sup>-</sup>)·<i>c</i>(H<sup>+</sup>)] / [<i>c</i>(HA<sup>-</sup>)·<i>c</i>(H<sup>+</sup>)] = <i>K</i><sub>w</sub> / <i>K</i><sub>a1</sub> = 10<sup>-14</sup> / (1.4 × 10<sup>-3</sup>) ≈ 7.1 × 10<sup>-12</sup> &lt; <i>K</i><sub>a2</sub>，则 HA<sup>-</sup> 的电离程度大于其水解程度，则 a 点对应溶液中：<i>c</i>(Na<sup>+</sup>) &gt; <i>c</i>(A<sup>2-</sup>) &gt; <i>c</i>(H<sub>2</sub>A)，A 正确。a 点对应溶液的溶质为 NaHA，HA<sup>-</sup> 的电离程度大于其水解程度，水的电离被抑制；b 点对应溶液的溶质为 Na<sub>2</sub>A，水的电离被促进，故水的电离程度：α(a) &lt; α(b)，B 错误。b 点对应溶液中 A<sup>2-</sup> 发生水解，则 <i>c</i>(Na<sup>+</sup>) &gt; <i>c</i>(A<sup>2-</sup>) &gt; <i>c</i>(OH<sup>-</sup>) &gt; <i>c</i>(HA<sup>-</sup>)，C 正确。b 点对应溶液的溶质为 Na<sub>2</sub>A，由电荷守恒得 <i>c</i>(H<sup>+</sup>) + <i>c</i>(Na<sup>+</sup>) = <i>c</i>(HA<sup>-</sup>) + 2<i>c</i>(A<sup>2-</sup>) + <i>c</i>(OH<sup>-</sup>)，又溶液显碱性，<i>c</i>(H<sup>+</sup>) &lt; <i>c</i>(OH<sup>-</sup>)，则 <i>c</i>(Na<sup>+</sup>) &gt; <i>c</i>(HA<sup>-</sup>) + 2<i>c</i>(A<sup>2-</sup>)，D 正确。",
+    "crop": [
+      "p255.jpg",
+      [
+        0.542,
+        0.57,
+        0.965,
+        0.795
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点24·第1题",
+    "source": "2025·吉林长春部分学校考试｜高考基础练P095｜解析P119",
+    "question_type": 1,
+    "title": "下列事实或操作与盐类水解无关的是",
+    "items": [
+      [
+        "A",
+        "实验室盛放 Na<sub>2</sub>S 溶液的试剂瓶不用磨口玻璃塞"
+      ],
+      [
+        "B",
+        "向工业废水中加入 Na<sub>2</sub>S 固体，除去废水中的 Hg<sup>2+</sup>"
+      ],
+      [
+        "C",
+        "中国古代利用明矾溶液清除铜镜表面的铜锈"
+      ],
+      [
+        "D",
+        "配制 FeCl<sub>3</sub> 溶液时，将 FeCl<sub>3</sub> 固体溶于浓盐酸，再加水稀释至所需浓度"
+      ]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>盐类水解的应用<br>Na<sub>2</sub>S 中 S<sup>2-</sup> 水解，使溶液呈碱性，能和玻璃中的 SiO<sub>2</sub> 反应，生成具有黏性的 Na<sub>2</sub>SiO<sub>3</sub>，与盐类水解有关，A 项不符合题意；Na<sub>2</sub>S 除去废水中的 Hg<sup>2+</sup> 原理为 Hg<sup>2+</sup> + S<sup>2-</sup> === HgS↓，与盐类水解无关，B 项符合题意；明矾电离出的 Al<sup>3+</sup> 水解，使溶液呈酸性，与铜锈反应，与盐类水解有关，C 项不符合题意；Fe<sup>3+</sup> 水解使溶液显酸性，配制 FeCl<sub>3</sub> 溶液时，将 FeCl<sub>3</sub> 固体溶于浓盐酸，再加水稀释至所需浓度，是为了抑制 Fe<sup>3+</sup> 的水解，与盐类水解有关，D 项不符合题意。",
+    "crop": null
+  },
+  {
+    "code": "双练高考·考点24·第2题",
+    "source": "2025·江苏南京六校联合体调研｜高考基础练P095｜解析P119",
+    "question_type": 1,
+    "title": "碳酸钠俗称纯碱，是一种重要的化工原料。以碳酸氢铵和氯化钠为原料制备碳酸钠的过程如图。<br>已知：碳酸电离常数 <i>K</i><sub>a1</sub> = 4.30 × 10<sup>-7</sup>、<i>K</i><sub>a2</sub> = 5.61 × 10<sup>-11</sup>；NH<sub>3</sub>·H<sub>2</sub>O 电离常数 <i>K</i><sub>b</sub> = 1.8 × 10<sup>-5</sup>。下列说法正确的是",
+    "items": [
+      [
+        "A",
+        "0.5 mol·L<sup>-1</sup> NH<sub>4</sub>HCO<sub>3</sub> 溶液中存在：<i>c</i>(NH<sub>4</sub><sup>+</sup>) &gt; <i>c</i>(HCO<sub>3</sub><sup>-</sup>) &gt; <i>c</i>(OH<sup>-</sup>) &gt; <i>c</i>(H<sup>+</sup>)"
+      ],
+      [
+        "B",
+        "滤液中存在：<i>c</i>(Cl<sup>-</sup>) + <i>c</i>(OH<sup>-</sup>) = <i>c</i>(NH<sub>4</sub><sup>+</sup>) + <i>c</i>(H<sup>+</sup>)"
+      ],
+      [
+        "C",
+        "0.5 mol·L<sup>-1</sup> NaHCO<sub>3</sub> 溶液中存在：<i>c</i>(OH<sup>-</sup>) = <i>c</i>(H<sup>+</sup>) + <i>c</i>(HCO<sub>3</sub><sup>-</sup>) + <i>c</i>(CO<sub>3</sub><sup>2-</sup>)"
+      ],
+      [
+        "D",
+        "0.5 mol·L<sup>-1</sup> Na<sub>2</sub>CO<sub>3</sub> 溶液中存在：<i>c</i>(Na<sup>+</sup>) = <i>c</i>(HCO<sub>3</sub><sup>-</sup>) + <i>c</i>(CO<sub>3</sub><sup>2-</sup>) + <i>c</i>(H<sub>2</sub>CO<sub>3</sub>)"
+      ]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>以碳酸钠的制备为载体，考查溶液中微粒浓度关系<br>NH<sub>4</sub>HCO<sub>3</sub> 溶液中，HCO<sub>3</sub><sup>-</sup> 的水解程度大于电离程度，主要考虑其水解，NH<sub>4</sub><sup>+</sup> 的水解常数 <i>K</i><sub>h</sub> = <i>K</i><sub>w</sub> / <i>K</i><sub>b</sub> = 10<sup>-14</sup> / (1.8 × 10<sup>-5</sup>) ≈ 5.6 × 10<sup>-10</sup>，HCO<sub>3</sub><sup>-</sup> 的水解常数 <i>K</i><sub>h</sub> = <i>K</i><sub>w</sub> / <i>K</i><sub>a1</sub> = 10<sup>-14</sup> / (4.30 × 10<sup>-7</sup>) ≈ 2.3 × 10<sup>-8</sup>，HCO<sub>3</sub><sup>-</sup> 的水解程度更大，溶液显碱性，<i>c</i>(HCO<sub>3</sub><sup>-</sup>) &lt; <i>c</i>(NH<sub>4</sub><sup>+</sup>)，则 <i>c</i>(NH<sub>4</sub><sup>+</sup>) &gt; <i>c</i>(HCO<sub>3</sub><sup>-</sup>) &gt; <i>c</i>(OH<sup>-</sup>) &gt; <i>c</i>(H<sup>+</sup>)，A 项正确；滤液中含有 NaCl、NH<sub>4</sub>Cl、Na<sub>2</sub>CO<sub>3</sub> 等，根据电荷守恒，<i>c</i>(Na<sup>+</sup>) + <i>c</i>(NH<sub>4</sub><sup>+</sup>) + <i>c</i>(H<sup>+</sup>) = <i>c</i>(OH<sup>-</sup>) + <i>c</i>(Cl<sup>-</sup>) + <i>c</i>(HCO<sub>3</sub><sup>-</sup>) + 2<i>c</i>(CO<sub>3</sub><sup>2-</sup>)，B 项错误；0.5 mol·L<sup>-1</sup> NaHCO<sub>3</sub> 溶液中，根据电荷守恒 <i>c</i>(Na<sup>+</sup>) + <i>c</i>(H<sup>+</sup>) = 2<i>c</i>(CO<sub>3</sub><sup>2-</sup>) + <i>c</i>(HCO<sub>3</sub><sup>-</sup>) + <i>c</i>(OH<sup>-</sup>) 和元素守恒 <i>c</i>(Na<sup>+</sup>) = <i>c</i>(CO<sub>3</sub><sup>2-</sup>) + <i>c</i>(HCO<sub>3</sub><sup>-</sup>) + <i>c</i>(H<sub>2</sub>CO<sub>3</sub>)，可得质子守恒 <i>c</i>(H<sup>+</sup>) + <i>c</i>(H<sub>2</sub>CO<sub>3</sub>) = <i>c</i>(OH<sup>-</sup>) + <i>c</i>(CO<sub>3</sub><sup>2-</sup>)，则 <i>c</i>(OH<sup>-</sup>) = <i>c</i>(H<sup>+</sup>) + <i>c</i>(H<sub>2</sub>CO<sub>3</sub>) - <i>c</i>(CO<sub>3</sub><sup>2-</sup>)，C 项错误；0.5 mol·L<sup>-1</sup> Na<sub>2</sub>CO<sub>3</sub> 溶液中，根据元素守恒：<i>c</i>(Na<sup>+</sup>) = 2[<i>c</i>(CO<sub>3</sub><sup>2-</sup>) + <i>c</i>(HCO<sub>3</sub><sup>-</sup>) + <i>c</i>(H<sub>2</sub>CO<sub>3</sub>)]，D 项错误。",
+    "crop": [
+      "p256.jpg",
+      [
+        0.068,
+        0.42,
+        0.488,
+        0.495
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点24·第3题",
+    "source": "2024·陕西部分学校考试｜高考基础练P095｜解析P119",
+    "question_type": 1,
+    "title": "某小组为了探究 NaHSO<sub>3</sub> 溶液和 Na<sub>2</sub>SO<sub>3</sub> 溶液的相关性质，进行如下实验：<br>实验 1：常温下，用 pH 计测得 0.1 mol·L<sup>-1</sup> NaHCO<sub>3</sub> 溶液的 pH 为 9.7，向溶液中缓慢通入 SO<sub>2</sub>，使溶质恰好变为 NaHSO<sub>3</sub>（忽略溶液体积变化），测得溶液的 pH 为 5.28。<br>实验 2：取 10 mL 0.1 mol·L<sup>-1</sup> Na<sub>2</sub>SO<sub>3</sub> 溶液，先加热，后降温，测得溶液 pH 与温度的关系如图所示（忽略溶液体积变化）。下列叙述正确的是",
+    "items": [
+      [
+        "A",
+        "常温下，<i>K</i><sub>w</sub> / <i>K</i><sub>a1</sub>(H<sub>2</sub>SO<sub>3</sub>) &lt; <i>K</i><sub>a2</sub>(H<sub>2</sub>SO<sub>3</sub>)"
+      ],
+      [
+        "B",
+        "常温下，<i>K</i><sub>a1</sub>(H<sub>2</sub>SO<sub>3</sub>) &lt; <i>K</i><sub>a1</sub>(H<sub>2</sub>CO<sub>3</sub>)"
+      ],
+      [
+        "C",
+        "a→b→c，主要原因是升高温度抑制 SO<sub>3</sub><sup>2-</sup> 水解，促进水电离"
+      ],
+      [
+        "D",
+        "c→d，主要原因是降低温度使 <i>K</i><sub>w</sub> / <i>K</i><sub>a2</sub>(H<sub>2</sub>SO<sub>3</sub>) 减小"
+      ]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>探究 NaHSO<sub>3</sub> 溶液和 Na<sub>2</sub>SO<sub>3</sub> 溶液的相关性质<br>由实验 1 可知，亚硫酸氢钠溶液显酸性，故 HSO<sub>3</sub><sup>-</sup> 的电离能力大于水解能力，<i>K</i><sub>w</sub> / <i>K</i><sub>a1</sub>(H<sub>2</sub>SO<sub>3</sub>) &lt; <i>K</i><sub>a2</sub>(H<sub>2</sub>SO<sub>3</sub>)，A 项正确；向碳酸氢钠溶液中通入 SO<sub>2</sub>，转化为亚硫酸氢钠溶液，说明 H<sub>2</sub>SO<sub>3</sub> 的酸性比 H<sub>2</sub>CO<sub>3</sub> 的强，<i>K</i><sub>a1</sub>(H<sub>2</sub>SO<sub>3</sub>) &gt; <i>K</i><sub>a1</sub>(H<sub>2</sub>CO<sub>3</sub>)，B 项错误；升高温度，SO<sub>3</sub><sup>2-</sup> 的水解程度、水的电离程度均增大，C 项错误；如果是因为降低温度导致水解程度降低，则 a 点溶液和 d 点溶液 pH 应该相等，但实验结果表明 a 点溶液 pH 高于 d 点溶液，说明 d 点溶液中部分 SO<sub>3</sub><sup>2-</sup> 被空气中的氧气氧化是导致 pH 减小的主要因素，D 项错误。",
+    "crop": [
+      "p256.jpg",
+      [
+        0.59,
+        0.175,
+        0.905,
+        0.322
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点24·第4题",
+    "source": "2023·福建卷·10｜高考基础练P095｜解析P119",
+    "question_type": 1,
+    "title": "25 ℃时，某二元酸（H<sub>2</sub>A）的 <i>K</i><sub>a1</sub> = 10<sup>-3.04</sup>、<i>K</i><sub>a2</sub> = 10<sup>-4.37</sup>。1.0 mol·L<sup>-1</sup> NaHA 溶液稀释过程中 δ(H<sub>2</sub>A)、δ(HA<sup>-</sup>)、δ(A<sup>2-</sup>) 与 p<i>c</i>(Na<sup>+</sup>) 的关系如图所示。已知 p<i>c</i>(Na<sup>+</sup>) = -lg <i>c</i>(Na<sup>+</sup>)，HA<sup>-</sup> 的分布系数 δ(HA<sup>-</sup>) = <i>c</i>(HA<sup>-</sup>) / [<i>c</i>(H<sub>2</sub>A) + <i>c</i>(HA<sup>-</sup>) + <i>c</i>(A<sup>2-</sup>)]。下列说法错误的是",
+    "items": [
+      [
+        "A",
+        "曲线 n 为 δ(HA<sup>-</sup>) 的变化曲线"
+      ],
+      [
+        "B",
+        "a 点：pH = 4.37"
+      ],
+      [
+        "C",
+        "b 点：2<i>c</i>(H<sub>2</sub>A) + <i>c</i>(HA<sup>-</sup>) = <i>c</i>(Na<sup>+</sup>)"
+      ],
+      [
+        "D",
+        "c 点：<i>c</i>(Na<sup>+</sup>) + <i>c</i>(H<sup>+</sup>) = 3<i>c</i>(HA<sup>-</sup>) + <i>c</i>(OH<sup>-</sup>)"
+      ]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>NaHA 溶液中的多曲线图像的分析<br>NaHA 溶液中 HA<sup>-</sup> 的水解常数 <i>K</i><sub>h</sub> = 10<sup>-14</sup> / 10<sup>-3.04</sup> = 10<sup>-10.96</sup> &lt; <i>K</i><sub>a2</sub>，则 HA<sup>-</sup> 的电离程度大于水解程度，故稀释过程中 <i>c</i>(A<sup>2-</sup>) &gt; <i>c</i>(H<sub>2</sub>A)，则曲线 n 为 δ(HA<sup>-</sup>) 的变化曲线，曲线 m 为 δ(A<sup>2-</sup>) 的变化曲线，曲线 p 为 δ(H<sub>2</sub>A) 的变化曲线，A 项正确；a 点 p<i>c</i>(Na<sup>+</sup>) = 1.0，<i>c</i>(Na<sup>+</sup>) = 0.1 mol·L<sup>-1</sup>，δ(HA<sup>-</sup>) = 0.70，δ(H<sub>2</sub>A) = δ(A<sup>2-</sup>) = 0.15，根据 <i>K</i><sub>a2</sub> = [<i>c</i>(H<sup>+</sup>)·<i>c</i>(A<sup>2-</sup>)] / <i>c</i>(HA<sup>-</sup>) = 10<sup>-4.37</sup>，知 <i>c</i>(H<sup>+</sup>) = 10<sup>-4.37</sup> × (0.7 / 0.15) mol·L<sup>-1</sup>，故 pH ≠ 4.37，B 项错误；b 点 δ(HA<sup>-</sup>) = 0.70，δ(H<sub>2</sub>A) = δ(A<sup>2-</sup>) = 0.15，即 <i>c</i>(H<sub>2</sub>A) = <i>c</i>(A<sup>2-</sup>)，根据物料守恒：<i>c</i>(H<sub>2</sub>A) + <i>c</i>(HA<sup>-</sup>) + <i>c</i>(A<sup>2-</sup>) = <i>c</i>(Na<sup>+</sup>)，代入 <i>c</i>(H<sub>2</sub>A) = <i>c</i>(A<sup>2-</sup>)，得 2<i>c</i>(H<sub>2</sub>A) + <i>c</i>(HA<sup>-</sup>) = <i>c</i>(Na<sup>+</sup>)，C 项正确；c 点 δ(HA<sup>-</sup>) = δ(A<sup>2-</sup>)，即 <i>c</i>(HA<sup>-</sup>) = <i>c</i>(A<sup>2-</sup>)，根据电荷守恒：<i>c</i>(Na<sup>+</sup>) + <i>c</i>(H<sup>+</sup>) = 2<i>c</i>(A<sup>2-</sup>) + <i>c</i>(HA<sup>-</sup>) + <i>c</i>(OH<sup>-</sup>)，代入 <i>c</i>(HA<sup>-</sup>) = <i>c</i>(A<sup>2-</sup>)，得 <i>c</i>(Na<sup>+</sup>) + <i>c</i>(H<sup>+</sup>) = 3<i>c</i>(HA<sup>-</sup>) + <i>c</i>(OH<sup>-</sup>)，D 项正确。",
+    "crop": [
+      "p256.jpg",
+      [
+        0.528,
+        0.672,
+        0.878,
+        0.868
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点24·第4-1题",
+    "source": "2025·重庆部分学校考试｜高考基础练P096｜解析P119",
+    "question_type": 1,
+    "title": "常温下，将一定量稀硫酸滴入高铁酸钠（Na<sub>2</sub>FeO<sub>4</sub>）溶液中，溶液中含铁微粒 FeO<sub>4</sub><sup>2-</sup>、HFeO<sub>4</sub><sup>-</sup>、H<sub>2</sub>FeO<sub>4</sub>、H<sub>3</sub>FeO<sub>4</sub><sup>+</sup> 的物质的量分数 δ(X) 随 pOH 的变化如图。下列说法正确的是",
+    "items": [
+      [
+        "A",
+        "曲线Ⅲ表示 H<sub>3</sub>FeO<sub>4</sub><sup>+</sup> 的变化曲线"
+      ],
+      [
+        "B",
+        "a、b、c 三点水的电离程度相等"
+      ],
+      [
+        "C",
+        "b 点：<i>c</i>(Na<sup>+</sup>) + <i>c</i>(H<sup>+</sup>) + <i>c</i>(H<sub>3</sub>FeO<sub>4</sub><sup>+</sup>) = <i>c</i>(OH<sup>-</sup>) + 2<i>c</i>(FeO<sub>4</sub><sup>2-</sup>) + <i>c</i>(HFeO<sub>4</sub><sup>-</sup>)"
+      ],
+      [
+        "D",
+        "25 ℃时，FeO<sub>4</sub><sup>2-</sup> + 3H<sub>2</sub>O ⇌ H<sub>3</sub>FeO<sub>4</sub><sup>+</sup> + 3OH<sup>-</sup> 的平衡常数 <i>K</i> = 10<sup>-12.1</sup>"
+      ]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>高铁酸钠溶液中多曲线图像的分析<br>第一步，图像分析。初始时溶液中 FeO<sub>4</sub><sup>2-</sup> 的物质的量分数最高，随着稀硫酸的滴加，溶液中氢离子浓度增加，溶液 pOH 增大，FeO<sub>4</sub><sup>2-</sup> 与 H<sup>+</sup> 结合生成 HFeO<sub>4</sub><sup>-</sup>，故 FeO<sub>4</sub><sup>2-</sup> 的物质的量分数减小，HFeO<sub>4</sub><sup>-</sup> 的物质的量分数先增大，接着 HFeO<sub>4</sub><sup>-</sup> 转化为 H<sub>2</sub>FeO<sub>4</sub>，HFeO<sub>4</sub><sup>-</sup> 的物质的量分数再减小，H<sub>2</sub>FeO<sub>4</sub> 的物质的量分数先增大，接着 H<sub>2</sub>FeO<sub>4</sub> 转化为 H<sub>3</sub>FeO<sub>4</sub><sup>+</sup>，H<sub>2</sub>FeO<sub>4</sub> 的物质的量分数再减小，最后的产物为 H<sub>3</sub>FeO<sub>4</sub><sup>+</sup>，其物质的量分数一直增大，据此可判断图中各线的含义：曲线Ⅰ为 FeO<sub>4</sub><sup>2-</sup>，曲线Ⅱ为 HFeO<sub>4</sub><sup>-</sup>，曲线Ⅲ为 H<sub>2</sub>FeO<sub>4</sub>，曲线Ⅳ为 H<sub>3</sub>FeO<sub>4</sub><sup>+</sup>。<br>第二步，选项分析。由上述分析可知，曲线Ⅲ代表 H<sub>2</sub>FeO<sub>4</sub> 的变化曲线，故 A 错误；a、b、c 三点溶液中微粒成分不同，溶液 pOH 不同，对水的电离影响程度不同，故水的电离程度不相等，B 错误；b 点溶液中存在电荷守恒关系 <i>c</i>(Na<sup>+</sup>) + <i>c</i>(H<sup>+</sup>) + <i>c</i>(H<sub>3</sub>FeO<sub>4</sub><sup>+</sup>) = <i>c</i>(OH<sup>-</sup>) + 2<i>c</i>(FeO<sub>4</sub><sup>2-</sup>) + <i>c</i>(HFeO<sub>4</sub><sup>-</sup>) + 2<i>c</i>(SO<sub>4</sub><sup>2-</sup>)，溶液中 <i>c</i>(SO<sub>4</sub><sup>2-</sup>) ≠ 0，故 b 点溶液中 <i>c</i>(Na<sup>+</sup>) + <i>c</i>(H<sup>+</sup>) + <i>c</i>(H<sub>3</sub>FeO<sub>4</sub><sup>+</sup>) ≠ <i>c</i>(OH<sup>-</sup>) + 2<i>c</i>(FeO<sub>4</sub><sup>2-</sup>) + <i>c</i>(HFeO<sub>4</sub><sup>-</sup>)，故 C 错误；设反应 FeO<sub>4</sub><sup>2-</sup> + H<sub>2</sub>O ⇌ HFeO<sub>4</sub><sup>-</sup> + OH<sup>-</sup> 的平衡常数为 <i>K</i><sub>1</sub>，反应 HFeO<sub>4</sub><sup>-</sup> + H<sub>2</sub>O ⇌ H<sub>2</sub>FeO<sub>4</sub> + OH<sup>-</sup> 的平衡常数为 <i>K</i><sub>2</sub>，反应 H<sub>2</sub>FeO<sub>4</sub> + H<sub>2</sub>O ⇌ H<sub>3</sub>FeO<sub>4</sub><sup>+</sup> + OH<sup>-</sup> 的平衡常数为 <i>K</i><sub>3</sub>，<i>K</i><sub>1</sub> = [<i>c</i>(OH<sup>-</sup>)·<i>c</i>(HFeO<sub>4</sub><sup>-</sup>)] / <i>c</i>(FeO<sub>4</sub><sup>2-</sup>)，当 <i>c</i>(FeO<sub>4</sub><sup>2-</sup>) = <i>c</i>(HFeO<sub>4</sub><sup>-</sup>) 时，<i>K</i><sub>1</sub> = <i>c</i>(OH<sup>-</sup>)，由图可知 a 点 <i>c</i>(FeO<sub>4</sub><sup>2-</sup>) = <i>c</i>(HFeO<sub>4</sub><sup>-</sup>)，pOH = 1.6，则 <i>K</i><sub>1</sub> = 10<sup>-1.6</sup>，同理可得 <i>K</i><sub>2</sub> = 10<sup>-3.2</sup>、<i>K</i><sub>3</sub> = 10<sup>-7.3</sup>，故反应 FeO<sub>4</sub><sup>2-</sup> + 3H<sub>2</sub>O ⇌ H<sub>3</sub>FeO<sub>4</sub><sup>+</sup> + 3OH<sup>-</sup> 的平衡常数 <i>K</i> = [<i>c</i><sup>3</sup>(OH<sup>-</sup>)·<i>c</i>(H<sub>3</sub>FeO<sub>4</sub><sup>+</sup>)] / <i>c</i>(FeO<sub>4</sub><sup>2-</sup>) = <i>K</i><sub>1</sub>·<i>K</i><sub>2</sub>·<i>K</i><sub>3</sub> = 10<sup>-12.1</sup>，D 正确。",
+    "crop": [
+      "p257.jpg",
+      [
+        0.065,
+        0.172,
+        0.485,
+        0.335
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点24·第5题",
+    "source": "2025·贵州遵义考试｜高考基础练P096｜解析P119-P120",
+    "question_type": 1,
+    "title": "某化学兴趣小组用双指示剂法测定 Na<sub>2</sub>CO<sub>3</sub> 中 NaHCO<sub>3</sub> 的含量，向 10.00 mL 的样品溶液中缓慢滴入 0.010 0 mol·L<sup>-1</sup> 的 HCl 溶液。溶液 pH 随 HCl 溶液体积的变化关系如图所示（溶液混合后体积变化忽略不计）。下列说法错误的是",
+    "items": [
+      [
+        "A",
+        "滴定过程中选择酚酞和甲基橙作指示剂"
+      ],
+      [
+        "B",
+        "a 点：<i>c</i>(H<sup>+</sup>) - <i>c</i>(OH<sup>-</sup>) = <i>c</i>(HCO<sub>3</sub><sup>-</sup>) + 2<i>c</i>(CO<sub>3</sub><sup>2-</sup>) - <i>c</i>(Na<sup>+</sup>)"
+      ],
+      [
+        "C",
+        "b 点溶液呈酸性的原因是有 H<sub>2</sub>CO<sub>3</sub> 生成"
+      ],
+      [
+        "D",
+        "该样品溶液中 <i>c</i>(NaHCO<sub>3</sub>) = 0.010 0 mol·L<sup>-1</sup>"
+      ]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>用双指示剂法测定 Na<sub>2</sub>CO<sub>3</sub> 中 NaHCO<sub>3</sub> 的含量<br><b>【解题关键】</b>向 10.00 mL 样品溶液中缓慢滴入 0.010 0 mol·L<sup>-1</sup> 的 HCl 溶液，依次发生反应：Na<sub>2</sub>CO<sub>3</sub> + HCl === NaCl + NaHCO<sub>3</sub>，NaHCO<sub>3</sub> + HCl === NaCl + H<sub>2</sub>CO<sub>3</sub>，a 点为 Na<sub>2</sub>CO<sub>3</sub> 完全转化为 NaHCO<sub>3</sub>，b 点为 NaHCO<sub>3</sub> 和 HCl 反应生成 H<sub>2</sub>CO<sub>3</sub>。<br>A(√)：酚酞的变色范围 pH 为 8.2～10，弱碱性，甲基橙的变色范围 pH 为 3.1～4.4，弱酸性，HCl 滴定的过程中，溶液先转化为弱碱性，随后转化为弱酸性，所以可选用酚酞和甲基橙作指示剂，先加酚酞，后加甲基橙。<br>B(×)：由电荷守恒可知，a 点溶液中存在 <i>c</i>(H<sup>+</sup>) + <i>c</i>(Na<sup>+</sup>) = <i>c</i>(HCO<sub>3</sub><sup>-</sup>) + 2<i>c</i>(CO<sub>3</sub><sup>2-</sup>) + <i>c</i>(OH<sup>-</sup>) + <i>c</i>(Cl<sup>-</sup>)，即 <i>c</i>(H<sup>+</sup>) - <i>c</i>(OH<sup>-</sup>) = <i>c</i>(HCO<sub>3</sub><sup>-</sup>) + 2<i>c</i>(CO<sub>3</sub><sup>2-</sup>) + <i>c</i>(Cl<sup>-</sup>) - <i>c</i>(Na<sup>+</sup>)（注意千万不要忘记 a 点溶液中还含有 Cl<sup>-</sup>）。<br>C(√)：NaHCO<sub>3</sub> 和 HCl 反应生成 H<sub>2</sub>CO<sub>3</sub>，b 点溶液呈酸性的原因是有 H<sub>2</sub>CO<sub>3</sub> 生成。<br>D(√)：根据反应方程式和 a、b 点数据可知，原样品中 NaHCO<sub>3</sub> 消耗的 HCl 体积为 50.00 mL - 2 × 20.00 mL = 10.00 mL，故该样品溶液中 <i>c</i>(NaHCO<sub>3</sub>) = 0.010 0 mol·L<sup>-1</sup>。",
+    "crop": [
+      "p257.jpg",
+      [
+        0.088,
+        0.61,
+        0.485,
+        0.838
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点24·第6题",
+    "source": "2025·云南部分学校检测｜高考基础练P096｜解析P120",
+    "question_type": 1,
+    "title": "25 ℃时，向体积相同、浓度均为 0.100 mol·L<sup>-1</sup> 的 NaX、NaY 溶液中分别滴加等浓度的盐酸，混合溶液中的离子浓度关系如图所示。下列说法正确的是",
+    "items": [
+      [
+        "A",
+        "<i>K</i><sub>a</sub>(HY) 的数量级为 10<sup>-8</sup>"
+      ],
+      [
+        "B",
+        "相同浓度溶液的 pH：HX &gt; HY"
+      ],
+      [
+        "C",
+        "Q 点溶液中：<i>c</i>(Y<sup>-</sup>) = <i>c</i>(Cl<sup>-</sup>)"
+      ],
+      [
+        "D",
+        "M、N 两点溶液中水的电离程度不同"
+      ]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>NaX、NaY 溶液的相关图像分析<br>-lg [<i>c</i>(HY)/<i>c</i>(Y<sup>-</sup>)] = 0 时，<i>c</i>(HY)/<i>c</i>(Y<sup>-</sup>) = 1，此时 <i>c</i>(OH<sup>-</sup>) = 10<sup>-7</sup> mol·L<sup>-1</sup>，即 <i>c</i>(H<sup>+</sup>) = 10<sup>-7</sup> mol·L<sup>-1</sup>，则 <i>K</i><sub>a</sub>(HY) = [<i>c</i>(Y<sup>-</sup>)·<i>c</i>(H<sup>+</sup>)] / <i>c</i>(HY) = 10<sup>-7</sup>，其数量级为 10<sup>-7</sup>，A 项错误；<i>K</i><sub>h</sub>(X<sup>-</sup>) = [<i>c</i>(HX)·<i>c</i>(OH<sup>-</sup>)] / <i>c</i>(X<sup>-</sup>)，<i>K</i><sub>h</sub>(Y<sup>-</sup>) = [<i>c</i>(HY)·<i>c</i>(OH<sup>-</sup>)] / <i>c</i>(Y<sup>-</sup>)，<i>c</i>(OH<sup>-</sup>) 相同时，<i>c</i>(HX)/<i>c</i>(X<sup>-</sup>) &lt; <i>c</i>(HY)/<i>c</i>(Y<sup>-</sup>)，说明 X<sup>-</sup> 的水解常数小于 Y<sup>-</sup> 的水解常数，则 HX 的电离常数大于 HY，HX 酸性大于 HY，因此等浓度的 HX 和 HY 溶液中，HX 溶液中 H<sup>+</sup> 浓度大，pH 小，B 项错误；Q 点溶液中，<i>c</i>(OH<sup>-</sup>) = <i>c</i>(H<sup>+</sup>) = 10<sup>-7</sup> mol·L<sup>-1</sup>，<i>c</i>(HY) = <i>c</i>(Y<sup>-</sup>)，由物料守恒得 <i>c</i>(Na<sup>+</sup>) = <i>c</i>(HY) + <i>c</i>(Y<sup>-</sup>)，由电荷守恒得 <i>c</i>(H<sup>+</sup>) + <i>c</i>(Na<sup>+</sup>) = <i>c</i>(OH<sup>-</sup>) + <i>c</i>(Y<sup>-</sup>) + <i>c</i>(Cl<sup>-</sup>)，联合关系式，消去 <i>c</i>(Na<sup>+</sup>)，可得 <i>c</i>(Y<sup>-</sup>) = <i>c</i>(Cl<sup>-</sup>)，C 项正确；M、N 两点溶液中 <i>c</i>(OH<sup>-</sup>) 均为 10<sup>-8</sup> mol·L<sup>-1</sup>，溶液中 OH<sup>-</sup> 均来自水的电离，因此水的电离程度相同，D 项错误。",
+    "crop": [
+      "p257.jpg",
+      [
+        0.55,
+        0.135,
+        0.942,
+        0.355
+      ]
+    ]
+  },
+  {
+    "code": "双练高考·考点24·第7题",
+    "source": "2024·云南昆明质检｜高考基础练P096｜解析P120",
+    "question_type": 1,
+    "title": "室温下，向 1 L 0.1 mol·L<sup>-1</sup> NH<sub>4</sub>HSO<sub>3</sub> 溶液中加入 NaOH 固体，溶液中 <i>c</i>(NH<sub>4</sub><sup>+</sup>)、<i>c</i>(NH<sub>3</sub>·H<sub>2</sub>O)、<i>c</i>(HSO<sub>3</sub><sup>-</sup>)、<i>c</i>(SO<sub>3</sub><sup>2-</sup>) 随 <i>n</i>(NaOH) 的变化如图所示（忽略该过程中溶液体积和温度的变化）。已知：室温时，<i>K</i><sub>a1</sub>(H<sub>2</sub>SO<sub>3</sub>) = 10<sup>-1.85</sup>，<i>K</i><sub>a2</sub>(H<sub>2</sub>SO<sub>3</sub>) = 10<sup>-7.22</sup>，<i>K</i><sub>b</sub>(NH<sub>3</sub>·H<sub>2</sub>O) = 10<sup>-4.74</sup>。下列说法不正确的是",
+    "items": [
+      [
+        "A",
+        "曲线 a、d 分别代表 <i>c</i>(HSO<sub>3</sub><sup>-</sup>)、<i>c</i>(NH<sub>3</sub>·H<sub>2</sub>O) 的变化"
+      ],
+      [
+        "B",
+        "随着 NaOH 的加入，<i>c</i>(HSO<sub>3</sub><sup>-</sup>) / [<i>c</i>(SO<sub>3</sub><sup>2-</sup>)·<i>c</i><sup>2</sup>(H<sup>+</sup>)] 的值不断减小"
+      ],
+      [
+        "C",
+        "M 点存在：<i>c</i>(Na<sup>+</sup>) + <i>c</i>(NH<sub>4</sub><sup>+</sup>) &gt; 3<i>c</i>(SO<sub>3</sub><sup>2-</sup>)"
+      ],
+      [
+        "D",
+        "N 点时，溶液的 pH 为 9.26"
+      ]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>NH<sub>4</sub>HSO<sub>3</sub> 溶液的相关图像分析<br><b>【图像分析】</b>原溶液是 1 L 0.1 mol·L<sup>-1</sup> NH<sub>4</sub>HSO<sub>3</sub> 溶液，未加 NaOH 固体时，溶液中较多的离子是 NH<sub>4</sub><sup>+</sup> 和 HSO<sub>3</sub><sup>-</sup>，加入的 NaOH 先和 HSO<sub>3</sub><sup>-</sup> 发生反应：HSO<sub>3</sub><sup>-</sup> + OH<sup>-</sup> === SO<sub>3</sub><sup>2-</sup> + H<sub>2</sub>O，NH<sub>4</sub><sup>+</sup> 浓度变化不大，则曲线 a 代表 HSO<sub>3</sub><sup>-</sup> 浓度的变化，曲线 c 代表 NH<sub>4</sub><sup>+</sup> 浓度的变化，曲线 b 代表 SO<sub>3</sub><sup>2-</sup> 浓度的变化，曲线 d 代表 NH<sub>3</sub>·H<sub>2</sub>O 浓度的变化。<br>由图像分析知，A 项正确；HSO<sub>3</sub><sup>-</sup> 在溶液中存在电离平衡：HSO<sub>3</sub><sup>-</sup> ⇌ H<sup>+</sup> + SO<sub>3</sub><sup>2-</sup>，<i>K</i><sub>a2</sub>(H<sub>2</sub>SO<sub>3</sub>) = [<i>c</i>(H<sup>+</sup>)·<i>c</i>(SO<sub>3</sub><sup>2-</sup>)] / <i>c</i>(HSO<sub>3</sub><sup>-</sup>)，随着 NaOH 的加入，溶液中 <i>c</i>(H<sup>+</sup>) 减小，温度不变，<i>K</i><sub>a2</sub>(H<sub>2</sub>SO<sub>3</sub>) 不变，则 <i>c</i>(HSO<sub>3</sub><sup>-</sup>) / [<i>c</i><sup>2</sup>(H<sup>+</sup>)·<i>c</i>(SO<sub>3</sub><sup>2-</sup>)] = 1 / [<i>K</i><sub>a2</sub>(H<sub>2</sub>SO<sub>3</sub>)·<i>c</i>(H<sup>+</sup>)] 的值逐渐增大，B 项错误；M 点时，溶液中 <i>c</i>(HSO<sub>3</sub><sup>-</sup>) = <i>c</i>(SO<sub>3</sub><sup>2-</sup>)，则根据 <i>K</i><sub>a2</sub>(H<sub>2</sub>SO<sub>3</sub>) = [<i>c</i>(H<sup>+</sup>)·<i>c</i>(SO<sub>3</sub><sup>2-</sup>)] / <i>c</i>(HSO<sub>3</sub><sup>-</sup>) = <i>c</i>(H<sup>+</sup>) = 10<sup>-7.22</sup>，溶液显碱性，<i>c</i>(H<sup>+</sup>) &lt; <i>c</i>(OH<sup>-</sup>)，根据电荷守恒，M 点溶液中存在：<i>c</i>(Na<sup>+</sup>) + <i>c</i>(NH<sub>4</sub><sup>+</sup>) + <i>c</i>(H<sup>+</sup>) = <i>c</i>(OH<sup>-</sup>) + <i>c</i>(HSO<sub>3</sub><sup>-</sup>) + 2<i>c</i>(SO<sub>3</sub><sup>2-</sup>)，则 <i>c</i>(Na<sup>+</sup>) + <i>c</i>(NH<sub>4</sub><sup>+</sup>) &gt; 3<i>c</i>(SO<sub>3</sub><sup>2-</sup>)，C 项正确；N 点时，<i>c</i>(NH<sub>4</sub><sup>+</sup>) = <i>c</i>(NH<sub>3</sub>·H<sub>2</sub>O)，则根据 <i>K</i><sub>b</sub>(NH<sub>3</sub>·H<sub>2</sub>O) = [<i>c</i>(NH<sub>4</sub><sup>+</sup>)·<i>c</i>(OH<sup>-</sup>)] / <i>c</i>(NH<sub>3</sub>·H<sub>2</sub>O) = <i>c</i>(OH<sup>-</sup>) = 10<sup>-4.74</sup>，计算出 <i>c</i>(H<sup>+</sup>) = <i>K</i><sub>w</sub> / <i>c</i>(OH<sup>-</sup>) = 10<sup>-9.26</sup> mol·L<sup>-1</sup>，pH = 9.26，D 项正确。",
+    "crop": [
+      "p257.jpg",
+      [
+        0.532,
+        0.628,
+        0.975,
+        0.788
+      ]
+    ]
+  }
+]

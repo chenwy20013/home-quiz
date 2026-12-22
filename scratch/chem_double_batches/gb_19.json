@@ -1,0 +1,345 @@
+[
+  {
+    "code": "双练高考·考点26·第4-1题",
+    "source": "2025·天星原创｜高考基础练P109｜解析P129",
+    "question_type": 1,
+    "title": "<b>[拓展变式 · 变载体·处理废水变为脱除 SO<sub>2</sub> 和制备 H<sub>2</sub>O<sub>2</sub>]</b> 由我国科研人员设计的将脱除 SO<sub>2</sub> 的反应与制备 H<sub>2</sub>O<sub>2</sub> 相结合的协同转化装置如图。在电场作用下，双极膜中间层的 H<sub>2</sub>O 解离为 OH<sup>-</sup> 和 H<sup>+</sup>，并向两极迁移。下列说法正确的是",
+    "items": [
+      ["A", "电极 N 是正极，发生氧化反应"],
+      ["B", "反应过程中需要不断补加稀 H<sub>2</sub>SO<sub>4</sub>"],
+      ["C", "电极 M 的电极反应式为 SO<sub>3</sub><sup>2-</sup> - 2e<sup>-</sup> + 2OH<sup>-</sup> === SO<sub>4</sub><sup>2-</sup> + H<sub>2</sub>O"],
+      ["D", "若电路中转移 1 mol e<sup>-</sup>，则理论上电极 N 消耗 11.2 L O<sub>2</sub>"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>结合原电池工作原理脱除 SO<sub>2</sub> 和制备 H<sub>2</sub>O<sub>2</sub><br>第一步，分析装置，判断装置类型。由图可知该装置为原电池。<br>第二步，分析电池，书写电极反应式：<br>正极（N 极）：O<sub>2</sub> + 2e<sup>-</sup> + 2H<sup>+</sup> === H<sub>2</sub>O<sub>2</sub>；<br>负极（M 极）：SO<sub>3</sub><sup>2-</sup> - 2e<sup>-</sup> + 2OH<sup>-</sup> === SO<sub>4</sub><sup>2-</sup> + H<sub>2</sub>O。<br>第三步，逐项分析，判断正误。由装置图可知，电极 N 上 O<sub>2</sub> 转化为 H<sub>2</sub>O<sub>2</sub>，发生还原反应，故电极 N 是正极，A 错误；电极 N 的电极反应式为 O<sub>2</sub> + 2e<sup>-</sup> + 2H<sup>+</sup> === H<sub>2</sub>O<sub>2</sub>，右侧消耗 H<sup>+</sup> 的量等于从双极膜中迁移过来的 H<sup>+</sup> 的量，H<sub>2</sub>SO<sub>4</sub> 的总物质的量不变，反应过程中不需要补加稀 H<sub>2</sub>SO<sub>4</sub>，B 错误；电极 M 上 SO<sub>3</sub><sup>2-</sup> → SO<sub>4</sub><sup>2-</sup>，碱性环境，则电极反应式为 SO<sub>3</sub><sup>2-</sup> - 2e<sup>-</sup> + 2OH<sup>-</sup> === SO<sub>4</sub><sup>2-</sup> + H<sub>2</sub>O，C 正确；根据电极 N 的电极反应式，若电路中转移 1 mol e<sup>-</sup>，则理论上电极 N 消耗标准状况下 11.2 L O<sub>2</sub>（题干未指明标准状况），D 错误。",
+    "crop": ["p270.jpg", [0.070, 0.195, 0.465, 0.340]]
+  },
+  {
+    "code": "双练高考·考点26·第5题",
+    "source": "2025·湖北武汉部分学校调研｜高考基础练P109｜解析P130",
+    "question_type": 1,
+    "title": "一种微生物燃料电池可将醋酸盐作为燃料转化为对环境友好的产物，其原理如图所示。双极膜间的 H<sub>2</sub>O 解离为 H<sup>+</sup> 和 OH<sup>-</sup> 并分别向两极迁移。下列说法错误的是",
+    "items": [
+      ["A", "电极 b 的电势高于电极 a 的电势"],
+      ["B", "电池工作时，双极膜中 H<sup>+</sup> 向电极 a 迁移"],
+      ["C", "电极 a 的反应为 CH<sub>3</sub>COO<sup>-</sup> - 8e<sup>-</sup> + 2H<sub>2</sub>O === 2CO<sub>2</sub>↑ + 7H<sup>+</sup>"],
+      ["D", "理论上，消耗的醋酸根离子与氧气的物质的量之比为 1∶2"]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>微生物燃料电池的工作原理<br>电极 a 上醋酸盐转化为 CO<sub>2</sub>，发生氧化反应，则电极 a 为负极，电极 b 为正极，电极 b 的电势高于电极 a 的电势，A 项正确；电池工作时，双极膜中 H<sup>+</sup> 向正极（电极 b）迁移，B 项错误；电极 a 上醋酸盐转化为 CO<sub>2</sub>，发生氧化反应，电极反应式为 CH<sub>3</sub>COO<sup>-</sup> - 8e<sup>-</sup> + 2H<sub>2</sub>O === 2CO<sub>2</sub>↑ + 7H<sup>+</sup>，C 项正确；消耗 1 mol CH<sub>3</sub>COO<sup>-</sup> 失 8 mol 电子，消耗 1 mol O<sub>2</sub> 得 4 mol 电子，根据得失电子守恒，消耗的醋酸根离子与氧气的物质的量之比为 1∶2，D 项正确。",
+    "crop": ["p270.jpg", [0.085, 0.588, 0.478, 0.768]]
+  },
+  {
+    "code": "双练高考·考点26·第6题",
+    "source": "2024·安徽卷·11｜高考基础练P109｜解析P130",
+    "question_type": 1,
+    "title": "我国学者研发出一种新型水系锌电池，其示意图如图。该电池分别以 Zn-TCPP（局部结构如标注框内所示）形成的稳定超分子材料和 Zn 为电极，以 ZnSO<sub>4</sub> 和 KI 混合液为电解质溶液。下列说法错误的是",
+    "items": [
+      ["A", "标注框内所示结构中存在共价键和配位键"],
+      ["B", "电池总反应为：I<sub>3</sub><sup>-</sup> + Zn ⇌（放电/充电） Zn<sup>2+</sup> + 3I<sup>-</sup>"],
+      ["C", "充电时，阴极被还原的 Zn<sup>2+</sup> 主要来自 Zn-TCPP"],
+      ["D", "放电时，消耗 0.65 g Zn，理论上转移 0.02 mol 电子"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>新型水系锌电池的工作原理<br>标注框内 Zn 和 N 之间存在配位键，N 和 C、C 和 C、C 和 H 之间存在共价键，A 项正确；放电时 Zn 为负极，电极反应式为 Zn - 2e<sup>-</sup> === Zn<sup>2+</sup>，Zn-TCPP 为正极，电极反应式为 I<sub>3</sub><sup>-</sup> + 2e<sup>-</sup> === 3I<sup>-</sup>，则电池总反应为 Zn + I<sub>3</sub><sup>-</sup> ⇌（放电/充电） Zn<sup>2+</sup> + 3I<sup>-</sup>，B 项正确；充电时 Zn 为阴极，阴极反应式为 Zn<sup>2+</sup> + 2e<sup>-</sup> === Zn，Zn<sup>2+</sup> 来自电解质溶液，C 项错误；根据放电时负极反应式 Zn - 2e<sup>-</sup> === Zn<sup>2+</sup> 知，消耗 0.65 g Zn，即 0.01 mol Zn，理论上转移 0.02 mol 电子，D 项正确。",
+    "crop": ["p270.jpg", [0.550, 0.170, 0.935, 0.278]]
+  },
+  {
+    "code": "双练高考·考点26·第6-1题",
+    "source": "2025·福建福州质检｜高考基础练P109｜解析P130",
+    "question_type": 1,
+    "title": "<b>[拓展变式 · 变载体·新型水系锌电池变为 Zn-CO<sub>2</sub> 电池]</b> 中科院福建物构所制备了一种新型的铋基有机复合框架（Bi-ZMOF），Zn-CO<sub>2</sub> 电池用其作电极能大大提高放电效率，电池结构如图所示。已知：双极膜能在直流电场的作用下，将膜复合层间的 H<sub>2</sub>O 解离成 H<sup>+</sup> 和 OH<sup>-</sup> 并移向两极。下列说法错误的是",
+    "items": [
+      ["A", "锌片为负极"],
+      ["B", "放电时，Bi-ZMOF 电极上发生的反应：CO<sub>2</sub> + 2H<sup>+</sup> + 2e<sup>-</sup> === HCOOH"],
+      ["C", "该电池工作时，锌片上每消耗 6.5 g 锌，双极膜内将解离 0.4 mol H<sub>2</sub>O"],
+      ["D", "铋基有机复合框架在电池中主要起吸附 CO<sub>2</sub>、催化 CO<sub>2</sub> 转化为 HCOOH 的作用"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>Zn-CO<sub>2</sub> 电池的工作原理<br>第一步，装置分析：负极锌片上 Zn 失电子转化为 Zn(OH)<sub>4</sub><sup>2-</sup>，电极反应式为 Zn - 2e<sup>-</sup> + 4OH<sup>-</sup> === Zn(OH)<sub>4</sub><sup>2-</sup>；正极 Bi-ZMOF 上 CO<sub>2</sub> 得电子转化为 HCOOH，电极反应式为 CO<sub>2</sub> + 2H<sup>+</sup> + 2e<sup>-</sup> === HCOOH；放电时总反应为 Zn + 2OH<sup>-</sup> + 2H<sub>2</sub>O + CO<sub>2</sub> === Zn(OH)<sub>4</sub><sup>2-</sup> + HCOOH。<br>第二步，选项分析：放电时，锌片上 Zn 转化为 Zn(OH)<sub>4</sub><sup>2-</sup>，Zn 的化合价由 0 升高为 +2，发生氧化反应，为负极，A 项正确；放电时，Bi-ZMOF 电极上 CO<sub>2</sub> 转化为 HCOOH，发生还原反应，电极反应式为 CO<sub>2</sub> + 2H<sup>+</sup> + 2e<sup>-</sup> === HCOOH，B 项正确；该电池工作时，锌片上每消耗 6.5 g（0.1 mol）锌，转移 0.2 mol 电子，双极膜内将解离 0.2 mol H<sub>2</sub>O（易错点：容易直接根据负极的电极反应式得到关系式 2e<sup>-</sup> ~ 4OH<sup>-</sup>，从而错误判断为解离 0.4 mol H<sub>2</sub>O），C 项错误；由题图可知，铋基有机复合框架在电池中主要起吸附 CO<sub>2</sub>、催化 CO<sub>2</sub> 转化为 HCOOH 的作用，D 项正确。",
+    "crop": ["p270.jpg", [0.575, 0.545, 0.895, 0.710]]
+  },
+  {
+    "code": "双练高考·考点26创新·第1题",
+    "source": "2025·云南调研｜高考基础练P110｜解析P130",
+    "question_type": 1,
+    "title": "<b>[新考法·水伏发电的原理]</b> 水伏发电的原理如图。水溶液进入表面修饰了羟基等亲水基团的毛细管后，因毛细作用和蒸发驱动，携带与管内壁表面电性相反的离子上移，在管内溶液上下两端形成流动电势差。下列说法错误的是",
+    "items": [
+      ["A", "管内溶液下端为负极"],
+      ["B", "提高环境温度有利于提高发电效率"],
+      ["C", "放电时正极发生的反应是 2H<sup>+</sup> + 2e<sup>-</sup> === H<sub>2</sub>↑"],
+      ["D", "水溶液中盐的浓度和阳离子电荷数会影响其电势差"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>水伏发电的原理分析<br>由图可知，毛细管内壁带负电，阳离子向上移动，则管内溶液上端为正极，下端为负极，A 正确；提高环境温度有利于水的蒸发，加速离子上移，有利于提高发电效率，B 正确；放电时正极上氢离子得电子生成氢气，电极反应为 2H<sup>+</sup> + 2e<sup>-</sup> === H<sub>2</sub>↑，C 正确；水溶液中盐的浓度不会影响电势差，D 错误。",
+    "crop": ["p271.jpg", [0.115, 0.190, 0.455, 0.438]]
+  },
+  {
+    "code": "双练高考·考点26创新·第2题",
+    "source": "2024·北京海淀区练习｜高考基础练P110｜解析P130",
+    "question_type": 1,
+    "title": "<b>[新素材·海泥细菌电池]</b> 我国科研人员研发的海泥细菌电池不仅可以作为海底仪器的水下电源，还可以促进有机污染物（以 CH<sub>2</sub>O 表示）的分解，其工作原理如图，其中海底沉积层/海水界面可起到质子交换膜的作用，下列理论分析正确的是",
+    "items": [
+      ["A", "a 极为电池负极"],
+      ["B", "b 极的电极反应为 HS<sup>-</sup> + 2e<sup>-</sup> === S + H<sup>+</sup>"],
+      ["C", "若 b 极区生成 1 mol S，则 a 极区 H<sup>+</sup> 增加 2 mol"],
+      ["D", "外电路通过 1 mol e<sup>-</sup> 时，至少有 1 mol CO<sub>2</sub> 生成"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>海泥细菌电池<br><b>【原理分析】</b>由图可知，在海泥细菌的作用下，有机污染物与海水中的硫酸根离子反应生成 CO<sub>2</sub> 和 HS<sup>-</sup>，反应的离子方程式为 2CH<sub>2</sub>O + SO<sub>4</sub><sup>2-</sup> + H<sup>+</sup> === 2CO<sub>2</sub>↑ + HS<sup>-</sup> + 2H<sub>2</sub>O；氧气在 a 极得电子发生还原反应生成水，则 a 极为正极，根据原子守恒、电荷守恒可得电极反应式为 O<sub>2</sub> + 4e<sup>-</sup> + 4H<sup>+</sup> === 2H<sub>2</sub>O；b 极为负极，HS<sup>-</sup> 在负极失电子发生氧化反应，生成 S 和 H<sup>+</sup>，电极反应式为 HS<sup>-</sup> - 2e<sup>-</sup> === S↓ + H<sup>+</sup>，则电池总反应为 O<sub>2</sub> + 2HS<sup>-</sup> + 2H<sup>+</sup> === 2S↓ + 2H<sub>2</sub>O。<br>由上述分析可知，a 极为电池正极，A 错误；b 极为负极，HS<sup>-</sup> 在负极失电子发生氧化反应，电极反应式为 HS<sup>-</sup> - 2e<sup>-</sup> === S↓ + H<sup>+</sup>，B 错误；a 极反应式为 O<sub>2</sub> + 4e<sup>-</sup> + 4H<sup>+</sup> === 2H<sub>2</sub>O，b 极反应式为 HS<sup>-</sup> - 2e<sup>-</sup> === S↓ + H<sup>+</sup>，由电极反应式可知，生成 1 mol S 时，b 极区同时生成 1 mol H<sup>+</sup>，a 极区消耗 2 mol H<sup>+</sup>，则 a 极区 H<sup>+</sup> 的物质的量减少 1 mol，故 C 错误；外电路通过 1 mol 电子时，b 极消耗 0.5 mol HS<sup>-</sup>，由 2CH<sub>2</sub>O + SO<sub>4</sub><sup>2-</sup> + H<sup>+</sup> === 2CO<sub>2</sub>↑ + HS<sup>-</sup> + 2H<sub>2</sub>O 可知，生成 0.5 mol HS<sup>-</sup> 的同时生成 1 mol CO<sub>2</sub>，故 D 正确。",
+    "crop": ["p271.jpg", [0.070, 0.675, 0.495, 0.870]]
+  },
+  {
+    "code": "双练高考·考点26创新·第3题",
+    "source": "2025·安徽名校联考｜高考基础练P110｜解析P130",
+    "question_type": 1,
+    "title": "<b>[新情境·一种可充电的铋-空气电池]</b> 我国科学家首次设计了一种可充电的铋-空气电池，具有较强稳定性，该电池使用了非碱性的三氟甲磺酸铋 [F<sub>3</sub>C—SO<sub>2</sub>—O]<sub>3</sub>Bi［简写为 Bi(OTf)<sub>3</sub>（<i>M</i> = 656 g·mol<sup>-1</sup>，其中 Bi 的摩尔质量为 209 g·mol<sup>-1</sup>）］水系电解质溶液，工作原理如图所示。下列说法正确的是",
+    "items": [
+      ["A", "电池工作时，X 极电势高于 Y 极电势"],
+      ["B", "充电时，Y 极发生还原反应"],
+      ["C", "电解质溶液的作用是让电子在电池内通过，形成闭合的回路"],
+      ["D", "放电时，若消耗标准状况下 1.68 L O<sub>2</sub>，则理论上负极区电解质溶液增重 65.6 g"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>一种可充电的铋-空气电池的工作原理<br>放电时，通入空气的一极（Y 极）为正极，电极反应式为 3O<sub>2</sub> + 12e<sup>-</sup> + 4Bi<sup>3+</sup> === 2Bi<sub>2</sub>O<sub>3</sub>；X 极为负极，电极反应式为 Bi - 3e<sup>-</sup> === Bi<sup>3+</sup>。电池工作时，正极电势高于负极电势，则 Y 极电势高于 X 极电势，A 错误；充电时，Y 极为阳极，发生氧化反应，B 错误；电子不能通过电解质溶液，C 错误；根据正极电极反应式 3O<sub>2</sub> + 12e<sup>-</sup> + 4Bi<sup>3+</sup> === 2Bi<sub>2</sub>O<sub>3</sub> 可知，放电时，若消耗标准状况下 1.68 L O<sub>2</sub>，电路中转移电子的物质的量为 (1.68 L / 22.4 L·mol<sup>-1</sup>) × 4 = 0.3 mol，负极反应为 Bi - 3e<sup>-</sup> === Bi<sup>3+</sup>，则负极上有 0.1 mol Bi 转化为 Bi<sup>3+</sup>，质量为 0.1 mol × 209 g·mol<sup>-1</sup> = 20.9 g，根据电荷守恒，有 0.3 mol OTf<sup>-</sup> 通过阴离子交换膜迁移到负极区，质量为 0.3 mol × [(656 - 209) g·mol<sup>-1</sup> / 3] = 44.7 g，则理论上负极区电解质溶液增重 20.9 g + 44.7 g = 65.6 g，D 正确。<br><b>【易错警示】</b>切勿忽略离子的迁移对溶液质量的影响。",
+    "crop": ["p271.jpg", [0.575, 0.295, 0.915, 0.445]]
+  },
+  {
+    "code": "双练高考·考点26创新·第4题",
+    "source": "2025·江西南昌摸底｜高考基础练P110｜解析P130",
+    "question_type": 1,
+    "title": "<b>[新情境·一种 Mg-PTO 可充电电池]</b> 与锂离子电池相比，镁离子电池因能量密度高、价格低廉而得到广泛关注。一种 Mg-PTO 可充电电池示意图如图。该电池分别以 PTO（结构如标注框内所示）材料和 Mg 为电极，以 Mg(CB<sub>11</sub>H<sub>12</sub>)<sub>2</sub> 溶液为电解质溶液。下列说法错误的是",
+    "items": [
+      ["A", "Mg 电极为该电池的负极"],
+      ["B", "放电时，正极区存在反应：Mg + MgPTO === Mg<sub>2</sub>PTO"],
+      ["C", "GO 膜能阻止 PTO 进入左极室"],
+      ["D", "充电时，外电路转移 0.02 mol 电子，Mg 电极质量增加 0.24 g"]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>Mg-PTO 可充电电池的工作原理<br>结合 Mg 转化为 Mg<sup>2+</sup> 可得，Mg 电极为负极，PTO 电极为正极，A 项正确；放电时，正极区存在反应：Mg<sup>2+</sup> + PTO + 2e<sup>-</sup> === MgPTO、Mg<sup>2+</sup> + MgPTO + 2e<sup>-</sup> === Mg<sub>2</sub>PTO，B 项错误；由题图知，GO 膜能允许 Mg<sup>2+</sup> 进入右极室，阻止 PTO 进入左极室，C 项正确；充电时，Mg 电极为阴极，电极反应式为 Mg<sup>2+</sup> + 2e<sup>-</sup> === Mg，外电路转移 0.02 mol 电子，Mg 电极上生成 0.01 mol Mg，质量增加 0.24 g，D 项正确。<br><b>【试题溯源】</b>本题中 Mg-PTO 可充电电池源自发表在《Nature Energy》上的《非均相烯醇化氧化还原化学和弱配位电解质实现高功率镁电池》。反应原理为在 PTO 极，涉及不溶性 PTO、可溶性 MgPTO 中间体和不溶性 Mg<sub>2</sub>PTO 之间的两个连续的过程。",
+    "crop": ["p271.jpg", [0.530, 0.708, 0.955, 0.835]]
+  },
+  {
+    "code": "双练高考·考点27·第1题",
+    "source": "2024·重庆卷·9｜高考基础练P111｜解析P131",
+    "question_type": 1,
+    "title": "我国科研工作者研发了一种新型复合电极材料，可将 CO<sub>2</sub> 电催化转化为甲酸，如图是电解装置示意图。下列说法正确的是",
+    "items": [
+      ["A", "电解时电极 N 上产生 OH<sup>-</sup>"],
+      ["B", "电解时电极 M 上发生氧化反应"],
+      ["C", "阴、阳离子交换膜均有两种离子通过"],
+      ["D", "总反应为 2CO<sub>2</sub> + 2H<sub>2</sub>O ===（通电） 2HCOOH + O<sub>2</sub>"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>将 CO<sub>2</sub> 电催化转化为甲酸的工作原理<br><b>【原理分析】</b>电极 M 上 CO<sub>2</sub> 转化为 HCOO<sup>-</sup>，发生还原反应：CO<sub>2</sub> + 2e<sup>-</sup> + H<sub>2</sub>O === HCOO<sup>-</sup> + OH<sup>-</sup>，为阴极；电极 N 上 H<sub>2</sub>O 转化为 O<sub>2</sub>，发生氧化反应：2H<sub>2</sub>O - 4e<sup>-</sup> === O<sub>2</sub>↑ + 4H<sup>+</sup>，为阳极；阴极室 HCOO<sup>-</sup>、OH<sup>-</sup> 透过阴离子交换膜进入中间室，阳极室 H<sup>+</sup> 透过阳离子交换膜进入中间室，HCOO<sup>-</sup> 和 H<sup>+</sup> 结合为 HCOOH。<br>电解时电极 N 上发生反应 2H<sub>2</sub>O - 4e<sup>-</sup> === O<sub>2</sub>↑ + 4H<sup>+</sup>，产生 H<sup>+</sup>，A 项错误；由分析知，电解时电极 M 上发生还原反应，B 项错误；由分析知，阳离子交换膜只有 H<sup>+</sup> 通过，C 项错误；根据阳极反应 2H<sub>2</sub>O - 4e<sup>-</sup> === O<sub>2</sub>↑ + 4H<sup>+</sup>，阴极反应 CO<sub>2</sub> + 2e<sup>-</sup> + H<sub>2</sub>O === HCOO<sup>-</sup> + OH<sup>-</sup>，可得总反应为 2CO<sub>2</sub> + 2H<sub>2</sub>O ===（通电） 2HCOOH + O<sub>2</sub>，D 项正确。",
+    "crop": ["p272.jpg", [0.115, 0.238, 0.435, 0.395]]
+  },
+  {
+    "code": "双练高考·考点27·第1-1题",
+    "source": "2025·广东六校联考｜高考基础练P111｜解析P131",
+    "question_type": 1,
+    "title": "<b>[拓展变式 · 变载体·由将 CO<sub>2</sub> 电催化转化为甲酸变为电解强酸性二氧化碳水溶液制备乙烯]</b> 用惰性电极电解强酸性二氧化碳水溶液得到乙烯可实现碳中和，其原理如图所示（设 <i>N</i><sub>A</sub> 为阿伏加德罗常数的值；可能用到的相对原子质量：H—1 C—12 O—16）。下列说法正确的是",
+    "items": [
+      ["A", "Y 为电源负极"],
+      ["B", "b 电极上的电极反应式：2CO<sub>2</sub> + 12e<sup>-</sup> + 8H<sub>2</sub>O === C<sub>2</sub>H<sub>4</sub> + 12OH<sup>-</sup>"],
+      ["C", "当交换膜中通过 0.4<i>N</i><sub>A</sub> 个离子时，生成的氧气在标准状况下的体积为 1.12 L"],
+      ["D", "制备 1 mol 乙烯时，a 电极区域溶液质量减少 108 g"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>电解强酸性二氧化碳水溶液得到乙烯的工作原理<br>第一步，装置分析：b 电极上 CO<sub>2</sub> 转化为 C<sub>2</sub>H<sub>4</sub>，C 的化合价由 +4 降低为 -2，发生得电子的还原反应，则 b 为阴极，连接的 X 为电源负极，Y 为电源正极，a 为阳极，H<sup>+</sup> 通过阳离子交换膜从阳极区移向阴极区。阴极：2CO<sub>2</sub> + 12e<sup>-</sup> + 12H<sup>+</sup> === C<sub>2</sub>H<sub>4</sub> + 4H<sub>2</sub>O；阳极：2H<sub>2</sub>O - 4e<sup>-</sup> === O<sub>2</sub>↑ + 4H<sup>+</sup>。<br>第二步，选项分析：由上述分析可知，Y 为电源正极，A 项错误；b 电极上 CO<sub>2</sub> 转化为乙烯，电解质溶液呈酸性，则 b 电极上的电极反应式为 2CO<sub>2</sub> + 12e<sup>-</sup> + 12H<sup>+</sup> === C<sub>2</sub>H<sub>4</sub> + 4H<sub>2</sub>O，B 项错误；阳极的电极反应式为 2H<sub>2</sub>O - 4e<sup>-</sup> === O<sub>2</sub>↑ + 4H<sup>+</sup>，当交换膜中通过 0.4<i>N</i><sub>A</sub> 个氢离子时，转移 0.4 mol 电子，生成 0.1 mol 氧气，其在标准状况下体积为 2.24 L，C 项错误；根据 2CO<sub>2</sub> + 12e<sup>-</sup> + 12H<sup>+</sup> === C<sub>2</sub>H<sub>4</sub> + 4H<sub>2</sub>O，制备 1 mol 乙烯时，转移 12 mol 电子，a 电极上析出 3 mol O<sub>2</sub>，同时有 12 mol H<sup>+</sup> 通过阳离子交换膜进入 b 极区，a 电极区域溶液质量减少 32 g·mol<sup>-1</sup> × 3 mol + 1 g·mol<sup>-1</sup> × 12 mol = 108 g，D 项正确。",
+    "crop": ["p272.jpg", [0.165, 0.652, 0.375, 0.782]]
+  },
+  {
+    "code": "双练高考·考点27·第2题",
+    "source": "2025·天星原创｜高考基础练P111｜解析P131",
+    "question_type": 1,
+    "title": "钙钛矿电池被称为第三代太阳能电池，用钙钛矿太阳能电池作电源电解 LiCl 溶液制备 LiOH 的装置如图所示。设 <i>N</i><sub>A</sub> 为阿伏加德罗常数的值，下列说法正确的是",
+    "items": [
+      ["A", "离子交换膜 X 为阴离子交换膜"],
+      ["B", "电解总反应为 2LiCl + 2H<sub>2</sub>O ===（通电） H<sub>2</sub>↑ + Cl<sub>2</sub>↑ + 2LiOH"],
+      ["C", "钙钛矿太阳能电池的工作原理与锂离子电池的工作原理相同"],
+      ["D", "当阳极产生 <i>a</i> mol 气体时，转移的电子数为 <i>aN</i><sub>A</sub>"]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>电解 LiCl 溶液制备 LiOH 的工作原理<br>惰性电极 B 上生成 H<sub>2</sub>，发生还原反应 2H<sub>2</sub>O + 2e<sup>-</sup> === H<sub>2</sub>↑ + 2OH<sup>-</sup>，为阴极；惰性电极 A 为阳极，电极反应为 2Cl<sup>-</sup> - 2e<sup>-</sup> === Cl<sub>2</sub>↑，气体 M 为 Cl<sub>2</sub>。该装置的目的是电解 LiCl 溶液制备 LiOH，则 Li<sup>+</sup> 由左室移至右室，在右室得到 LiOH，故离子交换膜 X 为阳离子交换膜，A 错误；电解池总反应为 2LiCl + 2H<sub>2</sub>O ===（通电） H<sub>2</sub>↑ + Cl<sub>2</sub>↑ + 2LiOH，B 正确；钙钛矿太阳能电池将太阳能转化为电能，而锂离子电池将化学能转化为电能，二者的工作原理不同，C 错误；当阳极（惰性电极 A）产生 <i>a</i> mol Cl<sub>2</sub> 时，转移的电子数为 2<i>aN</i><sub>A</sub>，D 错误。",
+    "crop": ["p272.jpg", [0.585, 0.278, 0.890, 0.410]]
+  },
+  {
+    "code": "双练高考·考点27·第3题",
+    "source": "2025·江苏南京六校联合体调研｜高考基础练P111｜解析P131",
+    "question_type": 1,
+    "title": "用电解法对酸性含氯氨氮废水进行无害化处理的过程如图所示。下列说法正确的是",
+    "items": [
+      ["A", "DSA 电极与外接电源的负极连接"],
+      ["B", "Cl<sup>-</sup> 发生的电极反应为 Cl<sup>-</sup> + H<sub>2</sub>O - 2e<sup>-</sup> === ClO<sup>-</sup> + 2H<sup>+</sup>"],
+      ["C", "降解过程中应该控制条件避免发生反应②"],
+      ["D", "1 mol HO· 和足量 NH<sub>3</sub> 反应，转移的电子数为 2 × 6.02 × 10<sup>23</sup>"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>电解法处理酸性含氯氨氮废水的工作原理<br>DSA 电极上 NH<sub>3</sub> 转化为 N<sub>2</sub>，N 的化合价由 -3 升高为 0，发生氧化反应，故 DSA 电极为电解池的阳极，Ti 电极为阴极。DSA 电极与外接电源的正极相连，A 项错误；DSA 电极上 Cl<sup>-</sup> 转化为 Cl<sub>2</sub>，电极反应式为 2Cl<sup>-</sup> - 2e<sup>-</sup> === Cl<sub>2</sub>↑，B 项错误；反应②中 NH<sub>3</sub> 转化为 NO<sub>3</sub><sup>-</sup>，没有达到氨氮废水无害化处理的目的，所以降解过程中应该控制条件避免发生反应②，C 项正确；HO· 中氧元素为 -1 价，其还原产物中氧元素为 -2 价，故 1 mol HO· 完全反应时转移的电子数为 6.02 × 10<sup>23</sup>，D 项错误。",
+    "crop": ["p272.jpg", [0.542, 0.672, 0.948, 0.808]]
+  },
+  {
+    "code": "双练高考·考点27·第4题",
+    "source": "2024·黑吉辽卷·12｜高考基础练P112｜解析P131",
+    "question_type": 1,
+    "title": "“绿色零碳”氢能前景广阔。为解决传统电解水制“绿氢”阳极电势高、反应速率缓慢的问题，科技工作者设计耦合 HCHO 高效制 H<sub>2</sub> 的方法，部分反应机理和装置如图所示。下列说法错误的是",
+    "items": [
+      ["A", "相同电量下 H<sub>2</sub> 理论产量是传统电解水的 1.5 倍"],
+      ["B", "阴极反应：2H<sub>2</sub>O + 2e<sup>-</sup> === 2OH<sup>-</sup> + H<sub>2</sub>↑"],
+      ["C", "电解时 OH<sup>-</sup> 通过阴离子交换膜向 b 极方向移动"],
+      ["D", "阳极反应：2HCHO - 2e<sup>-</sup> + 4OH<sup>-</sup> === 2HCOO<sup>-</sup> + 2H<sub>2</sub>O + H<sub>2</sub>↑"]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>结合电解原理耦合 HCHO 高效制 H<sub>2</sub><br><b>【信息转换】</b>a 极为阴极，电极反应式为 2H<sub>2</sub>O + 2e<sup>-</sup> === 2OH<sup>-</sup> + H<sub>2</sub>↑；b 极为阳极，电极反应式为 2HCHO - 2e<sup>-</sup> + 4OH<sup>-</sup> === 2HCOO<sup>-</sup> + 2H<sub>2</sub>O + H<sub>2</sub>↑。<br>传统电解水过程中每转移 4 mol e<sup>-</sup> 可制得 2 mol H<sub>2</sub>，耦合 HCHO 高效制 H<sub>2</sub> 过程中每转移 4 mol e<sup>-</sup>，阴、阳极均可产生 2 mol 氢气，则相同电量下 H<sub>2</sub> 理论产量是传统电解水的 2 倍，A 错误；由上述分析可知，阴极的电极反应为 2H<sub>2</sub>O + 2e<sup>-</sup> === 2OH<sup>-</sup> + H<sub>2</sub>↑，B 正确；综合图像中的离子交换膜为阴离子交换膜及电解池中阴离子向阳极移动知，OH<sup>-</sup> 通过交换膜向 b 极区移动，C 正确；由上述分析可知，D 正确。",
+    "crops": [
+      ["p273.jpg", [0.085, 0.142, 0.498, 0.268]],
+      ["p273.jpg", [0.115, 0.298, 0.460, 0.428]]
+    ]
+  },
+  {
+    "code": "双练高考·考点27·第5题",
+    "source": "2025·安徽江淮十校联考｜高考基础练P112｜解析P132",
+    "question_type": 1,
+    "title": "乙醛酸（OHC—COOH）是一种重要的化工中间体。工业上以乙二醛为原料制备乙醛酸的装置如图所示，通电后，阳极产物将乙二醛氧化为乙醛酸。已知乙醛酸的相对分子质量为 74。下列说法正确的是",
+    "items": [
+      ["A", "离子交换膜为阴离子交换膜"],
+      ["B", "b 极与外电源的正极相连"],
+      ["C", "当外电路通过 1 mol e<sup>-</sup> 时，理论上最多可生成乙醛酸的质量为 37 g"],
+      ["D", "此装置中乙二醛被氧化的化学方程式：2OHC—CHO + O<sub>2</sub> → 2OHC—COOH"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>电化学法以乙二醛为原料制备乙醛酸<br><b>【原理分析】</b>通电后，阳极产物将乙二醛氧化为乙醛酸，结合题中装置图，可知阳极生成的 Cl<sub>2</sub> 与乙二醛发生氧化还原反应，生成的 Cl<sup>-</sup> 又在 a 电极放电，b 电极发生还原反应，生成 H<sub>2</sub>，根据电解原理，阳极的电极反应式为 2Cl<sup>-</sup> - 2e<sup>-</sup> === Cl<sub>2</sub>↑，阴极发生还原反应，电极反应式为 2H<sup>+</sup> + 2e<sup>-</sup> === H<sub>2</sub>↑。<br>氢离子从左侧经离子交换膜进入右侧，则离子交换膜为阳离子交换膜，A 项错误；由分析知，b 极为阴极，与电源负极相连，B 项错误；根据得失电子守恒，可得关系式 1 mol OHC—COOH ~ 1 mol Cl<sub>2</sub> ~ 2 mol e<sup>-</sup>，则当外电路通过 1 mol e<sup>-</sup> 时，理论上最多可生成乙醛酸的质量为 (1/2) mol × 74 g·mol<sup>-1</sup> = 37 g，C 项正确；此装置中，氯气将乙二醛氧化为乙醛酸，自身被还原为氯离子，化学方程式为 OHC—CHO + H<sub>2</sub>O + Cl<sub>2</sub> → OHC—COOH + 2HCl，D 项错误。",
+    "crop": ["p273.jpg", [0.095, 0.752, 0.455, 0.925]]
+  },
+  {
+    "code": "双练高考·考点27·第6题",
+    "source": "2024·山东淄博模拟｜高考基础练P112｜解析P132",
+    "question_type": 1,
+    "title": "一种自生酸和碱的电化学回收体系如图所示。PO 表示 H<sub>2</sub>PO<sub>4</sub><sup>-</sup> 等含磷微粒，HAP 为 Ca<sub>10</sub>(PO<sub>4</sub>)<sub>6</sub>(OH)<sub>2</sub>（<i>M</i> = 1 004 g·mol<sup>-1</sup>）。下列说法错误的是",
+    "items": [
+      ["A", "a 膜、c 膜均为阳离子交换膜，b 为阴离子交换膜"],
+      ["B", "物质 X 为 H<sub>2</sub>SO<sub>4</sub>，将其泵入吸收室用于吸收 NH<sub>3</sub>"],
+      ["C", "当电路中通过 0.14 mol 电子，阴极增重 10.04 g"],
+      ["D", "Ⅲ 室可发生反应：6H<sub>2</sub>PO<sub>4</sub><sup>-</sup> + 14OH<sup>-</sup> + 10Ca<sup>2+</sup> === Ca<sub>10</sub>(PO<sub>4</sub>)<sub>6</sub>(OH)<sub>2</sub>↓ + 12H<sub>2</sub>O"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>一种自生酸和碱的电化学回收体系的原理分析<br>Ⅰ 室中 H<sub>2</sub>O → O<sub>2</sub>，发生氧化反应，则左侧电极为阳极，电极反应式为 2H<sub>2</sub>O - 4e<sup>-</sup> === O<sub>2</sub>↑ + 4H<sup>+</sup>；右侧电极为阴极，电极反应式为 2H<sub>2</sub>O + 2e<sup>-</sup> === H<sub>2</sub>↑ + 2OH<sup>-</sup>。电解池中阳离子移向阴极、阴离子移向阳极，则 H<sup>+</sup>、SO<sub>4</sub><sup>2-</sup> 移向 Ⅱ 室，Na<sup>+</sup> 移向 Ⅲ 室，则 a 膜、c 膜均为阳离子交换膜，b 膜为阴离子交换膜，物质 X 为 H<sub>2</sub>SO<sub>4</sub>，将其泵入吸收室可以吸收 NH<sub>3</sub>，A、B 正确；Ⅲ 室中除发生反应 6H<sub>2</sub>PO<sub>4</sub><sup>-</sup> + 14OH<sup>-</sup> + 10Ca<sup>2+</sup> === Ca<sub>10</sub>(PO<sub>4</sub>)<sub>6</sub>(OH)<sub>2</sub>↓ + 12H<sub>2</sub>O（D 正确）外，还发生反应 NH<sub>4</sub><sup>+</sup> + OH<sup>-</sup> === NH<sub>3</sub>↑ + H<sub>2</sub>O；当电路中通过 0.14 mol 电子时，生成 0.14 mol OH<sup>-</sup>，若 0.14 mol OH<sup>-</sup> 全部用于生成 HAP，则生成 0.01 mol HAP，阴极增重 10.04 g，但 OH<sup>-</sup> 还参与生成 NH<sub>3</sub> 的反应，故阴极增重小于 10.04 g，C 错误。",
+    "crop": ["p273.jpg", [0.550, 0.302, 0.945, 0.412]]
+  },
+  {
+    "code": "双练高考·考点27·第7题",
+    "source": "2025·浙江Z20名校联盟联考节选｜高考基础练P112｜解析P132",
+    "question_type": 5,
+    "score": 20,
+    "title": "（2分）NaBH<sub>4</sub> 转化为 NaBO<sub>2</sub> 后，电解 NaBO<sub>2</sub> 溶液又可制得 NaBH<sub>4</sub>，实现物质的循环利用，电解装置如图所示。阴极上的电极反应式是<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>。",
+    "items": [],
+    "correct": "BO<sub>2</sub><sup>-</sup> + 8e<sup>-</sup> + 6H<sub>2</sub>O === BH<sub>4</sub><sup>-</sup> + 8OH<sup>-</sup>（2分）",
+    "analyze": "<b>【命题立意】</b>电解 NaBO<sub>2</sub> 溶液制备 NaBH<sub>4</sub>。<br><b>【解题思路】</b>阴极发生还原反应，BO<sub>2</sub><sup>-</sup> 转化为 BH<sub>4</sub><sup>-</sup>，则电极反应式是 BO<sub>2</sub><sup>-</sup> + 8e<sup>-</sup> + 6H<sub>2</sub>O === BH<sub>4</sub><sup>-</sup> + 8OH<sup>-</sup>。",
+    "crop": ["p273.jpg", [0.530, 0.715, 0.948, 0.902]]
+  },
+  {
+    "code": "双练高考·考点27创新·第1题",
+    "source": "2025·山东济南摸底改编｜高考基础练P113｜解析P132",
+    "question_type": 2,
+    "title": "<b>[新考法·模块融合（电化学+有机+热化学）]</b>（双选）一定电压条件下，NiCo-LDHs 电极材料上 5-羟甲基-2-呋喃甲醛（HMF）可能的物质转化过程如图 1 所示，各物质含量的动态变化如图 2 所示。下列说法正确的是",
+    "items": [
+      ["A", "NiCo-LDHs 电极材料与电源负极相连"],
+      ["B", "转化过程中 NiCo-LDHs 电极附近溶液酸性增强"],
+      ["C", "0 ~ <i>t</i><sub>1</sub> min 时间内电路中共通过 6 mmol e<sup>-</sup>，理论上产生 1 mmol FDCA"],
+      ["D", "HMFCA 转化为 FFCA 是整个转化过程的决速步"]
+    ],
+    "correct": "B,D",
+    "analyze": "<b>【考点】</b>电化学原理分析等<br>由题图 1 可知，HMF 最终转化为 FDCA，HMF 中醛基和羟基均被氧化为羧基，则 NiCo-LDHs 电极材料作阳极，与电源正极相连，A 错误；结合题图 1 知，NiCo-LDHs 电极上发生反应：HMF + 2H<sub>2</sub>O - 6e<sup>-</sup> === FDCA + 6H<sup>+</sup>，有羧酸和 H<sup>+</sup> 生成，故溶液酸性增强，B 正确；由题图 2 可知，0 ~ <i>t</i><sub>1</sub> min 时间内，HMF 并未完全转化为 FDCA，因此电路中通过 6 mmol e<sup>-</sup> 时，产生 FDCA 的物质的量小于 1 mmol，C 错误；由题图 2 可知，反应过程中 HMFCA 的物质的量高于 FFCA 的物质的量，则 HMF 生成 HMFCA 的速率大于 HMFCA 生成 FFCA 的速率，即活化能：HMF 转化成 HMFCA &lt; HMFCA 转化成 FFCA，由 FFCA 的物质的量始终接近 0 可知，生成的 FFCA 能迅速转化为 FDCA，则活化能：HMFCA 转化成 FFCA &gt; FFCA 转化成 FDCA，该过程中 HMFCA 转化为 FFCA 的活化能最大，反应速率最慢，是整个转化过程的决速步，D 正确。",
+    "crops": [
+      ["p274.jpg", [0.068, 0.238, 0.485, 0.355]],
+      ["p274.jpg", [0.150, 0.365, 0.382, 0.520]]
+    ]
+  },
+  {
+    "code": "双练高考·考点27创新·第2题",
+    "source": "2024·福建福州质检｜高考基础练P113｜解析P132",
+    "question_type": 5,
+    "score": 150,
+    "title": "<b>[新角度·探究榕树叶表面镀铜的工艺]</b>（15分）树叶上镀铜可以长久保存，且具有一定艺术性和鉴赏价值。某兴趣小组探究榕树叶表面镀铜的工艺。<br>资料：酸性条件下，2Cu<sup>+</sup> ⇌ Cu<sup>2+</sup> + Cu　<i>K</i> ≈ 10<sup>6</sup>。<br>（1）由废铜屑制备酸性硫酸铜溶液。取一定量的废铜屑置于<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>（填仪器名称）中焙烧，再用稍过量的稀硫酸溶解冷却后的粉末，得到酸性硫酸铜溶液。<br>（2）除蜡。除去榕树叶表面酯类蜡质层的方法是<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>。<br>（3）敏化。洗净后的树叶用新制的 1% SnCl<sub>2</sub> 溶液浸泡敏化 30 s。久置的 SnCl<sub>2</sub> 溶液易变质，若变质过程中只生成 SnCl<sub>4</sub> 和 Sn(OH)Cl 沉淀，其化学方程式为<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>。<br>（4）活化。将敏化后的树叶洗净，放入银氨溶液与甲醛的混合溶液中，控制温度在 40 ℃ 左右浸泡 5 min。<br>①配制银氨溶液（如图）：将<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>（填试剂）滴入溶液 A 中，直到出现<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>现象时停止滴加。<br>②控制温度在 40 ℃ 应采用的加热方式为<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>；实验后，容器壁上的银镜可用<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>（填试剂）的稀溶液除去。<br>（5）电镀。将活化后的树叶放入酸性硫酸铜溶液中进行电镀。电镀时，铜阳极的反应历程如下：<br>a. Cu - e<sup>-</sup> === Cu<sup>+</sup>；b. Cu<sup>+</sup> - e<sup>-</sup> === Cu<sup>2+</sup>。<br>①纯铜作阳极时，电镀时会产生阳极泥（铜粉），说明铜阳极反应的决速步骤是<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>（填“a”或“b”）。<br>②电镀时，通过搅拌等方式向酸性硫酸铜溶液中鼓入空气，能减少阳极泥的产生，其原因是<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>。<br>③Cu 的密度为 9.0 g·cm<sup>-3</sup>，电镀过程的电化当量为 72 g·A<sup>-1</sup>·min<sup>-1</sup>。若流经树叶表面的电流密度为 0.001 0 A·cm<sup>-2</sup> 且阴极没有副反应，则形成 0.050 cm 厚度铜镀层需要<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>min。（铜的电化当量是一个常数，指单位电量所析出铜的质量大小，其中电量 = 电流 × 时间；电流密度是指单位面积所通过的电流大小）",
+    "items": [],
+    "correct": "（1）坩埚（1分）<br>（2）热碱溶液浸泡，水洗（2分）<br>（3）6SnCl<sub>2</sub> + O<sub>2</sub> + 2H<sub>2</sub>O === 4Sn(OH)Cl↓ + 2SnCl<sub>4</sub>（2分）<br>（4）①氨水（1分）　沉淀恰好消失（1分）　②水浴加热（1分）　硝酸（1分）<br>（5）①b（2分）　②Cu<sup>+</sup> 能被 O<sub>2</sub> 氧化（2分）　③6.25（2分）",
+    "analyze": "<b>【命题立意】</b>榕树叶表面镀铜的工艺探究。<br><b>【解题思路】</b>（1）焙烧物质应在坩埚中进行。<br>（2）酯在碱性条件下水解生成可溶于水的物质，故用热碱溶液浸泡，再水洗可除去榕树叶表面的酯类蜡质层。<br>（3）由题给条件知，SnCl<sub>2</sub> 变质得到 Sn(OH)Cl 和 SnCl<sub>4</sub>，Sn 的化合价升高，发生氧化反应，说明有氧气参加反应，再结合质量守恒，可知参加反应的还有水，结合得失电子守恒进行配平可得化学方程式为 6SnCl<sub>2</sub> + O<sub>2</sub> + 2H<sub>2</sub>O === 4Sn(OH)Cl↓ + 2SnCl<sub>4</sub>。<br>（4）①配制银氨溶液的操作为将氨水滴加到硝酸银溶液中，直到析出的沉淀恰好溶解（制得澄清的银氨溶液）。②银与稀硝酸反应生成可溶于水的硝酸银，故容器壁上的银镜可用稀硝酸除去。<br>（5）①电镀时会产生阳极泥（铜粉），说明存在反应 2Cu<sup>+</sup> ⇌ Cu<sup>2+</sup> + Cu，即电解液中存在 Cu<sup>+</sup>，所以 Cu<sup>+</sup> 的生成速率比消耗速率更快，则反应 b 为决速步骤。②向酸性硫酸铜溶液中鼓入空气，Cu<sup>+</sup> 能被 O<sub>2</sub> 氧化成 Cu<sup>2+</sup>，能减少阳极泥的生成。③设形成 0.050 cm 厚度铜镀层需要的时间为 <i>t</i> min，通过的电流为 <i>x</i> A，则 [72 g·A<sup>-1</sup>·min<sup>-1</sup> × <i>x</i> A × <i>t</i> min] / [(<i>x</i> A / 0.001 0 A·cm<sup>-2</sup>) × 0.050 cm] = 9.0 g·cm<sup>-3</sup>，解得 <i>t</i> = 6.25。",
+    "crop": ["p274.jpg", [0.822, 0.308, 0.945, 0.398]]
+  },
+  {
+    "code": "双练高考·考点28·第1题",
+    "source": "2025·广东佛山摸底｜高考基础练P114｜解析P132",
+    "question_type": 1,
+    "title": "合理的防腐蚀措施对延长跨海大桥使用年限，提高安全性和降低维修成本至关重要。下列措施不正确的是",
+    "items": [
+      ["A", "涂覆新型聚氨酯系列防腐涂料，能够有效防止大气、海水和阳光对大桥部件的侵蚀"],
+      ["B", "采用热浸镀锌对钢材进行防腐蚀处理，以起到永久防护效果"],
+      ["C", "水下钢段可以连接外加电源的负极"],
+      ["D", "桥梁浪溅区应选择耐腐蚀合金钢"]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>防腐蚀措施<br>涂覆新型聚氨酯系列防腐涂料，能够隔绝空气、水等，具有防腐作用，A 项正确；热浸镀锌对钢材进行防腐蚀处理，破损后，形成锌铁原电池，加快锌的腐蚀，热浸镀锌不能起到永久防护效果，B 项错误；将保护的材料接在电源的负极，作阴极，起到防腐作用，C 项正确；耐腐蚀合金钢改良了钢材的结构，具有防腐作用，D 项正确。"
+  },
+  {
+    "code": "双练高考·考点28·第2题",
+    "source": "2024·浙江卷1月·13｜高考基础练P114｜解析P133",
+    "question_type": 1,
+    "title": "破损的镀锌铁皮在氨水中发生电化学腐蚀，生成 [Zn(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup> 和 H<sub>2</sub>，下列说法不正确的是",
+    "items": [
+      ["A", "氨水浓度越大，腐蚀趋势越大"],
+      ["B", "随着腐蚀的进行，溶液的 pH 变大"],
+      ["C", "铁电极上发生的电极反应式为：2NH<sub>3</sub> + 2e<sup>-</sup> === H<sub>2</sub>↑ + 2NH<sub>2</sub><sup>-</sup>"],
+      ["D", "每生成标准状况下 224 mL H<sub>2</sub>，消耗 0.010 mol Zn"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>破损的镀锌铁皮在氨水中发生的电化学腐蚀<br>Zn 比 Fe 活泼，在氨水中二者可形成原电池，电化学腐蚀的总反应方程式为 Zn + 4NH<sub>3</sub>·H<sub>2</sub>O === [Zn(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup> + H<sub>2</sub>↑ + 2H<sub>2</sub>O + 2OH<sup>-</sup>，氨水浓度越大，生成 [Zn(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup> 的速率越快，腐蚀趋势越大，A 项正确；总反应方程式中有 OH<sup>-</sup> 生成，故溶液 pH 变大，B 项正确；Zn 生成 [Zn(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup>，发生氧化反应，作负极，则 Fe 作正极，正极上水解离出来的 H<sup>+</sup> 得电子生成氢气，结合电解液为氨水知 Fe 电极上发生的电极反应式为 2H<sub>2</sub>O + 2e<sup>-</sup> === H<sub>2</sub>↑ + 2OH<sup>-</sup>，C 项错误；根据总反应方程式，可得关系式：H<sub>2</sub> ~ Zn，故每生成标准状况下 224 mL（0.010 mol）H<sub>2</sub>，消耗 0.010 mol Zn，D 项正确。"
+  },
+  {
+    "code": "双练高考·考点28·第3题",
+    "source": "2022·上海卷·18｜高考基础练P114｜解析P133",
+    "question_type": 1,
+    "title": "浓硫酸贮存罐的钝化金属保护法示意图如图，其原理是利用可钝化的金属与直流电源相连，控制合适的电压，使金属贮存罐表面形成致密的钝化膜，以有效减缓金属腐蚀。下列选项错误的是",
+    "items": [
+      ["A", "金属贮存罐可用钢制材料"],
+      ["B", "电子沿导线流入辅助电极"],
+      ["C", "贮存浓硫酸的金属罐与电源负极相连"],
+      ["D", "电压高到一定程度有可能会加剧腐蚀"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>浓硫酸贮存罐的钝化金属保护法<br><b>【原理分析】</b>金属表面生成致密的氧化膜，则金属作阳极，辅助电极作阴极。<br>钢的主要成分是铁，铁遇冷的浓硫酸发生钝化，因此金属贮存罐可用钢制材料，A 正确；贮存浓硫酸的金属罐为阳极，连接电源正极，辅助电极是阴极，电子沿导线流向辅助电极，B 正确，C 错误；电压过高时，有可能会加剧腐蚀，D 正确。",
+    "crop": ["p275.jpg", [0.145, 0.685, 0.435, 0.782]]
+  },
+  {
+    "code": "双练高考·考点28·第4题",
+    "source": "2025·内蒙古部分学校联考｜高考基础练P114｜解析P133",
+    "question_type": 1,
+    "title": "某学习小组利用如图装置探究金属电化学腐蚀与防护的原理，下列说法正确的是",
+    "items": [
+      ["A", "若 b 极为正极，K 连接 A 时，铁棒防腐的方法称为牺牲阳极法"],
+      ["B", "相同条件下，若 X 溶液为食盐水，K 分别连接 B、C 时前者铁棒的腐蚀速率更慢"],
+      ["C", "若 X 溶液为模拟海水，K 未闭合时铁棒上 E 点表面铁锈最多"],
+      ["D", "若在 X 溶液中预先加入适量的 K<sub>4</sub>[Fe(CN)<sub>6</sub>] 溶液，可有效增强铁棒腐蚀或防腐的观察效果"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>探究金属电化学腐蚀与防护的原理<br><b>【解题指导】</b>K 连接 A 时，可形成外加电流法，被保护的 Fe 应作为阴极；K 连接 B 时，Fe 作负极，被腐蚀；K 连接 C 时，形成牺牲阳极法，Fe 作正极。<br>若 b 极为正极，K 连接 A 时，铁棒成为电解池的阳极，加速腐蚀速率；且牺牲阳极法原理为原电池，无外加电源，A 项错误；K 连接 B 时，Fe 作为负极，被腐蚀，K 连接 C 时，Fe 作正极，被保护，所以后者铁棒的腐蚀速率更慢，B 项错误；E 点（界面处）氧气浓度较大，生成的 OH<sup>-</sup> 浓度最大，而 Fe(OH)<sub>2</sub> 经氧化才形成铁锈，所以 E 点铁锈最多，C 项正确；Fe<sup>2+</sup> 与 K<sub>3</sub>[Fe(CN)<sub>6</sub>] 溶液反应产生蓝色沉淀，通过观察沉淀量的多少可判断铁棒腐蚀或防腐的效果，应加 K<sub>3</sub>[Fe(CN)<sub>6</sub>] 溶液，不是 K<sub>4</sub>[Fe(CN)<sub>6</sub>] 溶液，D 项错误。",
+    "crop": ["p275.jpg", [0.580, 0.122, 0.915, 0.312]]
+  },
+  {
+    "code": "双练高考·考点28·第5题",
+    "source": "2024·广东六校联考｜高考基础练P114-P115｜解析P133",
+    "question_type": 5,
+    "score": 140,
+    "title": "（14分）Ⅰ. 某化学兴趣小组的同学学习了金属的电化学腐蚀，对教材叙述（钢铁在酸性环境中发生析氢腐蚀；钢铁表面吸附的水膜酸性很弱或呈中性，但溶有一定量 O<sub>2</sub> 时钢铁发生吸氧腐蚀；钢铁等金属的腐蚀主要为吸氧腐蚀）产生疑问，决定用数字化实验模拟探究钢铁在酸性环境下的腐蚀情况。<br>（1）用图 1 所示装置进行实验：打开<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>（填仪器 a 的名称）的活塞，加入 1 mL 溶液，测得烧瓶内压强随时间的变化曲线如图 2 所示。同学甲得出结论：酸性条件下，钢铁发生析氢腐蚀。<br>（2）同学乙认为同学甲的结论不科学，烧瓶内压强变大还可能是因为<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>，提出改进措施：<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>。改进后，再次实验，证明同学甲、乙的猜想均正确，请在图 2 绘制出改进后的曲线。<br>（3）同学丙认为同学甲、乙的实验不具有代表性，建议用不同浓度的酸溶液进行实验。在改进后的装置中分别用 pH = 4、pH = 6 的硫酸溶液进行实验，测定烧瓶内压强随时间变化情况，结果如图 3 所示。同学丙得出：酸性较弱时，钢铁会发生吸氧腐蚀，其依据是<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>。<br>（4）对于图 3 中 pH = 4 时，钢铁是否发生了腐蚀？同学们意见不统一，经讨论，他们把压强传感器换成氧气传感器，得出不同 pH 时装置中 O<sub>2</sub> 浓度随时间的变化曲线如图 4 所示。结合实验分析：pH = 4 时，烧瓶内压强几乎不随时间改变的原因是<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>。<br>该小组同学得出结论：教材表述科学严谨。<br>Ⅱ. 拓展研究<br>（5）侯保荣院士专门研究海洋钢架结构桥梁腐蚀，他发现腐蚀最严重的是浪花飞溅区（海洋环境分区如图 5 所示），其原因是<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>。<br>（6）科学家还发现在 O<sub>2</sub> 浓度很小的海底也有厌氧微生物（如硫酸盐还原菌 SRB）对钢制部件的腐蚀，其原理如图 6 所示，已知溶液中的 S<sup>2-</sup> 完全转化为 FeS，请写出该铁合金腐蚀的总反应的离子方程式：<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>。",
+    "items": [],
+    "correct": "（1）恒压滴液漏斗（1分）<br>（2）反应放热，温度升高使烧瓶内压强变大（1分）　在恒温装置中进行实验（2分）　绘图见解析附图（2分）<br>（3）pH = 6 时，烧瓶内压强减小（2分）<br>（4）钢铁发生析氢腐蚀产生 H<sub>2</sub> 的体积与吸氧腐蚀消耗 O<sub>2</sub> 的体积相当（2分）<br>（5）在浪花飞溅区，海水不断破坏桥梁表面的腐蚀产物和保护涂层，使铁不断与氧气和水接触反应，所以浪花飞溅区腐蚀最严重（2分）<br>（6）4Fe + 4H<sub>2</sub>O + SO<sub>4</sub><sup>2-</sup> ===（SRB） 3Fe(OH)<sub>2</sub> + FeS + 2OH<sup>-</sup>（2分）",
+    "analyze": "<b>【命题立意】</b>探究钢铁在酸性环境下的腐蚀情况。<br><b>【解题思路】</b>（1）题图 1 所示仪器 a 的名称为恒压滴液漏斗。<br>（2）铁与稀硫酸的反应放热，则烧瓶内压强变大的原因除了生成气体外，还可能是反应放热，温度升高使烧瓶内压强变大。为避免温度改变对实验的影响，可以在恒温装置中进行实验。如果同学甲、乙的猜想均正确，即酸性条件下，钢铁发生析氢腐蚀，且烧瓶内压强的增大除了受生成气体的影响外，还受温度升高的影响，则改进后，再次实验，烧瓶内压强仍随反应的进行逐渐增大，但小于改进前烧瓶内的压强，得到改进后烧瓶内压强随时间的变化曲线如图所示（见附图）。<br>（3）在改进后的装置中分别用 pH = 4、pH = 6 的硫酸溶液进行实验，测定烧瓶内压强随时间变化情况，所得结果如题图 3，pH = 6 时，随着反应的进行，烧瓶内压强减小，即反应消耗气体，则酸性较弱时，钢铁会发生吸氧腐蚀。<br>（4）结合题图 3、图 4 可知，pH = 4 时，O<sub>2</sub> 浓度随时间的延长而减小，但是测得烧瓶内压强基本保持不变，因此可知钢铁发生析氢腐蚀产生 H<sub>2</sub> 的体积与吸氧腐蚀消耗 O<sub>2</sub> 的体积相当。<br>（5）浪花飞溅区的桥梁结构与海水和空气同时接触，铁不断与氧气和水接触反应，所以浪花飞溅区腐蚀最严重。<br>（6）观察题图 6 可知，该铁合金腐蚀过程的反应物有 Fe、H<sub>2</sub>O、SO<sub>4</sub><sup>2-</sup>，产物有 Fe(OH)<sub>2</sub>、FeS，且溶液中的 S<sup>2-</sup> 完全转化为 FeS，则根据电荷守恒可知，产物还有 OH<sup>-</sup>，可写出该铁合金腐蚀的总反应的离子方程式：4Fe + 4H<sub>2</sub>O + SO<sub>4</sub><sup>2-</sup> ===（SRB） 3Fe(OH)<sub>2</sub> + FeS + 2OH<sup>-</sup>。",
+    "crops": [
+      ["p275.jpg", [0.532, 0.758, 0.955, 0.882]],
+      ["p276.jpg", [0.065, 0.378, 0.960, 0.520]]
+    ],
+    "analyze_crops": [
+      ["p456.jpg", [0.085, 0.832, 0.345, 0.962]]
+    ]
+  }
+]

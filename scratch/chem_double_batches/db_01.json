@@ -1,0 +1,351 @@
+[
+  {
+    "code": "双练教材·知识点1·第1题",
+    "source": "2024·黑吉辽卷·1｜教材基础练P001｜解析P001",
+    "question_type": 1,
+    "title": "文物见证历史，化学创造文明。东北三省出土的下列文物据其主要成分不能与其他三项归为一类的是",
+    "items": [
+      ["A", "金代六曲葵花鎏金银盏"],
+      ["B", "北燕鸭形玻璃注"],
+      ["C", "汉代白玉耳杯"],
+      ["D", "新石器时代彩绘几何纹双腹陶罐"]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>文物主要成分的分类<br>金代六曲葵花鎏金银盏的主要成分为银，银属于金属，北燕鸭形玻璃注、汉代白玉耳杯及新石器时代彩绘几何纹双腹陶罐的主要成分都是硅酸盐，故 A 符合题意。"
+  },
+  {
+    "code": "双练教材·知识点1·第2题",
+    "source": "2024·新课标卷·7｜教材基础练P001｜解析P001",
+    "question_type": 1,
+    "title": "文房四宝是中华传统文化的瑰宝。下列有关叙述错误的是",
+    "items": [
+      ["A", "羊毛可用于制毛笔，主要成分为蛋白质"],
+      ["B", "松木可用于制墨，墨的主要成分是单质碳"],
+      ["C", "竹子可用于造纸，纸的主要成分是纤维素"],
+      ["D", "大理石可用于制砚台，主要成分为硅酸盐"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>以文房四宝为素材考查物质的主要成分<br>大理石可用于制砚台，大理石的主要成分是 CaCO<sub>3</sub>，不属于硅酸盐，D 项错误。"
+  },
+  {
+    "code": "双练教材·知识点1·第3题",
+    "source": "2024·广东卷·3｜教材基础练P001｜解析P001",
+    "question_type": 1,
+    "title": "嘀嗒嘀嗒，时间都去哪儿了！计时器的发展史铭刻着化学的贡献。下列说法不正确的是",
+    "items": [
+      ["A", "制作日晷圆盘的石材，属于无机非金属材料"],
+      ["B", "机械表中由钼钴镍铬等元素组成的发条，其材质属于合金"],
+      ["C", "基于石英晶体振荡特性计时的石英表，其中石英的成分为 SiC"],
+      ["D", "目前“北京时间”授时以铯原子钟为基准，<sup>135</sup><sub>55</sub>Cs 的质子数为 55"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>以计时器为素材考查物质的组成与分类<br>石材属于无机非金属材料，A 项正确；由钼钴镍铬等元素组成的发条，其材质属于合金，B 项正确；石英的主要成分为 SiO<sub>2</sub>，C 项错误；<sup>135</sup><sub>55</sub>Cs 的质子数为 55，D 项正确。"
+  },
+  {
+    "code": "双练教材·知识点1·第4题",
+    "source": "教材基础练P001｜解析P001",
+    "question_type": 1,
+    "title": "分类法是认识物质世界、学习化学的重要方法之一。下列分类中正确的是<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>选项</th><th>类别</th><th>物质</th></tr><tr><td>A</td><td>金属材料</td><td>生铁、不锈钢、玻璃钢</td></tr><tr><td>B</td><td>同素异形体</td><td>金刚石、石墨、二氧化碳</td></tr><tr><td>C</td><td>混合物</td><td>空气、石油、冰水共存物</td></tr><tr><td>D</td><td>氧化物</td><td>过氧化钠、一氧化碳、三氧化硫</td></tr></table>",
+    "items": [
+      ["A", "金属材料：生铁、不锈钢、玻璃钢"],
+      ["B", "同素异形体：金刚石、石墨、二氧化碳"],
+      ["C", "混合物：空气、石油、冰水共存物"],
+      ["D", "氧化物：过氧化钠、一氧化碳、三氧化硫"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>物质的分类<br>玻璃钢属于复合材料，不属于金属材料，A 项错误；金刚石、石墨是碳元素的不同单质，互为同素异形体，CO<sub>2</sub> 是氧化物，B 项错误；冰水共存物中只含有水一种物质，属于纯净物，C 项错误；氧化物的组成中只含两种元素，其中一种一定为氧元素，D 项正确。"
+  },
+  {
+    "code": "双练教材·知识点2·第1题",
+    "source": "教材基础练P002｜解析P001",
+    "question_type": 1,
+    "title": "下列变化中，属于物理变化的是",
+    "items": [
+      ["A", "氯气液化"],
+      ["B", "石油裂化"],
+      ["C", "金属钝化"],
+      ["D", "蔗糖炭化"]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>判断物质变化的类型<br>没有新物质生成的变化属于物理变化。氯气液化的过程中没有新物质生成，属于物理变化，A 项正确；石油裂化是指在一定条件下，将相对分子质量较大、沸点较高的烃断裂为相对分子质量较小、沸点较低的烃的过程，该过程中有新物质生成，属于化学变化，B 项错误；金属钝化一般是指金属表面被氧化生成一层致密的氧化膜，该过程中有新物质生成，属于化学变化，C 项错误；蔗糖炭化的过程中有新物质生成，如浓硫酸能将蔗糖中的氢元素和氧元素按水的组成比脱去，使蔗糖炭化，该过程属于化学变化，D 项错误。"
+  },
+  {
+    "code": "双练教材·知识点2·第2题",
+    "source": "2024·山东卷·5｜教材基础练P002｜解析P001",
+    "question_type": 1,
+    "title": "物质性质决定用途，下列两者对应关系错误的是",
+    "items": [
+      ["A", "石灰乳除去废气中二氧化硫，体现了 Ca(OH)<sub>2</sub> 的碱性"],
+      ["B", "氯化铁溶液腐蚀铜电路板，体现了 Fe<sup>3+</sup> 的氧化性"],
+      ["C", "制作豆腐时添加石膏，体现了 CaSO<sub>4</sub> 的难溶性"],
+      ["D", "用氨水配制银氨溶液，体现了 NH<sub>3</sub> 的配位性"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>物质的性质与用途<br>制作豆腐时添加石膏（CaSO<sub>4</sub>），利用的是电解质能使胶体聚沉的性质，C 错误。<br><b>【拓展设问】</b>判正误：制作食品时添加少许维生素 C，体现了维生素 C 的还原性。（√）<br>解析：食品中加少量维生素 C，是因为维生素 C 具有还原性，能防止食品氧化变质。"
+  },
+  {
+    "code": "双练教材·知识点2·第3题",
+    "source": "2024·黑吉辽卷·5｜教材基础练P002｜解析P001",
+    "question_type": 1,
+    "title": "家务劳动中蕴含着丰富的化学知识。下列相关解释错误的是",
+    "items": [
+      ["A", "用过氧碳酸钠漂白衣物：Na<sub>2</sub>CO<sub>4</sub> 具有较强氧化性"],
+      ["B", "酿米酒需晾凉米饭后加酒曲：乙醇受热易挥发"],
+      ["C", "用柠檬酸去除水垢：柠檬酸酸性强于碳酸"],
+      ["D", "用碱液清洗厨房油污：油脂可碱性水解"]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>以家务劳动为素材考查物质的性质与应用<br>过碳酸钠结构中的过氧键有较强的氧化性，可以漂白衣物，A 正确；酒曲中含有酵母菌，高温可使酵母菌失活，故酿米酒需晾凉米饭后加酒曲，B 错误；水垢的主要成分为碳酸钙，柠檬酸可以去除水垢说明柠檬酸的酸性比碳酸的强，C 正确；油脂在碱性条件下水解生成易溶于水的甘油和高级脂肪酸盐，故可以用碱液清洗厨房油污，D 正确。<br><b>【拓展设问】</b>判正误：厨师炒菜添加少许味精：谷氨酸钠是增味剂。（√）<br>解析：味精为调味剂，其主要成分是谷氨酸钠。"
+  },
+  {
+    "code": "双练教材·知识点2·第4题",
+    "source": "2024·安徽卷·4｜教材基础练P002｜解析P001",
+    "question_type": 1,
+    "title": "下列选项中的物质能按图示路径在自然界中转化，且甲和水可以直接生成乙的是<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>选项</th><th>甲</th><th>乙</th><th>丙</th></tr><tr><td>A</td><td>Cl<sub>2</sub></td><td>NaClO</td><td>NaCl</td></tr><tr><td>B</td><td>SO<sub>2</sub></td><td>H<sub>2</sub>SO<sub>4</sub></td><td>CaSO<sub>4</sub></td></tr><tr><td>C</td><td>Fe<sub>2</sub>O<sub>3</sub></td><td>Fe(OH)<sub>3</sub></td><td>FeCl<sub>3</sub></td></tr><tr><td>D</td><td>CO<sub>2</sub></td><td>H<sub>2</sub>CO<sub>3</sub></td><td>Ca(HCO<sub>3</sub>)<sub>2</sub></td></tr></table>",
+    "crop": ["p011.jpg", [0.822, 0.59, 0.96, 0.71]],
+    "items": [
+      ["A", "甲：Cl<sub>2</sub>；乙：NaClO；丙：NaCl"],
+      ["B", "甲：SO<sub>2</sub>；乙：H<sub>2</sub>SO<sub>4</sub>；丙：CaSO<sub>4</sub>"],
+      ["C", "甲：Fe<sub>2</sub>O<sub>3</sub>；乙：Fe(OH)<sub>3</sub>；丙：FeCl<sub>3</sub>"],
+      ["D", "甲：CO<sub>2</sub>；乙：H<sub>2</sub>CO<sub>3</sub>；丙：Ca(HCO<sub>3</sub>)<sub>2</sub>"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>物质的转化<br>氯气和水反应生成 HCl 和 HClO，不能直接生成 NaClO，A 项错误；SO<sub>2</sub> 和水反应生成 H<sub>2</sub>SO<sub>3</sub>，不能直接生成 H<sub>2</sub>SO<sub>4</sub>，B 项错误；Fe<sub>2</sub>O<sub>3</sub> 难溶于水，不与水反应，不能直接生成 Fe(OH)<sub>3</sub>，C 项错误；CO<sub>2</sub> 和 H<sub>2</sub>O 反应生成 H<sub>2</sub>CO<sub>3</sub>，H<sub>2</sub>CO<sub>3</sub> 和少量 Ca(OH)<sub>2</sub> 反应生成 Ca(HCO<sub>3</sub>)<sub>2</sub>，Ca(HCO<sub>3</sub>)<sub>2</sub> 受热分解生成 CaCO<sub>3</sub>、H<sub>2</sub>O、CO<sub>2</sub>，D 项正确。"
+  },
+  {
+    "code": "双练教材·知识点2·第5题",
+    "source": "2024·江苏卷·10｜教材基础练P002｜解析P001",
+    "question_type": 1,
+    "title": "在给定条件下，下列制备过程涉及的物质转化均可实现的是",
+    "items": [
+      ["A", "HCl 制备：NaCl 溶液 —(电解)→ H<sub>2</sub> 和 Cl<sub>2</sub> —(点燃)→ HCl"],
+      ["B", "金属 Mg 制备：Mg(OH)<sub>2</sub> —(盐酸)→ MgCl<sub>2</sub> 溶液 —(电解)→ Mg"],
+      ["C", "纯碱工业：NaCl 溶液 —(CO<sub>2</sub>)→ NaHCO<sub>3</sub> —(Δ)→ Na<sub>2</sub>CO<sub>3</sub>"],
+      ["D", "硫酸工业：FeS<sub>2</sub> —(O<sub>2</sub>, 高温)→ SO<sub>2</sub> —(H<sub>2</sub>O)→ H<sub>2</sub>SO<sub>4</sub>"]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>制备过程中物质的转化<br>电解 NaCl 溶液可得到 NaOH、H<sub>2</sub> 和 Cl<sub>2</sub>，H<sub>2</sub> 在 Cl<sub>2</sub> 中燃烧可生成 HCl，A 正确；电解 MgCl<sub>2</sub> 溶液得到 Mg(OH)<sub>2</sub>，B 错误；H<sub>2</sub>CO<sub>3</sub> 的酸性比 HCl 弱，故 NaCl 溶液中通入 CO<sub>2</sub> 不能得到 NaHCO<sub>3</sub>，C 错误；SO<sub>2</sub> 与 H<sub>2</sub>O 反应生成 H<sub>2</sub>SO<sub>3</sub>，D 错误。"
+  },
+  {
+    "code": "双练教材·知识点3·第1题",
+    "source": "教材基础练P003｜解析P001",
+    "question_type": 1,
+    "title": "下列叙述与胶体性质无关的是",
+    "items": [
+      ["A", "放电影时，放映机到银幕间形成光柱"],
+      ["B", "使用明矾对水进行净化"],
+      ["C", "鸡蛋清溶液中滴加 CuSO<sub>4</sub> 溶液产生沉淀"],
+      ["D", "向豆浆中加入盐卤制作豆腐"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>胶体的性质及应用<br>放电影时，放映机射到银幕上的光柱的形成是因为放映室中的胶体粒子对光散射，该现象属于丁达尔效应，与胶体性质有关，A 项不符合题意；明矾溶于水后电离出的 Al<sup>3+</sup> 与水作用，生成的 Al(OH)<sub>3</sub> 胶体具有吸附性，可以吸附水中的小颗粒，对水进行净化，与胶体性质有关，B 项不符合题意；鸡蛋清溶液中滴加 CuSO<sub>4</sub> 溶液产生沉淀是因为蛋白质的变性，与胶体性质无关，C 项符合题意；豆浆是胶体，盐卤是电解质溶液，胶体遇电解质溶液能发生聚沉形成豆腐，与胶体性质有关，D 项不符合题意。"
+  },
+  {
+    "code": "双练教材·知识点3·第2题",
+    "source": "教材基础练P003｜解析P001",
+    "question_type": 1,
+    "title": "下列有关胶体和溶液的叙述正确的是",
+    "items": [
+      ["A", "直径为 20 nm 的纳米碳酸钙属于胶体"],
+      ["B", "用可溶性的铁盐处理水中的悬浮物"],
+      ["C", "蔗糖溶液、蛋白质溶液属于溶液，烟、雾属于胶体"],
+      ["D", "向沸水中滴加适量饱和 FeCl<sub>3</sub> 溶液，形成带电的胶体，导电能力增强"]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>与胶体和溶液有关的叙述<br>纳米碳酸钙是分散质，不是分散系，A 项错误；可溶性的铁盐可以形成胶体，能吸附水中的悬浮物，B 项正确；蛋白质溶液属于胶体，C 项错误；胶体不带电，D 项错误。"
+  },
+  {
+    "code": "双练教材·知识点3·第3题",
+    "source": "教材基础练P003｜解析P001",
+    "question_type": 1,
+    "title": "某化学兴趣小组同学进行了如图所示的实验。下列说法错误的是",
+    "crop": ["p012.jpg", [0.06, 0.845, 0.495, 0.955]],
+    "items": [
+      ["A", "X、Z 烧杯中分散质粒子相同"],
+      ["B", "可采用过滤的方法分离 Z 中的固体与液体"],
+      ["C", "Y 中反应的离子方程式为 3CaCO<sub>3</sub> + 2Fe<sup>3+</sup> + 3H<sub>2</sub>O == 2Fe(OH)<sub>3</sub>(胶体) + 3CO<sub>2</sub>↑ + 3Ca<sup>2+</sup>"],
+      ["D", "Z 中分散系能产生丁达尔效应"]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>Fe(OH)<sub>3</sub> 胶体的制备等<br>X 烧杯中是 FeCl<sub>3</sub> 溶液，分散质粒子是 Fe<sup>3+</sup> 和 Cl<sup>-</sup>，Z 烧杯中主要是 Fe(OH)<sub>3</sub> 胶体，分散质粒子是 Fe(OH)<sub>3</sub> 胶粒，A 项错误；胶体可透过滤纸而固体不能透过滤纸，B 项正确；Fe<sup>3+</sup> 水解使 FeCl<sub>3</sub> 溶液呈酸性，加入的石灰石促进 Fe<sup>3+</sup> 水解生成 Fe(OH)<sub>3</sub> 胶体，并放出 CO<sub>2</sub>，C 项正确；Z 中的 Fe(OH)<sub>3</sub> 胶体能产生丁达尔效应，D 项正确。"
+  },
+  {
+    "code": "双练教材·知识点3·第4题",
+    "source": "教材基础练P003｜解析P001",
+    "question_type": 1,
+    "title": "含有 0.01 mol FeCl<sub>3</sub> 的氯化铁饱和溶液因久置变得浑浊，使所得分散系从如图所示装置的 A 区流向 B 区，其中 C 区是不断更换的蒸馏水。已知 <i>N</i><sub>A</sub> 为阿伏加德罗常数的值。下列说法错误的是",
+    "crop": ["p012.jpg", [0.795, 0.54, 0.96, 0.70]],
+    "items": [
+      ["A", "实验室制备 Fe(OH)<sub>3</sub> 胶体的反应为 FeCl<sub>3</sub> + 3H<sub>2</sub>O ==(Δ) Fe(OH)<sub>3</sub>(胶体) + 3HCl"],
+      ["B", "滤纸上残留的红褐色物质为 Fe(OH)<sub>3</sub> 固体颗粒"],
+      ["C", "在 B 区的深红褐色分散系为 Fe(OH)<sub>3</sub> 胶体"],
+      ["D", "进入 C 区的 H<sup>+</sup> 的数目为 0.03<i>N</i><sub>A</sub>"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>分散系等<br>饱和 FeCl<sub>3</sub> 溶液在沸水中水解可以制备胶体，化学方程式为 FeCl<sub>3</sub> + 3H<sub>2</sub>O ==(Δ) Fe(OH)<sub>3</sub>(胶体) + 3HCl，A 项正确；滤纸上层的分散系中悬浮颗粒直径通常大于 10<sup>-7</sup> m，不能透过滤纸，因此滤纸上的红褐色物质为 Fe(OH)<sub>3</sub> 固体颗粒，B 项正确；胶体分散质粒子的直径在 10<sup>-9</sup> ~ 10<sup>-7</sup> m 之间，可以透过滤纸，但不能透过半透膜，因此在滤纸和半透膜之间的 B 区分散系为 Fe(OH)<sub>3</sub> 胶体，C 项正确；若 Fe<sup>3+</sup> 完全水解，Cl<sup>-</sup> 全部进入 C 区，根据电荷守恒，可知进入 C 区的 H<sup>+</sup> 的数目应为 0.03<i>N</i><sub>A</sub>，但是 Fe<sup>3+</sup> 不会完全水解，因此进入 C 区的 H<sup>+</sup> 的数目小于 0.03<i>N</i><sub>A</sub>，D 项错误。"
+  },
+  {
+    "code": "双练教材·知识点4·第1题",
+    "source": "教材基础练P004｜解析P001-P002",
+    "question_type": 1,
+    "title": "下列物质在指定条件下电离方程式正确的是",
+    "items": [
+      ["A", "Na<sub>2</sub>CO<sub>3</sub> 溶于水：Na<sub>2</sub>CO<sub>3</sub> == Na<sub>2</sub><sup>2+</sup> + CO<sub>3</sub><sup>2-</sup>"],
+      ["B", "H<sub>2</sub>SO<sub>3</sub> 电离：H<sub>2</sub>SO<sub>3</sub> ⇌ 2H<sup>+</sup> + SO<sub>3</sub><sup>2-</sup>"],
+      ["C", "NaHCO<sub>3</sub> 溶于水：NaHCO<sub>3</sub> == Na<sup>+</sup> + H<sup>+</sup> + CO<sub>3</sub><sup>2-</sup>"],
+      ["D", "NaHSO<sub>4</sub> 加热熔化：NaHSO<sub>4</sub> == Na<sup>+</sup> + HSO<sub>4</sub><sup>-</sup>"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>电离方程式的正误判断<br>Na<sub>2</sub>CO<sub>3</sub> 是可溶性盐，溶于水完全电离，电离方程式为 Na<sub>2</sub>CO<sub>3</sub> == 2Na<sup>+</sup> + CO<sub>3</sub><sup>2-</sup>，A 项错误；H<sub>2</sub>SO<sub>3</sub> 是弱电解质，应分步电离，电离方程式为 H<sub>2</sub>SO<sub>3</sub> ⇌ H<sup>+</sup> + HSO<sub>3</sub><sup>-</sup>（主要），B 项错误；NaHCO<sub>3</sub> 是可溶性盐，溶于水完全电离产生 Na<sup>+</sup>、HCO<sub>3</sub><sup>-</sup>，电离方程式为 NaHCO<sub>3</sub> == Na<sup>+</sup> + HCO<sub>3</sub><sup>-</sup>，C 项错误；NaHSO<sub>4</sub> 加热熔化时仅破坏离子键，电离出 Na<sup>+</sup> 和 HSO<sub>4</sub><sup>-</sup>，D 项正确。"
+  },
+  {
+    "code": "双练教材·知识点4·第2题",
+    "source": "教材基础练P004｜解析P002",
+    "question_type": 1,
+    "title": "图 a、b、c 分别为 NaCl 在不同状态下导电实验的微观示意图（X、Y 为石墨电极）。下列分析正确的是",
+    "crop": ["p013.jpg", [0.09, 0.59, 0.465, 0.785]],
+    "analyze_crops": [["p325.jpg", [0.422, 0.100, 0.505, 0.158]]],
+    "items": [
+      ["A", "图 a 中每个 Na<sup>+</sup> 吸引 4 个 Cl<sup>-</sup>"],
+      ["B", "图 b 说明通电后 NaCl 才电离"],
+      ["C", "图 c 中 X 与电源负极相连"],
+      ["D", "图 c 中 Y 上产生 H<sub>2</sub>"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>NaCl 在不同状态下导电实验的微观示意图<br>根据粒子半径判断，氯离子半径大于钠离子，图 a 中 ○ 为钠离子，● 为氯离子，在氯化钠晶体（如图所示）中，同层中每个 Na<sup>+</sup> 周围有 4 个氯离子，上下层各有 1 个氯离子，每个钠离子共吸引 6 个氯离子，A 项错误；NaCl 电离不需要通电，图 b 是通电后离子发生定向移动，B 项错误；电解池中阴离子向阳极移动，图 c 中氯离子向 X 极运动，则 X 极为阳极，与电源正极相连，C 项错误；图 c 中 Y 极为阴极，Y 极上水电离出的氢离子发生还原反应产生 H<sub>2</sub>，D 项正确。"
+  },
+  {
+    "code": "双练教材·知识点4·第3题",
+    "source": "教材基础练P004｜解析P002",
+    "question_type": 1,
+    "title": "室温下，<i>t</i><sub>1</sub> 时刻向两个盛有 50 mL 蒸馏水的烧杯中分别加入① 1 g CaCO<sub>3</sub>、② 1 g 蔗糖，搅拌，最终分别得到悬浊液和澄清溶液，溶解过程中分散系的导电能力变化如图。下列分析错误的是",
+    "crop": ["p013.jpg", [0.765, 0.39, 0.955, 0.475]],
+    "items": [
+      ["A", "该实验可证明蔗糖不是电解质"],
+      ["B", "该实验可证明碳酸钙是强电解质"],
+      ["C", "当①中导电能力不变时，CaCO<sub>3</sub>(s) ⇌ Ca<sup>2+</sup>(aq) + CO<sub>3</sub><sup>2-</sup>(aq) 达到平衡"],
+      ["D", "<i>t</i><sub>2</sub> 时刻，①中再加 1 g CaCO<sub>3</sub>，导电能力不变"]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>CaCO<sub>3</sub>、蔗糖溶解过程中的导电能力变化<br>蔗糖溶解过程中分散系的导电能力基本不变，说明蔗糖为非电解质，A 项正确；由题图知，溶于水的碳酸钙发生了电离，但不能判断其是否完全电离，故不能证明碳酸钙属于强电解质，B 项错误；碳酸钙溶解过程中分散系的导电能力增强，当导电能力不变时，说明 CaCO<sub>3</sub>(s) ⇌ Ca<sup>2+</sup>(aq) + CO<sub>3</sub><sup>2-</sup>(aq) 达到平衡，C 项正确；<i>t</i><sub>2</sub> 时刻，①中碳酸钙在水中已达到溶解平衡，再加 1 g 碳酸钙，溶液中的离子浓度不变，导电能力不变，D 项正确。<br><b>【概念辨析】</b><br>强电解质：在水中或熔融状态下能完全电离的化合物。弱电解质：在水中或熔融状态下部分电离的化合物。非电解质：在水中和熔融状态下均不电离的化合物。"
+  },
+  {
+    "code": "双练教材·知识点4·第4题",
+    "source": "教材基础练P004｜解析P002",
+    "question_type": 1,
+    "title": "向一定体积的 0.01 mol·L<sup>-1</sup> Ba(OH)<sub>2</sub> 溶液中滴入几滴酚酞溶液后，匀速逐滴加入 0.2 mol·L<sup>-1</sup> H<sub>2</sub>SO<sub>4</sub> 溶液，过程中测得混合溶液的电导率变化如图所示。下列有关说法正确的是",
+    "crop": ["p013.jpg", [0.61, 0.71, 0.875, 0.815]],
+    "items": [
+      ["A", "0~80 s 间溶液中仅 <i>c</i>(Ba<sup>2+</sup>) 降低"],
+      ["B", "该反应的离子方程式为 H<sup>+</sup> + OH<sup>-</sup> == H<sub>2</sub>O"],
+      ["C", "溶液颜色逐渐变浅说明 BaSO<sub>4</sub> 是难溶电解质"],
+      ["D", "由 80 s 时溶液的导电率数值可推知 H<sub>2</sub>O 不是强电解质"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>电导率变化图像分析<br>向一定体积的 Ba(OH)<sub>2</sub> 溶液中逐滴加入稀硫酸至过量，发生反应的离子方程式为 Ba<sup>2+</sup> + 2OH<sup>-</sup> + 2H<sup>+</sup> + SO<sub>4</sub><sup>2-</sup> == BaSO<sub>4</sub>↓ + 2H<sub>2</sub>O，0~80 s 间溶液中 <i>c</i>(OH<sup>-</sup>) 也降低，A、B 项错误；溶液颜色逐渐变浅说明 OH<sup>-</sup> 浓度减小，碱性减弱，不能说明 BaSO<sub>4</sub> 是难溶电解质，C 项错误；由图可知，0~80 s 间溶液的导电能力不断减弱，BaSO<sub>4</sub> 是难溶物，溶液几乎不导电，所以由 80 s 时溶液的导电率数值可推知 H<sub>2</sub>O 不是强电解质，D 项正确。"
+  },
+  {
+    "code": "双练教材·知识点5·第1题",
+    "source": "2024·浙江卷6月·8｜教材基础练P005｜解析P002",
+    "question_type": 1,
+    "title": "下列离子方程式正确的是",
+    "items": [
+      ["A", "用 CuSO<sub>4</sub> 溶液除去 H<sub>2</sub>S 气体：S<sup>2-</sup> + Cu<sup>2+</sup> == CuS↓"],
+      ["B", "H<sub>2</sub>SO<sub>3</sub> 溶液中滴入 Ba(NO<sub>3</sub>)<sub>2</sub> 溶液：H<sub>2</sub>SO<sub>3</sub> + Ba<sup>2+</sup> == BaSO<sub>3</sub> + 2H<sup>+</sup>"],
+      ["C", "NaHCO<sub>3</sub> 溶液中通入少量 Cl<sub>2</sub>：2HCO<sub>3</sub><sup>-</sup> + Cl<sub>2</sub> == 2CO<sub>2</sub> + Cl<sup>-</sup> + ClO<sup>-</sup> + H<sub>2</sub>O"],
+      ["D", "用 FeCl<sub>3</sub> 溶液刻蚀覆铜板制作印刷电路板：Cu + 2Fe<sup>3+</sup> == Cu<sup>2+</sup> + 2Fe<sup>2+</sup>"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>离子方程式的正误判断<br>硫化氢是弱酸，在离子方程式中不可拆分，A 错误；酸性条件下 NO<sub>3</sub><sup>-</sup> 会将 H<sub>2</sub>SO<sub>3</sub> 氧化成 H<sub>2</sub>SO<sub>4</sub>，Ba<sup>2+</sup> 与 SO<sub>4</sub><sup>2-</sup> 形成 BaSO<sub>4</sub> 沉淀，则 H<sub>2</sub>SO<sub>3</sub> 溶液中滴加少量 Ba(NO<sub>3</sub>)<sub>2</sub> 时的离子方程式为 Ba<sup>2+</sup> + 2NO<sub>3</sub><sup>-</sup> + 3H<sub>2</sub>SO<sub>3</sub> == BaSO<sub>4</sub>↓ + 2NO↑ + 2SO<sub>4</sub><sup>2-</sup> + 4H<sup>+</sup> + H<sub>2</sub>O，滴入足量 Ba(NO<sub>3</sub>)<sub>2</sub> 时的离子方程式为 3Ba<sup>2+</sup> + 2NO<sub>3</sub><sup>-</sup> + 3H<sub>2</sub>SO<sub>3</sub> == 3BaSO<sub>4</sub>↓ + 2NO↑ + 4H<sup>+</sup> + H<sub>2</sub>O，B 错误；Cl<sub>2</sub> 与水反应生成 HClO 和 HCl，碳酸的酸性比 HClO 强，故 HClO 与 NaHCO<sub>3</sub> 不反应，则正确的离子方程式为 Cl<sub>2</sub> + HCO<sub>3</sub><sup>-</sup> == Cl<sup>-</sup> + HClO + CO<sub>2</sub>，C 错误；Cu 与 FeCl<sub>3</sub> 溶液反应生成 CuCl<sub>2</sub>、FeCl<sub>2</sub>，反应的离子方程式为 Cu + 2Fe<sup>3+</sup> == Cu<sup>2+</sup> + 2Fe<sup>2+</sup>，D 正确。"
+  },
+  {
+    "code": "双练教材·知识点5·第2题",
+    "source": "教材基础练P005｜解析P002",
+    "question_type": 1,
+    "title": "对于下列实验，描述其反应的离子方程式错误的是（B 选项结构式见配图）",
+    "crop": ["p014.jpg", [0.06, 0.845, 0.49, 0.96]],
+    "analyze_crops": [["p325.jpg", [0.045, 0.855, 0.200, 0.908]]],
+    "items": [
+      ["A", "用惰性电极电解硫酸铜溶液：2Cu<sup>2+</sup> + 2H<sub>2</sub>O ==(通电) 2Cu + 4H<sup>+</sup> + O<sub>2</sub>↑"],
+      ["B", "向苯酚钠溶液中滴加稀盐酸：C<sub>6</sub>H<sub>5</sub>ONa + H<sup>+</sup> → C<sub>6</sub>H<sub>5</sub>OH + Na<sup>+</sup>（原题结构式见配图）"],
+      ["C", "将 K<sub>3</sub>[Fe(CN)<sub>6</sub>] 溶液滴入 FeCl<sub>2</sub> 溶液中：K<sup>+</sup> + Fe<sup>2+</sup> + [Fe(CN)<sub>6</sub>]<sup>3-</sup> == KFe[Fe(CN)<sub>6</sub>]↓"],
+      ["D", "向氢氧化钙溶液中滴加少量碳酸氢钙溶液：Ca<sup>2+</sup> + OH<sup>-</sup> + HCO<sub>3</sub><sup>-</sup> == CaCO<sub>3</sub>↓ + H<sub>2</sub>O"]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>离子方程式的正误判断<br>用惰性电极电解硫酸铜溶液，阳极 H<sub>2</sub>O 放电，阴极 Cu<sup>2+</sup> 放电，总反应为 2Cu<sup>2+</sup> + 2H<sub>2</sub>O ==(通电) 2Cu + O<sub>2</sub>↑ + 4H<sup>+</sup>，A 正确；向苯酚钠溶液中滴加稀盐酸时，反应的离子方程式见下方配图（C<sub>6</sub>H<sub>5</sub>O<sup>-</sup> + H<sup>+</sup> → C<sub>6</sub>H<sub>5</sub>OH），B 错误；Fe<sup>2+</sup> 与 K<sub>3</sub>[Fe(CN)<sub>6</sub>] 溶液反应产生蓝色沉淀，反应的离子方程式为 K<sup>+</sup> + Fe<sup>2+</sup> + [Fe(CN)<sub>6</sub>]<sup>3-</sup> == KFe[Fe(CN)<sub>6</sub>]↓，C 正确；碳酸氢钙溶液少量，根据“以少定多”的原则可得反应的离子方程式为 Ca<sup>2+</sup> + HCO<sub>3</sub><sup>-</sup> + OH<sup>-</sup> == H<sub>2</sub>O + CaCO<sub>3</sub>↓，D 正确。"
+  },
+  {
+    "code": "双练教材·知识点5·第3题",
+    "source": "教材基础练P005｜解析P002",
+    "question_type": 1,
+    "title": "下列表示客观事实的化学方程式或离子方程式正确的是<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>选项</th><th>客观事实</th><th>化学方程式或离子方程式</th></tr><tr><td>A</td><td>铁的金属活动性大于铜</td><td>2Fe<sup>3+</sup> + Cu == 2Fe<sup>2+</sup> + Cu<sup>2+</sup></td></tr><tr><td>B</td><td>铁和水蒸气能发生置换反应</td><td>2Fe + 3H<sub>2</sub>O ==(高温) Fe<sub>2</sub>O<sub>3</sub> + 3H<sub>2</sub></td></tr><tr><td>C</td><td>配制 FeCl<sub>3</sub> 溶液时，将 FeCl<sub>3</sub> 固体加入浓盐酸中溶解后加水稀释</td><td>Fe<sup>3+</sup> + 3H<sub>2</sub>O ⇌ Fe(OH)<sub>3</sub> + 3H<sup>+</sup></td></tr><tr><td>D</td><td>Fe<sup>3+</sup> 的氧化性大于 I<sub>2</sub></td><td>2Fe<sup>2+</sup> + I<sub>2</sub> == 2Fe<sup>3+</sup> + 2I<sup>-</sup></td></tr></table>",
+    "items": [
+      ["A", "铁的金属活动性大于铜：2Fe<sup>3+</sup> + Cu == 2Fe<sup>2+</sup> + Cu<sup>2+</sup>"],
+      ["B", "铁和水蒸气能发生置换反应：2Fe + 3H<sub>2</sub>O ==(高温) Fe<sub>2</sub>O<sub>3</sub> + 3H<sub>2</sub>"],
+      ["C", "配制 FeCl<sub>3</sub> 溶液时，将 FeCl<sub>3</sub> 固体加入浓盐酸中溶解后加水稀释：Fe<sup>3+</sup> + 3H<sub>2</sub>O ⇌ Fe(OH)<sub>3</sub> + 3H<sup>+</sup>"],
+      ["D", "Fe<sup>3+</sup> 的氧化性大于 I<sub>2</sub>：2Fe<sup>2+</sup> + I<sub>2</sub> == 2Fe<sup>3+</sup> + 2I<sup>-</sup>"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>方程式正误判断<br>证明铁的金属活动性大于铜的离子方程式应该为 Fe + Cu<sup>2+</sup> == Fe<sup>2+</sup> + Cu，A 项错误；铁和水蒸气反应生成 Fe<sub>3</sub>O<sub>4</sub>，化学方程式为 3Fe + 4H<sub>2</sub>O(g) ==(高温) Fe<sub>3</sub>O<sub>4</sub> + 4H<sub>2</sub>，B 项错误；配制 FeCl<sub>3</sub> 溶液时，将 FeCl<sub>3</sub> 固体加入浓盐酸中溶解是为了抑制铁离子的水解，C 项正确；证明 Fe<sup>3+</sup> 的氧化性大于 I<sub>2</sub> 的反应为 2Fe<sup>3+</sup> + 2I<sup>-</sup> == 2Fe<sup>2+</sup> + I<sub>2</sub>，D 项错误。"
+  },
+  {
+    "code": "双练教材·知识点5·第4题",
+    "source": "2024·北京卷·5｜教材基础练P006｜解析P002",
+    "question_type": 1,
+    "title": "下列方程式与所给事实不相符的是",
+    "items": [
+      ["A", "海水提溴过程中，用氯气氧化苦卤得到溴单质：2Br<sup>-</sup> + Cl<sub>2</sub> == Br<sub>2</sub> + 2Cl<sup>-</sup>"],
+      ["B", "用绿矾（FeSO<sub>4</sub>·7H<sub>2</sub>O）将酸性工业废水中的 Cr<sub>2</sub>O<sub>7</sub><sup>2-</sup> 转化为 Cr<sup>3+</sup>：6Fe<sup>2+</sup> + Cr<sub>2</sub>O<sub>7</sub><sup>2-</sup> + 14H<sup>+</sup> == 6Fe<sup>3+</sup> + 2Cr<sup>3+</sup> + 7H<sub>2</sub>O"],
+      ["C", "用 5% Na<sub>2</sub>SO<sub>4</sub> 溶液能有效除去误食的 Ba<sup>2+</sup>：SO<sub>4</sub><sup>2-</sup> + Ba<sup>2+</sup> == BaSO<sub>4</sub>↓"],
+      ["D", "用 Na<sub>2</sub>CO<sub>3</sub> 溶液将水垢中的 CaSO<sub>4</sub> 转化为溶于酸的 CaCO<sub>3</sub>：Ca<sup>2+</sup> + CO<sub>3</sub><sup>2-</sup> == CaCO<sub>3</sub>↓"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>离子方程式的正误判断<br>Cl<sub>2</sub> 的氧化性比 Br<sub>2</sub> 强，可以将 Br<sup>-</sup> 氧化为 Br<sub>2</sub>，A 不符合题意；Cr<sub>2</sub>O<sub>7</sub><sup>2-</sup> 具有强氧化性，可以将 Fe<sup>2+</sup> 氧化成 Fe<sup>3+</sup>，自身被还原成 Cr<sup>3+</sup>，B 不符合题意；SO<sub>4</sub><sup>2-</sup> 结合 Ba<sup>2+</sup> 生成的 BaSO<sub>4</sub> 沉淀与 HCl（胃酸的主要成分）不反应，可以有效阻止 Ba<sup>2+</sup> 被人体吸收，C 不符合题意；CaSO<sub>4</sub> 是微溶物，在离子方程式中不能拆分，D 符合题意。"
+  },
+  {
+    "code": "双练教材·知识点5·第5题",
+    "source": "教材基础练P006｜解析P002",
+    "question_type": 1,
+    "title": "下列离子方程式对应的评价正确的是<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>选项</th><th>离子方程式</th><th>评价</th></tr><tr><td>A</td><td>向 Fe(OH)<sub>3</sub> 中加入氢碘酸溶液：Fe(OH)<sub>3</sub> + 3H<sup>+</sup> == Fe<sup>3+</sup> + 3H<sub>2</sub>O</td><td>正确，酸与碱反应生成盐和水</td></tr><tr><td>B</td><td>1 mol·L<sup>-1</sup> Na[Al(OH)<sub>4</sub>] 溶液和 2.5 mol·L<sup>-1</sup> HCl 溶液等体积混合：2[Al(OH)<sub>4</sub>]<sup>-</sup> + 5H<sup>+</sup> == Al<sup>3+</sup> + Al(OH)<sub>3</sub>↓ + 5H<sub>2</sub>O</td><td>正确，混合后最终生成 Al<sup>3+</sup> 与生成 Al(OH)<sub>3</sub> 消耗 H<sup>+</sup> 的物质的量之比为 4:1</td></tr><tr><td>C</td><td>H<sub>2</sub>S 饱和溶液中加入少量 Na<sub>2</sub>O<sub>2</sub>，产生浅黄色沉淀：Na<sub>2</sub>O<sub>2</sub> + H<sub>2</sub>S == S↓ + 2Na<sup>+</sup> + 2OH<sup>-</sup></td><td>错误，Na<sub>2</sub>O<sub>2</sub> 与水反应生成 NaOH，没有硫单质产生</td></tr><tr><td>D</td><td>Mg(HCO<sub>3</sub>)<sub>2</sub> 溶液与足量 NaOH 溶液反应：Mg<sup>2+</sup> + 2HCO<sub>3</sub><sup>-</sup> + 4OH<sup>-</sup> == Mg(OH)<sub>2</sub>↓ + 2CO<sub>3</sub><sup>2-</sup> + 2H<sub>2</sub>O</td><td>错误，Mg(HCO<sub>3</sub>)<sub>2</sub> 与 NaOH 反应生成 MgCO<sub>3</sub></td></tr></table>",
+    "items": [
+      ["A", "选项 A（见上表）"],
+      ["B", "选项 B（见上表）"],
+      ["C", "选项 C（见上表）"],
+      ["D", "选项 D（见上表）"]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>离子方程式的评价<br>Fe<sup>3+</sup> 具有氧化性，I<sup>-</sup> 具有还原性，两者会发生氧化还原反应生成 Fe<sup>2+</sup> 和 I<sub>2</sub>，正确的离子方程式为 2Fe(OH)<sub>3</sub> + 2I<sup>-</sup> + 6H<sup>+</sup> == 2Fe<sup>2+</sup> + I<sub>2</sub> + 6H<sub>2</sub>O，A 项不符合题意；1 mol·L<sup>-1</sup> 的 Na[Al(OH)<sub>4</sub>] 溶液和 2.5 mol·L<sup>-1</sup> 的 HCl 溶液等体积混合，设溶液的体积均为 1 L，Na[Al(OH)<sub>4</sub>] 和 HCl 的物质的量分别为 1 mol、2.5 mol，1 mol Na[Al(OH)<sub>4</sub>] 消耗 1 mol HCl 生成 1 mol 氢氧化铝沉淀，剩余的 1.5 mol HCl 能够溶解 0.5 mol 氢氧化铝，反应的离子方程式为 2[Al(OH)<sub>4</sub>]<sup>-</sup> + 5H<sup>+</sup> == Al<sup>3+</sup> + Al(OH)<sub>3</sub>↓ + 5H<sub>2</sub>O，最终生成 Al<sup>3+</sup> 与生成 Al(OH)<sub>3</sub> 消耗的 H<sup>+</sup> 的物质的量之比为 (1.5 + 0.5) : 0.5 = 4 : 1，B 项符合题意；向 H<sub>2</sub>S 饱和溶液中加入少量 Na<sub>2</sub>O<sub>2</sub>，H<sub>2</sub>S 过量，产物中不会有 OH<sup>-</sup>，正确的离子方程式为 Na<sub>2</sub>O<sub>2</sub> + 3H<sub>2</sub>S == S↓ + 2Na<sup>+</sup> + 2HS<sup>-</sup> + 2H<sub>2</sub>O，C 项不符合题意；Mg(HCO<sub>3</sub>)<sub>2</sub> 溶液与足量的 NaOH 溶液反应，由于氢氧化镁比碳酸镁更难溶，反应生成 Mg(OH)<sub>2</sub> 沉淀，离子方程式为 Mg<sup>2+</sup> + 2HCO<sub>3</sub><sup>-</sup> + 4OH<sup>-</sup> == Mg(OH)<sub>2</sub>↓ + 2H<sub>2</sub>O + 2CO<sub>3</sub><sup>2-</sup>，D 项不符合题意。"
+  },
+  {
+    "code": "双练教材·知识点5·第6题",
+    "source": "教材基础练P006｜解析P002-P003",
+    "question_type": 1,
+    "title": "下列与量有关的离子方程式书写正确的是",
+    "items": [
+      ["A", "(NH<sub>4</sub>)<sub>2</sub>Fe(SO<sub>4</sub>)<sub>2</sub> 溶液与少量 Ba(OH)<sub>2</sub> 溶液反应：SO<sub>4</sub><sup>2-</sup> + Ba<sup>2+</sup> == BaSO<sub>4</sub>↓"],
+      ["B", "澄清石灰水与少量小苏打溶液混合：Ca<sup>2+</sup> + 2OH<sup>-</sup> + 2HCO<sub>3</sub><sup>-</sup> == CaCO<sub>3</sub>↓ + CO<sub>3</sub><sup>2-</sup> + 2H<sub>2</sub>O"],
+      ["C", "向酸性 KMnO<sub>4</sub> 溶液中滴加少量 H<sub>2</sub>O<sub>2</sub> 溶液，溶液紫色褪去：2MnO<sub>4</sub><sup>-</sup> + 5H<sub>2</sub>O<sub>2</sub> + 6H<sup>+</sup> == 2Mn<sup>2+</sup> + 5O<sub>2</sub>↑ + 8H<sub>2</sub>O"],
+      ["D", "向 Na[Al(OH)<sub>4</sub>] 溶液中通入过量 CO<sub>2</sub>：2[Al(OH)<sub>4</sub>]<sup>-</sup> + CO<sub>2</sub> == 2Al(OH)<sub>3</sub>↓ + CO<sub>3</sub><sup>2-</sup> + H<sub>2</sub>O"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>与量有关的离子方程式的正误判断<br>(NH<sub>4</sub>)<sub>2</sub>Fe(SO<sub>4</sub>)<sub>2</sub> 溶液与 Ba(OH)<sub>2</sub> 溶液反应，OH<sup>-</sup> 先和 Fe<sup>2+</sup> 反应，再和 NH<sub>4</sub><sup>+</sup> 反应，由于 Ba(OH)<sub>2</sub> 量少，则 OH<sup>-</sup> 只和 Fe<sup>2+</sup> 反应，离子方程式为 Fe<sup>2+</sup> + 2OH<sup>-</sup> + SO<sub>4</sub><sup>2-</sup> + Ba<sup>2+</sup> == BaSO<sub>4</sub>↓ + Fe(OH)<sub>2</sub>↓，A 项错误；NaHCO<sub>3</sub> 溶液少量时，反应的离子方程式为 Ca<sup>2+</sup> + OH<sup>-</sup> + HCO<sub>3</sub><sup>-</sup> == CaCO<sub>3</sub>↓ + H<sub>2</sub>O，B 项错误；酸性 KMnO<sub>4</sub> 溶液具有强氧化性，与 H<sub>2</sub>O<sub>2</sub> 反应的离子方程式为 2MnO<sub>4</sub><sup>-</sup> + 5H<sub>2</sub>O<sub>2</sub> + 6H<sup>+</sup> == 2Mn<sup>2+</sup> + 5O<sub>2</sub>↑ + 8H<sub>2</sub>O，C 项正确；向 Na[Al(OH)<sub>4</sub>] 溶液中通入过量 CO<sub>2</sub> 生成氢氧化铝和碳酸氢钠，离子方程式为 [Al(OH)<sub>4</sub>]<sup>-</sup> + CO<sub>2</sub> == Al(OH)<sub>3</sub>↓ + HCO<sub>3</sub><sup>-</sup>，D 项错误。<br><b>【方法总结】与量有关的离子方程式的书写方法</b><br>（1）书写基本原则：按照“以少定多”的原则来书写，量少的离子完全反应，化学计量数定为“1”，以此来确定量多的离子的化学计量数。<br>（2）常见反应类型：<br>①连续型：指反应生成的离子因又能与剩余（过量）的反应物继续反应而与用量有关。如 CO<sub>2</sub> 与 NaOH 溶液的反应：NaOH 少量：CO<sub>2</sub> + OH<sup>-</sup> == HCO<sub>3</sub><sup>-</sup>；NaOH 过量：CO<sub>2</sub> + 2OH<sup>-</sup> == CO<sub>3</sub><sup>2-</sup> + H<sub>2</sub>O。<br>②先后型：一种反应物的两种或两种以上的组成离子都能与另一种反应物的组成离子反应，但因反应顺序不同而与用量有关，又可称为竞争型。如 NH<sub>4</sub>HSO<sub>4</sub> 溶液与 NaOH 溶液的反应：NaOH 少量：H<sup>+</sup> + OH<sup>-</sup> == H<sub>2</sub>O；NaOH 过量：NH<sub>4</sub><sup>+</sup> + H<sup>+</sup> + 2OH<sup>-</sup> == NH<sub>3</sub>·H<sub>2</sub>O + H<sub>2</sub>O。<br>③配比型：当一种反应物中有两种或两种以上组成离子参与反应时，因其组成比例不协调（一般为复盐或酸式盐），当一种组成离子恰好完全反应时，另一种组成离子不能恰好完全反应（有剩余或不足）而与用量有关。如 NaHSO<sub>4</sub> 溶液与 Ba(OH)<sub>2</sub> 溶液的反应：溶液呈中性时：2H<sup>+</sup> + SO<sub>4</sub><sup>2-</sup> + 2OH<sup>-</sup> + Ba<sup>2+</sup> == BaSO<sub>4</sub>↓ + 2H<sub>2</sub>O；SO<sub>4</sub><sup>2-</sup> 完全沉淀时：H<sup>+</sup> + SO<sub>4</sub><sup>2-</sup> + Ba<sup>2+</sup> + OH<sup>-</sup> == BaSO<sub>4</sub>↓ + H<sub>2</sub>O。"
+  },
+  {
+    "code": "双练教材·知识点5·第7题",
+    "source": "教材基础练P006｜解析P003",
+    "question_type": 5,
+    "title": "（6分）铁元素存在多种价态，且不同价态的铁元素在一定条件下可以相互转化。<br>(1) 向 2 mL 1 mol·L<sup>-1</sup> 的 Fe(NO<sub>3</sub>)<sub>2</sub> 溶液中加入 2 mol·L<sup>-1</sup> 的 H<sub>2</sub>SO<sub>4</sub> 溶液至 Fe<sup>2+</sup> 恰好转化为 Fe<sup>3+</sup> 为止，写出反应的离子方程式____________________。<br>(2) K<sub>2</sub>FeO<sub>4</sub> 是一种新型水处理剂，将 KOH 溶液、KClO 溶液与 Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> 溶液混合可得到 K<sub>2</sub>FeO<sub>4</sub>。发生反应的离子方程式为____________________，当有 1 mol K<sub>2</sub>FeO<sub>4</sub> 生成时，反应中转移的电子数目为__________<i>N</i><sub>A</sub>（设 <i>N</i><sub>A</sub> 为阿伏加德罗常数的值）。",
+    "items": [],
+    "correct": "（每空2分）<br>(1) 3Fe<sup>2+</sup> + 4H<sup>+</sup> + NO<sub>3</sub><sup>-</sup> == 3Fe<sup>3+</sup> + 2H<sub>2</sub>O + NO↑<br>(2) 2Fe<sup>3+</sup> + 3ClO<sup>-</sup> + 10OH<sup>-</sup> == 2FeO<sub>4</sub><sup>2-</sup> + 3Cl<sup>-</sup> + 5H<sub>2</sub>O；3",
+    "analyze": "<b>【命题意图】</b>以不同价态铁元素的转化为载体考查离子方程式的书写等。<br><b>【解题思路】</b><br>(1) NO<sub>3</sub><sup>-</sup> 在酸性条件下具有强氧化性，会将 Fe<sup>2+</sup> 氧化为 Fe<sup>3+</sup>，NO<sub>3</sub><sup>-</sup> 被还原为 NO 气体，同时产生 H<sub>2</sub>O，根据得失电子守恒、电荷守恒和原子守恒，可写出反应的离子方程式为 3Fe<sup>2+</sup> + 4H<sup>+</sup> + NO<sub>3</sub><sup>-</sup> == 3Fe<sup>3+</sup> + 2H<sub>2</sub>O + NO↑。<br>(2) 将 KOH 溶液、KClO 溶液与 Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> 溶液混合可得到 K<sub>2</sub>FeO<sub>4</sub>，Fe 的化合价升高，则 Cl 的化合价降低，根据得失电子守恒、电荷守恒和原子守恒，可得该反应的离子方程式为 2Fe<sup>3+</sup> + 3ClO<sup>-</sup> + 10OH<sup>-</sup> == 2FeO<sub>4</sub><sup>2-</sup> + 3Cl<sup>-</sup> + 5H<sub>2</sub>O。Fe 由 +3 价变为 +6 价，则反应中每产生 1 mol K<sub>2</sub>FeO<sub>4</sub>，转移电子的数目是 3<i>N</i><sub>A</sub>。"
+  },
+  {
+    "code": "双练教材·知识点5·第8题",
+    "source": "教材基础练P006｜解析P003",
+    "question_type": 5,
+    "title": "（6分）<br>(1) “酸浸”时 V<sub>2</sub>O<sub>5</sub> 转化为 VO<sub>2</sub><sup>+</sup>，反应的离子方程式为____________________。<br>(2) 在 H<sub>2</sub>SO<sub>4</sub> 的酸性环境中 ClO<sub>2</sub> 与碘化钾反应的离子方程式为____________________。<br>(3) 已知在酸性条件下 NaClO<sub>2</sub> 可发生反应生成 NaCl 并释放出 ClO<sub>2</sub>，该反应的离子方程式为____________________。",
+    "items": [],
+    "correct": "（每空2分）<br>(1) V<sub>2</sub>O<sub>5</sub> + 2H<sup>+</sup> == 2VO<sub>2</sub><sup>+</sup> + H<sub>2</sub>O<br>(2) 2ClO<sub>2</sub> + 10I<sup>-</sup> + 8H<sup>+</sup> == 2Cl<sup>-</sup> + 5I<sub>2</sub> + 4H<sub>2</sub>O<br>(3) 4H<sup>+</sup> + 5ClO<sub>2</sub><sup>-</sup> == Cl<sup>-</sup> + 4ClO<sub>2</sub>↑ + 2H<sub>2</sub>O",
+    "analyze": "<b>【命题意图】</b>考查离子方程式的书写。<br><b>【解题思路】</b><br>(1) “酸浸”时 V<sub>2</sub>O<sub>5</sub> 转化为 VO<sub>2</sub><sup>+</sup>，反应的离子方程式为 V<sub>2</sub>O<sub>5</sub> + 2H<sup>+</sup> == 2VO<sub>2</sub><sup>+</sup> + H<sub>2</sub>O。<br>(2) 在 H<sub>2</sub>SO<sub>4</sub> 的酸性环境中 ClO<sub>2</sub> 与碘化钾反应，ClO<sub>2</sub> 被还原为 Cl<sup>-</sup>，I<sup>-</sup> 被氧化为 I<sub>2</sub>，离子方程式为 2ClO<sub>2</sub> + 10I<sup>-</sup> + 8H<sup>+</sup> == 2Cl<sup>-</sup> + 5I<sub>2</sub> + 4H<sub>2</sub>O。<br>(3) 在酸性条件下 NaClO<sub>2</sub> 可发生反应生成 NaCl 并释放出 ClO<sub>2</sub>，则该反应为歧化反应，离子方程式为 4H<sup>+</sup> + 5ClO<sub>2</sub><sup>-</sup> == Cl<sup>-</sup> + 4ClO<sub>2</sub>↑ + 2H<sub>2</sub>O。"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "code": "原创检测2·第10题",
+    "source": "试题调研原创｜书本P124｜深度解析P85",
+    "title": "科研人员研发了一种掺杂型二硼化镁超导线材制备方法，能提高二硼化镁超导线材的不可逆场和高场下的临界电流密度。某种硼镁化合物具有超导性能，该晶体结构属于六方晶系，其晶胞结构、晶胞俯视图如图所示，已知晶胞边长分别是<i>a</i>、<i>a</i>、<i>c</i>，该硼镁化合物的摩尔质量为<i>M</i>，<i>N</i><sub>A</sub>为阿伏加德罗常数的值。下列说法正确的是",
+    "crop": ["p116.jpg", [0.680, 0.412, 0.945, 0.506]],
+    "items": [
+      ["A", "1个晶胞中含有3个Mg原子"],
+      ["B", "该物质的化学式为Mg<sub>2</sub>B"],
+      ["C", "晶胞中与Mg原子距离相等且最近的B原子有6个"],
+      ["D", "该晶体的密度<i>ρ</i>＝2<i>M</i> / (√3 <i>N</i><sub>A</sub><i>a</i><sup>2</sup><i>c</i>)"]
+    ],
+    "correct": "D",
+    "analyze": "由该硼镁化合物的晶胞结构可知，Mg原子位于该晶胞顶角，位于120°顶角的4个Mg原子分别被6个晶胞所共用，位于60°顶角的4个Mg原子分别被12个晶胞所共用，故由“均摊法”可知，1个晶胞中含有的Mg原子的个数为4×(1/12)＋4×(1/6)＝1，A错误。由晶胞俯视图可知，B原子位于晶胞体内，1个晶胞中有2个B原子，则该物质的化学式为MgB<sub>2</sub>，B错误。将晶胞紧邻的另外两个晶胞画出，构成六棱柱，以六棱柱底面面心的Mg原子为例，底面上方和底面下方各有6个B原子与该Mg原子的距离相等且最近，故符合要求的B原子共有12个，C错误。该晶体的密度<i>ρ</i>＝<i>m</i>/<i>V</i>＝(<i>M</i>/<i>N</i><sub>A</sub>) / [(√3/2)<i>a</i><sup>2</sup><i>c</i>]＝2<i>M</i> / (√3<i>N</i><sub>A</sub><i>a</i><sup>2</sup><i>c</i>)，D正确。<br><b>【多解】</b>一般在AB<sub><i>n</i></sub>型晶胞中，A、B的配位数之比＝系数的反比＝<i>n</i>∶1，很容易看出MgB<sub>2</sub>晶胞中，体内B原子周围有6个Mg与B距离相等且最近，根据Mg的配位数∶B的配位数＝2∶1，则Mg周围距离相等且最近的B原子有12个，C错误。"
+  },
+  {
+    "code": "原创检测2·第11题",
+    "source": "试题调研原创｜书本P124｜深度解析P85",
+    "title": "某大学科研小组制备的Co<sub>2</sub>VO<sub>4</sub>纳米材料可用于锂离子电池负极材料，从而加速电子/离子的转移，提高充放电的性能。常温下，一种以废钒催化剂(含V<sub>2</sub>O<sub>5</sub>、Al<sub>2</sub>O<sub>3</sub>)为原料制备Co<sub>2</sub>VO<sub>4</sub>的工艺流程如图所示。<br>已知：①常温下，<i>K</i><sub>sp</sub>[Al(OH)<sub>3</sub>]＝1.0×10<sup>-32</sup>；当<i>c</i>(Al<sup>3+</sup>)≤1×10<sup>-5</sup> mol·L<sup>-1</sup>时认为完全沉淀。②V(Ⅴ)在溶液中的主要存在形式与溶液pH的关系如表。<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;width:100%;\"><tbody><tr><th>pH</th><td>＜2</td><td>3～10</td><td>10～13</td></tr><tr><th>主要离子</th><td>VO<sub>2</sub><sup>+</sup></td><td>VO<sub>3</sub><sup>-</sup></td><td>V<sub>2</sub>O<sub>7</sub><sup>4-</sup></td></tr></tbody></table>③pH＜2时，V(Ⅳ)在溶液中的存在形式为VO<sup>2+</sup>。<br>下列说法错误的是",
+    "crop": ["p116.jpg", [0.275, 0.570, 0.935, 0.650]],
+    "items": [
+      ["A", "“酸溶”时钒的化合价没有变化"],
+      ["B", "常温下，Al<sup>3+</sup>恰好完全沉淀时pH为5"],
+      ["C", "“调pH＜2”的目的是将钒转化为沉淀"],
+      ["D", "加入硫酸亚铁还原钒的离子方程式为VO<sub>2</sub><sup>+</sup>＋Fe<sup>2+</sup>＋2H<sup>+</sup>===VO<sup>2+</sup>＋Fe<sup>3+</sup>＋H<sub>2</sub>O"]
+    ],
+    "correct": "C",
+    "analyze": "“酸溶”时V<sub>2</sub>O<sub>5</sub>、Al<sub>2</sub>O<sub>3</sub>溶于酸生成VO<sub>2</sub><sup>+</sup>、Al<sup>3+</sup>，V的化合价一直为＋5，没有变化，A正确。“沉铝”时加入适量氨水，溶液呈碱性，Al<sup>3+</sup>沉淀完全，VO<sub>2</sub><sup>+</sup>转化为VO<sub>3</sub><sup>-</sup>或V<sub>2</sub>O<sub>7</sub><sup>4-</sup>；常温下，Al<sup>3+</sup>恰好完全沉淀时，<i>c</i>(Al<sup>3+</sup>)＝1×10<sup>-5</sup> mol·L<sup>-1</sup>，由<i>K</i><sub>sp</sub>[Al(OH)<sub>3</sub>]＝<i>c</i>(Al<sup>3+</sup>)·<i>c</i><sup>3</sup>(OH<sup>-</sup>)＝1.0×10<sup>-32</sup>，得<i>c</i>(OH<sup>-</sup>)＝10<sup>-9</sup> mol·L<sup>-1</sup>，则<i>c</i>(H<sup>+</sup>)＝10<sup>-5</sup> mol·L<sup>-1</sup>，pH＝5，B正确。“调pH＜2”的目的是将含钒离子转化为VO<sub>2</sub><sup>+</sup>，C错误。“还原”时加入FeSO<sub>4</sub>发生反应VO<sub>2</sub><sup>+</sup>＋Fe<sup>2+</sup>＋2H<sup>+</sup>===VO<sup>2+</sup>＋Fe<sup>3+</sup>＋H<sub>2</sub>O，D正确。"
+  },
+  {
+    "code": "原创检测2·第12题",
+    "source": "高考溯源题｜书本P124-125｜深度解析P85",
+    "title": "环氧丙烷(PO)是重要的有机化工合成原料，主要用于生产聚醚、丙二醇等。一种电解合成环氧丙烷的原理如图所示：<br>已知：C<sub>3</sub>H<sub>7</sub>OBr＋OH<sup>-</sup>→C<sub>3</sub>H<sub>6</sub>O＋Br<sup>-</sup>＋H<sub>2</sub>O。下列说法正确的是",
+    "crop": ["p117.jpg", [0.145, 0.072, 0.710, 0.190]],
+    "items": [
+      ["A", "电极Ⅰ为阳极，离子交换膜是阴离子交换膜"],
+      ["B", "工作时，电极Ⅱ附近溶液的pH减小"],
+      ["C", "溶液a含有两种溶质，溶液b可循环使用"],
+      ["D", "每生成1 mol环氧丙烷，理论上电路中通过4 mol电子"]
+    ],
+    "correct": "C",
+    "analyze": "链接2021年北京卷T15，以有机物的合成为载体考查电解原理。电极Ⅰ上Br<sup>-</sup>→Br<sub>2</sub>，发生氧化反应，则电极Ⅰ为阳极，其电极反应式为2Br<sup>-</sup>－2e<sup>-</sup>===Br<sub>2</sub>，随后Br<sub>2</sub>与水反应生成HBrO和HBr，丙烯与HBrO发生反应生成C<sub>3</sub>H<sub>7</sub>OBr；电解池中，离子移动方向“阴阳相吸”，若离子交换膜是阴离子交换膜，则OH<sup>-</sup>会迁移至阳极区，与Br<sub>2</sub>直接发生反应，A错误。电极Ⅱ为阴极，其电极反应式为2H<sub>2</sub>O＋2e<sup>-</sup>===2OH<sup>-</sup>＋H<sub>2</sub>↑，反应生成OH<sup>-</sup>，则装置工作时，电极Ⅱ附近溶液的pH增大，B错误。溶液a含电解生成的KOH，还含有未反应的KBr，溶液b含KBr，可能含有未反应完的KOH，可以循环使用，C正确。根据电解池中发生的各个反应可知，总反应为C<sub>3</sub>H<sub>6</sub>＋H<sub>2</sub>O===C<sub>3</sub>H<sub>6</sub>O＋H<sub>2</sub>，则每生成1 mol环氧丙烷，同时生成1 mol氢气，理论上电路中通过2 mol电子，D错误。<br><b>【巧解】</b>结合题图及已知信息可知，电极Ⅰ中的C<sub>3</sub>H<sub>7</sub>OBr与溶液a发生反应C<sub>3</sub>H<sub>7</sub>OBr＋OH<sup>-</sup>→C<sub>3</sub>H<sub>6</sub>O＋Br<sup>-</sup>＋H<sub>2</sub>O，故电极Ⅱ溶液a中含有OH<sup>-</sup>，电极Ⅱ上产生OH<sup>-</sup>，则电极Ⅱ附近溶液的pH增大，B错误。"
+  },
+  {
+    "code": "原创检测2·第13题",
+    "source": "试题调研原创｜书本P125｜深度解析P85",
+    "title": "温室效应，又称“花房效应”，造成温室效应的主要气体有CO<sub>2</sub>、CH<sub>4</sub>等。科学研究表明CH<sub>4</sub>和CO<sub>2</sub>联合重整能减少温室气体的排放，其主要反应为①CH<sub>4</sub>(g)＋CO<sub>2</sub>(g)⇌2H<sub>2</sub>(g)＋2CO(g)；②H<sub>2</sub>(g)＋CO<sub>2</sub>(g)⇌H<sub>2</sub>O(g)＋CO(g)。在不同压强下，向容积为<i>V</i> L的恒容密闭容器中通入1 mol CH<sub>4</sub>和2 mol CO<sub>2</sub>发生上述反应，CO<sub>2</sub>的平衡转化率随温度的变化关系如图所示。下列说法错误的是",
+    "crop": ["p117.jpg", [0.570, 0.422, 0.770, 0.568]],
+    "items": [
+      ["A", "反应①、②同时达到平衡"],
+      ["B", "若反应达到平衡时，容器中CH<sub>4</sub>为<i>a</i> mol，CO<sub>2</sub>的平衡转化率为50%，则0＜<i>a</i>＜2/3"],
+      ["C", "在<i>T</i><sub>4</sub> K下反应①的压强平衡常数：<i>K</i><sub>p1</sub>＝<i>K</i><sub>p2</sub>"],
+      ["D", "通入惰性气体增大压强有利于提高CH<sub>4</sub>和CO<sub>2</sub>的反应速率和二者的平衡转化率"]
+    ],
+    "correct": "D",
+    "analyze": "同一容器中，两个反应同时发生，且具有竞争关系，故两个反应同时达到平衡，A正确。当反应达到平衡时，CO<sub>2</sub>的平衡转化率为50%，则<i>n</i><sub>平</sub>(CO<sub>2</sub>)＝1 mol，<i>n</i><sub>平</sub>(CH<sub>4</sub>)＝<i>a</i> mol；根据碳原子守恒可知，<i>n</i><sub>始</sub>(CH<sub>4</sub>)＋<i>n</i><sub>始</sub>(CO<sub>2</sub>)＝<i>n</i><sub>平</sub>(CH<sub>4</sub>)＋<i>n</i><sub>平</sub>(CO<sub>2</sub>)＋<i>n</i><sub>平</sub>(CO)；根据氢原子守恒可知，4<i>n</i><sub>始</sub>(CH<sub>4</sub>)＝4<i>n</i><sub>平</sub>(CH<sub>4</sub>)＋2<i>n</i><sub>平</sub>(H<sub>2</sub>)＋2<i>n</i><sub>平</sub>(H<sub>2</sub>O)；根据氧原子守恒可知，2<i>n</i><sub>始</sub>(CO<sub>2</sub>)＝2<i>n</i><sub>平</sub>(CO<sub>2</sub>)＋<i>n</i><sub>平</sub>(H<sub>2</sub>O)＋<i>n</i><sub>平</sub>(CO)，联立可得<i>n</i><sub>平</sub>(H<sub>2</sub>)＝(2－3<i>a</i>) mol，<i>n</i><sub>平</sub>(H<sub>2</sub>O)＝<i>a</i> mol，<i>n</i><sub>平</sub>(CO)＝(2－<i>a</i>) mol，由于各反应均为可逆反应，则体系中各物质的物质的量均大于0，可推出0＜<i>a</i>＜2/3，B正确。压强平衡常数只与温度有关，不同压强下，当温度为<i>T</i><sub>4</sub> K时<i>K</i><sub>p1</sub>＝<i>K</i><sub>p2</sub>，C正确。恒容密闭容器中通入惰性气体增大压强，CH<sub>4</sub>和CO<sub>2</sub>的浓度不变，则CH<sub>4</sub>和CO<sub>2</sub>的反应速率不变，反应①②的平衡不移动，CH<sub>4</sub>、CO<sub>2</sub>的平衡转化率不变，D错误。<br><b>【巧解】</b>套用定义！当生成物的物质的量不再发生变化时，反应达到平衡，反应①、②中都含有生成物CO，故反应①、②同时达到平衡，A正确。"
+  },
+  {
+    "code": "原创检测2·第14题",
+    "source": "高考溯源题｜书本P125｜深度解析P86",
+    "title": "25 ℃时，分别改变相同物质的量浓度的H<sub>2</sub>CO<sub>3</sub>和氨水的pH，H<sub>2</sub>CO<sub>3</sub>、HCO<sub>3</sub><sup>-</sup>、CO<sub>3</sub><sup>2-</sup>的物质的量分数(<i>δ</i>)及NH<sub>3</sub>·H<sub>2</sub>O、NH<sub>4</sub><sup>+</sup>的物质的量分数(<i>δ</i>)如图所示(忽略溶液中的CO<sub>2</sub>和NH<sub>3</sub>分子)，已知：<i>δ</i>＝<i>c</i>(X)/[<i>c</i>(H<sub>2</sub>CO<sub>3</sub>)＋<i>c</i>(HCO<sub>3</sub><sup>-</sup>)＋<i>c</i>(CO<sub>3</sub><sup>2-</sup>)]、<i>δ</i>＝<i>c</i>(Y)/[<i>c</i>(NH<sub>4</sub><sup>+</sup>)＋<i>c</i>(NH<sub>3</sub>·H<sub>2</sub>O)]。<br>下列说法正确的是",
+    "crop": ["p117.jpg", [0.430, 0.752, 0.768, 0.922]],
+    "items": [
+      ["A", "向H<sub>2</sub>CO<sub>3</sub>溶液中加入NaOH，水的电离程度会持续增大"],
+      ["B", "当溶液中<i>c</i>(H<sub>2</sub>CO<sub>3</sub>)＝<i>c</i>(CO<sub>3</sub><sup>2-</sup>)时，pH＝3.84"],
+      ["C", "(NH<sub>4</sub>)<sub>2</sub>CO<sub>3</sub>溶液中，存在<i>c</i>(NH<sub>3</sub>·H<sub>2</sub>O)＋<i>c</i>(OH<sup>-</sup>)＝<i>c</i>(H<sup>+</sup>)＋<i>c</i>(HCO<sub>3</sub><sup>-</sup>)＋2<i>c</i>(H<sub>2</sub>CO<sub>3</sub>)"],
+      ["D", "反应NH<sub>4</sub><sup>+</sup>＋CO<sub>3</sub><sup>2-</sup>＋H<sub>2</sub>O⇌HCO<sub>3</sub><sup>-</sup>＋NH<sub>3</sub>·H<sub>2</sub>O的<i>K</i>＝10<sup>-0.96</sup>"]
+    ],
+    "correct": "C",
+    "analyze": "链接2024年海南卷T14，以二元弱酸分布分数图像为载体考查平衡常数。向H<sub>2</sub>CO<sub>3</sub>溶液中加入NaOH，反应开始后，溶液酸性减弱，水的电离程度增大，当H<sub>2</sub>CO<sub>3</sub>全部转化为Na<sub>2</sub>CO<sub>3</sub>时，水的电离程度达到最大，再继续加入NaOH，水的电离又会受到抑制，A错误。根据pH＝6.38时，<i>c</i>(H<sub>2</sub>CO<sub>3</sub>)＝<i>c</i>(HCO<sub>3</sub><sup>-</sup>)，<i>K</i><sub>a1</sub>(H<sub>2</sub>CO<sub>3</sub>)＝<i>c</i>(H<sup>+</sup>)·<i>c</i>(HCO<sub>3</sub><sup>-</sup>)/<i>c</i>(H<sub>2</sub>CO<sub>3</sub>)＝10<sup>-6.38</sup>，同理，当pH＝10.22时，<i>c</i>(HCO<sub>3</sub><sup>-</sup>)＝<i>c</i>(CO<sub>3</sub><sup>2-</sup>)，<i>K</i><sub>a2</sub>(H<sub>2</sub>CO<sub>3</sub>)＝<i>c</i>(H<sup>+</sup>)·<i>c</i>(CO<sub>3</sub><sup>2-</sup>)/<i>c</i>(HCO<sub>3</sub><sup>-</sup>)＝10<sup>-10.22</sup>，当溶液中<i>c</i>(H<sub>2</sub>CO<sub>3</sub>)＝<i>c</i>(CO<sub>3</sub><sup>2-</sup>)时，<i>K</i><sub>a1</sub>(H<sub>2</sub>CO<sub>3</sub>)×<i>K</i><sub>a2</sub>(H<sub>2</sub>CO<sub>3</sub>)＝<i>c</i><sup>2</sup>(H<sup>+</sup>)＝10<sup>-16.6</sup>，则<i>c</i>(H<sup>+</sup>)＝10<sup>-8.3</sup> mol·L<sup>-1</sup>，pH＝8.3，B错误。(NH<sub>4</sub>)<sub>2</sub>CO<sub>3</sub>溶液中，由电荷守恒可知，<i>c</i>(NH<sub>4</sub><sup>+</sup>)＋<i>c</i>(H<sup>+</sup>)＝2<i>c</i>(CO<sub>3</sub><sup>2-</sup>)＋<i>c</i>(HCO<sub>3</sub><sup>-</sup>)＋<i>c</i>(OH<sup>-</sup>)，由元素守恒可知，<i>c</i>(NH<sub>3</sub>·H<sub>2</sub>O)＋<i>c</i>(NH<sub>4</sub><sup>+</sup>)＝2<i>c</i>(CO<sub>3</sub><sup>2-</sup>)＋2<i>c</i>(HCO<sub>3</sub><sup>-</sup>)＋2<i>c</i>(H<sub>2</sub>CO<sub>3</sub>)，联立两式可得<i>c</i>(NH<sub>3</sub>·H<sub>2</sub>O)＋<i>c</i>(OH<sup>-</sup>)＝<i>c</i>(H<sup>+</sup>)＋<i>c</i>(HCO<sub>3</sub><sup>-</sup>)＋2<i>c</i>(H<sub>2</sub>CO<sub>3</sub>)，C正确。由上述分析可知，<i>K</i><sub>a2</sub>(H<sub>2</sub>CO<sub>3</sub>)＝10<sup>-10.22</sup>，CO<sub>3</sub><sup>2-</sup>会发生水解，即①CO<sub>3</sub><sup>2-</sup>＋H<sub>2</sub>O⇌HCO<sub>3</sub><sup>-</sup>＋OH<sup>-</sup>，<i>K</i><sub>h1</sub>(CO<sub>3</sub><sup>2-</sup>)＝<i>K</i><sub>w</sub>/<i>K</i><sub>a2</sub>(H<sub>2</sub>CO<sub>3</sub>)＝10<sup>-14</sup>/10<sup>-10.22</sup>＝10<sup>-3.78</sup>；NH<sub>3</sub>·H<sub>2</sub>O存在电离，即②NH<sub>3</sub>·H<sub>2</sub>O⇌NH<sub>4</sub><sup>+</sup>＋OH<sup>-</sup>，<i>c</i>(NH<sub>3</sub>·H<sub>2</sub>O)＝<i>c</i>(NH<sub>4</sub><sup>+</sup>)时，pH＝9.26，则<i>K</i><sub>b</sub>(NH<sub>3</sub>·H<sub>2</sub>O)＝10<sup>-4.74</sup>，由①－②得反应NH<sub>4</sub><sup>+</sup>＋CO<sub>3</sub><sup>2-</sup>＋H<sub>2</sub>O⇌HCO<sub>3</sub><sup>-</sup>＋NH<sub>3</sub>·H<sub>2</sub>O，<i>K</i>＝<i>K</i><sub>h1</sub>(CO<sub>3</sub><sup>2-</sup>)/<i>K</i><sub>b</sub>(NH<sub>3</sub>·H<sub>2</sub>O)＝10<sup>0.96</sup>，D错误。<br><b>【巧解】</b>套用结论！酸、碱抑制水的电离，若加入的NaOH过量，会抑制水的电离，故水的电离程度不会一直增大，A错误。"
+  },
+  {
+    "code": "原创检测3·第1题",
+    "source": "试题调研原创｜书本P126｜深度解析P86",
+    "title": "化学与生产、生活、科技、环境等密切相关。下列说法错误的是",
+    "items": [
+      ["A", "净水器的超滤膜滤芯保护液甘油是油脂的水解产物之一"],
+      ["B", "太阳能光伏临时顶棚将化学能转化为电能，为巴黎奥运会场馆供电"],
+      ["C", "家庭装修中用的水性漆以水作稀释剂，相比油性漆更有利于人类健康"],
+      ["D", "火炬出火口格栅喷涂碱金属的目的是利用焰色试验使火焰可视化"]
+    ],
+    "correct": "B",
+    "analyze": "甘油是油脂的水解产物之一，A正确。太阳能光伏发电是将光能转化为电能，B错误。水性漆是以水作稀释剂，不含苯、甲苯等有机物；油性漆以有机物为稀释剂且含苯、甲苯等物质，苯、甲苯等有机物有毒性且易挥发，污染环境，所以相比油性漆，家庭装修时用水性漆，更有利于人类健康，C正确。碱金属燃烧时火焰带有颜色，因此喷涂碱金属的目的是利用焰色试验使火焰可视化，D正确。<br><b>【巧解】</b>结合常识！油性漆一般含易挥发的有害有机物，水性漆以水作稀释剂更环保健康，能快速判定C正确。"
+  },
+  {
+    "code": "原创检测3·第2题",
+    "source": "试题调研原创｜书本P126｜深度解析P86",
+    "title": "下列化学用语或表述错误的是",
+    "crop": ["p118.jpg", [0.245, 0.390, 0.695, 0.542]],
+    "items": [
+      ["A", "基态Na原子最高能级电子云轮廓图（见上图A项）"],
+      ["B", "S<sub>8</sub>的晶体类型：共价晶体"],
+      ["C", "基态O原子的价电子轨道表示式（见上图C项）"],
+      ["D", "C<sub>2</sub>H<sub>2</sub>中C的杂化轨道电子云轮廓图（见上图D项）"]
+    ],
+    "correct": "B",
+    "analyze": "基态Na原子最高能级电子云轮廓图为球形，A正确。S<sub>8</sub>是由共价键构成的单质，属于分子晶体，B错误。基态O原子的价电子排布式为2s<sup>2</sup>2p<sup>4</sup>，价电子轨道表示式为2s↑↓、2p↑↓ ↑ ↑，C正确。C<sub>2</sub>H<sub>2</sub>中C是sp杂化，则C<sub>2</sub>H<sub>2</sub>中C的杂化轨道电子云轮廓图夹角为180°（如图所示），D正确。<br><b>【巧解】</b>套用结论！注意不是所有的非金属单质都是共价晶体。S<sub>8</sub>由S<sub>8</sub>分子构成，是典型的分子晶体，B错误。"
+  },
+  {
+    "code": "原创检测3·第3题",
+    "source": "试题调研原创｜书本P126｜深度解析P86",
+    "title": "下列化学(离子)方程式的书写错误的是",
+    "items": [
+      ["A", "向AgCl沉淀中加入过量氨水使AgCl溶解：AgCl＋2NH<sub>3</sub>·H<sub>2</sub>O===[Ag(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup>＋Cl<sup>-</sup>＋2H<sub>2</sub>O"],
+      ["B", "向Na<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>溶液中加入NaOH至溶液呈碱性：Cr<sub>2</sub>O<sub>7</sub><sup>2-</sup>＋2OH<sup>-</sup>===2CrO<sub>4</sub><sup>2-</sup>＋H<sub>2</sub>O"],
+      ["C", "已知电负性：Cl＞H＞Si，则SiHCl<sub>3</sub>与NaOH反应的化学方程式为SiHCl<sub>3</sub>＋5NaOH===Na<sub>2</sub>SiO<sub>3</sub>＋3NaCl＋H<sub>2</sub>↑＋2H<sub>2</sub>O"],
+      ["D", "明矾与过量氨水混合：Al<sup>3+</sup>＋4NH<sub>3</sub>＋4H<sub>2</sub>O===[Al(OH)<sub>4</sub>]<sup>-</sup>＋4NH<sub>4</sub><sup>+</sup>"]
+    ],
+    "correct": "D",
+    "analyze": "AgCl沉淀溶于氨水生成银氨络离子，离子方程式为AgCl＋2NH<sub>3</sub>·H<sub>2</sub>O===[Ag(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup>＋Cl<sup>-</sup>＋2H<sub>2</sub>O，A正确。Na<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>溶液在碱性条件下转化为Na<sub>2</sub>CrO<sub>4</sub>，离子方程式为Cr<sub>2</sub>O<sub>7</sub><sup>2-</sup>＋2OH<sup>-</sup>===2CrO<sub>4</sub><sup>2-</sup>＋H<sub>2</sub>O，B正确。已知电负性：Cl＞H＞Si，则SiHCl<sub>3</sub>中氯元素的化合价为－1，H元素的化合价为－1，硅元素的化合价为＋4，则SiHCl<sub>3</sub>有较强的还原性，与NaOH发生氧化还原反应，化学方程式为SiHCl<sub>3</sub>＋5NaOH===Na<sub>2</sub>SiO<sub>3</sub>＋3NaCl＋2H<sub>2</sub>O＋H<sub>2</sub>↑，C正确。Al(OH)<sub>3</sub>不溶于氨水，明矾与过量氨水混合，反应的离子方程式应为Al<sup>3+</sup>＋3NH<sub>3</sub>·H<sub>2</sub>O===Al(OH)<sub>3</sub>↓＋3NH<sub>4</sub><sup>+</sup>，D错误。<br><b>【巧解】</b>D项所给离子方程式中[Al(OH)<sub>4</sub>]<sup>-</sup>和NH<sub>4</sub><sup>+</sup>不共存，直接判断其错误。"
+  },
+  {
+    "code": "原创检测3·第4题",
+    "source": "教材溯源题｜书本P126-127｜深度解析P86",
+    "title": "下列实验(图中部分夹持装置略)不能达到实验目的的是",
+    "crops": [
+      ["p118.jpg", [0.248, 0.734, 0.940, 0.914]],
+      ["p119.jpg", [0.070, 0.094, 0.768, 0.238]]
+    ],
+    "items": [
+      ["A", "A（当固体A为无水氯化钙时，验证干燥的氯气是否有漂白性）"],
+      ["B", "B（验证铁的吸氧腐蚀）"],
+      ["C", "C（测定中和反应的反应热）"],
+      ["D", "D（探究浓度对反应速率的影响）"]
+    ],
+    "correct": "D",
+    "analyze": "链接人教版选择性必修1 P5“探究”。<br>A项，固体A为无水氯化钙，可干燥氯气，干燥的红色纸片不褪色，湿润的红色纸片褪色，对比可证明干燥的氯气不具有漂白性，正确。<br>B项，食盐水为中性，Fe发生吸氧腐蚀，红墨水沿导管上升可证明，正确。<br>C项，测定中和反应反应热的装置正确，中和反应为放热反应，温度计可测定反应前后溶液温度变化，进而根据参与反应的酸和碱的物质的量计算出反应热，正确。<br>D项，常温下，铁遇浓硫酸钝化，不能用于探究浓度对反应速率的影响，错误。"
+  },
+  {
+    "code": "原创检测3·第13题",
+    "source": "高考溯源题｜书本P129｜深度解析P88",
+    "title": "二氧化钛的晶体和非晶体材料都能催化CO<sub>2</sub>还原为CH<sub>4</sub>。该反应中，CO<sub>2</sub>首先在催化剂表面吸附并活化成·CO<sub>2</sub>自由基，且该步骤是决速步骤。在体积为1 L的密闭容器中，CO<sub>2</sub>的吸收量与催化剂用量及时间的关系如图所示。下列说法错误的是",
+    "crop": ["p120.jpg", [0.425, 0.344, 0.768, 0.497]],
+    "items": [
+      ["A", "其他条件相同时，增大催化剂质量，反应速率加快"],
+      ["B", "其他条件相同时，在体系①中增大二氧化碳的通入量可增大反应速率"],
+      ["C", "体系③中5～10 min内CO<sub>2</sub>的平均吸收速率<i>v</i>＝1.2×10<sup>-6</sup> mol·L<sup>-1</sup>·min<sup>-1</sup>"],
+      ["D", "非晶体催化剂的催化性能优于晶体催化剂"]
+    ],
+    "correct": "B",
+    "analyze": "链接2021年辽宁卷T12，以<i>c</i>-<i>t</i>图像为载体考查反应速率影响因素。根据题图中体系②、③可知，其他条件相同时，增大催化剂质量，5～10 min内CO<sub>2</sub>吸收量增大，反应速率加快，A正确。催化剂用量恒定时，催化剂表面积恒定，因此在体系①中CO<sub>2</sub>的吸收量保持恒定，又CO<sub>2</sub>首先在催化剂表面吸附并活化成·CO<sub>2</sub>自由基，且该步骤是决速步骤，故继续增大二氧化碳的通入量不能增大反应速率，B错误。反应5～10 min内，体系③中CO<sub>2</sub>吸收量为(9－3)×10<sup>-6</sup> mol，则CO<sub>2</sub>平均吸收速率<i>v</i>＝[(9－3)×10<sup>-6</sup> mol] / (1 L×5 min)＝1.2×10<sup>-6</sup> mol·L<sup>-1</sup>·min<sup>-1</sup>，C正确。其他条件相同时，反应5～10 min内，体系②中CO<sub>2</sub>平均吸收速率<i>v</i>＝[(6－1.5)×10<sup>-6</sup> mol] / (1 L×5 min)＝9×10<sup>-7</sup> mol·L<sup>-1</sup>·min<sup>-1</sup>，体系①中CO<sub>2</sub>平均吸收速率<i>v</i>＝(1.5×10<sup>-6</sup> mol) / (1 L×5 min)＝3×10<sup>-7</sup> mol·L<sup>-1</sup>·min<sup>-1</sup>＜9×10<sup>-7</sup> mol·L<sup>-1</sup>·min<sup>-1</sup>，则非晶体催化剂的催化性能优于晶体催化剂，D正确。<br><b>【巧解】</b>观察法！由题图可知，曲线②、③的斜率大于曲线①的，即非晶体催化剂的反应体系中单位时间内CO<sub>2</sub>吸收量比晶体催化剂的大，因此非晶体催化剂的催化性能优于晶体催化剂，D正确。"
+  },
+  {
+    "code": "原创检测3·第14题",
+    "source": "高考溯源题｜书本P129｜深度解析P88",
+    "title": "H<sub>2</sub>L为某邻苯二酚类配体，其p<i>K</i><sub>a1</sub>＝7.46，p<i>K</i><sub>a2</sub>＝12.24(p<i>K</i><sub>a</sub>＝－lg <i>K</i><sub>a</sub>)。常温下构建Fe(Ⅲ)－H<sub>2</sub>L溶液体系，其中<i>c</i><sub>0</sub>(Fe<sup>3+</sup>)＝2.0×10<sup>-4</sup> mol·L<sup>-1</sup>，<i>c</i><sub>0</sub>(H<sub>2</sub>L)＝5.0×10<sup>-3</sup> mol·L<sup>-1</sup>。体系中含Fe微粒的分布分数<i>δ</i>[<i>δ</i>(X)＝<i>c</i>(X) / (2.0×10<sup>-4</sup> mol·L<sup>-1</sup>)，X表示含Fe微粒]与溶液的pH的关系如图所示，忽略溶液体积变化，已知lg 2≈0.30。下列说法正确的是",
+    "crop": ["p120.jpg", [0.232, 0.650, 0.618, 0.824]],
+    "items": [
+      ["A", "pH＝1时，体系中<i>c</i>{[FeL]<sup>+</sup>}＋3<i>c</i>(Fe<sup>3+</sup>)＜<i>c</i>(HL<sup>-</sup>)＋2<i>c</i>(L<sup>2-</sup>)＋<i>c</i>{[FeL<sub>2</sub>]<sup>-</sup>}＋3<i>c</i>{[FeL<sub>3</sub>]<sup>3-</sup>}＋2<i>c</i>{[FeL<sub>2</sub>(OH)]<sup>2-</sup>}"],
+      ["B", "pH＝4时，此体系中<i>c</i>(H<sub>2</sub>L)＞<i>c</i>(H<sup>+</sup>)＞<i>c</i>(HL<sup>-</sup>)＞<i>c</i>(L<sup>2-</sup>)＞<i>c</i>(OH<sup>-</sup>)"],
+      ["C", "络合反应Fe<sup>3+</sup>＋L<sup>2-</sup>⇌[FeL]<sup>+</sup>的平衡常数为<i>K</i>，则lg <i>K</i>约为20"],
+      ["D", "当pH＝8.5时，与铁(Ⅲ)配位的<i>c</i>(L<sup>2-</sup>)＝2.0×10<sup>-4</sup> mol·L<sup>-1</sup>"]
+    ],
+    "correct": "C",
+    "analyze": "链接2023年湖北卷T14，以配合物为载体考查溶液中的离子平衡图像。当pH＝1时，<i>c</i>(H<sup>+</sup>)＞<i>c</i>(OH<sup>-</sup>)，如果没有外加酸调pH，根据电荷守恒式可知，该式成立，但是题给条件下需加酸调pH＝1，故溶液中还含有酸根阴离子，A错误。根据题图可知，pH＝4时，<i>c</i>{[FeL]<sup>+</sup>}≈<i>c</i>{[FeL<sub>2</sub>]<sup>-</sup>}≈<i>c</i><sub>0</sub>(Fe<sup>3+</sup>)/2＝1.0×10<sup>-4</sup> mol·L<sup>-1</sup>，故此时参与配位的<i>c</i><sub>1</sub>(L<sup>2-</sup>)≈1.0×10<sup>-4</sup> mol·L<sup>-1</sup>＋2×1.0×10<sup>-4</sup> mol·L<sup>-1</sup>＝3.0×10<sup>-4</sup> mol·L<sup>-1</sup>；已知<i>c</i><sub>0</sub>(H<sub>2</sub>L)＝5.0×10<sup>-3</sup> mol·L<sup>-1</sup>，故没有参与配位的<i>c</i><sub>2</sub>(L<sup>2-</sup>)≈5.0×10<sup>-3</sup> mol·L<sup>-1</sup>－3.0×10<sup>-4</sup> mol·L<sup>-1</sup>＝4.7×10<sup>-3</sup> mol·L<sup>-1</sup>；由题意可知，<i>K</i><sub>a1</sub>、<i>K</i><sub>a2</sub>均很小，故该体系中<i>c</i>(H<sub>2</sub>L)≈<i>c</i><sub>2</sub>(L<sup>2-</sup>)，接下来利用电离平衡常数计算<i>c</i>(HL<sup>-</sup>)与<i>c</i>(L<sup>2-</sup>)；pH＝4时，<i>K</i><sub>a1</sub>＝<i>c</i>(H<sup>+</sup>)·<i>c</i>(HL<sup>-</sup>)/<i>c</i>(H<sub>2</sub>L)＝10<sup>-4</sup>×<i>c</i>(HL<sup>-</sup>)/<i>c</i>(H<sub>2</sub>L)＝10<sup>-7.46</sup>，<i>K</i><sub>a2</sub>＝<i>c</i>(H<sup>+</sup>)·<i>c</i>(L<sup>2-</sup>)/<i>c</i>(HL<sup>-</sup>)＝10<sup>-4</sup>×<i>c</i>(L<sup>2-</sup>)/<i>c</i>(HL<sup>-</sup>)＝10<sup>-12.24</sup>，则<i>c</i>(HL<sup>-</sup>)/<i>c</i>(H<sub>2</sub>L)＝10<sup>-7.46</sup>/10<sup>-4</sup>＝10<sup>-3.46</sup>，<i>c</i>(L<sup>2-</sup>)/<i>c</i>(HL<sup>-</sup>)＝10<sup>-12.24</sup>/10<sup>-4</sup>＝10<sup>-8.24</sup>，故<i>c</i>(HL<sup>-</sup>)≈4.7×10<sup>-6.46</sup> mol·L<sup>-1</sup>，<i>c</i>(L<sup>2-</sup>)≈4.7×10<sup>-14.7</sup> mol·L<sup>-1</sup>，又因为<i>c</i>(H<sup>+</sup>)＝10<sup>-4</sup> mol·L<sup>-1</sup>，故<i>c</i>(OH<sup>-</sup>)＝10<sup>-10</sup> mol·L<sup>-1</sup>，所以<i>c</i>(H<sub>2</sub>L)＞<i>c</i>(H<sup>+</sup>)＞<i>c</i>(HL<sup>-</sup>)＞<i>c</i>(OH<sup>-</sup>)＞<i>c</i>(L<sup>2-</sup>)，B错误。络合反应Fe<sup>3+</sup>＋L<sup>2-</sup>⇌[FeL]<sup>+</sup>的平衡常数<i>K</i>＝<i>c</i>{[FeL]<sup>+</sup>}/[<i>c</i>(Fe<sup>3+</sup>)·<i>c</i>(L<sup>2-</sup>)]，由题图可知，当体系的pH＝1时，<i>c</i>(Fe<sup>3+</sup>)＝<i>c</i>{[FeL]<sup>+</sup>}，此时<i>K</i>＝1/<i>c</i>(L<sup>2-</sup>)，<i>K</i><sub>a1</sub>·<i>K</i><sub>a2</sub>＝<i>c</i><sup>2</sup>(H<sup>+</sup>)·<i>c</i>(L<sup>2-</sup>)/<i>c</i>(H<sub>2</sub>L)＝[(10<sup>-1</sup>)<sup>2</sup>×<i>c</i>(L<sup>2-</sup>)]/(5.0×10<sup>-3</sup>)＝10<sup>-7.46</sup>×10<sup>-12.24</sup>＝10<sup>-19.7</sup>，即<i>c</i>(L<sup>2-</sup>)＝5.0×10<sup>-20.7</sup> mol·L<sup>-1</sup>，故该络合反应的平衡常数<i>K</i>＝2.0×10<sup>19.7</sup>，则lg <i>K</i>＝lg 2＋19.7≈20，C正确。根据题图可知，pH＝8.5时，溶液中的含铁微粒主要为[FeL<sub>3</sub>]<sup>3-</sup>、[FeL<sub>2</sub>(OH)]<sup>2-</sup>和[FeL<sub>2</sub>]<sup>-</sup>，这些微粒的分布分数分别为0.5、0.4、0.1，因此可以得到<i>c</i>{[FeL<sub>3</sub>]<sup>3-</sup>}＝1×10<sup>-4</sup> mol·L<sup>-1</sup>，<i>c</i>{[FeL<sub>2</sub>(OH)]<sup>2-</sup>}＝8×10<sup>-5</sup> mol·L<sup>-1</sup>，<i>c</i>{[FeL<sub>2</sub>]<sup>-</sup>}＝2×10<sup>-5</sup> mol·L<sup>-1</sup>，即形成[FeL<sub>3</sub>]<sup>3-</sup>消耗了3×10<sup>-4</sup> mol·L<sup>-1</sup>的L<sup>2-</sup>，形成[FeL<sub>2</sub>(OH)]<sup>2-</sup>消耗了1.6×10<sup>-4</sup> mol·L<sup>-1</sup>的L<sup>2-</sup>，形成[FeL<sub>2</sub>]<sup>-</sup>消耗了4×10<sup>-5</sup> mol·L<sup>-1</sup>的L<sup>2-</sup>，共消耗了5×10<sup>-4</sup> mol·L<sup>-1</sup>的L<sup>2-</sup>，即与铁(Ⅲ)配位的<i>c</i>(L<sup>2-</sup>)＝5×10<sup>-4</sup> mol·L<sup>-1</sup>，D错误。<br><b>【巧解】</b>常温下构建Fe(Ⅲ)－H<sub>2</sub>L溶液体系，其中<i>c</i><sub>0</sub>(Fe<sup>3+</sup>)＝2.0×10<sup>-4</sup> mol·L<sup>-1</sup>，<i>c</i><sub>0</sub>(H<sub>2</sub>L)＝5.0×10<sup>-3</sup> mol·L<sup>-1</sup>，这样的体系需要通过外加酸或碱来构建，因而该体系中还可能存在酸根阴离子或碱中的阳离子，此点必须考虑，A错误。"
+  }
+]

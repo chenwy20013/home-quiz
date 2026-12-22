@@ -1,0 +1,222 @@
+[
+  {
+    "code": "双练教材·拓展练2·第1题",
+    "source": "2023·海南卷·17｜教材基础练P031｜解析P014",
+    "question_type": 5,
+    "title": "（12分）某小组开展“木耳中铁元素的检测”活动。检测方案的主要步骤有：粉碎、称量、灰化、氧化、稀释、过滤、滴定等。回答问题：<br>（1）实验方案中出现的图标（见下图1），前者提示实验中会用到温度较高的设备，后者要求实验者____________（填防护措施）。<br>（2）灰化：干燥样品应装入________中（填标号），置高温炉内，控制炉温 850 ℃，在充足空气气氛中燃烧成灰渣。<br>a. 不锈钢培养皿　　b. 玻璃烧杯　　c. 石英坩埚<br>（3）向灰渣中滴加 32% 的硝酸，直至没有气泡产生。灰化容器中出现的红棕色气体主要成分是________（填化学式），因而本实验应在实验室的________中进行（填设施名称）。若将漏斗直接置于容量瓶上过滤收集滤液（见下图2），存在安全风险，原因是____________________________。<br>（4）测定铁含量基本流程：将滤液在 200 mL 容量瓶中定容，移取 25.00 mL，驱尽 NO<sub>3</sub><sup>−</sup> 并将 Fe<sup>3+</sup> 全部还原为 Fe<sup>2+</sup>。用 5 mL 微量滴定管盛装 K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 标准溶液进行滴定。<br>①选用微量滴定管的原因是____________________________。<br>②三次平行测定的数据如下表。针对该滴定数据，应采取的措施是________________________。<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>序号</th><th>1</th><th>2</th><th>3</th></tr><tr><td>标准溶液用量/mL</td><td>2.715</td><td>2.905</td><td>2.725</td></tr></table>③本实验中，使测定结果偏小的是________（填标号）。<br>a. 样品未完全干燥<br>b. 微量滴定管未用标准溶液润洗<br>c. 灰渣中有少量炭黑",
+    "crops": [
+      ["p040.jpg", [0.304, 0.285, 0.382, 0.312]],
+      ["p040.jpg", [0.415, 0.464, 0.486, 0.578]]
+    ],
+    "items": [],
+    "correct": "（1）佩戴护目镜（1分）<br>（2）c（2分）<br>（3）NO<sub>2</sub>（1分）　通风橱（1分）　装置重心不稳，易倾倒（2分）<br>（4）①减小误差，滴定更准确，节约试剂（2分）　②舍去第二次数据（1分）　③a（2分）",
+    "analyze": "<b>【命题意图】</b>考查木耳中铁元素的检测。<br><b>【解题思路】</b>（1）实验中的护目镜标识要求实验者佩戴护目镜，以保护眼睛。<br>（2）高温灼烧固体物质需在坩埚中进行（选 c 石英坩埚）。<br>（3）向灰渣中滴加 32% 的硝酸，灰化容器中出现的红棕色气体主要成分是 NO<sub>2</sub>，由于 NO<sub>2</sub> 有毒，所以需在通风橱中进行；将漏斗直接置于容量瓶上过滤收集滤液，装置较高，易重心不稳，存在安全风险。<br>（4）①木耳中铁含量较少，选用微量滴定管可减小实验误差，使滴定更准确，并且节约试剂。②三次平行滴定中，第二组数据偏差较大，可能为错误操作得到的数据，应舍去。③铁元素的含量＝(铁元素质量 / 样品质量)×100%，样品未完全干燥，会造成样品质量偏大，使测定结果偏小，a 正确；微量滴定管未用标准溶液润洗，会使标准溶液被稀释，消耗的标准溶液体积偏大，测定结果偏大，b 错误；灰渣中有少量炭黑，对测定结果无影响，c 错误。"
+  },
+  {
+    "code": "双练教材·拓展练2·第2题",
+    "source": "教材基础练P031-P032｜解析P015",
+    "question_type": 5,
+    "title": "可能用到的相对原子质量：H—1　C—12　O—16　Fe—56<br>（15分）草酸亚铁晶体（FeC<sub>2</sub>O<sub>4</sub>·2H<sub>2</sub>O）呈黄色，难溶于水，可溶于稀 H<sub>2</sub>SO<sub>4</sub>，有较强还原性。某化学兴趣小组用下列装置制备草酸亚铁晶体并检测其纯度。<br>Ⅰ. 制备 FeC<sub>2</sub>O<sub>4</sub>·2H<sub>2</sub>O<br>实验步骤如下：<br>第一步：按图连接好装置，检查装置气密性。<br>第二步：打开____________，关闭________。<br>第三步：……<br>第四步：打开 K<sub>2</sub>，关闭 K<sub>1</sub>、K<sub>3</sub>，使 A 中溶液进入到 B 中进行反应。<br>第五步：对 B 中所得沉淀进行过滤、洗涤和干燥可得 FeC<sub>2</sub>O<sub>4</sub>·2H<sub>2</sub>O。<br>（1）请把实验步骤补充完整。<br>第二步：打开____________（填 K<sub>1</sub>、K<sub>2</sub>、K<sub>3</sub> 或 K<sub>4</sub>，下同），关闭________。<br>第三步：____________________________________。<br>（2）装置 C 的作用是________________________。<br>Ⅱ. 样品纯度检测<br>该方法制得的 FeC<sub>2</sub>O<sub>4</sub>·2H<sub>2</sub>O 中可能含有 H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>·2H<sub>2</sub>O 杂质。<br>（3）B 中所得溶液中可能含有 H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>，写出生成 H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> 的化学方程式：____________________________________。<br>采用 KMnO<sub>4</sub> 滴定法滴定该样品的纯度，步骤如下：<br>①取 <i>a</i> g 样品于锥形瓶中，加入稀 H<sub>2</sub>SO<sub>4</sub> 溶解，水浴加热至 75 ℃，用 <i>n</i> mol·L<sup>−1</sup> 的 KMnO<sub>4</sub> 溶液趁热滴定至终点，消耗 KMnO<sub>4</sub> 溶液 <i>V</i><sub>1</sub> mL。<br>②向上述溶液中加入适量还原剂将 Fe<sup>3+</sup> 全部还原成 Fe<sup>2+</sup>，加入稀 H<sub>2</sub>SO<sub>4</sub> 酸化后，在 75 ℃ 条件下继续用该 KMnO<sub>4</sub> 溶液滴定至终点，消耗 KMnO<sub>4</sub> 溶液 <i>V</i><sub>2</sub> mL。<br>（4）步骤①中，滴定终点的现象为____________________________________。<br>（5）样品中 FeC<sub>2</sub>O<sub>4</sub>·2H<sub>2</sub>O 的质量分数 <i>w</i>＝________%。<br>（6）当 <i>V</i><sub>1</sub> 和 <i>V</i><sub>2</sub> 满足________关系时，样品中不含 H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>·2H<sub>2</sub>O。",
+    "crop": ["p040.jpg", [0.515, 0.315, 0.955, 0.466]],
+    "items": [],
+    "correct": "（除标明外，每空2分）<br>（1）K<sub>1</sub>、K<sub>3</sub>、K<sub>4</sub>（全对得2分，漏选得1分，错选得0分）　K<sub>2</sub>（1分）　用试管收集 B（或 C）中出来的气体并验纯<br>（2）液封（或防止空气进入装置 B 中）<br>（3）(NH<sub>4</sub>)<sub>2</sub>C<sub>2</sub>O<sub>4</sub>＋H<sub>2</sub>SO<sub>4</sub>＝H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>＋(NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub><br>（4）当滴加最后半滴 KMnO<sub>4</sub> 溶液时，溶液变为紫红（或粉、浅红）色，且半分钟内不褪色<br>（5）90<i>nV</i><sub>2</sub> / <i>a</i><br>（6）<i>V</i><sub>1</sub>＝3<i>V</i><sub>2</sub>",
+    "analyze": "<b>【命题意图】</b>制备草酸亚铁晶体并检测其纯度。<br><b>【实验分析】</b>该实验利用 Fe 和 H<sub>2</sub>SO<sub>4</sub> 反应生成的 H<sub>2</sub> 先将装置中的空气排尽，再通过调节止水夹改变压强，将 FeSO<sub>4</sub> 和 H<sub>2</sub>SO<sub>4</sub> 混合液压入装有 (NH<sub>4</sub>)<sub>2</sub>C<sub>2</sub>O<sub>4</sub> 溶液的锥形瓶中，从而得到 FeC<sub>2</sub>O<sub>4</sub>·2H<sub>2</sub>O。<br><b>【解题思路】</b>（1）按图连接好装置，检查装置气密性后，先利用 Fe 和 H<sub>2</sub>SO<sub>4</sub> 反应生成的 H<sub>2</sub> 排除装置内空气，故应该打开 K<sub>1</sub>、K<sub>3</sub>、K<sub>4</sub>，关闭 K<sub>2</sub>；当 B（或 C）排出的气体全部为 H<sub>2</sub> 时，再开始下一步操作，则第三步应该是用试管收集 B（或 C）中出来的气体并验纯。<br>（2）FeC<sub>2</sub>O<sub>4</sub>·2H<sub>2</sub>O 有较强还原性，易被氧化，故装置 C 的作用是液封，目的是防止外界空气进入装置 B。<br>（3）装置 A 中的 FeSO<sub>4</sub> 和 H<sub>2</sub>SO<sub>4</sub> 混合液进入装置 B 时，会与 (NH<sub>4</sub>)<sub>2</sub>C<sub>2</sub>O<sub>4</sub> 反应生成 FeC<sub>2</sub>O<sub>4</sub> 和 H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>，结合原子守恒知，生成 H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> 的化学方程式为 (NH<sub>4</sub>)<sub>2</sub>C<sub>2</sub>O<sub>4</sub>＋H<sub>2</sub>SO<sub>4</sub>＝H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>＋(NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>。<br>（4）FeC<sub>2</sub>O<sub>4</sub> 和 H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> 均能使酸性 KMnO<sub>4</sub> 溶液褪色，达到滴定终点时 KMnO<sub>4</sub> 过量，故滴定终点的现象为当滴加最后半滴 KMnO<sub>4</sub> 溶液时，溶液变为紫红（或粉、浅红）色，且半分钟内不褪色。<br>（5）步骤①中酸性 KMnO<sub>4</sub> 溶液分别与 Fe<sup>2+</sup> 和 C<sub>2</sub>O<sub>4</sub><sup>2−</sup>（H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>）发生反应，步骤②中只有 Fe<sup>2+</sup> 和 MnO<sub>4</sub><sup>−</sup> 发生反应，结合得失电子守恒，得出 Fe<sup>2+</sup> 与 MnO<sub>4</sub><sup>−</sup> 的关系式为 5Fe<sup>2+</sup> ～ MnO<sub>4</sub><sup>−</sup>，则根据步骤②可得出 Fe<sup>2+</sup> 的物质的量为 <i>nV</i><sub>2</sub>×10<sup>−3</sup>×5 mol，故 <i>a</i> g 样品中 FeC<sub>2</sub>O<sub>4</sub>·2H<sub>2</sub>O 的质量分数 <i>w</i>＝(<i>nV</i><sub>2</sub>×10<sup>−3</sup>×5×180 / <i>a</i>)×100%＝(90<i>nV</i><sub>2</sub> / <i>a</i>)%。<br>（6）结合（5）中分析及 5Fe<sup>2+</sup> ～ MnO<sub>4</sub><sup>−</sup>、5C<sub>2</sub>O<sub>4</sub><sup>2−</sup> ～ 2MnO<sub>4</sub><sup>−</sup> 可知，若样品中不含 H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>·2H<sub>2</sub>O，则 Fe<sup>2+</sup> 与 C<sub>2</sub>O<sub>4</sub><sup>2−</sup> 消耗的 KMnO<sub>4</sub> 溶液的体积比为 1∶2，则有 <i>V</i><sub>2</sub>∶(<i>V</i><sub>1</sub>－<i>V</i><sub>2</sub>)＝1∶2，故 <i>V</i><sub>1</sub>＝3<i>V</i><sub>2</sub>。"
+  },
+  {
+    "code": "双练教材·拓展练2·第3题",
+    "source": "2024·北京卷·19｜教材基础练P032｜解析P015",
+    "question_type": 5,
+    "title": "（14分）某小组同学向 pH＝1 的 0.5 mol·L<sup>−1</sup> 的 FeCl<sub>3</sub> 溶液中分别加入过量的 Cu 粉、Zn 粉和 Mg 粉，探究溶液中氧化剂的微粒及其还原产物。<br>（1）理论分析<br>依据金属活动性顺序，Cu、Zn、Mg 中可将 Fe<sup>3+</sup> 还原为 Fe 的金属是____________。<br>（2）实验验证<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>实验</th><th>金属</th><th>操作、现象及产物</th></tr><tr><td>Ⅰ</td><td>过量 Cu</td><td>一段时间后，溶液逐渐变为蓝绿色，固体中未检测到 Fe 单质</td></tr><tr><td>Ⅱ</td><td>过量 Zn</td><td>一段时间后有气泡产生，反应缓慢，pH 逐渐增大，产生了大量红褐色沉淀后，无气泡冒出，此时溶液 pH 为 3～4，取出固体，固体中未检测到 Fe 单质</td></tr><tr><td>Ⅲ</td><td>过量 Mg</td><td>有大量气泡产生，反应剧烈，pH 逐渐增大，产生了大量红褐色沉淀后，持续产生大量气泡，当溶液 pH 为 3～4 时，取出固体，固体中检测到 Fe 单质</td></tr></table>①分别取实验Ⅰ、Ⅱ、Ⅲ中的少量溶液，滴加 K<sub>3</sub>[Fe(CN)<sub>6</sub>] 溶液，证明都有 Fe<sup>2+</sup> 生成，依据的现象是________________________。<br>②实验Ⅱ、Ⅲ都有红褐色沉淀生成，用平衡移动原理解释原因：____________________________________。<br>③对实验Ⅱ未检测到 Fe 单质进行分析及探究。<br>ⅰ. a. 甲认为实验Ⅱ中，当 Fe<sup>3+</sup>、H<sup>+</sup> 浓度较大时，即使 Zn 与 Fe<sup>2+</sup> 反应置换出少量 Fe，Fe 也会被 Fe<sup>3+</sup>、H<sup>+</sup> 消耗。写出 Fe 与 Fe<sup>3+</sup>、H<sup>+</sup> 反应的离子方程式：____________________________________。<br>b. 乙认为在 pH 为 3～4 的溶液中即便生成 Fe 也会被 H<sup>+</sup> 消耗。设计实验____________________________________（填实验操作和现象），证实了此条件下可忽略 H<sup>+</sup> 对 Fe 的消耗。<br>c. 丙认为产生的红褐色沉淀包裹在 Zn 粉上，阻碍了 Zn 与 Fe<sup>2+</sup> 的反应。实验证实了 Zn 粉被包裹。<br>ⅱ. 查阅资料：0.5 mol·L<sup>−1</sup> Fe<sup>3+</sup> 开始沉淀的 pH 约为 1.2，完全沉淀的 pH 约为 3。<br>结合 a、b 和 c，重新做实验Ⅱ，当溶液 pH 为 3～4 时，不取出固体，向固-液混合物中持续加入盐酸，控制 pH＜1.2，____________________________________（填实验操作和现象），待 pH 为 3～4 时，取出固体，固体中检测到 Fe 单质。<br>（3）对比实验Ⅱ和Ⅲ，解释实验Ⅲ的固体中检测到 Fe 单质的原因：____________________________________。",
+    "items": [],
+    "correct": "（每空2分）<br>（1）Mg、Zn<br>（2）①产生特征蓝色沉淀<br>②Fe<sup>3+</sup> 易水解：Fe<sup>3+</sup>＋3H<sub>2</sub>O ⇌ Fe(OH)<sub>3</sub>＋3H<sup>+</sup>，加入的 Mg 和 Zn 能消耗 H<sup>+</sup>，促进 Fe<sup>3+</sup> 的水解平衡正向移动，从而使其转化为 Fe(OH)<sub>3</sub> 沉淀<br>③ⅰ. 2Fe<sup>3+</sup>＋2Fe＋2H<sup>+</sup>＝4Fe<sup>2+</sup>＋H<sub>2</sub>↑（或 2Fe<sup>3+</sup>＋Fe＝3Fe<sup>2+</sup>、2H<sup>+</sup>＋Fe＝Fe<sup>2+</sup>＋H<sub>2</sub>↑）　向 pH 为 3～4 的稀盐酸中加入铁粉，一段时间后取出少量溶液，滴加 K<sub>3</sub>[Fe(CN)<sub>6</sub>] 溶液，不产生蓝色沉淀<br>ⅱ. 加入几滴 KSCN 溶液，待溶液红色消失后，停止加入盐酸<br>（3）产生的大量气泡使镁粉不容易被 Fe(OH)<sub>3</sub> 沉淀包裹",
+    "analyze": "<b>【命题意图】</b>FeCl<sub>3</sub> 溶液中氧化剂的微粒及其还原产物的探究。<br><b>【解题思路】</b>（1）依据金属活动性顺序，Mg、Zn 的金属活泼性比 Fe 强，可将 Fe<sup>3+</sup> 还原为 Fe，Cu 的金属活泼性比 Fe 弱，不能将 Fe<sup>3+</sup> 还原为 Fe。<br>（2）①有 Fe<sup>2+</sup> 生成，则 Fe<sup>2+</sup> 与 K<sub>3</sub>[Fe(CN)<sub>6</sub>] 能生成蓝色的 KFe[Fe(CN)<sub>6</sub>] 沉淀。②Fe<sup>3+</sup> 易水解：Fe<sup>3+</sup>＋3H<sub>2</sub>O ⇌ Fe(OH)<sub>3</sub>＋3H<sup>+</sup>，加入的 Mg 和 Zn 均会消耗 H<sup>+</sup>，从而使 Fe<sup>3+</sup> 的水解平衡正向移动，得到红褐色的 Fe(OH)<sub>3</sub> 沉淀。③ⅰ. Fe 与 Fe<sup>3+</sup>、H<sup>+</sup> 反应的离子方程式为 2Fe<sup>3+</sup>＋2Fe＋2H<sup>+</sup>＝4Fe<sup>2+</sup>＋H<sub>2</sub>↑ 或 2Fe<sup>3+</sup>＋Fe＝3Fe<sup>2+</sup>、2H<sup>+</sup>＋Fe＝Fe<sup>2+</sup>＋H<sub>2</sub>↑。要证实在 pH 为 3～4 的溶液中可忽略 H<sup>+</sup> 对 Fe 的消耗，结合实验Ⅱ中存在的离子知，可向 pH 为 3～4 的稀盐酸中加入铁粉，一段时间后取出少量溶液，滴加 K<sub>3</sub>[Fe(CN)<sub>6</sub>] 溶液，不产生蓝色沉淀，即可证明该条件下 Fe 与 H<sup>+</sup> 不反应。ⅱ. 由 a、b、c 知，实验Ⅱ未检测到 Fe 单质是因为 Fe<sup>3+</sup> 的干扰以及 Fe(OH)<sub>3</sub> 沉淀对锌粉的包裹，因此控制反应条件，消除 Fe(OH)<sub>3</sub> 对锌粉的包裹，使 Zn 持续与 Fe<sup>3+</sup>、Fe<sup>2+</sup> 反应，最终得到铁单质，因此可通过检验 Fe<sup>3+</sup> 来控制盐酸的滴加量，故重新做实验Ⅱ，当溶液 pH 为 3～4 时，不取出固体，向固-液混合物中持续加入盐酸，控制 pH＜1.2，加入几滴 KSCN 溶液，待溶液红色消失后，停止加入盐酸，待 pH 为 3～4 时，取出固体，固体中检测到 Fe 单质。<br>（3）实验Ⅱ反应缓慢，产生红褐色沉淀后无气泡冒出，实验Ⅲ反应剧烈，产生红褐色沉淀后持续产生大量气泡，结合 c 知，产生的大量气泡使镁粉不容易被 Fe(OH)<sub>3</sub> 沉淀包裹，故实验Ⅲ的固体中检测到 Fe 单质。"
+  },
+  {
+    "code": "双练教材·知识点27·第1题",
+    "source": "教材基础练P033｜解析P015",
+    "question_type": 1,
+    "title": "氯及其化合物有重要应用，下列说法不正确的是",
+    "items": [
+      ["A", "氯碱工业产生的 H<sub>2</sub> 和 Cl<sub>2</sub> 可用于工业制盐酸"],
+      ["B", "工业上用氯气与石灰乳制漂白粉"],
+      ["C", "侯氏制碱法应在饱和食盐水中先通氨气再通二氧化碳"],
+      ["D", "向 84 消毒液中添加洁厕灵，可增加其消毒能力"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>氯及其化合物的应用<br>洁厕灵的主要成分是 HCl，向 84 消毒液中添加洁厕灵，发生反应 NaClO＋2HCl＝NaCl＋Cl<sub>2</sub>↑＋H<sub>2</sub>O，生成有毒气体，D 项错误。<br><b>【拓展设问】</b>判正误：次氯酸可用作漂白剂是因为次氯酸显酸性。（×）<br>解析：次氯酸具有强氧化性，能将有色物质氧化为无色物质，所以可作漂白剂，与其显酸性无关。"
+  },
+  {
+    "code": "双练教材·知识点27·第2题",
+    "source": "教材基础练P033｜解析P015",
+    "question_type": 1,
+    "title": "氯气是一种很活泼的非金属单质，它具有较强的氧化性。下列叙述中错误的是",
+    "items": [
+      ["A", "红热的铜丝在氯气中剧烈燃烧，生成棕黄色的烟"],
+      ["B", "氯气能与水反应生成 HClO 和 HCl，久置氯水最终变为稀盐酸"],
+      ["C", "光照盛有 H<sub>2</sub> 和 Cl<sub>2</sub> 混合气体的集气瓶时，会因迅速化合而爆炸"],
+      ["D", "常温下，干燥的氯气能和 Fe 反应"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>氯气的性质<br>红热的铜丝在氯气中能剧烈燃烧，并生成棕黄色的烟，A 项正确；氯气能与水发生歧化反应，生成 HClO 和 HCl，由于 HClO 见光易分解，所以久置氯水最终变为稀盐酸，B 项正确；光照盛有 H<sub>2</sub> 和 Cl<sub>2</sub> 混合气体的集气瓶，会因迅速化合并放出大量的热而使气体体积迅速膨胀，引起爆炸，C 项正确；常温下，干燥的氯气与 Fe 不能发生反应，D 项错误。<br><b>【拓展】</b>点燃或氯气潮湿，则可发生反应。"
+  },
+  {
+    "code": "双练教材·知识点27·第3题",
+    "source": "教材基础练P034｜解析P015",
+    "question_type": 1,
+    "title": "探究新制氯水成分及性质的实验中，根据下列方法和现象，不能得出相应结论的是<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>选项</th><th>方法</th><th>现象</th><th>结论</th></tr><tr><td>A</td><td>观察氯水颜色</td><td>氯水呈黄绿色</td><td>氯水中含 Cl<sub>2</sub></td></tr><tr><td>B</td><td>向饱和 NaHCO<sub>3</sub> 溶液中加入足量氯水</td><td>有无色气体产生</td><td>氯水中含有 HClO</td></tr><tr><td>C</td><td>向 AgNO<sub>3</sub> 溶液中加入氯水</td><td>有白色沉淀产生</td><td>氯水中含有 Cl<sup>−</sup></td></tr><tr><td>D</td><td>用玻璃棒蘸取氯水点在淀粉-KI 试纸上</td><td>试纸变蓝</td><td>氯水具有氧化性</td></tr></table>",
+    "items": [
+      ["A", "观察氯水颜色→氯水呈黄绿色→氯水中含 Cl<sub>2</sub>"],
+      ["B", "向饱和 NaHCO<sub>3</sub> 溶液中加入足量氯水→有无色气体产生→氯水中含有 HClO"],
+      ["C", "向 AgNO<sub>3</sub> 溶液中加入氯水→有白色沉淀产生→氯水中含有 Cl<sup>−</sup>"],
+      ["D", "用玻璃棒蘸取氯水点在淀粉-KI 试纸上→试纸变蓝→氯水具有氧化性"]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>探究新制氯水成分及性质<br>氯气为黄绿色气体，观察到氯水呈黄绿色，能说明氯水中含 Cl<sub>2</sub>，A 项不符合题意；酸性：HCl＞H<sub>2</sub>CO<sub>3</sub>＞HClO，向饱和 NaHCO<sub>3</sub> 溶液中加入足量氯水，有无色气体（CO<sub>2</sub>）产生，可得出氯水中含有 HCl，无法说明氯水中含有 HClO，B 项符合题意；向 AgNO<sub>3</sub> 溶液中加入氯水有白色沉淀产生，生成的沉淀是 AgCl，可得出氯水中含有 Cl<sup>−</sup> 的结论，C 项不符合题意；用玻璃棒蘸取氯水点在淀粉-KI 试纸上，试纸变蓝，I<sup>−</sup> 被氧化生成 I<sub>2</sub>，说明氯水具有氧化性，D 项不符合题意。<br><b>【知识总结】</b>新制氯水的性质：Cl<sub>2</sub>（氧化性，能够氧化 Fe<sup>2+</sup>、Br<sup>−</sup>、I<sup>−</sup>、SO<sub>3</sub><sup>2−</sup> 等）；Cl<sup>−</sup>（生成沉淀，加入 AgNO<sub>3</sub> 溶液产生白色沉淀）；HClO（不稳定性，在强光照射下新制氯水中有气泡产生；漂白性，使湿润的有色布条或品红溶液褪色，使紫色石蕊溶液先变红后褪色）；H<sup>+</sup>（酸性，加活泼金属、碳酸盐等产生气泡）。"
+  },
+  {
+    "code": "双练教材·知识点27·第4题",
+    "source": "教材基础练P034｜解析P016",
+    "question_type": 1,
+    "title": "部分含氯物质的分类与相应氯元素的化合价关系如图所示。下列说法错误的是",
+    "crop": ["p043.jpg", [0.068, 0.440, 0.495, 0.623]],
+    "items": [
+      ["A", "a 与 d、a 与 e 均能反应得到 b"],
+      ["B", "c 为一种新型自来水消毒剂，c 代替 b 的原因是：c 不属于危险化学品"],
+      ["C", "b 的水溶液中加入 CaCO<sub>3</sub>，可以增加 d 的产量"],
+      ["D", "e 的固体可用于实验室制 O<sub>2</sub>"]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>氯元素的“价—类”二维图<br><b>【解题关键】</b>根据题图可知：a、b、c、d 分别为 HCl、Cl<sub>2</sub>、ClO<sub>2</sub>、HClO，e 为含 ClO<sub>3</sub><sup>−</sup> 的盐。<br>根据氧化还原反应归中规律，HCl 与 HClO、HCl 与 ClO<sub>3</sub><sup>−</sup> 发生归中反应，均可以得到 Cl<sub>2</sub>，A 项正确；ClO<sub>2</sub> 为一种新型自来水消毒剂，代替 Cl<sub>2</sub> 的原因是它的消毒能力更强，B 项错误；Cl<sub>2</sub> 的水溶液里存在平衡：Cl<sub>2</sub>＋H<sub>2</sub>O ⇌ HCl＋HClO，加入 CaCO<sub>3</sub>，会与 HCl 反应，使平衡向右移动，HClO 的含量增多，C 项正确；e 若为 KClO<sub>3</sub>，其固体可用于实验室制 O<sub>2</sub>（2KClO<sub>3</sub> ＝<sup>MnO<sub>2</sub>, Δ</sup> 2KCl＋3O<sub>2</sub>↑），D 项正确。"
+  },
+  {
+    "code": "双练教材·知识点27·第5题",
+    "source": "2024·浙江卷1月·2｜教材基础练P034｜解析P016",
+    "question_type": 1,
+    "title": "工业上将 Cl<sub>2</sub> 通入冷的 NaOH 溶液中制得漂白液，下列说法不正确的是",
+    "items": [
+      ["A", "漂白液的有效成分是 NaClO"],
+      ["B", "ClO<sup>−</sup> 水解生成 HClO 使漂白液呈酸性"],
+      ["C", "通入 CO<sub>2</sub> 后的漂白液消毒能力增强"],
+      ["D", "NaClO 溶液比 HClO 溶液稳定"]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考点】</b>漂白液的制备与性质<br>NaClO 水解生成的 HClO 具有漂白性，是漂白液的有效成分，A 项正确；ClO<sup>−</sup> 水解的方程式为 ClO<sup>−</sup>＋H<sub>2</sub>O ⇌ HClO＋OH<sup>−</sup>，漂白液呈碱性，B 项错误；通入 CO<sub>2</sub> 后发生反应：NaClO＋CO<sub>2</sub>＋H<sub>2</sub>O＝NaHCO<sub>3</sub>＋HClO，HClO 浓度增大，且 HClO 的氧化性更强，故漂白液的消毒能力增强，C 项正确；次氯酸不稳定，在光照条件下易分解，稳定性：NaClO 溶液＞HClO 溶液，D 项正确。"
+  },
+  {
+    "code": "双练教材·知识点27·第6题",
+    "source": "教材基础练P034｜解析P016",
+    "question_type": 1,
+    "title": "常温下，某同学进行下列实验探究 Ca(ClO)<sub>2</sub> 的性质。<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>实验</th><th>实验步骤和现象</th></tr><tr><td>ⅰ</td><td>取少量 Ca(ClO)<sub>2</sub> 溶液于试管中，滴加紫色石蕊溶液，溶液先变蓝后褪色</td></tr><tr><td>ⅱ</td><td>取少量 Ca(ClO)<sub>2</sub> 溶液于试管中，通入 CO<sub>2</sub>，有白色沉淀生成</td></tr><tr><td>ⅲ</td><td>取少量 Ca(ClO)<sub>2</sub> 固体于试管中，加入浓盐酸，有黄绿色气体生成</td></tr></table>下列说法正确的是",
+    "items": [
+      ["A", "Ca(ClO)<sub>2</sub> 溶液中存在 <i>c</i>(ClO<sup>−</sup>)＞<i>c</i>(Ca<sup>2+</sup>)＞<i>c</i>(OH<sup>−</sup>)＞<i>c</i>(H<sup>+</sup>)"],
+      ["B", "实验ⅰ中溶液褪色，说明 Ca(ClO)<sub>2</sub> 溶液显碱性"],
+      ["C", "实验ⅱ中有白色沉淀生成，说明酸性：HClO＞H<sub>2</sub>CO<sub>3</sub>"],
+      ["D", "实验ⅲ中有黄绿色气体生成，说明酸性条件下氧化性：Cl<sub>2</sub>＞ClO<sup>−</sup>"]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>探究 Ca(ClO)<sub>2</sub> 的性质<br>Ca(ClO)<sub>2</sub> 是可溶性强电解质，在溶液中发生电离 Ca(ClO)<sub>2</sub>＝Ca<sup>2+</sup>＋2ClO<sup>−</sup>，ClO<sup>−</sup> 会发生水解 ClO<sup>−</sup>＋H<sub>2</sub>O ⇌ HClO＋OH<sup>−</sup>，则溶液显碱性，故 <i>c</i>(OH<sup>−</sup>)＞<i>c</i>(H<sup>+</sup>)，水解的程度是微弱的，则 Ca(ClO)<sub>2</sub> 溶液中存在 <i>c</i>(ClO<sup>−</sup>)＞<i>c</i>(Ca<sup>2+</sup>)＞<i>c</i>(OH<sup>−</sup>)＞<i>c</i>(H<sup>+</sup>)，A 正确。Ca(ClO)<sub>2</sub> 溶液中存在 ClO<sup>−</sup>＋H<sub>2</sub>O ⇌ HClO＋OH<sup>−</sup>，溶液显碱性，向其中滴加紫色石蕊溶液，溶液变为蓝色，由于 HClO 具有强氧化性，会将蓝色物质氧化成无色物质，故不能根据溶液褪色说明 Ca(ClO)<sub>2</sub> 溶液显碱性，B 错误。取少量 Ca(ClO)<sub>2</sub> 溶液于试管中，通入 CO<sub>2</sub>，生成白色沉淀，发生反应 Ca<sup>2+</sup>＋2ClO<sup>−</sup>＋CO<sub>2</sub>＋H<sub>2</sub>O＝CaCO<sub>3</sub>↓＋2HClO，酸性 H<sub>2</sub>CO<sub>3</sub>＞HClO，C 错误（【辨析】向 Ca(ClO)<sub>2</sub> 溶液中通入足量 CO<sub>2</sub>，发生反应为 ClO<sup>−</sup>＋CO<sub>2</sub>＋H<sub>2</sub>O＝HCO<sub>3</sub><sup>−</sup>＋HClO）。实验ⅲ中有黄绿色气体生成，说明发生归中反应 Cl<sup>−</sup>＋ClO<sup>−</sup>＋2H<sup>+</sup>＝Cl<sub>2</sub>↑＋H<sub>2</sub>O，则氧化性 ClO<sup>−</sup>＞Cl<sub>2</sub>，D 错误。"
+  },
+  {
+    "code": "双练教材·知识点27·第7题",
+    "source": "教材基础练P034｜解析P016",
+    "question_type": 1,
+    "title": "NaClO<sub>2</sub> 是一种常用的工业漂白剂。工业上用 NaCl 溶液制备 NaClO<sub>2</sub> 的一种工艺流程如下。已知温度超过 60 ℃ 时，NaClO<sub>2</sub> 分解生成 NaClO<sub>3</sub> 和 NaCl。下列说法不正确的是",
+    "crop": ["p043.jpg", [0.530, 0.532, 0.940, 0.654]],
+    "items": [
+      ["A", "步骤 1，电解时阴极有 H<sub>2</sub> 产生"],
+      ["B", "步骤 2，总反应的离子方程式为 2ClO<sub>3</sub><sup>−</sup>＋SO<sub>2</sub>＝SO<sub>4</sub><sup>2−</sup>＋2ClO<sub>2</sub>"],
+      ["C", "步骤 3，H<sub>2</sub>O<sub>2</sub> 在反应中作氧化剂"],
+      ["D", "步骤 4，“减压”的目的是降低水的沸点，防止温度过高 NaClO<sub>2</sub> 分解"]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考点】</b>用 NaCl 溶液制备 NaClO<sub>2</sub> 的工艺流程<br>电解 NaCl 溶液时，Cl<sup>−</sup> 在阳极失去电子，发生氧化反应生成 ClO<sub>3</sub><sup>−</sup>，H<sub>2</sub>O 电离出的 H<sup>+</sup> 在阴极得到电子，发生还原反应生成 H<sub>2</sub>，A 正确；在酸性条件下，ClO<sub>3</sub><sup>−</sup> 与 SO<sub>2</sub> 反应生成 SO<sub>4</sub><sup>2−</sup> 和 ClO<sub>2</sub>，题给离子方程式正确，B 正确；步骤 3 发生的反应为 ClO<sub>2</sub>、H<sub>2</sub>O<sub>2</sub> 和 NaOH 反应生成 NaClO<sub>2</sub>、O<sub>2</sub> 和 H<sub>2</sub>O，Cl 元素化合价降低，发生还原反应，ClO<sub>2</sub> 作氧化剂，H<sub>2</sub>O<sub>2</sub> 中 O 元素化合价升高，发生氧化反应，H<sub>2</sub>O<sub>2</sub> 作还原剂，C 错误；由题给信息可知，NaClO<sub>2</sub> 在 60 ℃ 时易发生分解反应，所以步骤 4“减压”的目的是降低水的沸点，防止温度过高 NaClO<sub>2</sub> 分解，D 正确。<br><b>【拓展设问】</b>判正误：步骤 3 中，发生反应的化学方程式为 ClO<sub>2</sub>＋NaOH＋H<sub>2</sub>O<sub>2</sub>＝NaClO<sub>2</sub>＋H<sub>2</sub>O＋O<sub>2</sub>。（×）<br>解析：所给化学方程式未配平，正确的化学方程式为 2ClO<sub>2</sub>＋2NaOH＋H<sub>2</sub>O<sub>2</sub>＝2NaClO<sub>2</sub>＋2H<sub>2</sub>O＋O<sub>2</sub>。"
+  },
+  {
+    "code": "双练教材·知识点28·第1题",
+    "source": "2024·广东卷·8｜教材基础练P035｜解析P016",
+    "question_type": 1,
+    "title": "1810 年，化学家戴维首次确认“氯气”是一种新元素组成的单质。兴趣小组利用以下装置进行实验。其中，难以达到预期目的是",
+    "crop": ["p044.jpg", [0.060, 0.520, 0.475, 0.742]],
+    "items": [
+      ["A", "制备 Cl<sub>2</sub>"],
+      ["B", "净化、干燥 Cl<sub>2</sub>"],
+      ["C", "收集 Cl<sub>2</sub>"],
+      ["D", "验证 Cl<sub>2</sub> 的氧化性"]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>氯气的制备<br>MnO<sub>2</sub> 和浓盐酸反应制备氯气需要加热，A 项符合题意；制得的氯气中含有挥发出的 HCl 和水蒸气，通过饱和食盐水除去 HCl，通过盛有无水 CaCl<sub>2</sub> 的干燥管除去水蒸气，B 项不符合题意；氯气的密度比空气大，用向上排空气法收集，C 项不符合题意；氢气在氯气中安静地燃烧，生成 HCl，发出苍白色火焰，HCl 在集气瓶口遇空气中的水蒸气产生白雾，可以验证氯气的氧化性，D 项不符合题意。"
+  },
+  {
+    "code": "双练教材·知识点28·第2题",
+    "source": "教材基础练P035｜解析P016",
+    "question_type": 1,
+    "title": "下图是实验室制备氯气并进行一系列实验的装置（夹持装置已经省略），有关叙述错误的是",
+    "crop": ["p044.jpg", [0.090, 0.840, 0.468, 0.958]],
+    "items": [
+      ["A", "装置 a 中发生的反应为 MnO<sub>2</sub>＋4H<sup>+</sup>＋2Cl<sup>−</sup>＝Mn<sup>2+</sup>＋2H<sub>2</sub>O＋Cl<sub>2</sub>↑"],
+      ["B", "装置 b 中长颈漏斗的作用是平衡压强"],
+      ["C", "Ⅰ、Ⅱ处依次放湿润和干燥的有色布条可验证干燥的 Cl<sub>2</sub> 不具有漂白性"],
+      ["D", "利用该实验装置不能证明氧化性：Cl<sub>2</sub>＞Br<sub>2</sub>＞I<sub>2</sub>"]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>氯气的制备与性质探究<br>由装置图可知，制取氯气的装置没有加热，而二氧化锰和浓盐酸反应制 Cl<sub>2</sub> 需要加热，A 项错误；装置 b 中的长颈漏斗可平衡压强，B 项正确；Ⅰ、Ⅱ处依次放湿润和干燥的有色布条，Ⅰ处布条褪色，Ⅱ处布条不褪色，可说明干燥的氯气不具有漂白性，C 项正确；氯气通入 NaBr 溶液中发生反应 2NaBr＋Cl<sub>2</sub>＝2NaCl＋Br<sub>2</sub>，说明氧化性 Cl<sub>2</sub>＞Br<sub>2</sub>，多余的 Cl<sub>2</sub> 也可与 KI 发生反应 Cl<sub>2</sub>＋2KI＝2KCl＋I<sub>2</sub>，故不能得到氧化性 Br<sub>2</sub>＞I<sub>2</sub>，D 项正确。"
+  },
+  {
+    "code": "双练教材·知识点28·第3题",
+    "source": "教材基础练P035｜解析P016",
+    "question_type": 1,
+    "title": "微型实验药品用量少，绿色环保。如图所示为探究 Cl<sub>2</sub> 性质的微型实验，滤纸①～④分别浸泡了相关试剂，实验时向试管中滴入几滴浓盐酸。下列说法不正确的是",
+    "crop": ["p044.jpg", [0.565, 0.625, 0.925, 0.772]],
+    "items": [
+      ["A", "滤纸①先变红后褪色，体现了 Cl<sub>2</sub> 具有漂白性和酸性"],
+      ["B", "滤纸②褪色，原因是生成具有漂白作用的 NaClO，离子方程式为 2OH<sup>−</sup>＋Cl<sub>2</sub>＝Cl<sup>−</sup>＋ClO<sup>−</sup>＋H<sub>2</sub>O"],
+      ["C", "滤纸③变红，滤纸④变蓝，体现了 Cl<sub>2</sub> 具有氧化性"],
+      ["D", "浓盐酸与 KMnO<sub>4</sub> 反应制备 Cl<sub>2</sub>，体现了盐酸的还原性及酸性"]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>氯气的制备与性质探究<br>滤纸①：氯气与水反应生成盐酸和次氯酸，盐酸使紫色石蕊溶液变红，次氯酸因氧化性漂白滤纸，而不是氯气使石蕊溶液褪色，Cl<sub>2</sub> 既没有酸性，也没有漂白性，A 项错误。滤纸②：氯气与 NaOH 溶液反应的离子方程式为 2OH<sup>−</sup>＋Cl<sub>2</sub>＝Cl<sup>−</sup>＋ClO<sup>−</sup>＋H<sub>2</sub>O，ClO<sup>−</sup> 具有漂白作用，B 项正确。滤纸③：氯气与 FeCl<sub>2</sub> 反应的化学方程式为 Cl<sub>2</sub>＋2FeCl<sub>2</sub>＝2FeCl<sub>3</sub>，Fe<sup>3+</sup> 与 SCN<sup>−</sup> 反应使得滤纸变红。滤纸④：Cl<sub>2</sub> 与 KI 反应的化学方程式为 Cl<sub>2</sub>＋2KI＝2KCl＋I<sub>2</sub>，I<sub>2</sub> 遇淀粉溶液变蓝。反应中氯气均作氧化剂，都体现氧化性，C 项正确。浓盐酸与 KMnO<sub>4</sub> 反应除生成 Cl<sub>2</sub> 外，还生成 KCl、MnCl<sub>2</sub> 和水（16HCl(浓)＋2KMnO<sub>4</sub>＝2KCl＋2MnCl<sub>2</sub>＋5Cl<sub>2</sub>↑＋8H<sub>2</sub>O），体现了盐酸的还原性及酸性，D 项正确。"
+  },
+  {
+    "code": "双练教材·知识点29·第1题",
+    "source": "教材基础练P036｜解析P017",
+    "question_type": 1,
+    "title": "下列关于卤素（用 X 表示）的叙述错误的是",
+    "items": [
+      ["A", "X<sup>−</sup> 的还原性为 F<sup>−</sup>＜Cl<sup>−</sup>＜Br<sup>−</sup>＜I<sup>−</sup>"],
+      ["B", "HX 的热稳定性随 X 的核电荷数的增加而减小"],
+      ["C", "X<sub>2</sub> 的颜色随相对分子质量的增大而变深"],
+      ["D", "X<sub>2</sub> 与水反应均可用 X<sub>2</sub>＋H<sub>2</sub>O＝HXO＋HX 表示"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>卤素的性质<br>卤素单质的氧化性从上到下逐渐减弱，对应阴离子的还原性从上到下逐渐增强，即 F<sup>−</sup>＜Cl<sup>−</sup>＜Br<sup>−</sup>＜I<sup>−</sup>，A 项正确；卤素原子的得电子能力越强，HX 的热稳定性越强，卤素原子的得电子能力随 X 的核电荷数的增加而减小，所以 HX 的热稳定性随 X 的核电荷数的增加而减小，B 项正确；卤素单质的颜色从上到下逐渐加深，由 F<sub>2</sub>→I<sub>2</sub> 依次是浅黄色、黄绿色、红棕色、紫黑色，C 项正确；氟气和水反应生成 HF 和氧气（2F<sub>2</sub>＋2H<sub>2</sub>O＝4HF＋O<sub>2</sub>），不符合 X<sub>2</sub>＋H<sub>2</sub>O＝HXO＋HX，D 项错误。"
+  },
+  {
+    "code": "双练教材·知识点29·第2题",
+    "source": "2023·浙江卷6月·16｜教材基础练P036｜解析P017",
+    "question_type": 1,
+    "title": "探究卤族元素单质及其化合物的性质，下列方案设计、现象和结论都正确的是<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>选项</th><th>实验方案</th><th>现象</th><th>结论</th></tr><tr><td>A</td><td>往碘的 CCl<sub>4</sub> 溶液中加入等体积浓 KI 溶液，振荡</td><td>分层，下层由紫红色变为浅粉红色，上层呈棕黄色</td><td>碘在浓 KI 溶液中的溶解能力大于在 CCl<sub>4</sub> 中的溶解能力</td></tr><tr><td>B</td><td>用玻璃棒蘸取次氯酸钠溶液点在 pH 试纸上</td><td>试纸变白</td><td>次氯酸钠溶液呈中性</td></tr><tr><td>C</td><td>向 2 mL 0.1 mol·L<sup>−1</sup> AgNO<sub>3</sub> 溶液中先滴加 4 滴 0.1 mol·L<sup>−1</sup> KCl 溶液，再滴加 4 滴 0.1 mol·L<sup>−1</sup> KI 溶液</td><td>先产生白色沉淀，再产生黄色沉淀</td><td>AgCl 转化为 AgI，AgI 溶解度小于 AgCl 溶解度</td></tr><tr><td>D</td><td>取两份新制氯水，分别滴加 AgNO<sub>3</sub> 溶液和淀粉 KI 溶液</td><td>前者有白色沉淀，后者溶液变蓝色</td><td>氯气与水的反应存在限度</td></tr></table>",
+    "items": [
+      ["A", "往碘的 CCl<sub>4</sub> 溶液中加入等体积浓 KI 溶液，振荡→分层，下层由紫红色变为浅粉红色，上层呈棕黄色→碘在浓 KI 溶液中的溶解能力大于在 CCl<sub>4</sub> 中的溶解能力"],
+      ["B", "用玻璃棒蘸取次氯酸钠溶液点在 pH 试纸上→试纸变白→次氯酸钠溶液呈中性"],
+      ["C", "向 AgNO<sub>3</sub> 溶液中先滴加 4 滴 KCl 溶液，再滴加 4 滴 KI 溶液→先产生白色沉淀，再产生黄色沉淀→AgCl 转化为 AgI，AgI 溶解度小于 AgCl 溶解度"],
+      ["D", "取两份新制氯水，分别滴加 AgNO<sub>3</sub> 溶液和淀粉 KI 溶液→前者有白色沉淀，后者溶液变蓝色→氯气与水的反应存在限度"]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考点】</b>探究卤族元素单质及其化合物的性质<br>题中现象说明 I<sub>2</sub> 从 CCl<sub>4</sub> 中转移到了浓 KI 溶液中，可得出相应结论，A 正确；NaClO 溶液具有强氧化性，能漂白 pH 试纸，故不能用 pH 试纸测定其酸碱性，B 错误；该实验中 AgNO<sub>3</sub> 过量，加入 KI 溶液，KI 与过量的 AgNO<sub>3</sub> 反应生成黄色沉淀，C 错误；有白色沉淀产生说明有 Cl<sup>−</sup>，Cl<sub>2</sub>、HClO 均具有强氧化性，均可以氧化 KI，溶液变蓝不能说明有 Cl<sub>2</sub>，故 D 错误。"
+  },
+  {
+    "code": "双练教材·知识点29·第3题",
+    "source": "教材基础练P036｜解析P017",
+    "question_type": 1,
+    "title": "研究小组在探究卤素离子与硝酸银的反应时，进行了以下实验。下列说法错误的是",
+    "crop": ["p045.jpg", [0.530, 0.585, 0.955, 0.788]],
+    "items": [
+      ["A", "实验 1 和 2 说明硝酸浓度不影响 Cl<sup>−</sup> 的检验"],
+      ["B", "实验 1 和 3 说明卤素离子（Cl<sup>−</sup>、Br<sup>−</sup>、I<sup>−</sup>）的检验可使用稀硝酸酸化的 AgNO<sub>3</sub> 溶液"],
+      ["C", "对比实验 2 和 4，说明异常现象的产生与卤素离子种类有关"],
+      ["D", "由上述实验推测，Br<sup>−</sup> 的检验不能使用浓硝酸酸化的 AgNO<sub>3</sub> 溶液"]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考点】</b>探究卤素离子与硝酸银的反应<br>对比实验 1 和 2，实验 1 酸化时使用的是稀硝酸，实验 2 使用的是浓硝酸，但二者都产生白色沉淀，故硝酸浓度不影响氯离子的检验，A 项正确；稀硝酸酸化的硝酸银溶液分别和 Cl<sup>−</sup>、Br<sup>−</sup>、I<sup>−</sup> 反应，得到氯化银（白色沉淀）、溴化银（浅黄色沉淀）、碘化银（黄色沉淀），故可以用稀硝酸酸化的 AgNO<sub>3</sub> 溶液检验卤素离子，B 项正确；对比实验 2 和 4 的试剂可得，异常现象的产生与卤素离子种类有关，C 项正确；浓硝酸的氧化性强于溴单质，所以浓硝酸可以把溴离子氧化为溴单质（红棕色），同时有氮的氧化物产生，故可以用来检测溴离子，D 项错误。"
+  }
+]

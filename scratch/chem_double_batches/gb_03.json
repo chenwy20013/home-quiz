@@ -1,0 +1,338 @@
+[
+  {
+    "code": "双练高考·专题一综合·第7题",
+    "source": "2024·甘肃卷·11｜高考基础练P013｜解析P073",
+    "question_type": 1,
+    "title": "兴趣小组设计了从 AgCl 中提取 Ag 的实验方案（如图所示），下列说法正确的是（　　）",
+    "items": [
+      ["A", "还原性：Ag &gt; Cu &gt; Fe"],
+      ["B", "按上述方案消耗 1 mol Fe 可回收 1 mol Ag"],
+      ["C", "反应①的离子方程式是 [Cu(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup> + 4H<sup>+</sup> === Cu<sup>2+</sup> + 4NH<sub>4</sub><sup>+</sup>"],
+      ["D", "溶液①中的金属离子是 Fe<sup>2+</sup>"]
+    ],
+    "correct": "C",
+    "analyze": "【考查点】以从 AgCl 中提取 Ag 的实验为载体考查离子反应和氧化还原反应知识。<br>金属活动性越强，其还原性越强，结合实验方案可知，还原性从强到弱的顺序为 Fe &gt; Cu &gt; Ag，A 项错误；<br>由得失电子守恒可知，该实验中存在关系式：Fe ~ Cu ~ 2Ag，故消耗 1 mol Fe 可回收 2 mol Ag，B 项错误；<br>由实验方案可知，反应①中发生反应的离子方程式为 [Cu(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup> + 4H<sup>+</sup> === Cu<sup>2+</sup> + 4NH<sub>4</sub><sup>+</sup>，C 项正确；<br>铁置换出铜后生成 Fe<sup>2+</sup>，Fe<sup>2+</sup> 会被通入的氧气氧化为 Fe<sup>3+</sup>，故溶液①中的金属离子含有 Fe<sup>3+</sup>，D 项错误。",
+    "crop": ["p174.jpg", [0.070, 0.120, 0.478, 0.245]]
+  },
+  {
+    "code": "双练高考·专题一综合·第8题",
+    "source": "2025·广东深圳检测｜高考基础练P013｜解析P073",
+    "question_type": 1,
+    "title": "甲酸（HCOOH）可在纳米级 Pd 表面分解为活性 H<sub>2</sub> 和 CO<sub>2</sub>，经下列历程实现 NO<sub>3</sub><sup>-</sup> 的催化还原（如图所示）。已知 Fe(Ⅱ)、Fe(Ⅲ) 表示 Fe<sub>3</sub>O<sub>4</sub> 中二价铁和三价铁。下列说法不正确的是（　　）",
+    "items": [
+      ["A", "生产中将催化剂处理成纳米级颗粒可增大甲酸分解的速率"],
+      ["B", "在整个历程中，每 1 mol H<sub>2</sub> 可还原 2 mol NO<sub>3</sub><sup>-</sup>"],
+      ["C", "HCOOH 分解时，只有极性共价键发生了断裂"],
+      ["D", "反应历程中生成的 H<sup>+</sup> 可调节体系 pH，有增强 NO<sub>3</sub><sup>-</sup> 氧化性的作用"]
+    ],
+    "correct": "B",
+    "analyze": "【考查点】NO<sub>3</sub><sup>-</sup> 催化还原的机理。<br>生产中将催化剂处理成纳米级颗粒可增大接触面积，增大甲酸分解的速率，A 项正确；<br>整个历程中，1 mol H<sub>2</sub> 失电子形成 2 mol H<sup>+</sup>，转移 2 mol e<sup>-</sup>，1 mol NO<sub>3</sub><sup>-</sup> 得电子最终形成 0.5 mol N<sub>2</sub>，转移 5 mol e<sup>-</sup>，所以 1 mol H<sub>2</sub> 可以还原 0.4 mol NO<sub>3</sub><sup>-</sup>，B 项错误；<br>HCOOH 分解产生 CO<sub>2</sub> 和 H<sub>2</sub>，所以会发生碳氢键和氢氧键的断裂，只有极性共价键发生了断裂，C 项正确；<br>NO<sub>3</sub><sup>-</sup> 在氧化 Fe(Ⅱ) 的过程中需要消耗氢离子，而 H<sub>2</sub> 还原 Fe(Ⅲ) 过程中生成 H<sup>+</sup>，生成的氢离子可以调节 pH，有增强 NO<sub>3</sub><sup>-</sup> 氧化性的作用，D 项正确。",
+    "crop": ["p174.jpg", [0.135, 0.484, 0.425, 0.646]]
+  },
+  {
+    "code": "双练高考·专题一综合·第9题",
+    "source": "2025·湖北部分学校考试｜高考基础练P013｜解析P073-P074",
+    "question_type": 1,
+    "title": "溶液甲、乙、丙、丁分别含 H<sup>+</sup>、Na<sup>+</sup>、Al<sup>3+</sup>、Ba<sup>2+</sup>、OH<sup>-</sup>、Cl<sup>-</sup>、HCO<sub>3</sub><sup>-</sup> 中的两种离子，可以发生如图转化。下列说法不正确的是［已知水溶液中 Al<sup>3+</sup> 与 HCO<sub>3</sub><sup>-</sup> 反应生成 Al(OH)<sub>3</sub> 沉淀和 CO<sub>2</sub>］（　　）",
+    "items": [
+      ["A", "在溶液丁中滴加溶液甲能发生反应：Ba<sup>2+</sup> + HCO<sub>3</sub><sup>-</sup> + OH<sup>-</sup> === BaCO<sub>3</sub>↓ + H<sub>2</sub>O"],
+      ["B", "溶液丙中还可以大量共存的离子有：I<sup>-</sup>、SO<sub>3</sub><sup>2-</sup>、SO<sub>4</sub><sup>2-</sup>"],
+      ["C", "白色沉淀 A 能溶解在溶液丙中"],
+      ["D", "向溶液乙中加入少量溶液丁可产生白色沉淀"]
+    ],
+    "correct": "B",
+    "analyze": "【考查点】离子的检验与推断。<br>【综合推断】溶液甲、乙、丙、丁是由 H<sup>+</sup>、Na<sup>+</sup>、Al<sup>3+</sup>、Ba<sup>2+</sup>、OH<sup>-</sup>、Cl<sup>-</sup>、HCO<sub>3</sub><sup>-</sup> 离子中的两种组成，由离子共存可知，H<sup>+</sup> 只能与 Cl<sup>-</sup> 组成 HCl，Al<sup>3+</sup> 只能与 Cl<sup>-</sup> 组成 AlCl<sub>3</sub>；根据已知信息水溶液中 Al<sup>3+</sup> 与 HCO<sub>3</sub><sup>-</sup> 反应生成 Al(OH)<sub>3</sub> 沉淀和 CO<sub>2</sub>，溶液甲能和溶液乙反应生成白色沉淀 A、无色气体 B 和氯化钠，则 A 为 Al(OH)<sub>3</sub>，B 为 CO<sub>2</sub>，溶液甲、溶液乙分别为 AlCl<sub>3</sub> 溶液、NaHCO<sub>3</sub> 溶液中的一种；溶液甲与溶液丙反应得到氯化钠与二氧化碳，则溶液甲为 NaHCO<sub>3</sub> 溶液，溶液乙为 AlCl<sub>3</sub> 溶液，溶液丙为 HCl 溶液；溶液甲与溶液丁反应得到白色沉淀 C 与无色溶液 D，则溶液丁为 Ba(OH)<sub>2</sub> 溶液，由于物质的用量不确定，则无色溶液 D 含 NaOH 或 Na<sub>2</sub>CO<sub>3</sub>。<br>溶液甲为 NaHCO<sub>3</sub> 溶液，溶液丁为 Ba(OH)<sub>2</sub> 溶液，在 Ba(OH)<sub>2</sub> 溶液中滴加 NaHCO<sub>3</sub> 溶液，最初 NaHCO<sub>3</sub> 不足，能发生反应：HCO<sub>3</sub><sup>-</sup> + Ba<sup>2+</sup> + OH<sup>-</sup> === BaCO<sub>3</sub>↓ + H<sub>2</sub>O，A 项正确；<br>溶液丙为 HCl 溶液，H<sub>2</sub>SO<sub>3</sub> 为弱酸，溶液丙中 SO<sub>3</sub><sup>2-</sup> 不能大量存在，B 项错误；<br>白色沉淀 A 为 Al(OH)<sub>3</sub>，Al(OH)<sub>3</sub> 能和盐酸反应，即能溶解在溶液丙中，C 项正确；<br>溶液乙为 AlCl<sub>3</sub> 溶液，溶液丁为 Ba(OH)<sub>2</sub> 溶液，向溶液乙中加入少量溶液丁，OH<sup>-</sup> 少量，可产生白色沉淀 Al(OH)<sub>3</sub>，D 项正确。",
+    "crop": ["p174.jpg", [0.525, 0.052, 0.955, 0.136]]
+  },
+  {
+    "code": "双练高考·专题一综合·第10题",
+    "source": "2024·新课标卷·27｜高考基础练P013｜解析P074",
+    "question_type": 5,
+    "title": "（14 分）钴及其化合物在制造合金、磁性材料、催化剂及陶瓷釉等方面有着广泛应用。一种从湿法炼锌产生的废渣（主要含 Co、Zn、Pb、Fe 的单质或氧化物）中富集回收得到含锰高钴成品的工艺如图所示。<br>已知溶液中相关离子开始沉淀和沉淀完全（<i>c</i> ≤ 1.0×10<sup>-5</sup> mol·L<sup>-1</sup>）时的 pH：<br><table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th></th><th>Fe<sup>3+</sup></th><th>Fe<sup>2+</sup></th><th>Co<sup>3+</sup></th><th>Co<sup>2+</sup></th><th>Zn<sup>2+</sup></th></tr><tr><td>开始沉淀的 pH</td><td>1.5</td><td>6.9</td><td>—</td><td>7.4</td><td>6.2</td></tr><tr><td>沉淀完全的 pH</td><td>2.8</td><td>8.4</td><td>1.1</td><td>9.4</td><td>8.2</td></tr></table>回答下列问题：<br>（1）“酸浸”前废渣需粉碎处理，目的是<u>　　　　　　　　</u>，“滤渣 1”中金属元素主要为<u>　　　　</u>。<br>（2）“过滤 1”后的溶液中加入 MnO<sub>2</sub> 的作用是<u>　　　　　　　　</u>。取少量反应后的溶液，加入化学试剂<u>　　　　</u>检验<u>　　　　</u>，若出现蓝色沉淀，需补加 MnO<sub>2</sub>。<br>（3）“氧化沉钴”中氧化还原反应的离子方程式为<u>　　　　　　　　　　　　</u>、<u>　　　　　　　　　　　　</u>。<br>（4）“除钴液”中主要的盐有<u>　　　　　　　　</u>（写化学式），残留的 Co<sup>3+</sup> 浓度为<u>　　　　</u> mol·L<sup>-1</sup>。",
+    "items": [],
+    "correct": "（除标明外，每空 2 分）<br>（1）增大废渣与酸的接触面积，提高酸浸率（1 分）　Pb（1 分）<br>（2）将 Fe<sup>2+</sup> 氧化为 Fe<sup>3+</sup>　K<sub>3</sub>[Fe(CN)<sub>6</sub>]（1 分）　Fe<sup>2+</sup>（1 分）<br>（3）MnO<sub>4</sub><sup>-</sup> + 3Co<sup>2+</sup> + 7H<sub>2</sub>O === 3Co(OH)<sub>3</sub>↓ + MnO<sub>2</sub>↓ + 5H<sup>+</sup>　2MnO<sub>4</sub><sup>-</sup> + 3Mn<sup>2+</sup> + 2H<sub>2</sub>O === 5MnO<sub>2</sub>↓ + 4H<sup>+</sup><br>（4）ZnSO<sub>4</sub>、K<sub>2</sub>SO<sub>4</sub>　1.0×10<sup>-16.7</sup>",
+    "analyze": "【命题立意】从湿法炼锌产生的废渣中回收含锰高钴成品的工艺流程。<br>【解题思路】（1）将废渣进行粉碎处理，可增大废渣与硫酸的接触面积，增大“酸浸”速率。Pb 与冷的硫酸不反应，且 Pb 的氧化物与硫酸反应生成的硫酸铅的溶解度较小，故“滤渣 1”中金属元素主要为 Pb。<br>（2）加入 MnO<sub>2</sub> 的作用是将滤液中的 Fe<sup>2+</sup> 氧化为 Fe<sup>3+</sup>，便于后续加入 ZnO 调 pH = 4 时，Fe<sup>3+</sup> 完全转化为 Fe(OH)<sub>3</sub> 沉淀。为了检验滤液中 Fe<sup>2+</sup> 是否完全被氧化为 Fe<sup>3+</sup>，可取少量反应后的溶液，加入铁氰化钾溶液，若出现蓝色沉淀，说明溶液中还存在 Fe<sup>2+</sup>，需补加 MnO<sub>2</sub>。<br>（3）“氧化沉钴”过程中发生反应 MnO<sub>4</sub><sup>-</sup> + 3Co<sup>2+</sup> + 7H<sub>2</sub>O === 3Co(OH)<sub>3</sub>↓ + MnO<sub>2</sub>↓ + 5H<sup>+</sup>，前面加 MnO<sub>2</sub> 生成的 Mn<sup>2+</sup> 也可与 MnO<sub>4</sub><sup>-</sup> 反应，离子方程式为 2MnO<sub>4</sub><sup>-</sup> + 3Mn<sup>2+</sup> + 2H<sub>2</sub>O === 5MnO<sub>2</sub>↓ + 4H<sup>+</sup>。<br>（4）原废渣中 Zn 及添加的 ZnO 中的 Zn 一直在溶液中，添加的 KMnO<sub>4</sub> 会生成 K<sub>2</sub>SO<sub>4</sub>，故“除钴液”中主要的盐有 ZnSO<sub>4</sub>、K<sub>2</sub>SO<sub>4</sub>。根据表中 Co<sup>3+</sup> 沉淀完全时的 pH = 1.1 可知，<i>K</i><sub>sp</sub>[Co(OH)<sub>3</sub>] = 1.0×10<sup>-5</sup> × (1.0×10<sup>-12.9</sup>)<sup>3</sup> = 1.0×10<sup>-43.7</sup>，溶液 pH = 5 时，<i>c</i>(OH<sup>-</sup>) = 1.0×10<sup>-9</sup> mol·L<sup>-1</sup>，则残留的 Co<sup>3+</sup> 浓度为 <i>K</i><sub>sp</sub>[Co(OH)<sub>3</sub>] / <i>c</i><sup>3</sup>(OH<sup>-</sup>) = 1.0×10<sup>-16.7</sup> mol·L<sup>-1</sup>。",
+    "crop": ["p174.jpg", [0.540, 0.413, 0.955, 0.483]]
+  },
+  {
+    "code": "双练高考·专题一综合·第11题",
+    "source": "2025·广东惠州调研｜高考基础练P014｜解析P074",
+    "question_type": 5,
+    "title": "（14 分）某兴趣小组研究 Na<sub>2</sub>S 溶液与不同盐溶液的反应（实验记录见图 1）。<br>（1）配制 0.1 mol·L<sup>-1</sup> Fe(NO<sub>3</sub>)<sub>3</sub> 溶液时先将 Fe(NO<sub>3</sub>)<sub>3</sub>·9H<sub>2</sub>O 溶于硝酸中，目的是<u>　　　　　　　　</u>；用离子方程式解释 Na<sub>2</sub>S 溶液显碱性的原因：<u>　　　　　　　　　　　　</u>。<br>（2）甲同学根据金属离子的氧化性：Ag<sup>+</sup> &gt; Fe<sup>3+</sup> &gt; Cu<sup>2+</sup>，推测现象②与③不同的原因是 Cu<sup>2+</sup> 与 S<sup>2-</sup> 反应生成 CuS 沉淀，而 Fe<sup>3+</sup> 氧化性较强，将 S<sup>2-</sup> 氧化成 S 单质。乙同学认为该解释不全面，理由是<u>　　　　　　　　　　　　</u>。<br>（3）乙同学结合甲同学的信息，推测现象①出现的黑色沉淀为 Ag，可能还含有 Ag<sub>2</sub>O、Ag<sub>2</sub>S，并设计实验进行验证。<br>已知：ⅰ. 浓硝酸能将 Ag<sub>2</sub>S 转化为 Ag<sup>+</sup> 和 SO<sub>4</sub><sup>2-</sup>；<br>ⅱ. Ag<sub>2</sub>O 能溶解在浓氨水中形成银氨溶液，而 Ag<sub>2</sub>S 和 Ag 均不能。银氨溶液中存在平衡：Ag<sup>+</sup> + 2NH<sub>3</sub>·H<sub>2</sub>O ⇌ [Ag(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup> + 2H<sub>2</sub>O。<br><table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>实验步骤</th><th>现象</th><th>结论</th></tr><tr><td>取少量黑色沉淀，加入适量浓氨水，振荡，静置后，取少量上层清液于试管中，滴加稀盐酸</td><td>无明显现象</td><td><u>　　　　　　</u></td></tr><tr><td>另取少量黑色沉淀，加入适量浓硝酸，振荡，加入试剂 a <u>　　　　</u>（填化学式）</td><td><u>　　　　　　</u>，沉淀溶解，加入试剂 a 产生白色沉淀</td><td>黑色沉淀含 Ag<sub>2</sub>S</td></tr></table>（4）为确定黑色沉淀中是否存在 Ag，兴趣小组成员查阅资料发现：在电解质溶液中，银表面存在 Ag<sup>+</sup>，加入浓 HI 溶液可使 Ag 溶解生成 [AgI<sub>2</sub>]<sup>-</sup> 和 H<sub>2</sub>，Ag 溶解的原因一方面与电极电势有关，另一方面是由于<u>　　　　　　　　　　　　</u>（请从平衡移动的角度分析）。加入浓 HI 溶液后，未观察到气泡产生，证明黑色沉淀中不存在 Ag。<br>（5）进一步探究 AgNO<sub>3</sub> 在一定条件下能够氧化 Na<sub>2</sub>S，丙同学设计实验进行研究（见图 2），测得电压为 <i>U</i><sub>1</sub>（已知：电压大小反映了物质氧化还原性强弱的差异；物质氧化性与还原性强弱差异越大，电压越大）。<br>①将 0.1 mol·L<sup>-1</sup> 的 AgNO<sub>3</sub>（pH = <i>a</i>）溶液替换为<u>　　　　　　</u>溶液，记录电压为 <i>U</i><sub>2</sub>。<br>②上述实验证实了 Ag<sup>+</sup> 可以氧化 S<sup>2-</sup>，其证据是<u>　　　　　　</u>。",
+    "items": [],
+    "correct": "（1）抑制 Fe<sup>3+</sup> 的水解（1 分）　S<sup>2-</sup> + H<sub>2</sub>O ⇌ HS<sup>-</sup> + OH<sup>-</sup>（2 分，只需写第一步水解即可）<br>（2）NO<sub>3</sub><sup>-</sup> 在酸性条件下具有强氧化性，可氧化 S<sup>2-</sup>（2 分）<br>（3）黑色沉淀不含 Ag<sub>2</sub>O（1 分）　Ba(NO<sub>3</sub>)<sub>2</sub>（1 分，写 BaCl<sub>2</sub> 不给分）　试管口产生红棕色气体（1 分）<br>（4）银表面存在平衡 Ag(s) ⇌ Ag<sup>+</sup>(aq)，加入浓 HI 溶液，I<sup>-</sup> 与 Ag<sup>+</sup> 形成 [AgI<sub>2</sub>]<sup>-</sup>，降低 Ag<sup>+</sup> 的浓度，促使平衡正向移动，Ag 逐渐溶解（2 分）<br>（5）①0.1 mol·L<sup>-1</sup> NaNO<sub>3</sub>（pH = <i>a</i>）（2 分，标注 pH 和浓度）　②<i>U</i><sub>1</sub> &gt; <i>U</i><sub>2</sub>（2 分）",
+    "analyze": "【命题立意】Na<sub>2</sub>S 溶液与不同盐溶液反应的探究实验。<br>【解题思路】（1）Fe(NO<sub>3</sub>)<sub>3</sub> 易水解，配制 0.1 mol·L<sup>-1</sup> Fe(NO<sub>3</sub>)<sub>3</sub> 溶液，先将 Fe(NO<sub>3</sub>)<sub>3</sub>·9H<sub>2</sub>O 溶于硝酸中，目的是抑制 Fe<sup>3+</sup> 的水解。S<sup>2-</sup> 水解使 Na<sub>2</sub>S 溶液呈碱性，离子方程式为 S<sup>2-</sup> + H<sub>2</sub>O ⇌ HS<sup>-</sup> + OH<sup>-</sup>。<br>（2）结合（1）中 Fe(NO<sub>3</sub>)<sub>3</sub> 溶液的配制方法可知，Fe(NO<sub>3</sub>)<sub>3</sub> 溶液呈酸性，NO<sub>3</sub><sup>-</sup> 在酸性条件下具有强氧化性，可氧化 S<sup>2-</sup>，因此该解释不全面。<br>（3）若黑色沉淀含 Ag<sub>2</sub>O，则加入适量浓氨水，会形成银氨溶液，向上层清液中滴加稀盐酸，会产生 AgCl 白色沉淀，而实验中无明显现象，说明黑色沉淀中不含 Ag<sub>2</sub>O。为证明黑色沉淀含 Ag<sub>2</sub>S，可向沉淀中加入适量浓硝酸，Ag<sub>2</sub>S 转化为 Ag<sup>+</sup> 和 SO<sub>4</sub><sup>2-</sup>，硝酸转化为 NO<sub>2</sub>，现象为试管口产生红棕色气体，再加入 Ba(NO<sub>3</sub>)<sub>2</sub> 溶液，会产生 BaSO<sub>4</sub> 白色沉淀。<br>（4）由题给信息可知，银表面存在平衡 Ag(s) ⇌ Ag<sup>+</sup>(aq)，加入浓 HI 溶液，I<sup>-</sup> 与 Ag<sup>+</sup> 形成 [AgI<sub>2</sub>]<sup>-</sup>，Ag<sup>+</sup> 的浓度降低，促使平衡正向移动，促进 Ag 溶解。<br>（5）①根据控制变量法的原则，将 0.1 mol·L<sup>-1</sup> AgNO<sub>3</sub>（pH = <i>a</i>）溶液替换为 0.1 mol·L<sup>-1</sup> NaNO<sub>3</sub>（pH = <i>a</i>）溶液。②0.1 mol·L<sup>-1</sup> AgNO<sub>3</sub>（pH = <i>a</i>）溶液的氧化性强于 0.1 mol·L<sup>-1</sup> NaNO<sub>3</sub>（pH = <i>a</i>）溶液的氧化性，物质氧化性与还原性强弱差异越大，电压越大，则 <i>U</i><sub>1</sub> &gt; <i>U</i><sub>2</sub>。",
+    "crops": [
+      ["p175.jpg", [0.082, 0.100, 0.495, 0.424]],
+      ["p175.jpg", [0.610, 0.694, 0.895, 0.838]]
+    ]
+  },
+  {
+    "code": "双练高考·考点4·第1题",
+    "source": "2024·海南卷·6｜高考基础练P015｜解析P074",
+    "question_type": 1,
+    "title": "<i>N</i><sub>A</sub> 代表阿伏加德罗常数的值。下列说法正确的是（　　）",
+    "items": [
+      ["A", "2.2 g 超重水（<sup>3</sup>H<sub>2</sub>O）所含的电子数目为 <i>N</i><sub>A</sub>"],
+      ["B", "1 L 0.1 mol·L<sup>-1</sup> NaClO 溶液中 ClO<sup>-</sup> 的数目为 0.1<i>N</i><sub>A</sub>"],
+      ["C", "过量 C 与 1 mol SiO<sub>2</sub> 充分反应转移电子数目为 3<i>N</i><sub>A</sub>"],
+      ["D", "1 mol Cl<sub>2</sub> 与足量 CH<sub>4</sub> 发生取代反应生成 HCl 分子的数目为 2<i>N</i><sub>A</sub>"]
+    ],
+    "correct": "A",
+    "analyze": "【考查点】从不同角度考查阿伏加德罗常数的应用。<br>超重水的摩尔质量为 22 g·mol<sup>-1</sup>，2.2 g 超重水的物质的量为 2.2 g / (22 g·mol<sup>-1</sup>) = 0.1 mol，每个超重水分子中含有 10 个电子，故 0.1 mol 超重水所含的电子数目为 <i>N</i><sub>A</sub>，A 项正确；<br>ClO<sup>-</sup> 在水溶液中会发生水解，故该溶液中 ClO<sup>-</sup> 的数目小于 0.1<i>N</i><sub>A</sub>，B 项错误；<br>2C + SiO<sub>2</sub> ==(高温)== Si + 2CO↑，则 1 mol SiO<sub>2</sub> 完全反应转移电子数目为 4<i>N</i><sub>A</sub>，C 项错误；<br>CH<sub>4</sub> 与 Cl<sub>2</sub> 发生取代反应生成氯代产物和 HCl，结合氯原子守恒可知，1 mol Cl<sub>2</sub> 与足量 CH<sub>4</sub> 发生取代反应生成 HCl 分子的数目为 <i>N</i><sub>A</sub>，D 项错误。"
+  },
+  {
+    "code": "双练高考·考点4·第1-1题",
+    "source": "2025·贵州贵阳摸底｜高考基础练P015｜解析P074",
+    "question_type": 1,
+    "title": "<b>[拓展变式 · 变物质·改变选项中的物质进行考查]</b> 设 <i>N</i><sub>A</sub> 为阿伏加德罗常数的值。下列说法正确的是（　　）",
+    "items": [
+      ["A", "26 g 乙炔中所含 π 键数为 <i>N</i><sub>A</sub>"],
+      ["B", "标准状况下，22.4 L CCl<sub>4</sub> 中氯原子数为 4<i>N</i><sub>A</sub>"],
+      ["C", "pH = 1 的 H<sub>2</sub>SO<sub>4</sub> 溶液所含 H<sup>+</sup> 数为 0.1<i>N</i><sub>A</sub>"],
+      ["D", "1 mol SCl<sub>2</sub> 中 S 的价层电子对数为 4<i>N</i><sub>A</sub>"]
+    ],
+    "correct": "D",
+    "analyze": "【考查点】阿伏加德罗常数的应用。<br>1 个乙炔分子（HC≡CH）含有 2 个 π 键，26 g 即 1 mol 乙炔所含 π 键数为 2<i>N</i><sub>A</sub>，A 项错误；<br>标准状况下 CCl<sub>4</sub> 为液体（常考结论），22.4 L CCl<sub>4</sub> 的物质的量不为 1 mol，氯原子数不为 4<i>N</i><sub>A</sub>，B 项错误；<br>pH = 1 的 H<sub>2</sub>SO<sub>4</sub> 溶液中 <i>c</i>(H<sup>+</sup>) = 0.1 mol·L<sup>-1</sup>，溶液体积未知，所含 H<sup>+</sup> 数无法计算，C 项错误；<br>SCl<sub>2</sub> 中 S 的价层电子对数为 2 + (6 - 1×2)/2 = 4，则 1 mol SCl<sub>2</sub> 中 S 的价层电子对数为 4<i>N</i><sub>A</sub>，D 项正确。"
+  },
+  {
+    "code": "双练高考·考点4·第2题",
+    "source": "2023·重庆卷·4｜高考基础练P015｜解析P074",
+    "question_type": 1,
+    "title": "已知反应：2F<sub>2</sub> + 2NaOH === OF<sub>2</sub> + 2NaF + H<sub>2</sub>O，<i>N</i><sub>A</sub> 为阿伏加德罗常数的值，若消耗 44.8 L（标准状况）F<sub>2</sub>，下列叙述错误的是（　　）",
+    "items": [
+      ["A", "转移的电子数为 4<i>N</i><sub>A</sub>"],
+      ["B", "生成的 NaF 质量为 84 g"],
+      ["C", "生成的氧化产物分子数为 2<i>N</i><sub>A</sub>"],
+      ["D", "生成的 H<sub>2</sub>O 含有孤电子对数为 2<i>N</i><sub>A</sub>"]
+    ],
+    "correct": "C",
+    "analyze": "【考查点】结合 F<sub>2</sub> 与 NaOH 的反应进行考查。<br>【关键一步】该反应中电子转移情况如图所示（2F<sub>2</sub> + 2NaOH === OF<sub>2</sub> + 2NaF + H<sub>2</sub>O 中，F 由 0 价降为 -1 价共得 4e<sup>-</sup>，O 由 -2 价升为 +2 价失 4e<sup>-</sup>）。消耗标准状况下 44.8 L F<sub>2</sub>，即 2 mol F<sub>2</sub>，据此分析各选项。<br>由上述分析可知，A 正确；<br>消耗 2 mol F<sub>2</sub>，生成 2 mol NaF，其质量为 84 g，B 正确；<br>OF<sub>2</sub> 为氧化产物，生成的 OF<sub>2</sub> 为 1 mol，其分子数为 <i>N</i><sub>A</sub>，C 错误；<br>生成的 H<sub>2</sub>O 为 1 mol，1 分子 H<sub>2</sub>O 中含有 2 个孤电子对，故 D 正确。",
+    "analyze_crops": [
+      ["p397.jpg", [0.722, 0.598, 0.938, 0.668]]
+    ]
+  },
+  {
+    "code": "双练高考·考点4·第2-1题",
+    "source": "2025·湖北武汉部分学校调研｜高考基础练P015｜解析P074",
+    "question_type": 1,
+    "title": "<b>[拓展变式 · 变反应·改变题干中的反应进行考查]</b> 设 <i>N</i><sub>A</sub> 为阿伏加德罗常数的值。四乙基铅 [(C<sub>2</sub>H<sub>5</sub>)<sub>4</sub>Pb，熔点为 -136 ℃] 可用作汽油抗爆震剂，制备原理为 4C<sub>2</sub>H<sub>5</sub>Cl + 4Na + Pb === (C<sub>2</sub>H<sub>5</sub>)<sub>4</sub>Pb + 4NaCl。下列说法错误的是（　　）",
+    "items": [
+      ["A", "1 mol Pb 含有的价电子数目为 4<i>N</i><sub>A</sub>"],
+      ["B", "1 mol C<sub>2</sub>H<sub>5</sub>Cl 中所含共价键的数目为 7<i>N</i><sub>A</sub>"],
+      ["C", "1 mol (C<sub>2</sub>H<sub>5</sub>)<sub>4</sub>Pb 中 sp<sup>3</sup> 杂化的原子数目为 8<i>N</i><sub>A</sub>"],
+      ["D", "每消耗 2.3 g Na，反应转移的电子数目为 0.2<i>N</i><sub>A</sub>"]
+    ],
+    "correct": "C",
+    "analyze": "【考查点】结合 (C<sub>2</sub>H<sub>5</sub>)<sub>4</sub>Pb 的制备反应进行考查。<br>Pb 为第ⅣA 族元素，价电子数为 4，则 1 mol Pb 含有的价电子数目为 4<i>N</i><sub>A</sub>，A 项正确；<br>1 个 C<sub>2</sub>H<sub>5</sub>Cl（CH<sub>3</sub>—CH<sub>2</sub>—Cl）中含有 7 个共价键，则 1 mol C<sub>2</sub>H<sub>5</sub>Cl 中所含共价键的数目为 7<i>N</i><sub>A</sub>，B 项正确；<br>(C<sub>2</sub>H<sub>5</sub>)<sub>4</sub>Pb 中 C、Pb 均为 sp<sup>3</sup> 杂化，则 1 mol (C<sub>2</sub>H<sub>5</sub>)<sub>4</sub>Pb 中 sp<sup>3</sup> 杂化的原子数目为 9<i>N</i><sub>A</sub>，C 项错误；<br>该反应中存在关系式 4Na ~ 8e<sup>-</sup>（关键点：Na、Pb 在反应过程中化合价均升高），故每消耗 2.3 g（0.1 mol）Na，转移的电子数目为 0.2<i>N</i><sub>A</sub>，D 项正确。"
+  },
+  {
+    "code": "双练高考·考点4·第3题",
+    "source": "2025·福建福州质检｜高考基础练P015｜解析P075",
+    "question_type": 1,
+    "title": "乙烯在 Ag 的催化作用下可发生反应（见下图，生成环氧乙烷），下列说法错误的是（　　）",
+    "items": [
+      ["A", "11.2 L CH<sub>2</sub>=CH<sub>2</sub> 所含的原子数目为 3<i>N</i><sub>A</sub>"],
+      ["B", "1.4 g CH<sub>2</sub>=CH<sub>2</sub> 中所含的电子数目为 0.8<i>N</i><sub>A</sub>"],
+      ["C", "1 mol 环氧乙烷中含有 σ 键的数目为 7<i>N</i><sub>A</sub>"],
+      ["D", "常温常压下，16 g O<sub>2</sub> 发生反应时，转移电子的数目为 2<i>N</i><sub>A</sub>"]
+    ],
+    "correct": "A",
+    "analyze": "【考查点】结合乙烯发生的反应进行考查。<br>11.2 L CH<sub>2</sub>=CH<sub>2</sub> 没有指明在标准状况下（关键点），其物质的量无法计算，A 项错误；<br>1 个 CH<sub>2</sub>=CH<sub>2</sub> 中含有 16 个电子，1.4 g CH<sub>2</sub>=CH<sub>2</sub> 的物质的量为 0.05 mol，所含电子数目为 0.8<i>N</i><sub>A</sub>，B 项正确；<br>1 个环氧乙烷中含有 4 个 C—H 键、1 个 C—C 键、2 个 C—O 键，共 7 个 σ 键，则 1 mol 环氧乙烷中含有 σ 键的数目为 7<i>N</i><sub>A</sub>，C 项正确；<br>该反应中存在关系式 O<sub>2</sub> ~ 4e<sup>-</sup>，常温常压下，16 g O<sub>2</sub> 的物质的量为 0.5 mol，发生反应时转移电子的数目为 2<i>N</i><sub>A</sub>，D 项正确。",
+    "crop": ["p176.jpg", [0.660, 0.518, 0.910, 0.556]]
+  },
+  {
+    "code": "双练高考·考点4·第4题",
+    "source": "2025·河北石家庄检测改编｜高考基础练P015｜解析P075",
+    "question_type": 1,
+    "title": "POCl<sub>3</sub> 是一种重要的化工原料，常温下呈液态，在潮湿的空气中可发生反应 POCl<sub>3</sub> + 3H<sub>2</sub>O === H<sub>3</sub>PO<sub>4</sub> + 3HCl。<i>N</i><sub>A</sub> 为阿伏加德罗常数的值，下列说法正确的是（　　）",
+    "items": [
+      ["A", "POCl<sub>3</sub> 中含有的分子数目为 <i>N</i><sub>A</sub>"],
+      ["B", "1 mol 固态冰中含有的 σ 键数目为 2<i>N</i><sub>A</sub>"],
+      ["C", "1 L 0.1 mol·L<sup>-1</sup> H<sub>3</sub>PO<sub>4</sub> 溶液中含有的 H<sup>+</sup> 数目为 0.3<i>N</i><sub>A</sub>"],
+      ["D", "常温下，7.3 g HCl 中含有的电子数目为 1.8<i>N</i><sub>A</sub>"]
+    ],
+    "correct": "B",
+    "analyze": "【考查点】结合 POCl<sub>3</sub> 与 H<sub>2</sub>O 的反应进行考查。<br>未给出具体的物质的量，POCl<sub>3</sub> 所含的分子数未知，A 错误；<br>1 个水分子中含有 2 个 σ 键，故 1 mol 冰中含有的 σ 键数目为 2<i>N</i><sub>A</sub>，B 正确；<br>H<sub>3</sub>PO<sub>4</sub> 为中强酸，H<sup>+</sup> 不能完全电离，故 1 L 0.1 mol·L<sup>-1</sup> H<sub>3</sub>PO<sub>4</sub> 溶液中含有的 H<sup>+</sup> 数目小于 0.3<i>N</i><sub>A</sub>，C 错误；<br>常温下，7.3 g（0.2 mol）HCl 中所含的电子数目为 3.6<i>N</i><sub>A</sub>，D 错误。"
+  },
+  {
+    "code": "双练高考·考点4·第5题",
+    "source": "2024·辽宁部分学校联考改编｜高考基础练P016｜解析P075",
+    "question_type": 1,
+    "title": "我国科学家开发了具有可变孔径的新型三维 MOF 材料，实现了从 C<sub>2</sub>H<sub>2</sub>、C<sub>2</sub>H<sub>4</sub>、C<sub>2</sub>H<sub>6</sub> 混合气体中一步分离、提纯 C<sub>2</sub>H<sub>4</sub>。已知：同温同压下，气体扩散速率与相对分子质量之间的定量关系为 <i>v</i><sub>1</sub>/<i>v</i><sub>2</sub> = √(<i>M</i><sub>2</sub>/<i>M</i><sub>1</sub>)。下列叙述错误的是（　　）",
+    "items": [
+      ["A", "同温同压下，气体扩散相等距离所用时间：C<sub>2</sub>H<sub>6</sub> &gt; C<sub>2</sub>H<sub>4</sub> &gt; C<sub>2</sub>H<sub>2</sub>"],
+      ["B", "常温常压下，同体积的 C<sub>2</sub>H<sub>2</sub>、C<sub>2</sub>H<sub>4</sub>、C<sub>2</sub>H<sub>6</sub> 中所含极性键数目之比为 1∶2∶3"],
+      ["C", "同温同压下，等体积的 C<sub>2</sub>H<sub>2</sub>、C<sub>2</sub>H<sub>4</sub>、C<sub>2</sub>H<sub>6</sub> 中所含原子数之比为 1∶1∶1"],
+      ["D", "同温同密度下，气体压强 C<sub>2</sub>H<sub>2</sub> &gt; C<sub>2</sub>H<sub>4</sub> &gt; C<sub>2</sub>H<sub>6</sub>"]
+    ],
+    "correct": "C",
+    "analyze": "【考查点】阿伏加德罗定律的应用等。<br>结合已知信息可知，同温同压下，气体扩散速率：C<sub>2</sub>H<sub>6</sub> &lt; C<sub>2</sub>H<sub>4</sub> &lt; C<sub>2</sub>H<sub>2</sub>，故扩散相等距离所用时间：C<sub>2</sub>H<sub>6</sub> &gt; C<sub>2</sub>H<sub>4</sub> &gt; C<sub>2</sub>H<sub>2</sub>，A 项正确；<br>碳氢键为极性键，根据阿伏加德罗定律可知，常温常压下，同体积的 C<sub>2</sub>H<sub>2</sub>、C<sub>2</sub>H<sub>4</sub>、C<sub>2</sub>H<sub>6</sub> 的物质的量相等，1 个乙炔、乙烯、乙烷分子中含极性键数目依次为 2、4、6，故 B 项正确；<br>同温同压下，等体积的 C<sub>2</sub>H<sub>2</sub>、C<sub>2</sub>H<sub>4</sub>、C<sub>2</sub>H<sub>6</sub> 的物质的量相等，1 个乙炔、乙烯、乙烷分子中所含原子数依次为 4、6、8，故 C 项错误；<br>同温同密度下，气体压强与相对分子质量成反比，相对分子质量越小，压强越大，故 D 项正确。"
+  },
+  {
+    "code": "双练高考·考点4·第6题",
+    "source": "2024·黑吉辽卷·4｜高考基础练P016｜解析P075",
+    "question_type": 1,
+    "title": "硫及其化合物部分转化关系如图。设 <i>N</i><sub>A</sub> 为阿伏加德罗常数的值，下列说法正确的是（　　）",
+    "items": [
+      ["A", "标准状况下，11.2 L SO<sub>2</sub> 中原子总数为 0.5<i>N</i><sub>A</sub>"],
+      ["B", "100 mL 0.1 mol·L<sup>-1</sup> Na<sub>2</sub>SO<sub>3</sub> 溶液中，SO<sub>3</sub><sup>2-</sup> 数目为 0.01<i>N</i><sub>A</sub>"],
+      ["C", "反应①每消耗 3.4 g H<sub>2</sub>S，生成物中硫原子数目为 0.1<i>N</i><sub>A</sub>"],
+      ["D", "反应②每生成 1 mol 还原产物，转移电子数目为 2<i>N</i><sub>A</sub>"]
+    ],
+    "correct": "D",
+    "analyze": "【考查点】结合硫及其化合物的转化图示进行考查。<br>二氧化硫在标准状况下为气体，11.2 L 二氧化硫为 0.5 mol，其原子总数为 1.5<i>N</i><sub>A</sub>，A 错误；<br>亚硫酸根离子在溶液中会水解，故亚硫酸根离子数目小于 0.01<i>N</i><sub>A</sub>，B 错误；<br>反应①为 2H<sub>2</sub>S + SO<sub>2</sub> === 3S↓ + 2H<sub>2</sub>O，则 3.4 g（0.1 mol）硫化氢反应生成的硫原子数目为 0.15<i>N</i><sub>A</sub>，C 错误；<br>反应②为 3S + 6OH<sup>-</sup> === 2S<sup>2-</sup> + SO<sub>3</sub><sup>2-</sup> + 3H<sub>2</sub>O，每 3 mol S 发生反应转移 4 mol 电子，其中 2 mol S 被还原，则每生成 1 mol 还原产物 S<sup>2-</sup>，转移 2 mol 电子，D 正确。",
+    "crop": ["p177.jpg", [0.172, 0.482, 0.398, 0.532]]
+  },
+  {
+    "code": "双练高考·考点4·第6-1题",
+    "source": "2025·河北重点高中联考｜高考基础练P016｜解析P075",
+    "question_type": 1,
+    "title": "<b>[拓展变式 · 变图示·硫及其化合物的转化图示变为氯及其化合物的转化图示]</b> 氯及其化合物的转化关系如图所示，设 <i>N</i><sub>A</sub> 为阿伏加德罗常数的值，下列说法正确的是（　　）",
+    "items": [
+      ["A", "标准状况下，11.2 L Cl<sub>2</sub> 中含有的质子数为 17<i>N</i><sub>A</sub>"],
+      ["B", "200 mL 0.1 mol·L<sup>-1</sup> Ca(ClO)<sub>2</sub> 溶液中，含有的 ClO<sup>-</sup> 数为 0.04<i>N</i><sub>A</sub>"],
+      ["C", "反应①中每消耗 7.3 g HCl，生成的 Cl<sub>2</sub> 分子数为 0.01<i>N</i><sub>A</sub>"],
+      ["D", "反应②中每有 0.3 mol Cl<sub>2</sub> 作氧化剂，转移电子数为 0.5<i>N</i><sub>A</sub>"]
+    ],
+    "correct": "A",
+    "analyze": "【考查点】结合氯及其化合物的转化图示进行考查。<br>标准状况下 Cl<sub>2</sub> 为气体，11.2 L Cl<sub>2</sub> 为 0.5 mol，含有的 Cl 原子数为 <i>N</i><sub>A</sub>，则质子数为 17<i>N</i><sub>A</sub>，A 项正确；<br>ClO<sup>-</sup> 在水溶液中会发生水解，200 mL 0.1 mol·L<sup>-1</sup> Ca(ClO)<sub>2</sub> 溶液中 ClO<sup>-</sup> 数目小于 0.04<i>N</i><sub>A</sub>，B 项错误；<br>反应①的化学方程式为 4HCl + Ca(ClO)<sub>2</sub> === 2Cl<sub>2</sub>↑ + CaCl<sub>2</sub> + 2H<sub>2</sub>O，反应中每生成 2 mol Cl<sub>2</sub> 消耗 4 mol HCl，则每消耗 7.3 g（0.2 mol）HCl，生成的 Cl<sub>2</sub> 分子数为 0.1<i>N</i><sub>A</sub>，C 项错误；<br>反应②的化学方程式为 3Cl<sub>2</sub> + 6KOH ==(△)== KClO<sub>3</sub> + 5KCl + 3H<sub>2</sub>O，反应的还原产物为 Cl<sup>-</sup>，因此，每有 0.3 mol Cl<sub>2</sub> 作氧化剂，转移电子数为 0.3<i>N</i><sub>A</sub> × 2 × 1 = 0.6<i>N</i><sub>A</sub>，D 项错误。<br>【易错】选项中问 0.3 mol Cl<sub>2</sub> 作氧化剂，转移的电子数，而不是消耗 0.3 mol Cl<sub>2</sub> 转移的电子数。",
+    "crop": ["p177.jpg", [0.570, 0.318, 0.902, 0.376]]
+  },
+  {
+    "code": "双练高考·考点4创新·第1题",
+    "source": "2025·浙江Z20名校联盟联考｜高考基础练P016｜解析P075",
+    "question_type": 1,
+    "title": "<b>[新载体 · 结合 CS<sub>2</sub> 的制备反应进行考查]</b> 工业上用 S<sub>8</sub>（分子结构如图所示）与甲烷为原料制备 CS<sub>2</sub>，发生反应：S<sub>8</sub> + 2CH<sub>4</sub> === 2CS<sub>2</sub> + 4H<sub>2</sub>S。设 <i>N</i><sub>A</sub> 为阿伏加德罗常数的值，下列说法正确的是（　　）",
+    "items": [
+      ["A", "CS<sub>2</sub> 中 σ 键和 π 键数目之比为 2∶1"],
+      ["B", "S<sub>8</sub> 既是氧化剂又是还原剂"],
+      ["C", "生成标准状况下的 H<sub>2</sub>S 气体 11.2 L，断开 S—S 键数为 <i>N</i><sub>A</sub>"],
+      ["D", "若该反应转移电子数为 8<i>N</i><sub>A</sub>，则被还原的 CH<sub>4</sub> 的物质的量为 1 mol"]
+    ],
+    "correct": "C",
+    "analyze": "【考查点】结合 CS<sub>2</sub> 的制备反应进行考查。<br>CS<sub>2</sub> 的结构式是 S=C=S，1 个双键由 1 个 σ 键和 1 个 π 键组成，故其中 σ 键和 π 键数目之比为 1∶1，A 项错误；<br>产物 CS<sub>2</sub> 和 H<sub>2</sub>S 中的 S 都是 -2 价，反应物 S<sub>8</sub> 中的 S 由 0 价降为 -2 价，故 S<sub>8</sub> 是氧化剂，B 项错误；<br>由已知反应可得关系式：S<sub>8</sub> ~ 4H<sub>2</sub>S，则生成标准状况下的 H<sub>2</sub>S 气体 11.2 L（0.5 mol），消耗 0.125 mol S<sub>8</sub>，断开 1 mol S—S 键，即断开 S—S 键数为 <i>N</i><sub>A</sub>，C 项正确；<br>反应中存在关系式：S<sub>8</sub> ~ 2CH<sub>4</sub> ~ 16e<sup>-</sup>，故若该反应转移电子数为 8<i>N</i><sub>A</sub>，即 8 mol 电子，则有 1 mol CH<sub>4</sub> 被氧化，D 项错误。<br>【技巧点拨】抓住分子结构和相似结构物质的推理：①S<sub>8</sub> 为冠状结构，平均每个 S 原子含一个共价键；②CS<sub>2</sub> 分子结构与 CO<sub>2</sub> 相同，故 CS<sub>2</sub> 的结构式为 S=C=S。",
+    "crop": ["p177.jpg", [0.078, 0.654, 0.205, 0.692]]
+  },
+  {
+    "code": "双练高考·考点4创新·第2题",
+    "source": "2025·广西名校检测｜高考基础练P016｜解析P075",
+    "question_type": 1,
+    "title": "<b>[新考法 · 结合流程图进行考查]</b> 某工厂利用烟气处理含 Na<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 的废水，在脱硫的同时制备 Cr<sub>2</sub>O<sub>3</sub>，具体流程如图所示。<i>N</i><sub>A</sub> 表示阿伏加德罗常数的值，下列说法正确的是（　　）",
+    "items": [
+      ["A", "1 L 含 0.2 mol·L<sup>-1</sup> Na<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 的废水中，Cr<sub>2</sub>O<sub>7</sub><sup>2-</sup> 的数目为 0.2<i>N</i><sub>A</sub>"],
+      ["B", "每处理 0.1 mol Cr<sub>2</sub>O<sub>7</sub><sup>2-</sup>，消耗 SO<sub>2</sub> 的体积为 6.72 L"],
+      ["C", "1 mol SO<sub>2</sub> 中 σ 键的数目为 2<i>N</i><sub>A</sub>"],
+      ["D", "由 Cr<sub>2</sub>O<sub>7</sub><sup>2-</sup> 生成 1 mol Cr<sub>2</sub>O<sub>3</sub>，转移电子数为 3<i>N</i><sub>A</sub>"]
+    ],
+    "correct": "C",
+    "analyze": "【考查点】结合流程图进行考查。<br>含 Na<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 的废水中，Cr<sub>2</sub>O<sub>7</sub><sup>2-</sup> 会部分变成 CrO<sub>4</sub><sup>2-</sup>（提示：Cr<sub>2</sub>O<sub>7</sub><sup>2-</sup> + H<sub>2</sub>O ⇌ 2CrO<sub>4</sub><sup>2-</sup> + 2H<sup>+</sup>），无法计算 Cr<sub>2</sub>O<sub>7</sub><sup>2-</sup> 的数目，A 项错误；<br>题中未指明是否处于标准状况，无法计算消耗 SO<sub>2</sub> 的体积，B 项错误；<br>1 个 SO<sub>2</sub> 分子含有 2 个 σ 键，则 1 mol SO<sub>2</sub> 中含有 σ 键的数目为 2<i>N</i><sub>A</sub>，C 项正确；<br>每生成 1 mol Cr<sub>2</sub>O<sub>3</sub>，铬元素由 +6 价降为 +3 价，1 个 Cr<sub>2</sub>O<sub>7</sub><sup>2-</sup> 转化为 1 个 Cr<sub>2</sub>O<sub>3</sub> 得到 6 个电子，故每生成 1 mol Cr<sub>2</sub>O<sub>3</sub>，转移电子数为 6<i>N</i><sub>A</sub>，D 项错误。",
+    "crop": ["p177.jpg", [0.598, 0.713, 0.895, 0.818]]
+  },
+  {
+    "code": "双练高考·考点5·第1题",
+    "source": "2023·全国甲卷·9｜高考基础练P017｜解析P075",
+    "question_type": 1,
+    "title": "实验室将粗盐提纯并配制 0.100 0 mol·L<sup>-1</sup> 的 NaCl 溶液。下列仪器中，本实验必须用到的有（　　）<br>①天平　②温度计　③坩埚　④分液漏斗　⑤容量瓶　⑥烧杯　⑦滴定管　⑧酒精灯",
+    "items": [
+      ["A", "①②④⑥"],
+      ["B", "①④⑤⑥"],
+      ["C", "②③⑦⑧"],
+      ["D", "①⑤⑥⑧"]
+    ],
+    "correct": "D",
+    "analyze": "【考查点】粗盐提纯、配制溶液中仪器的选用。<br>粗盐提纯涉及的操作及使用的仪器有溶解（⑥烧杯和玻璃棒）、除杂、过滤（漏斗、玻璃棒、⑥烧杯）、蒸发结晶（蒸发皿、⑧酒精灯、玻璃棒）。配制 0.100 0 mol·L<sup>-1</sup> 的 NaCl 溶液的操作步骤及使用的仪器有称量（①天平）→溶解（⑥烧杯和玻璃棒）→移液（⑥烧杯、玻璃棒、⑤容量瓶）→定容（胶头滴管），故本题选 D。"
+  },
+  {
+    "code": "双练高考·考点5·第2题",
+    "source": "2025·辽宁鞍山模拟改编｜高考基础练P017｜解析P075",
+    "question_type": 1,
+    "title": "配制 450 mL 1.0 mol·L<sup>-1</sup> NaOH 溶液，部分实验操作如图所示。下列说法错误的是（　　）",
+    "items": [
+      ["A", "实验中需要用到的仪器有天平、500 mL 容量瓶、烧杯、玻璃棒、胶头滴管等"],
+      ["B", "上述实验操作步骤的正确顺序为②①④③"],
+      ["C", "用托盘天平称量 NaOH 固体的质量为 18.0 g"],
+      ["D", "若缺少步骤④（其他步骤均正确），会使配得的 NaOH 溶液浓度偏低"]
+    ],
+    "correct": "C",
+    "analyze": "【考查点】一定物质的量浓度 NaOH 溶液的配制及误差分析。<br>由操作②可知是用 NaOH 固体配制 450 mL 1.0 mol·L<sup>-1</sup> NaOH 溶液，则需要用到的仪器有天平、500 mL 容量瓶、烧杯、玻璃棒、胶头滴管等，A 正确。<br>配制溶液的步骤顺序：计算、称量、溶解、转移、洗涤、定容、摇匀、装瓶，故题述实验操作步骤的正确顺序为②①④③，B 正确。<br>用托盘天平称量 NaOH 固体的质量为 500×10<sup>-3</sup> L × 1.0 mol·L<sup>-1</sup> × 40 g·mol<sup>-1</sup> = 20.0 g（易错警示：配制时使用的是 500 mL 容量瓶，需要按照 500 mL 计算），C 错误。<br>若未洗涤烧杯和玻璃棒就定容，会损失溶质，导致配得的 NaOH 溶液浓度偏低，D 正确。",
+    "crop": ["p178.jpg", [0.088, 0.342, 0.476, 0.456]]
+  },
+  {
+    "code": "双练高考·考点5·第3题",
+    "source": "2025·四川成都石室中学考试｜高考基础练P017｜解析P075-P076",
+    "question_type": 1,
+    "title": "用 K<sub>2</sub>SO<sub>4</sub>、KCl、NH<sub>4</sub>Cl、(NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub> 四种物质配制某无土栽培用的营养液，测得该营养液中各离子的浓度如表所示，其中该营养液中 <i>c</i>(KCl) = 0.3 mol·L<sup>-1</sup>。若向 0.2 L 该营养液中逐滴滴加 0.1 mol·L<sup>-1</sup> 的 BaCl<sub>2</sub> 溶液，其中有两种离子的浓度变化如图所示（忽略溶液混合前后的体积变化）。下列说法错误的是（　　）<br><table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><th>营养液原液</th><th>K<sup>+</sup></th><th>Cl<sup>-</sup></th><th>SO<sub>4</sub><sup>2-</sup></th><th>NH<sub>4</sub><sup>+</sup></th></tr><tr><td><i>c</i>/(mol·L<sup>-1</sup>)</td><td>1.1</td><td>0.7</td><td><i>x</i></td><td><i>y</i></td></tr></table>",
+    "items": [
+      ["A", "图中 a 代表 SO<sub>4</sub><sup>2-</sup> 的浓度变化"],
+      ["B", "<i>c</i>[(NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>] = 0.3 mol·L<sup>-1</sup>"],
+      ["C", "图中 <i>c</i><sub>1</sub> = 0.5，<i>c</i><sub>2</sub> = 0.6"],
+      ["D", "仅用 K<sub>2</sub>SO<sub>4</sub>、KCl、NH<sub>4</sub>Cl 也能配制该营养液"]
+    ],
+    "correct": "B",
+    "analyze": "【考查点】以某无土栽培用的营养液为载体考查相关计算等。<br>向营养液中逐滴滴加 0.1 mol·L<sup>-1</sup> 的 BaCl<sub>2</sub> 溶液，a 曲线的离子浓度逐渐变为 0，SO<sub>4</sub><sup>2-</sup> 与 Ba<sup>2+</sup> 反应生成 BaSO<sub>4</sub> 沉淀，a 代表 SO<sub>4</sub><sup>2-</sup> 的浓度变化，A 项正确；<br><i>c</i>(KCl) = 0.3 mol·L<sup>-1</sup> 时，KCl 提供的 <i>c</i>(K<sup>+</sup>) = 0.3 mol·L<sup>-1</sup>，则 K<sub>2</sub>SO<sub>4</sub> 提供的 <i>c</i>(K<sup>+</sup>) = 0.8 mol·L<sup>-1</sup>，由 K<sub>2</sub>SO<sub>4</sub> 提供的 <i>c</i>(SO<sub>4</sub><sup>2-</sup>) = 0.4 mol·L<sup>-1</sup>，加入 1 L 0.1 mol·L<sup>-1</sup> BaCl<sub>2</sub> 溶液后 SO<sub>4</sub><sup>2-</sup> 恰好沉淀（消耗 0.1 mol SO<sub>4</sub><sup>2-</sup>），由 SO<sub>4</sub><sup>2-</sup> 守恒可得 (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub> 提供的 <i>c</i>(SO<sub>4</sub><sup>2-</sup>) = 0.1 mol·L<sup>-1</sup>，即 <i>c</i>[(NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>] = 0.1 mol·L<sup>-1</sup>，B 项错误；<br>原营养液中 <i>n</i>(SO<sub>4</sub><sup>2-</sup>) = 0.1 mol，<i>c</i><sub>1</sub> = 0.1 / 0.2 = 0.5，根据溶液呈电中性可计算出 <i>c</i>(NH<sub>4</sub><sup>+</sup>) = 0.6 mol·L<sup>-1</sup>，b 曲线上点 (1, 0.1) 对应的溶液中，b 所代表的离子物质的量为 1.2 L × 0.1 mol·L<sup>-1</sup> = 0.12 mol，该离子在原营养液中的浓度为 0.12 mol / 0.2 L = 0.6 mol·L<sup>-1</sup>，故 b 代表 NH<sub>4</sub><sup>+</sup>，即 <i>c</i><sub>2</sub> = 0.6（注意：b 不能代表 K<sup>+</sup>，因为原营养液中 <i>c</i>(K<sup>+</sup>) = 1.1 mol·L<sup>-1</sup>，b 不能代表 Cl<sup>-</sup>，因为加入了 BaCl<sub>2</sub> 溶液，且原营养液中 <i>c</i>(Cl<sup>-</sup>) = 0.7 mol·L<sup>-1</sup>），C 项正确；<br>该营养液可以由 0.5 mol·L<sup>-1</sup> 的 K<sub>2</sub>SO<sub>4</sub>、0.1 mol·L<sup>-1</sup> 的 KCl、0.6 mol·L<sup>-1</sup> 的 NH<sub>4</sub>Cl 组成，故仅用 K<sub>2</sub>SO<sub>4</sub>、KCl、NH<sub>4</sub>Cl 也能配制该营养液，D 项正确。",
+    "crop": ["p178.jpg", [0.252, 0.712, 0.492, 0.812]]
+  },
+  {
+    "code": "双练高考·考点5·第4题",
+    "source": "2024·山东名校联考｜高考基础练P017｜解析P076",
+    "question_type": 1,
+    "title": "某结晶水合物分子式为 R·<i>n</i>H<sub>2</sub>O，其相对分子质量为 <i>M</i>，25 ℃ 时，<i>a</i> g 晶体溶于 <i>b</i> g 水中形成 <i>V</i> mL 密度为 <i>ρ</i> g·cm<sup>-3</sup> 的饱和溶液，下列叙述错误的是（　　）",
+    "items": [
+      ["A", "饱和溶液的质量分数为 <i>a</i>(<i>M</i> - 18<i>n</i>) / (<i>MVρ</i>)"],
+      ["B", "25 ℃，R 的溶解度为 100<i>a</i>(<i>M</i> - 18<i>n</i>) / (<i>bM</i>) g"],
+      ["C", "饱和溶液的密度为 (<i>a</i> + <i>b</i>) / <i>V</i> g·cm<sup>-3</sup>"],
+      ["D", "饱和溶液的物质的量浓度为 1 000<i>a</i> / (<i>MV</i>) mol·L<sup>-1</sup>"]
+    ],
+    "correct": "B",
+    "analyze": "【考查点】物质的量浓度的相关计算。<br>溶质的质量为 (<i>a</i>/<i>M</i>)×(<i>M</i> - 18<i>n</i>) g = <i>a</i>(<i>M</i> - 18<i>n</i>)/<i>M</i> g，溶液的质量为 <i>Vρ</i> g，所以饱和溶液的质量分数为 [<i>a</i>(<i>M</i> - 18<i>n</i>)/<i>M</i>] / (<i>Vρ</i>) × 100% = <i>a</i>(<i>M</i> - 18<i>n</i>)/(<i>MVρ</i>) × 100%，A 项正确；<br>溶质的质量为 <i>a</i>(<i>M</i> - 18<i>n</i>)/<i>M</i> g，溶剂的质量为 (18<i>na</i>/<i>M</i> + <i>b</i>) g（易错提醒：不能忽视结晶水合物中的水），所以其溶解度为 [<i>a</i>(<i>M</i> - 18<i>n</i>)/<i>M</i>] / (18<i>na</i>/<i>M</i> + <i>b</i>) × 100 g = 100<i>a</i>(<i>M</i> - 18<i>n</i>)/(18<i>na</i> + <i>Mb</i>) g，B 项错误；<br>溶液的质量为 (<i>a</i> + <i>b</i>) g，溶液体积为 <i>V</i> mL，则溶液的密度为 (<i>a</i> + <i>b</i>)/<i>V</i> g·cm<sup>-3</sup>，C 项正确；<br>溶质的物质的量为 <i>a</i>/<i>M</i> mol，溶液的物质的量浓度为 (<i>a</i>/<i>M</i>) / (0.001<i>V</i>) = 1 000<i>a</i>/(<i>MV</i>) mol·L<sup>-1</sup>，D 项正确。"
+  },
+  {
+    "code": "双练高考·考点5·第5题",
+    "source": "2025·天津和平区模拟改编｜高考基础练P017｜解析P076",
+    "question_type": 5,
+    "title": "（10 分）化学与生活、社会密切相关。“84 消毒液”是一种以 NaClO 为主的高效含氯消毒剂，可用于灭活某些病毒。某“84 消毒液”瓶体部分标签如图 1 所示，请回答下列问题：<br><table border=\"1\" cellspacing=\"0\" cellpadding=\"6\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><td style=\"text-align:center;\"><b>84 消毒液</b><br>有效成分：NaClO<br>规格：1 000 mL<br>质量分数：25%<br>密度：1.192 g·cm<sup>-3</sup><br>使用方法：稀释 100 倍（体积比）后使用</td></tr></table>（1）用 <i>c</i><sub>0</sub> 表示该“84 消毒液”中 NaClO 的物质的量浓度，则 <i>c</i><sub>0</sub> = <u>　　　　</u>（保留 2 位有效数字）。<br>（2）某化学实验小组参阅该品牌“84 消毒液”的标签，欲用 NaClO 固体配制 250 mL NaClO 浓度为 <i>c</i><sub>0</sub> 的消毒液。<br>①配制此溶液需称量 NaClO 固体的质量为<u>　　　　</u> g。<br>②在配制过程中，如图 2 所示的仪器中，不需要使用的是<u>　　　　</u>（填字母），除玻璃棒外还缺少的玻璃仪器是<u>　　　　　　　　</u>。<br>（3）下列操作会使所配制的溶液浓度偏低的是<u>　　　　</u>（填字母）。<br>A. 定容时，加蒸馏水超过刻度线，又用胶头滴管吸出<br>B. 转移溶液前，容量瓶中有少量蒸馏水<br>C. 利用实验室久置的 NaClO 固体来配制溶液",
+    "items": [],
+    "correct": "（每空 2 分）<br>（1）4.0 mol·L<sup>-1</sup><br>（2）①74.5　②AB　250 mL 容量瓶、胶头滴管<br>（3）AC",
+    "analyze": "【命题立意】考查一定物质的量浓度“84 消毒液”的配制及误差分析。<br>【解题思路】（1）由题中信息可知，1 000 mL 该“84 消毒液”中，<i>n</i>(NaClO) = (1.192 g·cm<sup>-3</sup> × 1 000 mL × 25%) / (74.5 g·mol<sup>-1</sup>) = 4.0 mol，则该“84 消毒液”中 NaClO 的物质的量浓度 <i>c</i><sub>0</sub> = 4.0 mol·L<sup>-1</sup>。<br>（2）①欲用 NaClO 固体配制 250 mL NaClO 浓度为 <i>c</i><sub>0</sub> 的消毒液，需称量 NaClO 固体的质量为 250×10<sup>-3</sup> L × 4.0 mol·L<sup>-1</sup> × 74.5 g·mol<sup>-1</sup> = 74.5 g。<br>②本实验用到的仪器有托盘天平、药匙、烧杯、玻璃棒、胶头滴管、250 mL 容量瓶（易错警示：在使用容量瓶时，需注明容量瓶的规格），用不到圆底烧瓶、分液漏斗，故合理选项是 AB；除玻璃棒外还缺少的玻璃仪器有 250 mL 容量瓶、胶头滴管。<br>（3）定容时，加蒸馏水超过刻度线，又用胶头滴管吸出，导致部分溶质损耗，溶液浓度偏低，A 项符合题意；转移溶液前，容量瓶内有蒸馏水不影响所配制溶液体积，溶质的物质的量不变，故不影响配制的溶液浓度，B 项不符合题意；利用实验室久置的 NaClO 固体来配制溶液，NaClO 会与空气中的 CO<sub>2</sub>、H<sub>2</sub>O 反应，导致称取的固体中含有的 NaClO 的物质的量偏小，由于溶液体积不变，最终导致溶液浓度偏低，C 项符合题意。",
+    "crop": ["p178.jpg", [0.585, 0.758, 0.905, 0.838]]
+  },
+  {
+    "code": "双练高考·考点5创新·第1题",
+    "source": "2025·福建三明两校联考｜高考基础练P018｜解析P076",
+    "question_type": 1,
+    "title": "<b>[新载体 · 饮用矿泉水]</b> 某种饮用矿泉水标签的部分内容如图所示。下列说法正确的是（　　）<br><table border=\"1\" cellspacing=\"0\" cellpadding=\"6\" style=\"border-collapse:collapse;margin:6px 0;\"><tr><td style=\"text-align:center;\">饮用矿泉水净含量：350 mL<br>保质期：12 个月<br>主要成分：水<br>钾离子（K<sup>+</sup>）：1.0~27.3 mg·L<sup>-1</sup><br>镁离子（Mg<sup>2+</sup>）：0.1~4.8 mg·L<sup>-1</sup><br>氯离子（Cl<sup>-</sup>）：10~27.3 mg·L<sup>-1</sup><br>硫酸根离子（SO<sub>4</sub><sup>2-</sup>）：0.4~19.6 mg·L<sup>-1</sup></td></tr></table>",
+    "items": [
+      ["A", "标签上离子的浓度是物质的量浓度"],
+      ["B", "该饮用矿泉水中至少含有 Mg<sup>2+</sup> 的质量是 0.035 mg"],
+      ["C", "该饮用矿泉水中 SO<sub>4</sub><sup>2-</sup> 的物质的量浓度最大为 0.2 mol·L<sup>-1</sup>"],
+      ["D", "若将该饮用矿泉水倒出一半，剩下的矿泉水中 <i>c</i>(Mg<sup>2+</sup>) 为原来的一半"]
+    ],
+    "correct": "B",
+    "analyze": "【考查点】以饮用矿泉水为载体考查物质的量浓度等。<br>物质的量浓度单位是 mol·L<sup>-1</sup>，标签中离子的浓度不是物质的量浓度，A 项错误；<br>该饮用矿泉水中至少含有 Mg<sup>2+</sup> 的质量为 0.1 mg·L<sup>-1</sup> × 0.35 L = 0.035 mg，B 项正确；<br>该饮用矿泉水中 SO<sub>4</sub><sup>2-</sup> 的物质的量浓度最大为 (19.6×10<sup>-3</sup> g·L<sup>-1</sup>) / (96 g·mol<sup>-1</sup>) ≈ 2×10<sup>-4</sup> mol·L<sup>-1</sup>（注意单位的换算），C 项错误；<br>同种溶液的浓度相同，若将该饮用矿泉水倒出一半，剩下的矿泉水中 <i>c</i>(Mg<sup>2+</sup>) 不变，D 项错误。"
+  },
+  {
+    "code": "双练高考·考点5创新·第2题",
+    "source": "2025·山东名校联考｜高考基础练P018｜解析P076",
+    "question_type": 1,
+    "title": "<b>[新情境 · 测定三氯化氮溶液的浓度]</b> 三氯化氮（NCl<sub>3</sub>）是一种强氧化剂，工业上可用于漂白和消毒。为准确测量某 NCl<sub>3</sub> 溶液的浓度，现量取 20.00 mL 该溶液，置于 100 mL 容量瓶中，用水稀释至刻度，摇匀。取 25.00 mL 稀释后的溶液于烧杯中，加入 <i>V</i><sub>1</sub> mL（足量）<i>c</i><sub>1</sub> mol·L<sup>-1</sup> 亚硫酸钠溶液，充分反应后，向烧杯中加入 <i>V</i><sub>2</sub> mL（足量）<i>c</i><sub>2</sub> mol·L<sup>-1</sup> 盐酸酸化的氯化钡溶液，得到沉淀 <i>m</i> g。已知：3Na<sub>2</sub>SO<sub>3</sub> + NCl<sub>3</sub> + 3H<sub>2</sub>O === 3Na<sub>2</sub>SO<sub>4</sub> + 2HCl + NH<sub>4</sub>Cl。则原 NCl<sub>3</sub> 溶液的浓度为（　　）",
+    "items": [
+      ["A", "200<i>m</i> / 699 mol·L<sup>-1</sup>"],
+      ["B", "200<i>m</i> / 233 mol·L<sup>-1</sup>"],
+      ["C", "40<i>m</i> / 699 mol·L<sup>-1</sup>"],
+      ["D", "<i>V</i><sub>1</sub><i>c</i><sub>1</sub> / 15 mol·L<sup>-1</sup>"]
+    ],
+    "correct": "A",
+    "analyze": "【考查点】测定三氯化氮溶液的浓度。<br>由题意可得关系式 NCl<sub>3</sub> ~ 3Na<sub>2</sub>SO<sub>4</sub> ~ 3BaSO<sub>4</sub>，则 25.00 mL 稀释后的溶液中 <i>n</i>(NCl<sub>3</sub>) = <i>n</i>(BaSO<sub>4</sub>)/3 = (<i>m</i>/233) mol × (1/3) = (<i>m</i>/699) mol，原 NCl<sub>3</sub> 溶液的浓度为 (<i>m</i>/699) mol × (100 mL ÷ 25.00 mL) ÷ 0.02 L = 200<i>m</i>/699 mol·L<sup>-1</sup>，A 项正确。"
+  },
+  {
+    "code": "双练高考·考点5创新·第3题",
+    "source": "2025·河南省实验中学模拟｜高考基础练P018｜解析P076",
+    "question_type": 5,
+    "title": "<b>[新情境 · 人体血液里 Ca<sup>2+</sup> 的浓度测定]</b>（12 分）人体血液里 Ca<sup>2+</sup> 的浓度单位一般采用 mg·cm<sup>-3</sup>。抽取一定体积的血样，加入适量的草酸铵 [(NH<sub>4</sub>)<sub>2</sub>C<sub>2</sub>O<sub>4</sub>] 溶液，可析出草酸钙（CaC<sub>2</sub>O<sub>4</sub>）沉淀，将此草酸钙沉淀洗涤后溶于强酸可得到草酸（H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>），再用酸性 KMnO<sub>4</sub> 标准溶液滴定即可测定血液样品中 Ca<sup>2+</sup> 的浓度。某研究性学习小组设计如下实验测定血液样品中 Ca<sup>2+</sup> 的浓度。<br>Ⅰ. 配制酸性 KMnO<sub>4</sub> 标准溶液：配制 50 mL 0.020 mol·L<sup>-1</sup> 酸性 KMnO<sub>4</sub> 标准溶液的过程示意图如图所示。<br>（1）请你观察图示并判断其中不正确的操作有<u>　　　　</u>（填序号）。<br>（2）确定溶液体积为 50 mL 的容器是<u>　　　　　　</u>（填名称）。<br>（3）如果按照⑤中的操作定容，在其他操作均正确的情况下，所配制的溶液的浓度将<u>　　　　</u>（填“偏大”或“偏小”）。<br>Ⅱ. 测定血液样品中 Ca<sup>2+</sup> 的浓度：取血液样品 20.00 mL，经过上述处理后得到草酸，再用 0.020 mol·L<sup>-1</sup> 酸性 KMnO<sub>4</sub> 标准溶液滴定，使草酸转化成 CO<sub>2</sub> 逸出，此时共消耗 12.00 mL 酸性 KMnO<sub>4</sub> 标准溶液。<br>（4）草酸与酸性 KMnO<sub>4</sub> 标准溶液反应的离子方程式为<u>　　　　　　　　　　　　</u>。<br>（5）滴定时，根据现象：<u>　　　　　　　　　　　　</u>，即可确定反应达到滴定终点。<br>（6）经过计算，血液样品中 Ca<sup>2+</sup> 的浓度为<u>　　　　</u> mg·cm<sup>-3</sup>。",
+    "items": [],
+    "correct": "（每空 2 分）<br>（1）①⑤<br>（2）50 mL 容量瓶<br>（3）偏小<br>（4）5H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> + 2MnO<sub>4</sub><sup>-</sup> + 6H<sup>+</sup> === 2Mn<sup>2+</sup> + 10CO<sub>2</sub>↑ + 8H<sub>2</sub>O<br>（5）滴入最后半滴酸性高锰酸钾标准溶液时，溶液恰好由无色变为紫红色，且半分钟内不褪色<br>（6）1.2",
+    "analyze": "【命题立意】配制溶液并测定人体血液中 Ca<sup>2+</sup> 的浓度。<br>【解题思路】（1）由题图可知，①中称量高锰酸钾时应垫纸片，⑤中定容时应平视刻度线，至溶液凹液面与刻度线相切，故①⑤错误。<br>（2）配制 50 mL 酸性 KMnO<sub>4</sub> 标准溶液需要 50 mL 的容量瓶。<br>（3）如果按照⑤中的操作定容，仰视刻度线，会使溶液体积偏大，所配制的溶液的浓度将偏小。<br>（4）H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> 为弱酸，在离子方程式中不能拆写，反应的离子方程式为 5H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> + 2MnO<sub>4</sub><sup>-</sup> + 6H<sup>+</sup> === 2Mn<sup>2+</sup> + 10CO<sub>2</sub>↑ + 8H<sub>2</sub>O。<br>（5）草酸溶液无色，高锰酸钾溶液为紫红色，所以达到滴定终点时的现象为滴入最后半滴酸性高锰酸钾标准溶液时，溶液恰好由无色变为紫红色，且半分钟内不褪色。<br>（6）20.00 mL 血样经过上述处理后得到草酸，滴定时消耗 12.00 mL 0.020 mol·L<sup>-1</sup> 酸性 KMnO<sub>4</sub> 标准溶液，消耗的高锰酸钾的物质的量为 0.020 mol·L<sup>-1</sup> × 12.00×10<sup>-3</sup> L = 2.4×10<sup>-4</sup> mol，结合题中信息可得关系式 Ca<sup>2+</sup> ~ H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> ~ (2/5)MnO<sub>4</sub><sup>-</sup>，<i>n</i>(Ca<sup>2+</sup>) = <i>n</i>(H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>) = (5/2)<i>n</i>(MnO<sub>4</sub><sup>-</sup>) = (5/2) × 2.4×10<sup>-4</sup> mol = 6×10<sup>-4</sup> mol，<i>m</i>(Ca<sup>2+</sup>) = 40 g·mol<sup>-1</sup> × 6×10<sup>-4</sup> mol = 0.024 g，则血液样品中 Ca<sup>2+</sup> 的浓度为 (0.024×10<sup>3</sup> mg) / (20 cm<sup>3</sup>) = 1.2 mg·cm<sup>-3</sup>。",
+    "crop": ["p179.jpg", [0.545, 0.285, 0.942, 0.480]]
+  }
+]

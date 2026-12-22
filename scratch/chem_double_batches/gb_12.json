@@ -1,0 +1,358 @@
+[
+  {
+    "code": "双练高考·考点17·第1题",
+    "source": "2023·浙江卷1月·14｜高考基础练P067｜解析P103",
+    "question_type": 1,
+    "title": "标准状态下，气态反应物和生成物的相对能量与反应历程示意图如下［已知 O<sub>2</sub>(g) 和 Cl<sub>2</sub>(g) 的相对能量为 0］，下列说法不正确的是（　　）",
+    "items": [
+      ["A", "<i>E</i><sub>6</sub>－<i>E</i><sub>3</sub>＝<i>E</i><sub>5</sub>－<i>E</i><sub>2</sub>"],
+      ["B", "可计算 Cl—Cl 键能为 2(<i>E</i><sub>2</sub>－<i>E</i><sub>3</sub>) kJ·mol<sup>－1</sup>"],
+      ["C", "相同条件下，O<sub>3</sub> 的平衡转化率：历程Ⅱ＞历程Ⅰ"],
+      ["D", "历程Ⅰ、历程Ⅱ中速率最快的一步反应的热化学方程式为：ClO(g)＋O(g)===O<sub>2</sub>(g)＋Cl(g)　Δ<i>H</i>＝(<i>E</i><sub>5</sub>－<i>E</i><sub>4</sub>) kJ·mol<sup>－1</sup>"]
+    ],
+    "correct": "C",
+    "analyze": "【O<sub>3</sub> 转化的相对能量与反应历程图像分析】<br>根据历程Ⅰ，O<sub>3</sub>(g)＋O(g)===2O<sub>2</sub>(g) 的 Δ<i>H</i>＝(<i>E</i><sub>6</sub>－<i>E</i><sub>3</sub>) kJ·mol<sup>－1</sup>，历程Ⅱ，O<sub>3</sub>(g)＋O(g)===2O<sub>2</sub>(g) 的 Δ<i>H</i>＝(<i>E</i><sub>5</sub>－<i>E</i><sub>2</sub>) kJ·mol<sup>－1</sup>，则 <i>E</i><sub>6</sub>－<i>E</i><sub>3</sub>＝<i>E</i><sub>5</sub>－<i>E</i><sub>2</sub>，A 项正确；<br>根据图示，Cl(g) 的相对能量为 (<i>E</i><sub>2</sub>－<i>E</i><sub>3</sub>) kJ·mol<sup>－1</sup>，由于 Cl<sub>2</sub>(g) 的相对能量为 0，故 Cl<sub>2</sub>(g)===Cl(g)＋Cl(g) 的 Δ<i>H</i>＝2(<i>E</i><sub>2</sub>－<i>E</i><sub>3</sub>) kJ·mol<sup>－1</sup>，即 Cl—Cl 键能为 2(<i>E</i><sub>2</sub>－<i>E</i><sub>3</sub>) kJ·mol<sup>－1</sup>，B 项正确；<br>历程Ⅱ使用了催化剂 Cl，但催化剂不能使平衡发生移动，则 O<sub>3</sub> 的平衡转化率：历程Ⅱ＝历程Ⅰ，C 项错误；<br>历程Ⅰ、历程Ⅱ中速率最快的一步反应为活化能最小的反应，即 ClO(g)＋O(g)===O<sub>2</sub>(g)＋Cl(g)　Δ<i>H</i>＝(<i>E</i><sub>5</sub>－<i>E</i><sub>4</sub>) kJ·mol<sup>－1</sup>，D 项正确。",
+    "crop": ["p228.jpg", [0.055, 0.360, 0.488, 0.486]]
+  },
+  {
+    "code": "双练高考·考点17·第1-1题",
+    "source": "2024·重庆调研｜高考基础练P067｜解析P103",
+    "question_type": 1,
+    "title": "【拓展变式·变载体·由臭氧的转化变为甲酸的分解】甲酸常用于橡胶、医药等工业。在一定条件下可分解生成 CO 和 H<sub>2</sub>O，在无、有催化剂条件下的能量与反应历程的关系如图所示，下列说法正确的是（　　）",
+    "items": [
+      ["A", "<i>E</i><sub>1</sub>－<i>E</i><sub>3</sub>＞<i>E</i><sub>4</sub>－<i>E</i><sub>10</sub>"],
+      ["B", "可以通过 <i>E</i><sub>1</sub> 和 <i>E</i><sub>2</sub> 计算 HCOOH 的总键能"],
+      ["C", "途径二中 H<sup>＋</sup> 参与反应，是该反应过程的中间产物"],
+      ["D", "途径二中反应的快慢由生成（见题干配图3所示结构）的速率决定"]
+    ],
+    "correct": "D",
+    "analyze": "【甲酸分解的能量与反应历程图像分析】<br>催化剂能改变反应历程，但不能改变反应的焓变，故 <i>E</i><sub>1</sub>－<i>E</i><sub>3</sub>＝<i>E</i><sub>4</sub>－<i>E</i><sub>10</sub>，A 错误；<br>由题图可知，可以通过 <i>E</i><sub>1</sub> 和 <i>E</i><sub>2</sub> 计算甲酸转化为一氧化碳和水的正反应活化能，但不能计算甲酸的总键能，B 错误；<br>由图可知，途径二中氢离子先被消耗，后生成，是途径二中的催化剂，C 错误；<br>慢反应决定总反应速率，活化能越大反应速率越慢，又生成题干配图3所示结构的活化能最大，故途径二反应的快慢由生成该结构的速率决定，D 正确。",
+    "crops": [
+      ["p228.jpg", [0.095, 0.785, 0.445, 0.948]],
+      ["p228.jpg", [0.535, 0.258, 0.915, 0.415]],
+      ["p228.jpg", [0.774, 0.488, 0.892, 0.562]]
+    ]
+  },
+  {
+    "code": "双练高考·考点17·第2题",
+    "source": "2023·上海卷·17｜高考基础练P067｜解析P104",
+    "question_type": 1,
+    "title": "为探究 Na<sub>2</sub>CO<sub>3</sub> 与一元酸 HA（<i>c</i>＝1 mol·L<sup>－1</sup>）的化学反应热效应，进行了如下四组实验。已知 <i>T</i><sub>2</sub>＞<i>T</i><sub>1</sub>＞25 ℃。<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;text-align:center;\"><tr><th>实验序号</th><th>试剂Ⅰ</th><th>试剂Ⅱ</th><th>反应前温度</th><th>反应后温度</th></tr><tr><td>①</td><td>40 mL H<sub>2</sub>O</td><td>2.12 g Na<sub>2</sub>CO<sub>3</sub></td><td>25 ℃</td><td><i>T</i><sub>1</sub></td></tr><tr><td>②</td><td>20 mL HCl＋20 mL H<sub>2</sub>O</td><td>2.12 g Na<sub>2</sub>CO<sub>3</sub></td><td>25 ℃</td><td><i>T</i><sub>2</sub></td></tr><tr><td>③</td><td>20 mL CH<sub>3</sub>COOH＋20 mL H<sub>2</sub>O</td><td>2.12 g Na<sub>2</sub>CO<sub>3</sub></td><td>25 ℃</td><td><i>T</i><sub>3</sub></td></tr><tr><td>④</td><td>20 mL HCl</td><td>2.12 g Na<sub>2</sub>CO<sub>3</sub> 与 20 mL H<sub>2</sub>O 形成的溶液</td><td>25 ℃</td><td><i>T</i><sub>4</sub></td></tr></table>下列说法错误的是（　　）",
+    "items": [
+      ["A", "Na<sub>2</sub>CO<sub>3</sub> 溶于水放热"],
+      ["B", "Na<sub>2</sub>CO<sub>3</sub> 与 HCl 反应放热"],
+      ["C", "<i>T</i><sub>2</sub>＞<i>T</i><sub>3</sub>"],
+      ["D", "<i>T</i><sub>4</sub>＞<i>T</i><sub>2</sub>"]
+    ],
+    "correct": "D",
+    "analyze": "【探究碳酸钠与一元酸的化学反应热效应】<br><i>T</i><sub>1</sub>＞25 ℃，说明 Na<sub>2</sub>CO<sub>3</sub> 溶于水放热，A 正确；<br><i>T</i><sub>2</sub>＞<i>T</i><sub>1</sub>＞25 ℃，说明 Na<sub>2</sub>CO<sub>3</sub> 与 HCl 反应放热，B 正确；<br>CH<sub>3</sub>COOH 在水溶液中的电离吸热，故实验②放出的热量比实验③多，<i>T</i><sub>2</sub>＞<i>T</i><sub>3</sub>，C 正确；<br>实验②放出的热量为 Na<sub>2</sub>CO<sub>3</sub> 溶解放出的热量及其与 HCl 发生反应放出的热量之和，而实验④放出的热量仅为 Na<sub>2</sub>CO<sub>3</sub> 与 HCl 反应所放出的热量，故实验②放出的热量比实验④多，<i>T</i><sub>2</sub>＞<i>T</i><sub>4</sub>，D 错误。"
+  },
+  {
+    "code": "双练高考·考点17·第3题",
+    "source": "2025·福建泉州考试｜高考基础练P068｜解析P104",
+    "question_type": 1,
+    "title": "如图分别表示 1 mol H<sub>2</sub>S(g) 和 1 mol NO<sub>2</sub>(g) 分解时的能量变化情况（其中 <i>a</i>、<i>b</i>、<i>c</i>、<i>e</i>、<i>f</i>、<i>g</i> 均为大于零的数，单位为 kJ；可能用到的相对原子质量：S—32）。下列说法正确的是（　　）",
+    "items": [
+      ["A", "N<sub>2</sub> 的燃烧热 Δ<i>H</i>＝－2(<i>f</i>＋<i>g</i>) kJ·mol<sup>－1</sup>"],
+      ["B", "向密闭容器充入 32 g 硫蒸气与足量 H<sub>2</sub>，发生反应 S(g)＋H<sub>2</sub>(g)⇌H<sub>2</sub>S(g) 可放出热量 (<i>b</i>＋<i>c</i>) kJ"],
+      ["C", "可以求得 4H<sub>2</sub>S(g)＋2NO<sub>2</sub>(g)===N<sub>2</sub>(g)＋4S(s)＋4H<sub>2</sub>O(g) 的反应热"],
+      ["D", "O<sub>2</sub> 中氧氧键的键能为 <i>e</i> kJ·mol<sup>－1</sup>"]
+    ],
+    "correct": "D",
+    "analyze": "【H<sub>2</sub>S 和 NO<sub>2</sub> 分解时的能量变化】<br>N<sub>2</sub> 无燃烧热，A 项错误；<br>由图可知，S(g)＋H<sub>2</sub>(g)⇌H<sub>2</sub>S(g)　Δ<i>H</i>＝－(<i>b</i>＋<i>c</i>) kJ·mol<sup>－1</sup>，该反应为可逆反应，32 g（1 mol）硫蒸气不能完全转化为 H<sub>2</sub>S(g)，放出的热量小于 (<i>b</i>＋<i>c</i>) kJ，B 项错误；<br>没有 H(g) 和 O(g) 生成 H<sub>2</sub>O(g) 的能量变化，无法计算 4H<sub>2</sub>S(g)＋2NO<sub>2</sub>(g)===N<sub>2</sub>(g)＋4S(s)＋4H<sub>2</sub>O(g) 的反应热，C 项错误；<br>由图可知，1 mol O<sub>2</sub>(g) 转化为 O(g) 吸收 <i>e</i> kJ 能量，O<sub>2</sub> 中氧氧键的键能为 <i>e</i> kJ·mol<sup>－1</sup>，D 项正确。",
+    "crop": ["p229.jpg", [0.105, 0.128, 0.475, 0.275]]
+  },
+  {
+    "code": "双练高考·考点17·第4题",
+    "source": "2024·贵州卷·14｜高考基础练P068｜解析P104",
+    "question_type": 1,
+    "title": "AgCN 与 CH<sub>3</sub>CH<sub>2</sub>Br 可发生取代反应，反应过程中 CN<sup>－</sup> 的 C 原子和 N 原子均可进攻 CH<sub>3</sub>CH<sub>2</sub>Br，分别生成腈（CH<sub>3</sub>CH<sub>2</sub>CN）和异腈（CH<sub>3</sub>CH<sub>2</sub>NC）两种产物。通过量子化学计算得到的反应历程及能量变化如图（TS 为过渡态，Ⅰ、Ⅱ为后续物）。由图示信息，下列说法错误的是（　　）",
+    "items": [
+      ["A", "从 CH<sub>3</sub>CH<sub>2</sub>Br 生成 CH<sub>3</sub>CH<sub>2</sub>CN 和 CH<sub>3</sub>CH<sub>2</sub>NC 的反应都是放热反应"],
+      ["B", "过渡态 TS1 是由 CN<sup>－</sup> 的 C 原子进攻 CH<sub>3</sub>CH<sub>2</sub>Br 的 α-C 而形成的"],
+      ["C", "Ⅰ中“N···Ag”之间的作用力比Ⅱ中“C···Ag”之间的作用力弱"],
+      ["D", "生成 CH<sub>3</sub>CH<sub>2</sub>CN 放热更多，低温时 CH<sub>3</sub>CH<sub>2</sub>CN 是主要产物"]
+    ],
+    "correct": "D",
+    "analyze": "【反应历程及能量变化图像分析】<br>由能量变化可知，异腈或腈与 AgBr 的能量均低于起始能量，为放热反应，故 A 正确；<br>由题图可知，过渡态 TS1 最终产物为腈（CH<sub>3</sub>CH<sub>2</sub>CN），结合 TS1 的物质结构可知，过渡态 TS1 是由 CN<sup>－</sup> 的 C 原子进攻 CH<sub>3</sub>CH<sub>2</sub>Br 的 α-C 而形成的，B 正确；<br>由题图可知，状态Ⅰ生成腈时能量变化小于状态Ⅱ生成异腈时的能量变化，即“N···Ag”断裂所需的能量小于“C···Ag”，说明Ⅰ中“N···Ag”之间的作用力比Ⅱ中“C···Ag”之间的作用力弱，C 正确；<br>生成 CH<sub>3</sub>CH<sub>2</sub>CN 的反应和生成 CH<sub>3</sub>CH<sub>2</sub>NC 的反应均为放热反应，低温均有利于二者的生成，但生成 CH<sub>3</sub>CH<sub>2</sub>CN 的活化能比生成 CH<sub>3</sub>CH<sub>2</sub>NC 的活化能大，则低温时 CH<sub>3</sub>CH<sub>2</sub>NC 是主要产物，D 错误。",
+    "crop": ["p229.jpg", [0.538, 0.066, 0.968, 0.218]]
+  },
+  {
+    "code": "双练高考·考点17·第5题",
+    "source": "2023·天津卷·16节选｜高考基础练P068｜解析P104",
+    "question_type": 5,
+    "title": "（3分）SO<sub>2</sub>(g) 氧化生成 80 g SO<sub>3</sub>(g) 放出热量 98.3 kJ，写出该反应的热化学方程式 ______。随着温度升高，SO<sub>2</sub> 的平衡转化率 ______（填“升高”或“降低”）。",
+    "items": [],
+    "correct": "2SO<sub>2</sub>(g)＋O<sub>2</sub>(g)⇌2SO<sub>3</sub>(g)　Δ<i>H</i>＝－196.6 kJ·mol<sup>－1</sup>（2分，漏写状态不得分，漏写焓变得1分，“⇌”写成“===”不扣分，其他错写不得分）；降低（1分）",
+    "analyze": "【命题意图】考查热化学方程式的书写等。<br>【解题思路】80 g SO<sub>3</sub>(g) 的物质的量为 1 mol，即生成 1 mol SO<sub>3</sub>(g) 放出热量 98.3 kJ，由此可写出该反应的热化学方程式。该反应为放热反应，温度升高，平衡逆向移动，SO<sub>2</sub> 的平衡转化率降低。"
+  },
+  {
+    "code": "双练高考·考点17·创新1+1·第1题",
+    "source": "2024·湖北名校协作体联考｜高考基础练P068｜解析P104",
+    "question_type": 1,
+    "title": "【新载体·环己烷的六种结构】环己烷在空间存在六种异构现象，它们的结构和能量关系如图所示。有反应进程①（Δ<i>H</i><sub>1</sub>）和反应进程②（Δ<i>H</i><sub>2</sub>），下列说法不正确的是（　　）",
+    "items": [
+      ["A", "Δ<i>H</i><sub>1</sub>＝0，Δ<i>H</i><sub>2</sub>＞0"],
+      ["B", "同分异构体之间的转化是化学变化，故一定伴有能量变化"],
+      ["C", "反应进程①有两个能垒，且两个能垒一样高"],
+      ["D", "一般情况下，椅型向扭船型或船型转变时都要经过半椅型过渡"]
+    ],
+    "correct": "C",
+    "analyze": "【环己烷的结构和能量关系】<br>由能量图可知，两种椅型能量一样，反应进程①只是两种椅型的转化，Δ<i>H</i><sub>1</sub>＝0，船型能量高于椅型能量，反应进程②为吸热过程，Δ<i>H</i><sub>2</sub>＞0，A 项正确；<br>反应进程①是同分异构体椅型a 和椅型b 之间的转化，结果是 Δ<i>H</i><sub>1</sub>＝0，但中间过程伴有能量变化，B 项正确；<br>进程①经过两个半椅型，故有两个能垒，第一个能垒是椅型到半椅型间的能量，第二个能垒是扭船型到半椅型的能量，故两个能垒不一样高，C 项错误；<br>由反应进程①和②可知，一般情况下，能量较低的椅型向扭船型或船型转变时，都要经过半椅型过渡，D 项正确。",
+    "crop": ["p229.jpg", [0.085, 0.625, 0.485, 0.818]]
+  },
+  {
+    "code": "双练高考·考点17·创新1+1·第2题",
+    "source": "2025·河北邯郸模拟｜高考基础练P068｜解析P104",
+    "question_type": 1,
+    "title": "【新情境·不同价态的 Cu 位点催化 CO<sub>2</sub> 还原制 C<sub>2</sub>H<sub>4</sub>】不同价态的 Cu（0 价、＋0.5 价、＋1 价）位点催化 CO<sub>2</sub> 还原制 C<sub>2</sub>H<sub>4</sub> 的反应机理如图所示，* 表示吸附在催化剂表面。下列说法错误的是（　　）",
+    "items": [
+      ["A", "0 价 Cu 位点催化 CO<sub>2</sub> 还原的反应步骤与另两种价态 Cu 位点的反应步骤不同，但总反应热效应相同"],
+      ["B", "＋1 价 Cu 位点催化 CO<sub>2</sub> 还原反应过程中生成了非极性键"],
+      ["C", "产物 C<sub>2</sub>H<sub>4</sub>(g) 从 ＋0.5 价 Cu 位点表面解吸时放出的能量最少"],
+      ["D", "适中的 Cu 氧化态（＋0.5 价）对该反应是有利的"]
+    ],
+    "correct": "C",
+    "analyze": "【不同价态的 Cu 位点催化 CO<sub>2</sub> 还原制 C<sub>2</sub>H<sub>4</sub> 的机理分析】<br>0 价 Cu 位点催化 CO<sub>2</sub> 还原经历了生成 *OCCO 的过程，而其他两种价态 Cu 位点催化 CO<sub>2</sub> 还原经历了生成 *CHO 的过程，但催化剂不改变总焓变，三种 Cu 位点催化下总反应热效应相同，A 正确；<br>＋1 价 Cu 位点催化 CO<sub>2</sub> 还原反应过程中，步骤 2*CHO→*OHCCHO 生成了碳碳非极性键，B 正确；<br>产物 C<sub>2</sub>H<sub>4</sub>(g) 从 ＋0.5 价 Cu 位点表面解吸时是吸收能量（不是放出能量），且吸收的能量最少，C 错误；<br>整体分析题图可知，＋0.5 价 Cu 位点催化 CO<sub>2</sub> 还原的过程中能垒较小，则适中的 Cu 氧化态（＋0.5 价）对该反应是有利的，D 正确。",
+    "crop": ["p229.jpg", [0.525, 0.670, 0.968, 0.768]]
+  },
+  {
+    "code": "双练高考·考点18·第1题",
+    "source": "2024·陕西部分学校考试｜高考基础练P069｜解析P104",
+    "question_type": 1,
+    "title": "PCl<sub>3</sub> 和 PCl<sub>5</sub> 都是重要的化工产品。磷与氯气反应有如图转化关系。已知：在绝热恒容密闭容器中发生反应(1)、反应(2)，反应体系的温度均升高。下列叙述正确的是（　　）",
+    "items": [
+      ["A", "Δ<i>H</i><sub>3</sub>＝Δ<i>H</i><sub>1</sub>＋Δ<i>H</i><sub>2</sub>"],
+      ["B", "4PCl<sub>3</sub>(g)＋4Cl<sub>2</sub>(g)===4PCl<sub>5</sub>(s)　Δ<i>H</i>＞Δ<i>H</i><sub>2</sub>"],
+      ["C", "Δ<i>H</i><sub>1</sub>、Δ<i>H</i><sub>2</sub>、Δ<i>H</i><sub>3</sub> 中，Δ<i>H</i><sub>3</sub> 最大"],
+      ["D", "PCl<sub>5</sub> 分子中每个原子最外层都达到 8 电子结构"]
+    ],
+    "correct": "A",
+    "analyze": "【以磷和氯气的反应为载体考查反应热等】<br>根据盖斯定律可知，Δ<i>H</i><sub>3</sub>＝Δ<i>H</i><sub>1</sub>＋Δ<i>H</i><sub>2</sub>，A 项正确；<br>根据已知信息可知，反应(2)为放热反应，液态 PCl<sub>3</sub> 汽化时吸收热量，4PCl<sub>3</sub>(g)＋4Cl<sub>2</sub>(g)===4PCl<sub>5</sub>(s) 放出的热量比反应(2)多，故其 Δ<i>H</i>＜Δ<i>H</i><sub>2</sub>，B 项错误；<br>反应(1)和反应(2)均是放热反应，故反应(3)也是放热反应，结合盖斯定律，Δ<i>H</i><sub>3</sub> 最小，C 项错误；<br>PCl<sub>5</sub> 分子中 P 原子最外层有 10 个电子，D 项错误。",
+    "crop": ["p230.jpg", [0.105, 0.198, 0.445, 0.282]]
+  },
+  {
+    "code": "双练高考·考点18·第2题",
+    "source": "2024·重庆卷·13｜高考基础练P069｜解析P104",
+    "question_type": 1,
+    "title": "二氧化碳－甲烷重整是 CO<sub>2</sub> 资源化利用的重要研究方向，涉及的主要热化学方程式有：<br>①CO<sub>2</sub>(g)＋CH<sub>4</sub>(g)⇌2CO(g)＋2H<sub>2</sub>(g)　Δ<i>H</i><sub>1</sub>＝＋247 kJ·mol<sup>－1</sup><br>②CO(g)＋H<sub>2</sub>(g)⇌C(s)＋H<sub>2</sub>O(g)　Δ<i>H</i><sub>2</sub>＝－131 kJ·mol<sup>－1</sup><br>③CO<sub>2</sub>(g)＋2H<sub>2</sub>(g)⇌C(s)＋2H<sub>2</sub>O(g)　Δ<i>H</i><sub>3</sub>＝－90 kJ·mol<sup>－1</sup><br>已知 H—H 键能为 <i>a</i> kJ·mol<sup>－1</sup>，O—H 键能为 <i>b</i> kJ·mol<sup>－1</sup>，C—H 键能为 <i>c</i> kJ·mol<sup>－1</sup>，则 CO(g) 中的碳氧键键能（单位：kJ·mol<sup>－1</sup>）为（　　）",
+    "items": [
+      ["A", "－206＋3<i>a</i>－2<i>b</i>－4<i>c</i>"],
+      ["B", "－206－3<i>a</i>＋2<i>b</i>＋4<i>c</i>"],
+      ["C", "206＋3<i>a</i>－2<i>b</i>－4<i>c</i>"],
+      ["D", "206－3<i>a</i>＋2<i>b</i>＋4<i>c</i>"]
+    ],
+    "correct": "B",
+    "analyze": "【键能、盖斯定律、反应热】<br>根据盖斯定律，由反应①＋反应②－反应③，可得反应：CH<sub>4</sub>(g)＋H<sub>2</sub>O(g)⇌CO(g)＋3H<sub>2</sub>(g)　Δ<i>H</i>＝Δ<i>H</i><sub>1</sub>＋Δ<i>H</i><sub>2</sub>－Δ<i>H</i><sub>3</sub>＝＋247 kJ·mol<sup>－1</sup>＋(－131 kJ·mol<sup>－1</sup>)－(－90 kJ·mol<sup>－1</sup>)＝＋206 kJ·mol<sup>－1</sup>；<br>根据 Δ<i>H</i>＝反应物键能之和－生成物键能之和，可得 Δ<i>H</i>＝4<i>c</i> kJ·mol<sup>－1</sup>＋2<i>b</i> kJ·mol<sup>－1</sup>－3<i>a</i> kJ·mol<sup>－1</sup>－CO(g)中的碳氧键键能＝＋206 kJ·mol<sup>－1</sup>，故 CO(g) 中的碳氧键键能＝(－206－3<i>a</i>＋2<i>b</i>＋4<i>c</i>) kJ·mol<sup>－1</sup>，B 项正确。"
+  },
+  {
+    "code": "双练高考·考点18·第2-1题",
+    "source": "2025·辽宁部分学校考试｜高考基础练P069｜解析P104",
+    "question_type": 1,
+    "title": "【拓展变式·变反应·由二氧化碳－甲烷重整反应变为 Cl<sub>2</sub> 和 F<sub>2</sub> 反应】将 2 mol Cl<sub>2</sub> 和 3 mol F<sub>2</sub> 置于密闭容器中，在 350 ℃下只发生如下两个反应：<br>①Cl<sub>2</sub>(g)＋F<sub>2</sub>(g)===2ClF(g)　Δ<i>H</i><sub>1</sub>＝－96 kJ·mol<sup>－1</sup><br>②ClF(g)＋F<sub>2</sub>(g)===ClF<sub>3</sub>(g)　Δ<i>H</i><sub>2</sub>＝<i>a</i> kJ·mol<sup>－1</sup><br>一段时间后，Cl<sub>2</sub> 和 F<sub>2</sub> 恰好全部消耗，共放出 303 kJ 热量。已知：部分化学键的键能如表所示。<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;text-align:center;\"><tr><th>化学键</th><th>F—F</th><th>Cl—Cl</th><th>F—Cl（ClF中）</th><th>F—Cl（ClF<sub>3</sub>中）</th></tr><tr><td>键能/(kJ·mol<sup>－1</sup>)</td><td><i>b</i></td><td><i>c</i></td><td>248</td><td>172</td></tr></table>则 <i>b</i> 的值为（　　）",
+    "items": [
+      ["A", "243"],
+      ["B", "248"],
+      ["C", "157"],
+      ["D", "111"]
+    ],
+    "correct": "C",
+    "analyze": "【键能与反应热等】<br>一段时间后，Cl<sub>2</sub> 和 F<sub>2</sub> 恰好全部消耗，共放出 303 kJ 热量，则参与反应① Cl<sub>2</sub>(g)＋F<sub>2</sub>(g)===2ClF(g) 的 Cl<sub>2</sub>、F<sub>2</sub> 均为 2 mol，放热 192 kJ。F<sub>2</sub> 共 3 mol，则参与反应② ClF(g)＋F<sub>2</sub>(g)===ClF<sub>3</sub>(g) 的 F<sub>2</sub> 为 1 mol，反应②放热 303 kJ－192 kJ＝111 kJ，即 Δ<i>H</i><sub>2</sub>＝－111 kJ·mol<sup>－1</sup>。<br>反应的焓变＝反应物的总键能－生成物的总键能，反应②中 Δ<i>H</i><sub>2</sub>＝(248＋<i>b</i>－3×172) kJ·mol<sup>－1</sup>＝－111 kJ·mol<sup>－1</sup>，解得 <i>b</i>＝157，C 项正确。"
+  },
+  {
+    "code": "双练高考·考点18·第3题",
+    "source": "2025·河南部分学校考试｜高考基础练P069｜解析P104",
+    "question_type": 1,
+    "title": "2 mol 金属钠和 1 mol 氯气反应的能量关系如图所示。已知：Δ<i>H</i><sub>3</sub>＞0、Δ<i>H</i><sub>5</sub>＜0。下列说法错误的是（　　）",
+    "items": [
+      ["A", "Δ<i>H</i><sub>2</sub>＋Δ<i>H</i><sub>4</sub>＞0"],
+      ["B", "Δ<i>H</i><sub>6</sub>＝Δ<i>H</i><sub>8</sub>－Δ<i>H</i><sub>7</sub>"],
+      ["C", "Δ<i>H</i><sub>2</sub>＋Δ<i>H</i><sub>3</sub>＋Δ<i>H</i><sub>4</sub>＋Δ<i>H</i><sub>5</sub>＝Δ<i>H</i><sub>1</sub>"],
+      ["D", "相同条件下，2K(g)→2K<sup>＋</sup>(g) 的 Δ<i>H</i>＜Δ<i>H</i><sub>3</sub>"]
+    ],
+    "correct": "C",
+    "analyze": "【以钠与氯气反应的能量关系图为载体考查反应热的计算与比较】<br>固体变气体吸收能量，Δ<i>H</i><sub>2</sub>＞0，化学键断裂吸收能量，Δ<i>H</i><sub>4</sub>＞0，故 Δ<i>H</i><sub>2</sub>＋Δ<i>H</i><sub>4</sub>＞0，A 项正确；<br>根据盖斯定律和反应的能量关系图可知：Δ<i>H</i><sub>6</sub>＋Δ<i>H</i><sub>7</sub>＝Δ<i>H</i><sub>8</sub>，则 Δ<i>H</i><sub>6</sub>＝Δ<i>H</i><sub>8</sub>－Δ<i>H</i><sub>7</sub>，B 项正确；<br>根据盖斯定律和反应的能量关系图可知：Δ<i>H</i><sub>2</sub>＋Δ<i>H</i><sub>3</sub>＋Δ<i>H</i><sub>4</sub>＋Δ<i>H</i><sub>5</sub>＋Δ<i>H</i><sub>8</sub>＝Δ<i>H</i><sub>1</sub>，C 项错误；<br>钾比钠活泼，更易失电子，所以在相同条件下，K(g) 失电子消耗的能量更少，即 Δ<i>H</i>＜Δ<i>H</i><sub>3</sub>，D 项正确。",
+    "crop": ["p230.jpg", [0.620, 0.558, 0.862, 0.675]]
+  },
+  {
+    "code": "双练高考·考点18·第4题",
+    "source": "2024·海南卷·16节选｜高考基础练P069-P070｜解析P104",
+    "question_type": 5,
+    "title": "（4分）氨是一种理想的储氢载体，具有储氢密度高、储运技术成熟等优点。<br>已知 298 K，100 kPa 时，反应①：N<sub>2</sub>(g)＋3H<sub>2</sub>(g)⇌2NH<sub>3</sub>(g)　Δ<i>H</i><sub>1</sub>＝－92 kJ·mol<sup>－1</sup>。<br>（1）题述条件下，反应②：2NH<sub>3</sub>(g)⇌N<sub>2</sub>(g)＋3H<sub>2</sub>(g)　Δ<i>H</i><sub>2</sub>＝______ kJ·mol<sup>－1</sup>。<br>（2）设反应为一步完成，且 Δ<i>H</i> 与温度无关。已知 673 K 下，反应①活化能为 335 kJ·mol<sup>－1</sup>，则 NH<sub>3</sub>(g) 分解反应的活化能为 ______ kJ·mol<sup>－1</sup>。",
+    "items": [],
+    "correct": "（1）＋92（2分）　（2）427（2分）",
+    "analyze": "【命题意图】考查反应热及活化能的计算。<br>【解题思路】（1）由题干可知，反应②为反应①的逆反应，故 Δ<i>H</i><sub>2</sub>＝－Δ<i>H</i><sub>1</sub>＝＋92 kJ·mol<sup>－1</sup>。<br>（2）Δ<i>H</i>＝正反应的活化能－逆反应的活化能，故 NH<sub>3</sub>(g) 分解反应的活化能为 335 kJ·mol<sup>－1</sup>＋92 kJ·mol<sup>－1</sup>＝427 kJ·mol<sup>－1</sup>。"
+  },
+  {
+    "code": "双练高考·考点18·第5题",
+    "source": "2025·福建福州质检｜高考基础练P070｜解析P104",
+    "question_type": 5,
+    "title": "（2分）CO<sub>2</sub> 加氢合成 CH<sub>3</sub>OH 的反应体系中主要包含以下反应：<br>主反应：CO<sub>2</sub>(g)＋3H<sub>2</sub>(g)⇌CH<sub>3</sub>OH(g)＋H<sub>2</sub>O(g)　Δ<i>H</i><sub>1</sub><br>副反应：CO<sub>2</sub>(g)＋H<sub>2</sub>(g)⇌CO(g)＋H<sub>2</sub>O(g)　Δ<i>H</i><sub>2</sub>＝＋41.3 kJ·mol<sup>－1</sup><br>已知几种物质的相对能量如表所示。<table border=\"1\" cellspacing=\"0\" cellpadding=\"4\" style=\"border-collapse:collapse;margin:6px 0;text-align:center;\"><tr><th>物质</th><th>CO<sub>2</sub>(g)</th><th>H<sub>2</sub>(g)</th><th>CH<sub>3</sub>OH(g)</th><th>H<sub>2</sub>O(g)</th><th>CO(g)</th></tr><tr><td>相对能量/(kJ·mol<sup>－1</sup>)</td><td>－393.8</td><td>0</td><td>－200.9</td><td>－242</td><td>－110.5</td></tr></table>Δ<i>H</i><sub>1</sub>＝______ kJ·mol<sup>－1</sup>。",
+    "items": [],
+    "correct": "－49.1（2分）",
+    "analyze": "【命题意图】考查反应热的计算。<br>【解题思路】根据 Δ<i>H</i>＝生成物总能量－反应物总能量可得，Δ<i>H</i><sub>1</sub>＝－200.9 kJ·mol<sup>－1</sup>＋(－242 kJ·mol<sup>－1</sup>)－(－393.8 kJ·mol<sup>－1</sup>)＝－49.1 kJ·mol<sup>－1</sup>。"
+  },
+  {
+    "code": "双练高考·考点18·第6题",
+    "source": "2024·江西卷·16节选｜高考基础练P070｜解析P104",
+    "question_type": 5,
+    "title": "（2分）目前开采的天然气含有 H<sub>2</sub>S，综合利用天然气制氢是实现“碳中和”的重要途径。CH<sub>4</sub> 和 H<sub>2</sub>S 重整制氢的主要反应如下：<br>反应Ⅰ：CH<sub>4</sub>(g)＋2H<sub>2</sub>S(g)⇌CS<sub>2</sub>(g)＋4H<sub>2</sub>(g)　Δ<i>H</i><sub>1</sub>＝＋260 kJ·mol<sup>－1</sup><br>反应Ⅱ：CH<sub>4</sub>(g)⇌C(s)＋2H<sub>2</sub>(g)　Δ<i>H</i><sub>2</sub>＝＋90 kJ·mol<sup>－1</sup><br>反应Ⅲ：2H<sub>2</sub>S(g)⇌S<sub>2</sub>(g)＋2H<sub>2</sub>(g)　Δ<i>H</i><sub>3</sub>＝＋181 kJ·mol<sup>－1</sup><br>反应Ⅳ：CS<sub>2</sub>(g)⇌S<sub>2</sub>(g)＋C(s)　Δ<i>H</i><sub>4</sub>＝______ kJ·mol<sup>－1</sup>。",
+    "items": [],
+    "correct": "＋11（2分，少“＋”也给分）",
+    "analyze": "【命题意图】考查反应热的计算。<br>【解题思路】根据盖斯定律，由反应Ⅱ＋反应Ⅲ－反应Ⅰ可得 CS<sub>2</sub>(g)⇌S<sub>2</sub>(g)＋C(s)　Δ<i>H</i><sub>4</sub>＝＋90 kJ·mol<sup>－1</sup>＋181 kJ·mol<sup>－1</sup>－260 kJ·mol<sup>－1</sup>＝＋11 kJ·mol<sup>－1</sup>。"
+  },
+  {
+    "code": "双练高考·考点18·第6-1题",
+    "source": "2025·湖北黄冈调研｜高考基础练P070｜解析P104",
+    "question_type": 5,
+    "title": "【拓展变式·变物质·由制氢变为合成尿素】（4分）合成尿素一般认为通过如下步骤来实现：<br>ⅰ. 2NH<sub>3</sub>(g)＋CO<sub>2</sub>(g)⇌H<sub>2</sub>NCOONH<sub>4</sub>(s)　Δ<i>H</i><sub>1</sub>＜0　<i>K</i><sub>1</sub><br>ⅱ. H<sub>2</sub>NCOONH<sub>4</sub>(s)⇌CO(NH<sub>2</sub>)<sub>2</sub>(s)＋H<sub>2</sub>O(g)　Δ<i>H</i><sub>2</sub>＞0　<i>K</i><sub>2</sub><br>对于总反应 2NH<sub>3</sub>(g)＋CO<sub>2</sub>(g)⇌CO(NH<sub>2</sub>)<sub>2</sub>(s)＋H<sub>2</sub>O(g)　Δ<i>H</i>＝______（用“Δ<i>H</i><sub>1</sub>”“Δ<i>H</i><sub>2</sub>”表示），<i>K</i>＝______（用“<i>K</i><sub>1</sub>”“<i>K</i><sub>2</sub>”表示）。",
+    "items": [],
+    "correct": "（每空2分）Δ<i>H</i><sub>1</sub>＋Δ<i>H</i><sub>2</sub>；<i>K</i><sub>1</sub>·<i>K</i><sub>2</sub>",
+    "analyze": "【命题意图】考查反应热及平衡常数的计算。<br>【解题思路】由盖斯定律可知，总反应＝反应ⅰ＋反应ⅱ，则 Δ<i>H</i>＝Δ<i>H</i><sub>1</sub>＋Δ<i>H</i><sub>2</sub>，<i>K</i>＝<i>K</i><sub>1</sub>×<i>K</i><sub>2</sub>。"
+  },
+  {
+    "code": "双练高考·考点18·创新1+1·第1题",
+    "source": "2024·海南卷·8｜高考基础练P070｜解析P105",
+    "question_type": 1,
+    "title": "【新考法·学科融合(化学＋物理)】已知 298 K，101 kPa 时，2H<sub>2</sub>(g)＋O<sub>2</sub>(g)===2H<sub>2</sub>O(l)　Δ<i>H</i>＝－571.6 kJ·mol<sup>－1</sup>，H<sub>2</sub> 的临界温度（能够液化的最高温度）为 32.98 K。下列说法错误的是（　　）",
+    "items": [
+      ["A", "氢气燃烧热 Δ<i>H</i>＝－285.8 kJ·mol<sup>－1</sup>"],
+      ["B", "题述条件下 2 mol H<sub>2</sub> 和 1 mol O<sub>2</sub> 在燃料电池中完全反应，电功＋放热量＝571.6 kJ"],
+      ["C", "氢能利用的关键技术在于安全储存与运输"],
+      ["D", "不同电极材料电解水所需电压不同，产生 2 g H<sub>2</sub>(g) 消耗的电功相同"]
+    ],
+    "correct": "D",
+    "analyze": "【反应热、能量转化的相关计算】<br>由题干可知，氢气的燃烧热 Δ<i>H</i>＝(－571.6 kJ·mol<sup>－1</sup>)/2＝－285.8 kJ·mol<sup>－1</sup>，A 项正确；<br>燃料电池中化学能转化为电能和热能，故 2 mol H<sub>2</sub> 和 1 mol O<sub>2</sub> 完全反应产生的总能量＝电功＋放热量＝571.6 kJ，B 项正确；<br>氢气易燃易爆炸，因此氢能利用的关键技术在于安全储存和运输，C 项正确；<br>不同电极材料电解水所需电压不同，产生 2 g 氢气（转移电子数相同），消耗的电功 <i>W</i>＝<i>UIt</i>＝<i>Uq</i> 不同，D 项错误。"
+  },
+  {
+    "code": "双练高考·考点18·创新1+1·第2题",
+    "source": "2025·广东惠州调研｜高考基础练P070｜解析P105",
+    "question_type": 5,
+    "title": "【新角度·多反应平衡体系中反应热的相关计算】（5分）我国制氢量位居世界第一，煤的气化是一种重要的制氢途径。在一定温度下，向体积固定的密闭容器中加入足量的 C(s) 和 1 mol H<sub>2</sub>O(g)，起始压强为 0.2 MPa 时，发生下列反应：<br>Ⅰ. C(s)＋H<sub>2</sub>O(g)⇌CO(g)＋H<sub>2</sub>(g)　Δ<i>H</i><sub>1</sub>＝＋131.4 kJ·mol<sup>－1</sup>；<br>Ⅱ. CO(g)＋H<sub>2</sub>O(g)⇌CO<sub>2</sub>(g)＋H<sub>2</sub>(g)　Δ<i>H</i><sub>2</sub>＝－41.1 kJ·mol<sup>－1</sup>。<br>反应平衡时，H<sub>2</sub>O(g) 的转化率为 50%，CO 的物质的量为 0.1 mol。此时，整个体系 ______（填“吸收”或“放出”）热量 ______ kJ，反应Ⅰ的平衡常数 <i>K</i><sub>p</sub>＝______（以分压表示，分压＝总压×物质的量分数）。",
+    "items": [],
+    "correct": "吸收（1分）；31.2（2分）；0.02 MPa（2分）",
+    "analyze": "【命题意图】考查反应热及平衡常数的计算。<br>【解题思路】起始时 H<sub>2</sub>O(g) 的物质的量为 1 mol，平衡时，H<sub>2</sub>O(g) 的转化率为 50%，则平衡时 <i>n</i>(H<sub>2</sub>O)＝0.5 mol，<i>n</i>(CO)＝0.1 mol，根据 O 原子守恒，平衡时 <i>n</i>(CO)＋2<i>n</i>(CO<sub>2</sub>)＋<i>n</i>(H<sub>2</sub>O)＝1 mol，则 <i>n</i>(CO<sub>2</sub>)＝0.2 mol，生成 0.2 mol CO<sub>2</sub> 时消耗了 0.2 mol CO，故反应Ⅰ实际生成了 0.3 mol CO，根据反应Ⅰ、Ⅱ的热化学方程式可知，生成 0.3 mol CO 吸收热量为 131.4 kJ·mol<sup>－1</sup>×0.3 mol＝39.42 kJ，生成 0.2 mol CO<sub>2</sub> 放出热量为 41.1 kJ·mol<sup>－1</sup>×0.2 mol＝8.22 kJ，此时整个体系吸收热量为 39.42 kJ－8.22 kJ＝31.2 kJ；<br>由 H 原子守恒可知，平衡时 2<i>n</i>(H<sub>2</sub>O)＋2<i>n</i>(H<sub>2</sub>)＝2 mol，则 <i>n</i>(H<sub>2</sub>)＝0.5 mol。故平衡时 <i>n</i>(CO)＝0.1 mol、<i>n</i>(CO<sub>2</sub>)＝0.2 mol、<i>n</i>(H<sub>2</sub>O)＝0.5 mol、<i>n</i>(H<sub>2</sub>)＝0.5 mol，平衡时混合气体的总物质的量为 0.5 mol＋0.1 mol＋0.2 mol＋0.5 mol＝1.3 mol，在恒温恒容条件下，气体的压强之比等于气体的物质的量之比，则平衡体系的总压为 0.2 MPa×1.3＝0.26 MPa，反应Ⅰ的平衡常数 <i>K</i><sub>p</sub>＝[<i>p</i>(CO)·<i>p</i>(H<sub>2</sub>)]/<i>p</i>(H<sub>2</sub>O)＝[(0.26 MPa×0.1/1.3)×(0.26 MPa×0.5/1.3)]/(0.26 MPa×0.5/1.3)＝0.02 MPa。"
+  },
+  {
+    "code": "双练高考·热考题型7·第1题",
+    "source": "2025·河南名校联考｜高考基础练P071｜解析P105",
+    "question_type": 1,
+    "title": "上海大学纳米科学与技术研究中心某课题组利用浸渍法将锰钴复合氧化物负载在二氧化钛表面，制备出了一种高效的脱硝催化剂，如图所示。下列叙述错误的是（　　）",
+    "items": [
+      ["A", "两种条件下反应历程不同"],
+      ["B", "催化剂可通过降低上述反应的活化能从而提高反应速率和平衡转化率"],
+      ["C", "生成相同的 N<sub>2</sub>(g) 和 H<sub>2</sub>O(g) 时放出热量相同"],
+      ["D", "总反应的最佳投料 <i>n</i>(NO)∶<i>n</i>(O<sub>2</sub>)∶<i>n</i>(NH<sub>3</sub>)＝6∶3∶8"]
+    ],
+    "correct": "B",
+    "analyze": "【制备一种脱硝催化剂的反应历程分析】<br>由图可知，反应条件不同，反应历程不同，A 正确；<br>催化剂不能使化学平衡发生移动，故不能提高反应的平衡转化率，B 错误；<br>始态和终态相同时放出热量相同，C 正确；<br>反应分为两步：2NO＋O<sub>2</sub>===2NO<sub>2</sub>，6NO<sub>2</sub>＋8NH<sub>3</sub>===7N<sub>2</sub>＋12H<sub>2</sub>O，总反应为 6NO＋3O<sub>2</sub>＋8NH<sub>3</sub>===7N<sub>2</sub>＋12H<sub>2</sub>O，最佳投料的含义是反应物恰好完全转化成 N<sub>2</sub> 和 H<sub>2</sub>O，故总反应的最佳投料 <i>n</i>(NO)∶<i>n</i>(O<sub>2</sub>)∶<i>n</i>(NH<sub>3</sub>)＝6∶3∶8，D 正确。",
+    "crop": ["p232.jpg", [0.068, 0.188, 0.486, 0.452]]
+  },
+  {
+    "code": "双练高考·热考题型7·第2题",
+    "source": "2024·北京卷·13｜高考基础练P071｜解析P105",
+    "question_type": 1,
+    "title": "苯在浓 HNO<sub>3</sub> 和浓 H<sub>2</sub>SO<sub>4</sub> 作用下，反应过程中能量变化示意图如下。下列说法不正确的是（　　）",
+    "items": [
+      ["A", "从中间体到产物，无论从产物稳定性还是反应速率的角度均有利于产物Ⅱ"],
+      ["B", "X 为苯的加成产物，Y 为苯的取代产物"],
+      ["C", "由苯得到 M 时，苯中的大 π 键没有变化"],
+      ["D", "对于生成 Y 的反应，浓 H<sub>2</sub>SO<sub>4</sub> 作催化剂"]
+    ],
+    "correct": "C",
+    "analyze": "【反应过程中的能量变化图示分析】<br>由题图知，中间体生成产物Ⅱ的活化能更低，且物质能量越低越稳定，故从中间体到产物，无论从产物稳定性还是反应速率的角度均有利于产物Ⅱ，A 正确；<br>分析反应物和 X、Y 的结构简式可知，X 为苯的加成产物，Y 为苯的取代产物，B 正确；<br>苯中碳原子均为 sp<sup>2</sup> 杂化，M 中与 —NO<sub>2</sub> 相连的碳原子为 sp<sup>3</sup> 杂化，故苯中的大 π 键发生了改变，C 错误；<br>生成 Y 的反应是苯的硝化反应，浓 H<sub>2</sub>SO<sub>4</sub> 作催化剂，D 正确。",
+    "crop": ["p232.jpg", [0.068, 0.678, 0.492, 0.790]]
+  },
+  {
+    "code": "双练高考·热考题型7·第3题",
+    "source": "2025·福建福州质检｜高考基础练P071｜解析P105",
+    "question_type": 1,
+    "title": "我国科研团队研究发现 GaZrO<sub><i>x</i></sub> 双金属氧化物可形成氧空位，具有催化性能，可实现 CO<sub>2</sub> 加氢制甲醇，其反应机理如图所示。下列说法正确的是（　　）",
+    "items": [
+      ["A", "反应过程中 Ga 的成键数目保持不变"],
+      ["B", "氧空位用于吸附 CO<sub>2</sub>，有利于提高反应的速率"],
+      ["C", "脱附过程中伴随着极性键和非极性键的断裂和形成"],
+      ["D", "该反应的原子利用率为 100%"]
+    ],
+    "correct": "B",
+    "analyze": "【CO<sub>2</sub> 加氢制甲醇的反应机理图示分析】<br>反应过程中 Ga 的成键数目有 3、4，成键数目发生变化，A 项错误；<br>结合过程Ⅱ可知，氧空位用于吸附 CO<sub>2</sub>，有利于提高反应的速率，B 项正确；<br>脱附过程中有 Zr—O、Ga—O、O—H 极性键的断裂和 Ga—O、O—H 极性键的形成，无非极性键的断裂和形成，C 项错误；<br>该反应的化学方程式为 CO<sub>2</sub>＋3H<sub>2</sub> ===(催化剂) CH<sub>3</sub>OH＋H<sub>2</sub>O，有水生成，原子利用率不为 100%，D 项错误。",
+    "crop": ["p232.jpg", [0.555, 0.125, 0.925, 0.342]]
+  },
+  {
+    "code": "双练高考·热考题型7·第4题",
+    "source": "2023·全国甲卷·28节选｜高考基础练P071｜解析P105",
+    "question_type": 5,
+    "title": "（7分）电喷雾电离等方法得到的 M<sup>＋</sup>（Fe<sup>＋</sup>、Co<sup>＋</sup>、Ni<sup>＋</sup> 等）与 O<sub>3</sub> 反应可得 MO<sup>＋</sup>。MO<sup>＋</sup> 与 CH<sub>4</sub> 反应能高选择性地生成甲醇。MO<sup>＋</sup> 分别与 CH<sub>4</sub>、CD<sub>4</sub> 反应，体系的能量随反应进程的变化如图所示（两者历程相似，图中以 CH<sub>4</sub> 示例）。<br>（i）步骤Ⅰ和Ⅱ中涉及氢原子成键变化的是 ______（填“Ⅰ”或“Ⅱ”）。<br>（ii）直接参与化学键变化的元素被替换为更重的同位素时，反应速率会变慢，则 MO<sup>＋</sup> 与 CD<sub>4</sub> 反应的能量变化应为图中曲线 ______（填“c”或“d”）。<br>（iii）MO<sup>＋</sup> 与 CH<sub>2</sub>D<sub>2</sub> 反应，氘代甲醇的产量 CH<sub>2</sub>DOD ______ CHD<sub>2</sub>OH（填“＞”“＝”或“＜”）。若 MO<sup>＋</sup> 与 CHD<sub>3</sub> 反应，生成的氘代甲醇有 ______ 种。",
+    "items": [],
+    "correct": "（i）Ⅰ（1分）　（ii）c（2分）　（iii）＜（2分）；2（2分）",
+    "analyze": "【命题意图】考查 MO<sup>＋</sup> 分别与 CH<sub>4</sub>、CD<sub>4</sub> 反应的能量随反应进程的变化图示分析。<br>【解题思路】（i）结合图示转化可知，步骤Ⅰ中 CH<sub>4</sub>、MO<sup>＋</sup> 转化为 [HO—M—CH<sub>3</sub>]<sup>＋</sup>，C—H 键断裂，形成 O—H 键，涉及氢原子成键变化，步骤Ⅱ中 [HO—M—CH<sub>3</sub>]<sup>＋</sup> 转化为 CH<sub>3</sub>OH 和 M<sup>＋</sup>，M—O 键、M—C 键断裂，形成 C—O 键，不涉及氢原子成键变化。<br>（ii）由题意可知，MO<sup>＋</sup> 与 CD<sub>4</sub> 的反应比与 CH<sub>4</sub> 的反应慢，反应的活化能越大，反应速率越慢，故 MO<sup>＋</sup> 与 CD<sub>4</sub> 反应的能量变化对应图中曲线 c。<br>（iii）由（ii）中信息可知，CH<sub>2</sub>D<sub>2</sub> 中 C—H 键比 C—D 键更易断裂，CHD<sub>2</sub>OH 更易生成，产量更大，故 CH<sub>2</sub>DOD＜CHD<sub>2</sub>OH；结合图中化学键变化情况可知，MO<sup>＋</sup> 与 CHD<sub>3</sub> 反应可生成 CHD<sub>2</sub>OD 和 CD<sub>3</sub>OH 两种产物。",
+    "crop": ["p232.jpg", [0.560, 0.575, 0.928, 0.732]]
+  },
+  {
+    "code": "双练高考·专题六综合·第1题",
+    "source": "2024·吉林长春监测｜高考基础练P072｜解析P105-P106",
+    "question_type": 1,
+    "title": "用“循环电沉积”法处理锂电池，其中 Li<sub>2</sub>CO<sub>3</sub> 和 C 在 MoS<sub>2</sub> 的催化作用下发生电极反应，其反应历程中的能量变化如图。下列说法错误的是（　　）",
+    "items": [
+      ["A", "反应历程中存在极性键和非极性键的断裂和形成"],
+      ["B", "反应历程中涉及电子转移的变化均吸收能量"],
+      ["C", "MoS<sub>2</sub> 催化剂通过降低电极反应的活化能使反应速率加快"],
+      ["D", "电极上失去 0.2 mol e<sup>－</sup> 时，生成 CO<sub>2</sub> 的体积为 2.24 L（标准状况下）"]
+    ],
+    "correct": "D",
+    "analyze": "【Li<sub>2</sub>CO<sub>3</sub> 与 C 的反应历程分析】<br>从图中可以看出，初始阶段到第一阶段，C 与碳酸根离子反应生成 CO 和 CO<sub>2</sub>，失去电子，吸收能量；第一阶段到第二阶段，CO 和碳酸根离子反应生成草酸根离子，吸收能量，过程中有 CO<sub>2</sub> 放出；第二阶段到第三阶段，草酸根离子失去电子生成 CO<sub>2</sub>，吸收能量；第三阶段到最终阶段，CO<sub>2</sub> 被释放出来，并放出能量。<br>整个过程中有碳酸根离子中的碳氧极性键断裂，CO 中的碳氧极性键形成，有草酸根离子中的碳碳非极性键的形成和断裂，故 A 正确；<br>由题图知，涉及电子转移的变化均吸收能量，B 正确；<br>催化剂可以降低反应的活化能，故 MoS<sub>2</sub> 催化剂通过降低电极反应的活化能使反应速率加快，C 正确；<br>由分析知，电极的总反应为 C＋2CO<sub>3</sub><sup>2－</sup>－4e<sup>－</sup>===3CO<sub>2</sub>↑，电极上失去 0.2 mol e<sup>－</sup> 时，生成 0.15 mol CO<sub>2</sub>，其体积为 3.36 L（标准状况下），D 错误。",
+    "crop": ["p233.jpg", [0.082, 0.230, 0.492, 0.378]]
+  },
+  {
+    "code": "双练高考·专题六综合·第2题",
+    "source": "2025·江西部分学校考试｜高考基础练P072｜解析P106",
+    "question_type": 1,
+    "title": "标准摩尔生成焓是指在标准状态下由元素最稳定单质生成 1 mol 纯化合物时的反应热，符号为 Δ<sub>f</sub><i>H</i><sub>m</sub><sup>θ</sup>，稳定单质标准摩尔生成焓规定为零。例如：Sn(s)＋1/2 O<sub>2</sub>(g)===SnO(s)　Δ<sub>f</sub><i>H</i><sub>m</sub><sup>θ</sup>＝－285.8 kJ·mol<sup>－1</sup>。几种锡的化合物的标准摩尔生成焓如图所示。下列叙述错误的是（　　）",
+    "items": [
+      ["A", "其他条件相同，最稳定的是 SnO<sub>2</sub>(s)"],
+      ["B", "SnCl<sub>2</sub>(s)＋Cl<sub>2</sub>(g)===SnCl<sub>4</sub>(g)　Δ<i>H</i>＝－146.4 kJ·mol<sup>－1</sup>"],
+      ["C", "SnO<sub>2</sub>(s)＋Sn(s)===2SnO(s)　Δ<i>H</i>＜0"],
+      ["D", "最稳定的 Sn 在氧气中燃烧生成 0.2 mol SnO<sub>2</sub>(s) 时放出热量为 116.14 kJ"]
+    ],
+    "correct": "C",
+    "analyze": "【与四种锡的化合物的标准摩尔生成焓有关的计算】<br>其他条件相同，能量越低，物质越稳定，观察图示，四种含锡物质中，SnO<sub>2</sub>(s) 能量最低，最稳定，A 项正确；<br>SnCl<sub>2</sub>(s)＋Cl<sub>2</sub>(g)===SnCl<sub>4</sub>(g)　Δ<i>H</i>＝(－471.5 kJ·mol<sup>－1</sup>)－(－325.1 kJ·mol<sup>－1</sup>)＝－146.4 kJ·mol<sup>－1</sup>，B 项正确；<br>SnO<sub>2</sub>(s)＋Sn(s)===2SnO(s)　Δ<i>H</i>＝－285.8 kJ·mol<sup>－1</sup>×2＋580.7 kJ·mol<sup>－1</sup>＝＋9.1 kJ·mol<sup>－1</sup>＞0，C 项错误；<br><i>n</i>(SnO<sub>2</sub>)＝0.2 mol，放出热量 <i>Q</i>＝0.2 mol×580.7 kJ·mol<sup>－1</sup>＝116.14 kJ，D 项正确。",
+    "crop": ["p233.jpg", [0.118, 0.780, 0.455, 0.955]]
+  },
+  {
+    "code": "双练高考·专题六综合·第3题",
+    "source": "2022·重庆卷·13｜高考基础练P072｜解析P106",
+    "question_type": 1,
+    "title": "“千畦细浪舞晴空”，氮肥保障了现代农业的丰收。为探究 (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub> 的离子键强弱，设计如图所示的循环过程，可得 Δ<i>H</i><sub>4</sub>/(kJ·mol<sup>－1</sup>) 为（　　）",
+    "items": [
+      ["A", "＋533"],
+      ["B", "＋686"],
+      ["C", "＋838"],
+      ["D", "＋1 143"]
+    ],
+    "correct": "C",
+    "analyze": "【反应热的计算】<br>根据图示，可得：<br>①NH<sub>4</sub>Cl(s)===NH<sub>4</sub><sup>＋</sup>(g)＋Cl<sup>－</sup>(g)　Δ<i>H</i><sub>1</sub>＝＋698 kJ·mol<sup>－1</sup>、<br>②NH<sub>4</sub>Cl(s)===NH<sub>4</sub><sup>＋</sup>(aq)＋Cl<sup>－</sup>(aq)　Δ<i>H</i><sub>2</sub>＝＋15 kJ·mol<sup>－1</sup>、<br>③Cl<sup>－</sup>(g)===Cl<sup>－</sup>(aq)　Δ<i>H</i><sub>3</sub>＝－378 kJ·mol<sup>－1</sup>、<br>④1/2 (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>(s)===NH<sub>4</sub><sup>＋</sup>(g)＋1/2 SO<sub>4</sub><sup>2－</sup>(g)　Δ<i>H</i><sub>4</sub>、<br>⑤1/2 (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>(s)===NH<sub>4</sub><sup>＋</sup>(aq)＋1/2 SO<sub>4</sub><sup>2－</sup>(aq)　Δ<i>H</i><sub>5</sub>＝＋3 kJ·mol<sup>－1</sup>、<br>⑥1/2 SO<sub>4</sub><sup>2－</sup>(g)===1/2 SO<sub>4</sub><sup>2－</sup>(aq)　Δ<i>H</i><sub>6</sub>＝－530 kJ·mol<sup>－1</sup>。<br>根据盖斯定律，由①－②＋③，可得 NH<sub>4</sub><sup>＋</sup>(aq)===NH<sub>4</sub><sup>＋</sup>(g)　Δ<i>H</i>＝＋305 kJ·mol<sup>－1</sup>，同理，由④－⑤＋⑥，可得 NH<sub>4</sub><sup>＋</sup>(aq)===NH<sub>4</sub><sup>＋</sup>(g)　Δ<i>H</i>＝Δ<i>H</i><sub>4</sub>－533 kJ·mol<sup>－1</sup>，则 Δ<i>H</i><sub>4</sub>－533 kJ·mol<sup>－1</sup>＝＋305 kJ·mol<sup>－1</sup>，Δ<i>H</i><sub>4</sub>＝＋838 kJ·mol<sup>－1</sup>，C 项正确。",
+    "crop": ["p233.jpg", [0.542, 0.375, 0.958, 0.458]]
+  },
+  {
+    "code": "双练高考·专题六综合·第4题",
+    "source": "2024·江西九校联考｜高考基础练P072｜解析P106",
+    "question_type": 5,
+    "title": "（2分）铁（Fe）是第四周期第Ⅷ族元素，有多种化合价，铁及其化合物在工农业生产中具有重要作用。<br>已知下列热化学方程式：<br>①Fe<sub>2</sub>O<sub>3</sub>(s)＋3CO(g)===2Fe(s)＋3CO<sub>2</sub>(g)　Δ<i>H</i><sub>1</sub>＝－25 kJ·mol<sup>－1</sup><br>②3Fe<sub>2</sub>O<sub>3</sub>(s)＋CO(g)===2Fe<sub>3</sub>O<sub>4</sub>(s)＋CO<sub>2</sub>(g)　Δ<i>H</i><sub>2</sub>＝－47 kJ·mol<sup>－1</sup><br>③Fe<sub>3</sub>O<sub>4</sub>(s)＋CO(g)===3FeO(s)＋CO<sub>2</sub>(g)　Δ<i>H</i><sub>3</sub>＝＋19 kJ·mol<sup>－1</sup><br>则 CO(g)＋FeO(s)===Fe(s)＋CO<sub>2</sub>(g) 的 Δ<i>H</i>＝______ kJ·mol<sup>－1</sup>。",
+    "items": [],
+    "correct": "－11（2分）",
+    "analyze": "【命题意图】考查盖斯定律的应用。<br>【解题思路】根据盖斯定律，由 ①×1/2 － ②×1/6 － ③×1/3，可得：<br>CO(g)＋FeO(s)===Fe(s)＋CO<sub>2</sub>(g)　Δ<i>H</i>＝－25 kJ·mol<sup>－1</sup>×1/2＋47 kJ·mol<sup>－1</sup>×1/6－19 kJ·mol<sup>－1</sup>×1/3＝－11 kJ·mol<sup>－1</sup>。"
+  },
+  {
+    "code": "双练高考·专题六综合·第5题",
+    "source": "2025·豫西北教研联盟检测｜高考基础练P072-P073｜解析P106",
+    "question_type": 5,
+    "title": "（7分）乙烯是一种用途广泛的有机化工原料，在现代石油和化学工业中具有举足轻重的作用。由乙烷制乙烯的研究备受关注。<br>C<sub>2</sub>H<sub>6</sub> 氧化脱氢反应：<br>2C<sub>2</sub>H<sub>6</sub>(g)＋O<sub>2</sub>(g)===2C<sub>2</sub>H<sub>4</sub>(g)＋2H<sub>2</sub>O(g)　Δ<i>H</i><sub>1</sub>＝－209.8 kJ·mol<sup>－1</sup>；<br>C<sub>2</sub>H<sub>6</sub>(g)＋CO<sub>2</sub>(g)===C<sub>2</sub>H<sub>4</sub>(g)＋H<sub>2</sub>O(g)＋CO(g)　Δ<i>H</i><sub>2</sub>＝＋178.1 kJ·mol<sup>－1</sup>。<br>①计算反应 2CO(g)＋O<sub>2</sub>(g)===2CO<sub>2</sub>(g) 的 Δ<i>H</i><sub>3</sub>＝______ kJ·mol<sup>－1</sup>，该反应在 ______（填“高温”“低温”或“任何温度”）下能自发进行。<br>②我国学者结合实验与计算机模拟结果，研究了不同催化剂下乙烷脱氢阶段反应进程如图1所示（吸附在催化剂表面的粒子用 * 标注，TS 表示过渡态）。上图中代表催化性能较好的催化剂的反应历程是 ______（填“c”或“d”），其判断依据是 ______。",
+    "items": [],
+    "correct": "（除标明外，每空2分）①－566；低温　②d（1分）；图1中反应的活化能 d 比 c 低，反应速率更快，催化效果更好（答案合理即可）",
+    "analyze": "【命题意图】考查盖斯定律、反应历程分析。<br>【解题思路】①结合盖斯定律可知，目标反应＝第一个反应－2×第二个反应，故反应 2CO(g)＋O<sub>2</sub>(g)===2CO<sub>2</sub>(g) 的 Δ<i>H</i><sub>3</sub>＝Δ<i>H</i><sub>1</sub>－2Δ<i>H</i><sub>2</sub>＝－566 kJ·mol<sup>－1</sup>。Δ<i>H</i>－<i>T</i>Δ<i>S</i>＜0 时，反应能自发进行，而该反应的 Δ<i>S</i>＜0，Δ<i>H</i><sub>3</sub>＜0，故该反应在低温时能自发进行。<br>②催化剂的催化性能越好，反应的活化能越小，故图1中代表催化性能较好的催化剂的反应历程是 d。",
+    "crop": ["p234.jpg", [0.072, 0.225, 0.478, 0.378]],
+    "analyze_crops": [
+      ["p429.jpg", [0.568, 0.185, 0.922, 0.336]]
+    ]
+  }
+]

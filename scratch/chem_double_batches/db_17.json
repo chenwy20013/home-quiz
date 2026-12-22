@@ -1,0 +1,704 @@
+[
+  {
+    "code": "双练教材·知识点70·第1题",
+    "source": "人教版选择性必修1 P96【实验4-1】变式｜教材基础练P097｜解析P044",
+    "question_type": 1,
+    "title": "如图所示为双液锌铜原电池。下列有关叙述正确的是（　　）",
+    "items": [
+      [
+        "A",
+        "盐桥的作用是传导电子"
+      ],
+      [
+        "B",
+        "在该电池的外电路中，电流由铜片流向锌片"
+      ],
+      [
+        "C",
+        "锌片上发生还原反应：Zn - 2e<sup>-</sup> === Zn<sup>2+</sup>"
+      ],
+      [
+        "D",
+        "铜片作正极，电极反应为 Cu === Cu<sup>2+</sup> + 2e<sup>-</sup>"
+      ]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考查方向】</b>双液锌铜原电池的分析。<br><b>【原理解析】</b>盐桥的作用是传导离子形成内电路，不能传导电子，A 项错误；<br>Zn 比 Cu 活泼，Zn 为负极，Cu 作正极，电流由正极流向负极，故外电路中电流由铜片流向锌片，B 项正确；<br>Zn 为负极，锌片上发生氧化反应，其电极反应式为 Zn - 2e<sup>-</sup> === Zn<sup>2+</sup>，C 项错误；<br>铜片作正极，Cu<sup>2+</sup> 在正极得电子发生还原反应生成铜，其电极反应式为 Cu<sup>2+</sup> + 2e<sup>-</sup> === Cu，D 项错误。",
+    "crop": [
+      "p106.jpg",
+      [
+        0.072,
+        0.525,
+        0.472,
+        0.648
+      ]
+    ]
+  },
+  {
+    "code": "双练教材·知识点70·第2题",
+    "source": "2023·海南卷·8 [人教版选择性必修1 P119第2题变式]｜教材基础练P097｜解析P044",
+    "question_type": 1,
+    "title": "（可能用到的相对原子质量：Al—27）利用金属 Al、海水及其中的溶解氧可组成电池，如图所示。下列说法正确的是（　　）",
+    "items": [
+      [
+        "A",
+        "b 电极为电池正极"
+      ],
+      [
+        "B",
+        "电池工作时，海水中的 Na<sup>+</sup> 向 a 电极移动"
+      ],
+      [
+        "C",
+        "电池工作时，紧邻 a 电极区域的海水呈强碱性"
+      ],
+      [
+        "D",
+        "每消耗 1 kg Al，电池最多向外提供 37 mol 电子的电量"
+      ]
+    ],
+    "correct": "A",
+    "analyze": "<b>【考查方向】</b>金属 Al、海水及溶解氧组成的原电池的分析。<br><b>【原理分析】</b>由装置图可知该装置为原电池，其中铝为活泼金属，发生氧化反应，为负极（a 极），电极反应为 Al - 3e<sup>-</sup> === Al<sup>3+</sup>；石墨为正极（b 极），电极反应为 O<sub>2</sub> + 4e<sup>-</sup> + 2H<sub>2</sub>O === 4OH<sup>-</sup>。<br>由上述分析知，b 电极为原电池正极，A 项正确；<br>在原电池中，阳离子向正极移动，故海水中的 Na<sup>+</sup> 向 b 电极移动，B 项错误；<br>电池工作时，a 电极生成铝离子，铝离子水解使溶液显酸性：Al<sup>3+</sup> + 3H<sub>2</sub>O ⇌ Al(OH)<sub>3</sub> + 3H<sup>+</sup>，C 项错误；<br>电池工作时，Al 由 0 价变为 +3 价，则每消耗 1 kg Al，即 1000/27 mol Al，电池最多向外提供 (1000/27) mol × 3 = 1000/9 mol（约 111.1 mol）电子的电量，D 项错误。<br><b>【原书拓展设问】</b>填空：b 电极的电极反应式为______。答案：O<sub>2</sub> + 4e<sup>-</sup> + 2H<sub>2</sub>O === 4OH<sup>-</sup>。",
+    "crop": [
+      "p106.jpg",
+      [
+        0.334,
+        0.804,
+        0.487,
+        0.899
+      ]
+    ]
+  },
+  {
+    "code": "双练教材·知识点70·第3题",
+    "source": "2024·新课标卷·12 [链接鲁科版必修第二册P56方法导引]｜教材基础练P097｜解析P044",
+    "question_type": 1,
+    "title": "（可能用到的相对原子质量：H—1　C—12　O—16）一种可植入体内的微型电池工作原理如图所示，通过 CuO 催化消耗血糖发电，从而控制血糖浓度。当传感器检测到血糖浓度高于标准，电池启动。血糖浓度下降至标准，电池停止工作。（血糖浓度以葡萄糖浓度计）<br>电池工作时，下列叙述错误的是（　　）",
+    "items": [
+      [
+        "A",
+        "电池总反应为：2C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + O<sub>2</sub> === 2C<sub>6</sub>H<sub>12</sub>O<sub>7</sub>"
+      ],
+      [
+        "B",
+        "b 电极上 CuO 通过 Cu(Ⅱ) 和 Cu(Ⅰ) 相互转变起催化作用"
+      ],
+      [
+        "C",
+        "消耗 18 mg 葡萄糖，理论上 a 电极有 0.4 mmol 电子流入"
+      ],
+      [
+        "D",
+        "两电极间血液中的 Na<sup>+</sup> 在电场驱动下的迁移方向为 b→a"
+      ]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考查方向】</b>微型电池控制血糖浓度。<br><b>【原理分析】</b>a 电极为正极，电极反应为 2H<sub>2</sub>O + O<sub>2</sub> + 4e<sup>-</sup> === 4OH<sup>-</sup>；b 电极为负极，发生反应：C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + 2CuO === C<sub>6</sub>H<sub>12</sub>O<sub>7</sub> + Cu<sub>2</sub>O，Cu<sub>2</sub>O + 2OH<sup>-</sup> - 2e<sup>-</sup> === 2CuO + H<sub>2</sub>O。<br>由分析知，该电池的总反应为 2C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + O<sub>2</sub> === 2C<sub>6</sub>H<sub>12</sub>O<sub>7</sub>，A 项正确；<br>由题图可知，b 电极上发生转化：CuO → Cu<sub>2</sub>O → CuO，反应前后 CuO 的性质和数目不变，故 b 电极上 CuO 通过 Cu(Ⅱ) 和 Cu(Ⅰ) 相互转变起催化作用，B 项正确；<br>根据 b 电极反应可知当消耗 18 mg（0.1 mmol）葡萄糖时，转移 0.2 mmol 电子，故理论上 a 电极有 0.2 mmol 电子流入，C 项错误；<br>原电池中，阳离子向正极迁移，由分析知，b 电极为负极，a 电极为正极，故两电极间血液中的 Na<sup>+</sup> 在电场驱动下的迁移方向为 b→a，D 项正确。",
+    "crop": [
+      "p106.jpg",
+      [
+        0.525,
+        0.635,
+        0.953,
+        0.785
+      ]
+    ]
+  },
+  {
+    "code": "双练教材·知识点71·第1题",
+    "source": "2024·湖南卷·1 [链接人教版选择性必修1 P95等]｜教材基础练P098｜解析P044",
+    "question_type": 1,
+    "title": "近年来，我国新能源产业得到了蓬勃发展，下列说法错误的是（　　）",
+    "items": [
+      [
+        "A",
+        "理想的新能源应具有资源丰富、可再生、对环境无污染等特点"
+      ],
+      [
+        "B",
+        "氢氧燃料电池具有能量转化率高、清洁等优点"
+      ],
+      [
+        "C",
+        "锂离子电池放电时锂离子从负极脱嵌，充电时锂离子从正极脱嵌"
+      ],
+      [
+        "D",
+        "太阳能电池是一种将化学能转化为电能的装置"
+      ]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考查方向】</b>新能源与常见化学电源。<br><b>【原理解析】</b>理想的新能源应具有资源丰富、可再生、对环境无污染等特点，A 项正确；<br>氢氧燃料电池的产物为水，具有能量转化率高、清洁等优点，B 项正确；<br>锂离子电池放电时锂离子向正极移动，因此锂离子从负极脱嵌，充电时锂离子向阴极移动，因此锂离子从阳极（正极）脱嵌，C 项正确；<br>太阳能电池是一种将太阳能（光能）转化为电能的装置，不是将化学能转化为电能，D 项错误。"
+  },
+  {
+    "code": "双练教材·知识点71·第2题",
+    "source": "2024·江苏卷·8 [人教版选择性必修1 P98图4-3变式]｜教材基础练P098｜解析P045",
+    "question_type": 1,
+    "title": "碱性锌锰电池的总反应为 Zn + 2MnO<sub>2</sub> + H<sub>2</sub>O === ZnO + 2MnOOH，电池构造示意图如图所示。下列有关说法正确的是（　　）",
+    "items": [
+      [
+        "A",
+        "电池工作时，MnO<sub>2</sub> 发生氧化反应"
+      ],
+      [
+        "B",
+        "电池工作时，OH<sup>-</sup> 通过隔膜向正极移动"
+      ],
+      [
+        "C",
+        "环境温度过低，不利于电池放电"
+      ],
+      [
+        "D",
+        "反应中每生成 1 mol MnOOH，转移电子数约为 2 × 6.02 × 10<sup>23</sup>"
+      ]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考查方向】</b>碱性锌锰电池的分析。<br><b>【原理分析】</b>正极反应：MnO<sub>2</sub> + e<sup>-</sup> + H<sub>2</sub>O === MnOOH + OH<sup>-</sup>；负极反应：Zn - 2e<sup>-</sup> + 2OH<sup>-</sup> === ZnO + H<sub>2</sub>O。<br>MnO<sub>2</sub> 转化为 MnOOH，Mn 由 +4 价降为 +3 价，MnO<sub>2</sub> 作氧化剂，发生还原反应，A 项错误；<br>原电池工作时阴离子向负极移动，B 项错误；<br>温度较低时，反应速率会降低，不利于电池放电，C 项正确；<br>MnO<sub>2</sub> 转化为 MnOOH，Mn 由 +4 价降为 +3 价，每生成 1 mol MnOOH，转移电子数约为 1 × 6.02 × 10<sup>23</sup>，D 项错误。",
+    "crop": [
+      "p107.jpg",
+      [
+        0.278,
+        0.724,
+        0.491,
+        0.849
+      ]
+    ]
+  },
+  {
+    "code": "双练教材·知识点71·第3题",
+    "source": "2023·辽宁卷·11 [苏教版选择性必修1 P19图1-13变式]｜教材基础练P098｜解析P045",
+    "question_type": 1,
+    "title": "某低成本储能电池原理如图所示。下列说法正确的是（　　）",
+    "items": [
+      [
+        "A",
+        "放电时负极质量减小"
+      ],
+      [
+        "B",
+        "储能过程中电能转变为化学能"
+      ],
+      [
+        "C",
+        "放电时右侧 H<sup>+</sup> 通过质子交换膜移向左侧"
+      ],
+      [
+        "D",
+        "充电总反应：Pb + SO<sub>4</sub><sup>2-</sup> + 2Fe<sup>3+</sup> === PbSO<sub>4</sub> + 2Fe<sup>2+</sup>"
+      ]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考查方向】</b>某低成本储能电池原理分析。<br><b>【原理解析】</b>放电时，左侧电极为负极，电极反应为 Pb - 2e<sup>-</sup> + SO<sub>4</sub><sup>2-</sup> === PbSO<sub>4</sub>，Pb 转化为 PbSO<sub>4</sub>，负极质量增大，A 项错误；<br>储能过程为充电过程，电能转化为化学能，B 项正确；<br>放电时阳离子向正极移动，左侧 H<sup>+</sup> 通过质子交换膜移向右侧，C 项错误；<br>放电时总反应为 Pb + 2Fe<sup>3+</sup> + SO<sub>4</sub><sup>2-</sup> === PbSO<sub>4</sub> + 2Fe<sup>2+</sup>，则充电总反应为 PbSO<sub>4</sub> + 2Fe<sup>2+</sup> === Pb + 2Fe<sup>3+</sup> + SO<sub>4</sub><sup>2-</sup>，D 项错误。<br><b>【原书拓展设问】</b>填空：放电时正极反应为______。答案：Fe<sup>3+</sup> + e<sup>-</sup> === Fe<sup>2+</sup>。解析：放电时正极发生还原反应，Fe<sup>3+</sup> 被还原为 Fe<sup>2+</sup>。",
+    "crop": [
+      "p107.jpg",
+      [
+        0.553,
+        0.4,
+        0.955,
+        0.492
+      ]
+    ]
+  },
+  {
+    "code": "双练教材·知识点71·第4题",
+    "source": "鲁科版选择性必修1 P30化学与技术变式｜教材基础练P098-P099｜解析P045",
+    "question_type": 1,
+    "title": "一种简单钒液流电池的结构及工作原理示意图如图所示，下列说法不正确的是（　　）",
+    "items": [
+      [
+        "A",
+        "放电时，H<sup>+</sup> 从 N 极区向 M 极区移动"
+      ],
+      [
+        "B",
+        "充电时，电极 M 是阳极"
+      ],
+      [
+        "C",
+        "每消耗 1 mol VO<sub>2</sub><sup>+</sup>，有 2 mol H<sup>+</sup> 通过质子交换膜"
+      ],
+      [
+        "D",
+        "充电时的总反应：VO<sup>2+</sup> + H<sub>2</sub>O + V<sup>3+</sup> === VO<sub>2</sub><sup>+</sup> + 2H<sup>+</sup> + V<sup>2+</sup>"
+      ]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考查方向】</b>钒液流电池的工作原理。<br><b>【原理解析】</b>根据放电时 M 极上 VO<sub>2</sub><sup>+</sup> 转化为 VO<sup>2+</sup>，V 由 +5 价降为 +4 价，发生还原反应，知 M 极为正极，N 电极上 V<sup>2+</sup> 转化为 V<sup>3+</sup>，发生氧化反应，则 N 极为负极，放电时 H<sup>+</sup> 从负极 N 极区向正极 M 极区移动，A 项正确；<br>放电时 M 极为正极，则充电时 M 极为阳极，B 项正确；<br>根据正极反应：VO<sub>2</sub><sup>+</sup> + e<sup>-</sup> + 2H<sup>+</sup> === VO<sup>2+</sup> + H<sub>2</sub>O 知，每消耗 1 mol VO<sub>2</sub><sup>+</sup>，转移 1 mol 电子，有 1 mol H<sup>+</sup> 通过质子交换膜，C 项错误；<br>充电和放电互为逆过程，放电时的总反应为 VO<sub>2</sub><sup>+</sup> + 2H<sup>+</sup> + V<sup>2+</sup> === VO<sup>2+</sup> + V<sup>3+</sup> + H<sub>2</sub>O，则充电时的总反应为 VO<sup>2+</sup> + V<sup>3+</sup> + H<sub>2</sub>O === VO<sub>2</sub><sup>+</sup> + 2H<sup>+</sup> + V<sup>2+</sup>，D 项正确。",
+    "crop": [
+      "p107.jpg",
+      [
+        0.534,
+        0.784,
+        0.966,
+        0.962
+      ]
+    ]
+  },
+  {
+    "code": "双练教材·知识点71·第5题",
+    "source": "人教版选择性必修1 P99资料卡片变式｜教材基础练P099｜解析P045",
+    "question_type": 1,
+    "title": "（可能用到的相对原子质量：Li—7）目前的新能源汽车多采用三元锂电池，某三元锂电池的工作原理如图所示。下列说法错误的是（　　）",
+    "items": [
+      [
+        "A",
+        "连接 K<sub>2</sub>、K<sub>3</sub> 时，N 极电势高于 M 极电势"
+      ],
+      [
+        "B",
+        "连接 K<sub>1</sub>、K<sub>2</sub> 时，N 极的电极反应式为 LiNi<sub><i>a</i></sub>Co<sub><i>b</i></sub>Mn<sub><i>c</i></sub>O<sub>2</sub> - <i>x</i>e<sup>-</sup> === Li<sub>1-<i>x</i></sub>Ni<sub><i>a</i></sub>Co<sub><i>b</i></sub>Mn<sub><i>c</i></sub>O<sub>2</sub> + <i>x</i>Li<sup>+</sup>"
+      ],
+      [
+        "C",
+        "放电时，电子流向：M 极→用电器→N 极→电解质溶液→M 极"
+      ],
+      [
+        "D",
+        "当外电路通过 0.1 mol 电子时，通过隔膜的 Li<sup>+</sup> 的质量为 0.7 g"
+      ]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考查方向】</b>三元锂电池的工作原理分析。<br><b>【原理分析】</b>第一步：根据图示，连接 K<sub>2</sub>、K<sub>3</sub> 时，装置为原电池，Li<sup>+</sup> 从 M 极移向 N 极，故 M 极为负极，N 极为正极；连接 K<sub>1</sub>、K<sub>2</sub> 时，装置为电解池，M 极为阴极，N 极为阳极。<br>第二步：放电时，负极产生的 Li<sup>+</sup> 迁移至正极，参与正极反应，故该原电池总反应为 Li<sub>1-<i>x</i></sub>Ni<sub><i>a</i></sub>Co<sub><i>b</i></sub>Mn<sub><i>c</i></sub>O<sub>2</sub> + Li<sub><i>x</i></sub>C<sub>6</sub> === LiNi<sub><i>a</i></sub>Co<sub><i>b</i></sub>Mn<sub><i>c</i></sub>O<sub>2</sub> + 6C（石墨），负极反应式为 Li<sub><i>x</i></sub>C<sub>6</sub> - <i>x</i>e<sup>-</sup> === <i>x</i>Li<sup>+</sup> + 6C（逆过程为充电时的阴极反应），两者相减得正极反应式为 Li<sub>1-<i>x</i></sub>Ni<sub><i>a</i></sub>Co<sub><i>b</i></sub>Mn<sub><i>c</i></sub>O<sub>2</sub> + <i>x</i>Li<sup>+</sup> + <i>x</i>e<sup>-</sup> === LiNi<sub><i>a</i></sub>Co<sub><i>b</i></sub>Mn<sub><i>c</i></sub>O<sub>2</sub>（逆过程为充电时的阳极反应）。<br>第三步：逐项分析判断。连接 K<sub>2</sub>、K<sub>3</sub> 时，装置为原电池，M 极为负极，N 极为正极，正极（N 极）电势高于负极（M 极）电势，A 项正确；<br>由第二步分析知，B 项正确；<br>电子不能通过电解质溶液，电解质溶液中离子的定向移动形成电流，C 项错误；<br>结合电极反应式可知，当外电路通过 0.1 mol 电子时，通过隔膜的 Li<sup>+</sup> 的物质的量为 0.1 mol，其质量为 0.1 mol × 7 g·mol<sup>-1</sup> = 0.7 g，D 项正确。",
+    "crop": [
+      "p108.jpg",
+      [
+        0.078,
+        0.318,
+        0.472,
+        0.486
+      ]
+    ]
+  },
+  {
+    "code": "双练教材·知识点71·第6题",
+    "source": "人教版选择性必修1 P101图4-7变式｜教材基础练P099｜解析P045",
+    "question_type": 1,
+    "title": "我国科学家在“绿氢”研究方面取得新进展，四种电解槽结构如图所示，电极均为石墨电极。已知：法拉第常数（<i>F</i>）表示 1 mol 电子所带电荷量，<i>F</i> = 96 500 C·mol<sup>-1</sup>。下列说法正确的是（　　）",
+    "items": [
+      [
+        "A",
+        "图 d 装置中 KOH 的作用是降低阳极反应的活化能"
+      ],
+      [
+        "B",
+        "图 c 装置中阴极的电极反应式为 2H<sub>2</sub>O + 2e<sup>-</sup> === 2OH<sup>-</sup> + H<sub>2</sub>↑"
+      ],
+      [
+        "C",
+        "图 a 装置工作一段时间后，阳极区溶液 pH 明显下降"
+      ],
+      [
+        "D",
+        "四个装置中，若电流强度为 <i>a</i> A，通电时间为 <i>b</i> h，理论上阳极最多产生 9<i>ab</i>/965 mol O<sub>2</sub>"
+      ]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考查方向】</b>电解制氢（绿氢）电解槽的工作原理。<br><b>【原理解析】</b>图 d 装置在阴极区加入 KOH，增大 OH<sup>-</sup> 浓度，增大电解效率，不作催化剂，A 项错误；<br>图 c 装置为固体氧化物电解槽，阴极的电极反应式为 H<sub>2</sub>O + 2e<sup>-</sup> === O<sup>2-</sup> + H<sub>2</sub>↑，B 项错误；<br>由图 a 装置可知，阳极的电极反应式为 4OH<sup>-</sup> - 4e<sup>-</sup> === 2H<sub>2</sub>O + O<sub>2</sub>↑，隔膜为阴离子交换膜，OH<sup>-</sup> 向阳极区迁移，阳极区溶液 pH 不变，C 项错误；<br>四个装置中，阳极均产生 O<sub>2</sub>（碱性电解液中：4OH<sup>-</sup> - 4e<sup>-</sup> === 2H<sub>2</sub>O + O<sub>2</sub>↑；中性电解液中：2H<sub>2</sub>O - 4e<sup>-</sup> === 4H<sup>+</sup> + O<sub>2</sub>↑；固体氧化物中：2O<sup>2-</sup> - 4e<sup>-</sup> === O<sub>2</sub>↑），生成 1 mol O<sub>2</sub> 均转移 4 mol 电子。电荷量 <i>Q</i> = 3600<i>ab</i> C，则 <i>n</i>(O<sub>2</sub>) = (1/4) × (3600<i>ab</i> / 96500) mol = 9<i>ab</i>/965 mol，D 项正确。",
+    "crops": [
+      [
+        "p108.jpg",
+        [
+          0.072,
+          0.795,
+          0.478,
+          0.962
+        ]
+      ],
+      [
+        "p108.jpg",
+        [
+          0.516,
+          0.054,
+          0.938,
+          0.22
+        ]
+      ]
+    ]
+  },
+  {
+    "code": "双练教材·知识点71·第7题",
+    "source": "人教版选择性必修1 P120第8题变式｜教材基础练P099｜解析P045",
+    "question_type": 1,
+    "title": "微生物电池是指在微生物的作用下将化学能转化为电能的装置，其工作原理如图所示。下列有关微生物电池的说法正确的是（　　）",
+    "items": [
+      [
+        "A",
+        "该装置是原电池，b 极是负极"
+      ],
+      [
+        "B",
+        "该电池工作时，应选用质子交换膜"
+      ],
+      [
+        "C",
+        "该电池工作时，电子从 a 经电流表流向 b，离子从右经交换膜向左迁移"
+      ],
+      [
+        "D",
+        "电极 a 发生反应：(C<sub>6</sub>H<sub>10</sub>O<sub>5</sub>)<sub><i>n</i></sub> - 24e<sup>-</sup> + 7H<sub>2</sub>O === 6CO<sub>2</sub>↑ + 24H<sup>+</sup>"
+      ]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考查方向】</b>微生物电池的工作原理。<br><b>【原理分析】</b>根据图示，右侧 O<sub>2</sub> 转化为 H<sub>2</sub>O，发生还原反应，则 b 极为正极，电极反应为 O<sub>2</sub> + 4H<sup>+</sup> + 4e<sup>-</sup> === 2H<sub>2</sub>O；a 极为负极，发生氧化反应，有机物转化为 CO<sub>2</sub>，其电极反应式为 (C<sub>6</sub>H<sub>10</sub>O<sub>5</sub>)<sub><i>n</i></sub> - 24<i>n</i>e<sup>-</sup> + 7<i>n</i>H<sub>2</sub>O === 6<i>n</i>CO<sub>2</sub>↑ + 24<i>n</i>H<sup>+</sup>。<br>由分析知，该装置为原电池，b 极为正极，A 项错误；<br>该电池工作时，负极区产生的 H<sup>+</sup> 需转移至正极区，故交换膜应选用质子交换膜，B 项正确；<br>该电池工作时，电子从 a 极经电流表流向 b 极，H<sup>+</sup> 从左经交换膜向右迁移，C 项错误；<br>电极 a 的电极反应为 (C<sub>6</sub>H<sub>10</sub>O<sub>5</sub>)<sub><i>n</i></sub> - 24<i>n</i>e<sup>-</sup> + 7<i>n</i>H<sub>2</sub>O === 6<i>n</i>CO<sub>2</sub>↑ + 24<i>n</i>H<sup>+</sup>，D 项未配平 <i>n</i>，错误。",
+    "crop": [
+      "p108.jpg",
+      [
+        0.6,
+        0.633,
+        0.878,
+        0.78
+      ]
+    ]
+  },
+  {
+    "code": "双练教材·知识点72·第1题",
+    "source": "人教版选择性必修1 P108图4-16变式｜教材基础练P100｜解析P045",
+    "question_type": 1,
+    "title": "电解熔融氯化钠和氯化钙混合物制备金属钠的装置如图所示。阳极 A 为石墨，阴极为铁环 K，两极用多孔隔离材料或膜隔离材料 D 隔开。氯气从上方的抽气罩 H 抽出，液态金属钠经铁管 F 流入收集器 G。下列叙述正确的是（　　）",
+    "items": [
+      [
+        "A",
+        "氯化钙的作用是作助熔剂，降低氯化钠的熔点；也可以使用氯化镁代替"
+      ],
+      [
+        "B",
+        "电解得到的钠在熔融混合盐的下层"
+      ],
+      [
+        "C",
+        "D 为 Na-β-Al<sub>2</sub>O<sub>3</sub> 固体隔膜时，制得的钠几乎无杂质，则电解的电流效率接近 100%"
+      ],
+      [
+        "D",
+        "电解时阴极发生氧化反应：Na<sup>+</sup> + e<sup>-</sup> === Na，阴极上还可能有少量的钙单质生成"
+      ]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考查方向】</b>电解制备金属钠的工作原理。<br><b>【原理解析】</b>氯化钙的作用是作助熔剂，降低氯化钠的熔点，但不能用氯化镁代替，因为 Mg<sup>2+</sup> 的氧化性比 Na<sup>+</sup> 强，阴极上 Mg<sup>2+</sup> 优先得电子，A 项错误；<br>钠的密度小于混合盐的密度，金属钠在上部收集，B 项错误；<br>D 为 Na-β-Al<sub>2</sub>O<sub>3</sub> 固体隔膜时，制得的钠几乎无杂质，则电解的电流效率接近 100%，C 项正确；<br>电解时阴极的电极反应式为 Na<sup>+</sup> + e<sup>-</sup> === Na，发生还原反应（不是氧化反应），阴极上也可能有少量的钙离子得电子产生钙单质，D 项错误。",
+    "crop": [
+      "p109.jpg",
+      [
+        0.094,
+        0.495,
+        0.487,
+        0.681
+      ]
+    ]
+  },
+  {
+    "code": "双练教材·知识点72·第2题",
+    "source": "2024·甘肃卷·7 [链接人教版选择性必修1 P106方法导引等]｜教材基础练P100｜解析P046",
+    "question_type": 1,
+    "title": "某固体电解池工作原理如图所示，下列说法错误的是（　　）",
+    "items": [
+      [
+        "A",
+        "电极 1 的多孔结构能增大与水蒸气的接触面积"
+      ],
+      [
+        "B",
+        "电极 2 是阴极，发生还原反应：O<sub>2</sub> + 4e<sup>-</sup> === 2O<sup>2-</sup>"
+      ],
+      [
+        "C",
+        "工作时 O<sup>2-</sup> 从多孔电极 1 迁移到多孔电极 2"
+      ],
+      [
+        "D",
+        "理论上电源提供 2 mol e<sup>-</sup> 能分解 1 mol H<sub>2</sub>O"
+      ]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考查方向】</b>固体电解池工作原理。<br><b>【原理分析】</b>由图可知，多孔电极 1 上 H<sub>2</sub>O(g) 发生还原反应生成 H<sub>2</sub>(g)，则多孔电极 1 为阴极，电极反应式为 2H<sub>2</sub>O + 4e<sup>-</sup> === 2H<sub>2</sub> + 2O<sup>2-</sup>；多孔电极 2 上 O<sup>2-</sup> 发生氧化反应生成 O<sub>2</sub>(g)，多孔电极 2 为阳极，电极反应式为 2O<sup>2-</sup> - 4e<sup>-</sup> === O<sub>2</sub>↑。<br>多孔电极表面积大，可增大其与水蒸气的接触面积，A 项正确；<br>电极 2 作阳极，O<sup>2-</sup> 发生氧化反应，电极反应式为 2O<sup>2-</sup> - 4e<sup>-</sup> === O<sub>2</sub>↑，B 项错误；<br>电解池中阴离子向阳极移动，即 O<sup>2-</sup> 从多孔电极 1 向多孔电极 2 移动，C 项正确；<br>阴极反应式为 2H<sub>2</sub>O + 4e<sup>-</sup> === 2H<sub>2</sub> + 2O<sup>2-</sup>，则分解 2 mol H<sub>2</sub>O 时电路中通过 4 mol 电子，故理论上电源提供 2 mol 电子能分解 1 mol H<sub>2</sub>O，D 项正确。",
+    "crop": [
+      "p109.jpg",
+      [
+        0.731,
+        0.335,
+        0.966,
+        0.469
+      ]
+    ]
+  },
+  {
+    "code": "双练教材·知识点72·第3题",
+    "source": "人教版选择性必修1 P120第9题变式｜教材基础练P100｜解析P046",
+    "question_type": 1,
+    "title": "在直流电源作用下，双极膜中间层中的 H<sub>2</sub>O 解离为 H<sup>+</sup> 和 OH<sup>-</sup>。某技术人员利用双极膜（膜 c、膜 d）和离子交换膜高效制备 H<sub>2</sub>SO<sub>4</sub> 和 NaOH，工作原理如图所示。下列说法正确的是（　　）",
+    "items": [
+      [
+        "A",
+        "电势：N 电极 &lt; M 电极"
+      ],
+      [
+        "B",
+        "双极膜膜 c 输出 H<sup>+</sup>，膜 a、膜 e 为阴离子交换膜"
+      ],
+      [
+        "C",
+        "N 极电极反应式为 2H<sub>2</sub>O + 2e<sup>-</sup> === H<sub>2</sub>↑ + 2OH<sup>-</sup>"
+      ],
+      [
+        "D",
+        "当电路中通过 1 mol e<sup>-</sup> 时，整套装置将制得 1 mol H<sub>2</sub>SO<sub>4</sub>"
+      ]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考查方向】</b>利用双极膜和离子交换膜高效制备 H<sub>2</sub>SO<sub>4</sub> 和 NaOH 的工作原理。<br><b>【原理分析】</b>该电解池可以高效制备 H<sub>2</sub>SO<sub>4</sub> 和 NaOH，则 M 极区得到 NaOH，N 极区得到 H<sub>2</sub>SO<sub>4</sub>。故 M 极的电极反应为：2H<sub>2</sub>O + 2e<sup>-</sup> === 2OH<sup>-</sup> + H<sub>2</sub>↑，膜 a 是阳离子交换膜，Na<sup>+</sup> 通过膜 a 进入 M 极区，膜 b 是阴离子交换膜，SO<sub>4</sub><sup>2-</sup> 通过膜 b 进入膜 b 和膜 c 之间的区域生成 H<sub>2</sub>SO<sub>4</sub>；N 极的电极反应为：2H<sub>2</sub>O - 4e<sup>-</sup> === 4H<sup>+</sup> + O<sub>2</sub>↑，膜 f 是阴离子交换膜，SO<sub>4</sub><sup>2-</sup> 通过膜 f 进入 N 极区，膜 e 是阳离子交换膜，Na<sup>+</sup> 通过膜 e 进入膜 e 和膜 d 之间的区域生成 NaOH。<br>根据上述分析知，M 极为阴极，N 极为阳极，则电势：N 电极 &gt; M 电极，A 项错误；<br>双极膜膜 c 输出 H<sup>+</sup>，膜 a、膜 e 为阳离子交换膜，B 项错误；<br>N 极的电极反应为 2H<sub>2</sub>O - 4e<sup>-</sup> === 4H<sup>+</sup> + O<sub>2</sub>↑，C 项错误；<br>根据上述分析知，当电路中通过 1 mol e<sup>-</sup> 时，N 极生成 0.5 mol H<sub>2</sub>SO<sub>4</sub>，同时在膜 b 和膜 c 之间的区域生成 0.5 mol H<sub>2</sub>SO<sub>4</sub>，故整套装置将制得 1 mol H<sub>2</sub>SO<sub>4</sub>，D 项正确。",
+    "crop": [
+      "p109.jpg",
+      [
+        0.594,
+        0.65,
+        0.903,
+        0.789
+      ]
+    ]
+  },
+  {
+    "code": "双练教材·知识点73·第1题",
+    "source": "2024·广东卷·16 [人教版选择性必修1 P107图4-13变式]｜教材基础练P101｜解析P047",
+    "question_type": 1,
+    "title": "（可能用到的相对原子质量：H—1　O—16　Na—23　Cl—35.5）一种基于氯碱工艺的新型电解池（如图），可用于湿法冶铁的研究。电解过程中，下列说法不正确的是（　　）",
+    "items": [
+      [
+        "A",
+        "阳极反应：2Cl<sup>-</sup> - 2e<sup>-</sup> === Cl<sub>2</sub>↑"
+      ],
+      [
+        "B",
+        "阴极区溶液中 OH<sup>-</sup> 浓度逐渐升高"
+      ],
+      [
+        "C",
+        "理论上每消耗 1 mol Fe<sub>2</sub>O<sub>3</sub>，阳极室溶液减少 213 g"
+      ],
+      [
+        "D",
+        "理论上每消耗 1 mol Fe<sub>2</sub>O<sub>3</sub>，阴极室物质最多增加 138 g"
+      ]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考查方向】</b>基于氯碱工艺的新型电解池。<br><b>【原理分析】</b>该装置用于湿法冶铁，则左侧电极为阴极，电极反应式为 Fe<sub>2</sub>O<sub>3</sub> + 6e<sup>-</sup> + 3H<sub>2</sub>O === 2Fe + 6OH<sup>-</sup>，右侧电极为阳极，电极反应式为 2Cl<sup>-</sup> - 2e<sup>-</sup> === Cl<sub>2</sub>↑。<br>由上述分析知，A 项正确；<br>阴极反应产生 OH<sup>-</sup>，阴极区溶液中 OH<sup>-</sup> 浓度逐渐升高，B 项正确；<br>理论上每消耗 1 mol Fe<sub>2</sub>O<sub>3</sub>，转移 6 mol 电子，阳极室有 6 mol Cl<sup>-</sup> 放电，同时有 6 mol Na<sup>+</sup> 透过阳离子交换膜进入阴极室，阳极室减少 6 mol NaCl，质量为 58.5 g·mol<sup>-1</sup> × 6 mol = 351 g，C 项错误；<br>理论上每消耗 1 mol Fe<sub>2</sub>O<sub>3</sub>，转移 6 mol 电子，有 6 mol Na<sup>+</sup> 透过阳离子交换膜进入阴极室，阴极室增加的质量为 23 g·mol<sup>-1</sup> × 6 mol = 138 g，D 项正确。",
+    "crop": [
+      "p110.jpg",
+      [
+        0.088,
+        0.439,
+        0.453,
+        0.579
+      ]
+    ]
+  },
+  {
+    "code": "双练教材·知识点73·第2题",
+    "source": "2022·北京卷·13 [鲁科版选择性必修1 P29活动·探究变式]｜教材基础练P101｜解析P047",
+    "question_type": 1,
+    "title": "利用下图装置进行铁上电镀铜的实验探究。下列分析不正确的是（　　）",
+    "items": [
+      [
+        "A",
+        "①中气体减少，推测是由于溶液中 <i>c</i>(H<sup>+</sup>) 减小，且 Cu 覆盖铁电极，阻碍 H<sup>+</sup> 与铁接触"
+      ],
+      [
+        "B",
+        "①中检测到 Fe<sup>2+</sup>，推测可能发生反应：Fe + 2H<sup>+</sup> === Fe<sup>2+</sup> + H<sub>2</sub>↑、Fe + Cu<sup>2+</sup> === Fe<sup>2+</sup> + Cu"
+      ],
+      [
+        "C",
+        "随阴极析出铜，推测②中溶液 <i>c</i>(Cu<sup>2+</sup>) 减小，Cu<sup>2+</sup> + 4NH<sub>3</sub> ⇌ [Cu(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup> 平衡逆向移动"
+      ],
+      [
+        "D",
+        "②中 Cu<sup>2+</sup> 生成 [Cu(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup>，使得 <i>c</i>(Cu<sup>2+</sup>) 比①中溶液的小，Cu 缓慢析出，镀层更致密"
+      ]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考查方向】</b>铁上电镀铜的实验探究。<br><b>【原理分析】</b>图示装置中铁作阴极，由实验现象知，实验①中铁会先与溶液中的氢离子、铜离子反应生成亚铁离子、氢气和铜，一段时间后，铜离子在阴极放电，得电子发生还原反应生成铜；实验②中铜离子先与过量氨水反应生成四氨合铜离子，<i>c</i>(Cu<sup>2+</sup>) 减小，避免了 Fe 与 Cu<sup>2+</sup> 反应，然后四氨合铜离子在阴极得到电子缓慢发生还原反应生成铜，故铁表面得到比实验①更致密的镀层。<br>随着反应进行，H<sup>+</sup> 浓度减小，其与 Fe 的反应速率减慢，且 Cu<sup>2+</sup> 得电子生成的铜覆盖铁电极，可阻碍 H<sup>+</sup> 与铁接触，导致产生的气体减少，A 项正确；<br>由以上分析知，B 项正确；<br>[Cu(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup> 在阴极得到电子缓慢发生还原反应生成铜，故随阴极析出铜，[Cu(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup> 浓度减小，Cu<sup>2+</sup> + 4NH<sub>3</sub> ⇌ [Cu(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup> 平衡正向移动，C 项错误；<br>由以上分析知，D 项正确。",
+    "crop": [
+      "p110.jpg",
+      [
+        0.055,
+        0.797,
+        0.491,
+        0.965
+      ]
+    ]
+  },
+  {
+    "code": "双练教材·知识点73·第3题",
+    "source": "苏教版选择性必修1 P25拓展视野变式｜教材基础练P101｜解析P047",
+    "question_type": 1,
+    "title": "（可能用到的相对原子质量：Ga—70）高纯镓（Ga）是制备第三代半导体的一种中间体，其化学性质与铝相似。工业精炼镓的装置如图所示。下列说法错误的是（　　）",
+    "items": [
+      [
+        "A",
+        "铂电极Ⅰ接直流电源正极"
+      ],
+      [
+        "B",
+        "电解过程中 OH<sup>-</sup> 由右室移向左室"
+      ],
+      [
+        "C",
+        "铂电极Ⅱ上发生反应：GaO<sub>2</sub><sup>-</sup> + 2H<sub>2</sub>O + 3e<sup>-</sup> === Ga + 4OH<sup>-</sup>"
+      ],
+      [
+        "D",
+        "导线中通过 3 mol e<sup>-</sup> 时，理论上生成高纯镓的质量等于 70 g"
+      ]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考查方向】</b>工业精炼镓的电化学原理。<br><b>【原理分析】</b>铂电极Ⅰ上 Ga 失电子生成 Ga<sup>3+</sup>，发生氧化反应，为阳极，与电源正极相连；铂电极Ⅱ上 GaO<sub>2</sub><sup>-</sup> 得电子生成 Ga，发生还原反应，为阴极，与电源负极相连。<br>铂电极Ⅰ为阳极，与电源正极相连，A 项正确；<br>电解过程中 OH<sup>-</sup> 向阳极移动，即由左室移向右室，B 项错误；<br>铂电极Ⅱ上 GaO<sub>2</sub><sup>-</sup> 得电子生成 Ga，发生还原反应，电极反应式为 GaO<sub>2</sub><sup>-</sup> + 3e<sup>-</sup> + 2H<sub>2</sub>O === Ga + 4OH<sup>-</sup>，C 项正确；<br>由电极反应 GaO<sub>2</sub><sup>-</sup> + 3e<sup>-</sup> + 2H<sub>2</sub>O === Ga + 4OH<sup>-</sup> 可知，导线上通过 3 mol e<sup>-</sup> 时，理论上生成 1 mol 高纯镓，质量为 70 g，D 项正确。",
+    "crop": [
+      "p110.jpg",
+      [
+        0.55,
+        0.67,
+        0.925,
+        0.815
+      ]
+    ]
+  },
+  {
+    "code": "双练教材·知识点73·第4题",
+    "source": "链接人教版选择性必修1 P108等｜教材基础练P102｜解析P047",
+    "question_type": 1,
+    "title": "（可能用到的相对原子质量：O—16）钴（Co）的合金材料广泛应用于航空航天、机械制造等领域。如图为水溶液中电解制备金属钴的装置示意图。下列说法正确的是（　　）",
+    "items": [
+      [
+        "A",
+        "工作时，Ⅰ室和Ⅱ室溶液的 pH 均增大"
+      ],
+      [
+        "B",
+        "生成 1 mol Co，Ⅰ室溶液质量理论上减少 16 g"
+      ],
+      [
+        "C",
+        "移除两交换膜后，石墨电极上发生的反应不变"
+      ],
+      [
+        "D",
+        "电解总反应：2Co<sup>2+</sup> + 2H<sub>2</sub>O <span style=\"display:inline-block;text-align:center;line-height:1\"><sup>通电</sup><br>===</span> 2Co + O<sub>2</sub>↑ + 4H<sup>+</sup>"
+      ]
+    ],
+    "correct": "D",
+    "analyze": "<b>【考查方向】</b>电解制备金属钴。<br><b>【原理分析】</b>图示装置为电解池，根据外接电源可确定石墨电极为阳极，电极反应为 2H<sub>2</sub>O - 4e<sup>-</sup> === O<sub>2</sub>↑ + 4H<sup>+</sup>；Co 电极为阴极，电极反应为 Co<sup>2+</sup> + 2e<sup>-</sup> === Co。<br>结合阳极反应式可知，电解时Ⅰ室消耗 H<sub>2</sub>O，溶液的 pH 减小，Ⅰ室中的 H<sup>+</sup> 通过阳离子交换膜进入Ⅱ室，Ⅱ室溶液的 pH 减小，A 项错误；<br>生成 1 mol Co 时，电路中通过 2 mol 电子，阳极产生 0.5 mol O<sub>2</sub>，其质量为 16 g，同时有 H<sup>+</sup> 从Ⅰ室进入Ⅱ室，也导致Ⅰ室溶液质量减小，故生成 1 mol Co 时，Ⅰ室溶液质量理论上减少的量大于 16 g，B 项错误；<br>若移除两交换膜，Cl<sup>-</sup> 在阳极会发生反应生成 Cl<sub>2</sub>，C 项错误；<br>结合上述分析可知，电解时的总反应为 2Co<sup>2+</sup> + 2H<sub>2</sub>O ===(通电) 2Co + O<sub>2</sub>↑ + 4H<sup>+</sup>，D 项正确。",
+    "crop": [
+      "p111.jpg",
+      [
+        0.153,
+        0.171,
+        0.434,
+        0.307
+      ]
+    ]
+  },
+  {
+    "code": "双练教材·知识点73·第5题",
+    "source": "2024·湖北卷·14 [链接人教版选择性必修1 P109资料卡片]｜教材基础练P102｜解析P047-P048",
+    "question_type": 1,
+    "title": "我国科学家设计了一种双位点 PbCu 电催化剂，用 H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> 和 NH<sub>2</sub>OH 电化学催化合成甘氨酸，原理如图，双极膜中 H<sub>2</sub>O 解离的 H<sup>+</sup> 和 OH<sup>-</sup> 在电场作用下向两极迁移。已知在 KOH 溶液中，甲醛转化为 HOCH<sub>2</sub>O<sup>-</sup>，存在平衡 HOCH<sub>2</sub>O<sup>-</sup> + OH<sup>-</sup> ⇌ [OCH<sub>2</sub>O]<sup>2-</sup> + H<sub>2</sub>O。Cu 电极上发生的电子转移反应为 [OCH<sub>2</sub>O]<sup>2-</sup> - e<sup>-</sup> === HCOO<sup>-</sup> + H·。下列说法错误的是（　　）",
+    "items": [
+      [
+        "A",
+        "电解一段时间后阳极区 <i>c</i>(OH<sup>-</sup>) 减小"
+      ],
+      [
+        "B",
+        "理论上生成 1 mol H<sub>3</sub>N<sup>+</sup>CH<sub>2</sub>COOH 双极膜中有 4 mol H<sub>2</sub>O 解离"
+      ],
+      [
+        "C",
+        "阳极总反应式为 2HCHO + 4OH<sup>-</sup> - 2e<sup>-</sup> === 2HCOO<sup>-</sup> + H<sub>2</sub>↑ + 2H<sub>2</sub>O"
+      ],
+      [
+        "D",
+        "阴极区存在反应 H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> + 2H<sup>+</sup> + 2e<sup>-</sup> === CHOCOOH + H<sub>2</sub>O"
+      ]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考查方向】</b>电催化合成甘氨酸的原理。<br><b>【原理分析】</b>该装置为电解池，根据题干信息，右侧 Cu 电极上发生失电子的氧化反应，因此 Cu 电极为阳极，则左侧 PbCu 电极为阴极。Pb 表面发生 H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> + 2H<sup>+</sup> + 2e<sup>-</sup> === OHCCOOH + H<sub>2</sub>O，然后发生 OHCCOOH + HON<sup>+</sup>H<sub>3</sub> === HOOCCH=NOH + H<sub>2</sub>O + H<sup>+</sup>，Cu 表面发生 HOOCCH=NOH + 5H<sup>+</sup> + 4e<sup>-</sup> === H<sub>3</sub>N<sup>+</sup>CH<sub>2</sub>COOH + H<sub>2</sub>O。<br>根据题干信息可知，Cu 电极所在的阳极区先后发生反应：HCHO + OH<sup>-</sup> ⇌ HOCH<sub>2</sub>O<sup>-</sup>、HOCH<sub>2</sub>O<sup>-</sup> + OH<sup>-</sup> ⇌ [OCH<sub>2</sub>O]<sup>2-</sup> + H<sub>2</sub>O、[OCH<sub>2</sub>O]<sup>2-</sup> - e<sup>-</sup> === HCOO<sup>-</sup> + H·，H· 可转化为 H<sub>2</sub>，则阳极总反应式为 2HCHO + 4OH<sup>-</sup> - 2e<sup>-</sup> === 2HCOO<sup>-</sup> + H<sub>2</sub>↑ + 2H<sub>2</sub>O，C 项正确；<br>根据阳极总反应可知，每消耗 4 个 OH<sup>-</sup>，电路中通过 2e<sup>-</sup>，根据电荷守恒，双极膜中有 2 个 OH<sup>-</sup> 向阳极迁移，即阳极区 <i>c</i>(OH<sup>-</sup>) 减小，A 项正确；<br>由题给信息知，阴极总反应物为 H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>、NH<sub>2</sub>OH，总产物为 H<sub>3</sub>N<sup>+</sup>CH<sub>2</sub>COOH，电极反应式为 H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> + NH<sub>2</sub>OH + 6e<sup>-</sup> + 7H<sup>+</sup> === H<sub>3</sub>N<sup>+</sup>CH<sub>2</sub>COOH + 3H<sub>2</sub>O，每生成 1 mol H<sub>3</sub>N<sup>+</sup>CH<sub>2</sub>COOH，电路中通过 6 mol e<sup>-</sup>，双极膜中需有 6 mol H<sub>2</sub>O 解离出 6 mol H<sup>+</sup> 向阴极迁移，B 项错误；<br>由分析可知，D 项正确。",
+    "crop": [
+      "p111.jpg",
+      [
+        0.065,
+        0.703,
+        0.503,
+        0.892
+      ]
+    ]
+  },
+  {
+    "code": "双练教材·知识点73·第6题",
+    "source": "2024·湖南卷·10 [链接苏教版选择性必修1 P25学科提炼]｜教材基础练P102｜解析P048",
+    "question_type": 1,
+    "title": "在 KOH 水溶液中，电化学方法合成高能物质 K<sub>4</sub>C<sub>6</sub>N<sub>16</sub> 时，伴随少量 O<sub>2</sub> 生成，电解原理如图所示，下列说法正确的是（　　）",
+    "items": [
+      [
+        "A",
+        "电解时，OH<sup>-</sup> 向 Ni 电极移动"
+      ],
+      [
+        "B",
+        "生成 C<sub>6</sub>N<sub>16</sub><sup>4-</sup> 的电极反应：2C<sub>3</sub>N<sub>8</sub>H<sub>4</sub> + 8OH<sup>-</sup> - 4e<sup>-</sup> === C<sub>6</sub>N<sub>16</sub><sup>4-</sup> + 8H<sub>2</sub>O"
+      ],
+      [
+        "C",
+        "电解一段时间后，溶液 pH 升高"
+      ],
+      [
+        "D",
+        "每生成 1 mol H<sub>2</sub> 的同时，生成 0.5 mol K<sub>4</sub>C<sub>6</sub>N<sub>16</sub>"
+      ]
+    ],
+    "correct": "B",
+    "analyze": "<b>【考查方向】</b>电化学合成 K<sub>4</sub>C<sub>6</sub>N<sub>16</sub> 的原理。<br><b>【原理解析】</b>Ni 电极逸出 H<sub>2</sub>，则该电极为阴极，而电解装置的电解液中 OH<sup>-</sup> 向阳极，即向 Pt 电极移动，A 项错误；<br>由阳极物质转化可知，C<sub>3</sub>N<sub>8</sub>H<sub>4</sub> 被氧化为 C<sub>6</sub>N<sub>16</sub><sup>4-</sup>，故阳极生成 C<sub>6</sub>N<sub>16</sub><sup>4-</sup> 的电极反应为 2C<sub>3</sub>N<sub>8</sub>H<sub>4</sub> - 4e<sup>-</sup> + 8OH<sup>-</sup> === C<sub>6</sub>N<sub>16</sub><sup>4-</sup> + 8H<sub>2</sub>O，B 项正确；<br>阴极反应可以写为 4H<sub>2</sub>O + 4e<sup>-</sup> === 2H<sub>2</sub>↑ + 4OH<sup>-</sup>，结合阳极生成 C<sub>6</sub>N<sub>16</sub><sup>4-</sup> 的电极反应式可知总反应可表示为 2C<sub>3</sub>N<sub>8</sub>H<sub>4</sub> + 4OH<sup>-</sup> === C<sub>6</sub>N<sub>16</sub><sup>4-</sup> + 4H<sub>2</sub>O + 2H<sub>2</sub>↑，故电解一段时间后，溶液 pH 降低，C 项错误；<br>阳极除生成目标产物外，还有少量 O<sub>2</sub> 产生，故生成 1 mol H<sub>2</sub> 时生成的 K<sub>4</sub>C<sub>6</sub>N<sub>16</sub> 少于 0.5 mol，D 项错误。",
+    "crop": [
+      "p111.jpg",
+      [
+        0.628,
+        0.264,
+        0.878,
+        0.406
+      ]
+    ]
+  },
+  {
+    "code": "双练教材·知识点73·第7题",
+    "source": "链接人教版选择性必修1 P120第10题等｜教材基础练P102｜解析P048",
+    "question_type": 1,
+    "title": "（可能用到的相对原子质量：H—1　O—16）NO-空气质子交换膜燃料电池实现了制硝酸、发电、环保一体化，某兴趣小组用该电池模拟工业处理废气和废水的过程，装置如图所示。下列说法错误的是（　　）",
+    "items": [
+      [
+        "A",
+        "交换膜 b 为阴离子交换膜"
+      ],
+      [
+        "B",
+        "乙池中总反应的离子方程式为 5SO<sub>2</sub> + 2NO + 8H<sub>2</sub>O + 8NH<sub>3</sub> <span style=\"display:inline-block;text-align:center;line-height:1\"><sup>通电</sup><br>===</span> 10NH<sub>4</sub><sup>+</sup> + 5SO<sub>4</sub><sup>2-</sup>"
+      ],
+      [
+        "C",
+        "当浓缩室得到 4 L 0.6 mol·L<sup>-1</sup> 盐酸时，M 室溶液的质量变化为 36 g（溶液体积变化忽略不计）"
+      ],
+      [
+        "D",
+        "若甲池有 0.25 mol O<sub>2</sub> 参加反应，则乙池中处理废气（SO<sub>2</sub> 和 NO）的总体积为 15.68 L（标准状况）"
+      ]
+    ],
+    "correct": "C",
+    "analyze": "<b>【考查方向】</b>电化学方法处理废气和废水。<br><b>【解题关键】</b>NO-空气质子交换膜燃料电池中通入空气的一极为原电池（甲池）的正极，通入 NO 的一极为原电池（甲池）的负极。乙池和丙池均为电解池，乙池的左侧电极与电源正极相连，为阳极；丙池的右侧电极与电源负极相连，为阴极。<br>丙池左侧电极为阳极，电极反应式为 2H<sub>2</sub>O - 4e<sup>-</sup> === O<sub>2</sub>↑ + 4H<sup>+</sup>，产生的 H<sup>+</sup> 通过交换膜 a，与通过交换膜 b 移向浓缩室的 Cl<sup>-</sup> 形成 HCl，所以交换膜 b 为阴离子交换膜，A 项正确；<br>乙池中 SO<sub>2</sub> 被氧化为 SO<sub>4</sub><sup>2-</sup>，NO 被还原为 NH<sub>4</sub><sup>+</sup>，反应还有 NH<sub>3</sub> 参与，由得失电子守恒和原子守恒可得总反应的离子方程式为 5SO<sub>2</sub> + 2NO + 8H<sub>2</sub>O + 8NH<sub>3</sub> ===(通电) 10NH<sub>4</sub><sup>+</sup> + 5SO<sub>4</sub><sup>2-</sup>，B 项正确；<br>丙池左侧电极的电极反应式为 2H<sub>2</sub>O - 4e<sup>-</sup> === O<sub>2</sub>↑ + 4H<sup>+</sup>，当浓缩室得到 4 L 0.6 mol·L<sup>-1</sup> 盐酸时，M 室转移至浓缩室的 H<sup>+</sup> 的物质的量为 4 L × (0.6 - 0.1) mol·L<sup>-1</sup> = 2 mol，所以 M 室生成 2 mol H<sup>+</sup>，相当于减少 1 mol H<sub>2</sub>O，则 M 室溶液的质量变化为 18 g，C 项错误；<br>甲池中 O<sub>2</sub> 得电子被还原，则 O<sub>2</sub> ~ 4e<sup>-</sup>，有 0.25 mol O<sub>2</sub> 参加反应时，转移 1 mol e<sup>-</sup>，因为甲池与乙池串联，则乙池中也转移 1 mol e<sup>-</sup>，结合乙池总反应式可知，有 0.5 mol SO<sub>2</sub> 和 0.2 mol NO 被处理，则处理 SO<sub>2</sub> 和 NO 的体积为 0.7 mol × 22.4 L·mol<sup>-1</sup> = 15.68 L，D 项正确。",
+    "crop": [
+      "p111.jpg",
+      [
+        0.528,
+        0.632,
+        0.978,
+        0.748
+      ]
+    ]
+  }
+]
