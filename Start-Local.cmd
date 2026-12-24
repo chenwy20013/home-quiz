@@ -2,14 +2,12 @@
 chcp 65001 >nul
 setlocal
 set "ROOT=%~dp0"
-echo [home-quiz] 正在启动本地 MySQL 与学之思 Web 服务...
-call "%ROOT%xzs-local\Start-Xzs.cmd"
+echo [home-quiz] Starting local MySQL and XZS Web (legacy entry Start-Local.cmd)...
+call "%ROOT%xzs-local\Start-Xzs.cmd" -NoPause %*
 if errorlevel 1 (
-  echo [home-quiz] 启动失败，请检查上方错误信息。
+  echo [home-quiz] Startup failed. See messages above.
   pause
   exit /b 1
 )
-echo [home-quiz] 本地服务已就绪：
-echo   学生端: http://127.0.0.1:8000/student/index.html
-echo   管理端: http://127.0.0.1:8000/admin/index.html
+echo [home-quiz] Startup finished. Actual URLs are printed above (local student/admin and Pad LAN student URL).
 exit /b 0

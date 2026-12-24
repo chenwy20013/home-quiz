@@ -1,107 +1,723 @@
+﻿# home-quiz 本地启动脚本（Windows PowerShell 5.1 兼容，不依赖 PowerShell 7 / Codex）
+# 流程：首次初始化（初始化 MySQL 数据目录 -> 导入题库 -> 创建应用账号 -> 写配置）-> 启动 MySQL / Web
+#       -> 放行 Windows 防火墙（仅专用网络 + TCP Web 端口）-> 打印本机 / Pad 访问地址并打开浏览器。
+[CmdletBinding()]
+param(
+    [switch]$NoOpenBrowser,
+    [switch]$NoPause,
+    [switch]$SkipFirewall,
+    [int]$MysqlStartPort = 0,
+    [int]$WebStartPort = 0
+)
+
 $ErrorActionPreference = 'Stop'
-$root = $PSScriptRoot
-$repo = [IO.Path]::GetFullPath((Join-Path $root '..\xzs-mysql'))
+try { [Console]::OutputEncoding = New-Object System.Text.UTF8Encoding($false) } catch {}
+
+# 清除本进程标准句柄的可继承标记：后台服务（cmd/java/mysqld）通过 Process.Start 启动时会继承
+# 所有可继承句柄，否则会把调用方（如自动化测试、管道）的 stdout 管道一直占住导致调用方等待不返回。
+try {
+    $nativeSig = @'
+[DllImport("kernel32.dll", SetLastError = true)]
+public static extern IntPtr GetStdHandle(int nStdHandle);
+[DllImport("kernel32.dll", SetLastError = true)]
+public static extern bool SetHandleInformation(IntPtr hObject, int dwMask, int dwFlags);
+'@
+    $hqNative = Add-Type -MemberDefinition $nativeSig -Name 'StdHandleNative' -Namespace 'HomeQuiz' -PassThru -ErrorAction Stop
+    foreach ($stdId in -10, -11, -12) {
+        $stdHandle = $hqNative::GetStdHandle($stdId)
+        if ($stdHandle -ne [IntPtr]::Zero -and $stdHandle -ne [IntPtr](-1)) {
+            [void]$hqNative::SetHandleInformation($stdHandle, 1, 0)
+        }
+    }
+} catch {}
+
+$scriptDir = $PSScriptRoot
+if (-not $scriptDir) { $scriptDir = Split-Path -Parent $MyInvocation.MyCommand.Definition }
+$root = [IO.Path]::GetFullPath($scriptDir)
+$repo = [IO.Path]::GetFullPath((Join-Path $root '..'))
+
 $mysqlHome = Join-Path $root 'mysql-8.4.13-winx64'
-$mysqlServer = Join-Path $mysqlHome 'bin\mysqld.exe'
-$mysqlClient = Join-Path $mysqlHome 'bin\mysql.exe'
-$java = 'C:\Program Files\Android\Android Studio\jbr\bin\java.exe'
-$jar = Join-Path $repo 'docker\release\xzs-3.9.0.jar'
-$sql = Join-Path $repo 'sql\xzs-mysql.sql'
-$data = Join-Path $root 'mysql-data'
-$logs = Join-Path $root 'logs'
-$config = Join-Path $root 'application-local.properties'
-$mysqlPort = 3308
-$webPort = 8000
+$mysqlBinDir = Join-Path $mysqlHome 'bin'
+$mysqlServer = Join-Path $mysqlBinDir 'mysqld.exe'
+$mysqlClient = Join-Path $mysqlBinDir 'mysql.exe'
+$jar = Join-Path $repo 'xzs-mysql\docker\release\xzs-3.9.0.jar'
+$schemaSql = Join-Path $repo 'xzs-mysql\sql\xzs-mysql.sql'
+$seedSql = Join-Path $repo 'seed\xzs-seed.sql'
+$dataDir = Join-Path $root 'mysql-data'
+$logsDir = Join-Path $root 'logs'
+$configFile = Join-Path $root 'application-local.properties'
+$iniFile = Join-Path $root 'mysql-root.ini'
+$jreJava = Join-Path $root 'jre\bin\java.exe'
 
-function Get-Listener([int]$port) {
-    Get-NetTCPConnection -LocalAddress '127.0.0.1' -LocalPort $port -State Listen -ErrorAction SilentlyContinue |
-        Select-Object -First 1
+# ---------------------------------------------------------------------------
+# 通用辅助函数
+# ---------------------------------------------------------------------------
+function Write-Info([string]$Message) {
+    Write-Host ("[home-quiz] " + $Message)
 }
 
-function Wait-Listener([int]$port, [Diagnostics.Process]$process, [string]$log) {
-    for ($i = 0; $i -lt 30; $i++) {
-        if (Get-Listener $port) { return }
-        if ($process.HasExited) { throw "Process exited. See $log" }
-        Start-Sleep -Seconds 1
+function Write-TextFileNoBom([string]$Path, [string]$Text) {
+    $dir = Split-Path -Parent $Path
+    if ($dir -and -not (Test-Path -LiteralPath $dir -PathType Leaf)) {
+        New-Item -ItemType Directory -Path $dir -Force | Out-Null
     }
-    throw "Port $port did not open. See $log"
+    [IO.File]::WriteAllText($Path, $Text, (New-Object System.Text.UTF8Encoding($false)))
 }
 
-New-Item -ItemType Directory -Path $logs -Force | Out-Null
-foreach ($path in $mysqlServer, $mysqlClient, $java, $jar, $sql) {
-    if (!(Test-Path -LiteralPath $path -PathType Leaf)) { throw "Missing dependency $path" }
-}
-
-$db = Get-Listener $mysqlPort
-if ($db -and (Get-Process -Id $db.OwningProcess).Path -ne $mysqlServer) {
-    throw "Port $mysqlPort belongs to a different process"
-}
-
-$installed = Test-Path -LiteralPath $config
-if (!$installed) {
-    if ($db -or (Test-Path -LiteralPath $data)) { throw "Existing database without application configuration" }
-    & $mysqlServer --initialize-insecure --console "--basedir=$mysqlHome" "--datadir=$data" 2> (Join-Path $logs 'mysql-init.log')
-    if ($LASTEXITCODE -ne 0) { throw 'MySQL initialization failed' }
-}
-
-if (!$db) {
-    $dbError = Join-Path $logs 'mysql-stderr.log'
-    $proc = Start-Process -FilePath $mysqlServer -ArgumentList @(
-        '--console', ('--basedir="{0}"' -f $mysqlHome), ('--datadir="{0}"' -f $data),
-        '--bind-address=127.0.0.1', "--port=$mysqlPort", '--mysqlx=0'
-    ) -WorkingDirectory $root -WindowStyle Hidden -PassThru -RedirectStandardOutput (Join-Path $logs 'mysql-stdout.log') -RedirectStandardError $dbError
-    Wait-Listener $mysqlPort $proc $dbError
-}
-
-if (!$installed) {
-    $rootPassword = [Security.Cryptography.RandomNumberGenerator]::GetHexString(40)
-    $appPassword = [Security.Cryptography.RandomNumberGenerator]::GetHexString(40)
-    $sqlPath = $sql.Replace('\', '/')
-    @"
-SOURCE $sqlPath
-CREATE USER 'xzs_app'@'127.0.0.1' IDENTIFIED BY '$appPassword';
-GRANT SELECT, INSERT, UPDATE, DELETE ON xzs.* TO 'xzs_app'@'127.0.0.1';
-ALTER USER 'root'@'localhost' IDENTIFIED BY '$rootPassword';
-"@ | & $mysqlClient --host=127.0.0.1 "--port=$mysqlPort" --user=root --protocol=TCP --default-character-set=utf8mb4
-    if ($LASTEXITCODE -ne 0) { throw 'Official MySQL seed import failed' }
-    @"
-[client]
-host=127.0.0.1
-port=$mysqlPort
-user=root
-password=$rootPassword
-"@ | Set-Content -LiteralPath (Join-Path $root 'mysql-root.ini') -Encoding utf8
-    $logPath = $logs.Replace('\', '/')
-    @"
-spring.datasource.url=jdbc:mysql://127.0.0.1:$mysqlPort/xzs?useSSL=false&useUnicode=true&serverTimezone=Asia/Shanghai&characterEncoding=UTF-8&allowPublicKeyRetrieval=true
-spring.datasource.username=xzs_app
-spring.datasource.password=$appPassword
-logging.path=$logPath
-server.address=127.0.0.1
-server.port=$webPort
-"@ | Set-Content -LiteralPath $config -Encoding utf8
-}
-
-$web = Get-Listener $webPort
-if ($web) {
-    $command = (Get-CimInstance Win32_Process -Filter "ProcessId=$($web.OwningProcess)").CommandLine
-    if ($command -notlike "*$jar*") { throw "Port $webPort belongs to a different process" }
-} else {
-    $webError = Join-Path $logs 'web-stderr.log'
-    $settings = ConvertFrom-StringData (Get-Content -LiteralPath $config -Raw)
-    $environment = @{
-        SPRING_DATASOURCE_URL = $settings.'spring.datasource.url'
-        SPRING_DATASOURCE_USERNAME = $settings.'spring.datasource.username'
-        SPRING_DATASOURCE_PASSWORD = $settings.'spring.datasource.password'
-        LOGGING_PATH = $settings.'logging.path'
-        SERVER_ADDRESS = $settings.'server.address'
-        SERVER_PORT = $settings.'server.port'
+function Get-ListenerAny([int]$Port) {
+    # 不限制 LocalAddress：Web 绑定 0.0.0.0 时 127.0.0.1 过滤会漏检。
+    try {
+        $conn = Get-NetTCPConnection -LocalPort $Port -State Listen -ErrorAction SilentlyContinue | Select-Object -First 1
+        if ($conn) { return $conn }
+    } catch {
+        try {
+            $props = [System.Net.NetworkInformation.IPGlobalProperties]::GetIPGlobalProperties()
+            foreach ($ep in $props.GetActiveTcpListeners()) {
+                if ($ep.Port -eq $Port) {
+                    return [pscustomobject]@{ LocalAddress = $ep.Address; LocalPort = $ep.Port; OwningProcess = 0 }
+                }
+            }
+        } catch {}
     }
-    $proc = Start-Process -FilePath $java -ArgumentList @(
-        '-Duser.timezone=Asia/Shanghai', '-jar', ('"{0}"' -f $jar), '--spring.profiles.active=prod'
-    ) -Environment $environment -WorkingDirectory $root -WindowStyle Hidden -PassThru -RedirectStandardOutput (Join-Path $logs 'web-stdout.log') -RedirectStandardError $webError
-    Wait-Listener $webPort $proc $webError
+    return $null
 }
-"Student: http://127.0.0.1:$webPort/student"
-"Admin:   http://127.0.0.1:$webPort/admin"
 
+function Test-PortFree([int]$Port, [System.Net.IPAddress]$Address) {
+    if (Get-ListenerAny $Port) { return $false }
+    $listener = $null
+    try {
+        $listener = New-Object -TypeName System.Net.Sockets.TcpListener -ArgumentList @($Address, $Port)
+        $listener.Start()
+        return $true
+    } catch {
+        return $false
+    } finally {
+        if ($listener) { try { $listener.Stop() } catch {} }
+    }
+}
+
+function Find-FreePort([int]$StartPort, [System.Net.IPAddress]$Address, [int[]]$Exclude = @(), [int]$MaxTries = 60) {
+    for ($i = 0; $i -lt $MaxTries; $i++) {
+        $p = $StartPort + $i
+        if ($p -gt 65535) { break }
+        if ($Exclude -contains $p) { continue }
+        if (Test-PortFree -Port $p -Address $Address) { return $p }
+    }
+    return 0
+}
+
+function Read-Properties([string]$Path) {
+    $map = @{}
+    if (-not (Test-Path -LiteralPath $Path -PathType Leaf)) { return $map }
+    foreach ($line in [IO.File]::ReadAllLines($Path, [Text.Encoding]::UTF8)) {
+        $t = $line.Trim()
+        if ($t.Length -eq 0 -or $t.StartsWith('#') -or $t.StartsWith('!')) { continue }
+        $idx = $t.IndexOf('=')
+        if ($idx -lt 1) { continue }
+        $key = $t.Substring(0, $idx).Trim()
+        $val = $t.Substring($idx + 1).Trim()
+        $map[$key] = $val
+    }
+    return $map
+}
+
+function Get-PortFromIni([string]$Path) {
+    if (-not (Test-Path -LiteralPath $Path -PathType Leaf)) { return 0 }
+    try {
+        foreach ($line in [IO.File]::ReadAllLines($Path, [Text.Encoding]::UTF8)) {
+            $t = $line.Trim()
+            if ($t -match '^(?i)port\s*=\s*(\d+)\s*$') { return [int]$Matches[1] }
+        }
+    } catch {}
+    return 0
+}
+
+function Get-MySqlPortFromSettings([hashtable]$Settings) {
+    $url = [string]$Settings['spring.datasource.url']
+    if ($url -match '^jdbc:mysql://[^:/]+:(\d+)/') { return [int]$Matches[1] }
+    return 0
+}
+
+function ConvertTo-Port([string]$Value) {
+    if ($Value -match '^\s*(\d+)\s*$') {
+        $n = [int]$Matches[1]
+        if ($n -ge 1 -and $n -le 65535) { return $n }
+    }
+    return 0
+}
+
+function Get-ProcessCommandLine([int]$ProcessId) {
+    if ($ProcessId -le 0) { return '' }
+    try {
+        $p = Get-CimInstance Win32_Process -Filter "ProcessId=$ProcessId" -ErrorAction Stop
+        if ($p -and $p.CommandLine) { return [string]$p.CommandLine }
+    } catch {}
+    return ''
+}
+
+function Test-CommandLineHasPath([string]$CommandLine, [string]$Path) {
+    if ([string]::IsNullOrEmpty($CommandLine) -or [string]::IsNullOrEmpty($Path)) { return $false }
+    $cmd = $CommandLine.Replace('\', '/').ToLowerInvariant()
+    $p = [IO.Path]::GetFullPath($Path).Replace('\', '/').ToLowerInvariant()
+    return $cmd.Contains($p)
+}
+
+function Get-LogTail([string]$Path, [int]$Lines = 6) {
+    try {
+        if (Test-Path -LiteralPath $Path -PathType Leaf) {
+            $all = @(Get-Content -LiteralPath $Path -Tail $Lines -Encoding UTF8 -ErrorAction Stop)
+            $text = ($all -join ' | ').Trim()
+            if ($text.Length -gt 600) { $text = $text.Substring($text.Length - 600) }
+            return $text
+        }
+    } catch {}
+    return ''
+}
+
+function Get-LogHint([string]$Path, [int]$Lines = 6) {
+    $tail = Get-LogTail $Path $Lines
+    if ($tail) { return ("日志 " + $Path + " 末尾：" + $tail) }
+    return ("请查看日志：" + $Path)
+}
+
+function New-RandomPassword {
+    $bytes = New-Object byte[] 20
+    $rng = [System.Security.Cryptography.RandomNumberGenerator]::Create()
+    try {
+        $rng.GetBytes($bytes)
+    } finally {
+        $rng.Dispose()
+    }
+    return ([BitConverter]::ToString($bytes) -replace '-', '')
+}
+
+function Resolve-Java {
+    $candidates = New-Object System.Collections.Generic.List[string]
+    $candidates.Add($jreJava)
+    if ($env:HOMEQUIZ_JAVA) {
+        if (Test-Path -LiteralPath $env:HOMEQUIZ_JAVA -PathType Container) {
+            $candidates.Add((Join-Path $env:HOMEQUIZ_JAVA 'bin\java.exe'))
+        } else {
+            $candidates.Add($env:HOMEQUIZ_JAVA)
+        }
+    }
+    if ($env:JAVA_HOME) {
+        $candidates.Add((Join-Path $env:JAVA_HOME 'bin\java.exe'))
+    }
+    foreach ($c in $candidates) {
+        if ($c -and (Test-Path -LiteralPath $c -PathType Leaf)) {
+            return [IO.Path]::GetFullPath($c)
+        }
+    }
+    throw ("未找到 Java 运行环境（需要 Java 11）。已依次查找：`r`n  1. " + $jreJava + "`r`n  2. 环境变量 HOMEQUIZ_JAVA（java.exe 路径或 JDK/JRE 目录）`r`n  3. 环境变量 JAVA_HOME\bin\java.exe`r`n请确认发布包中的 jre 文件夹完整，或安装 Java 11 后设置 JAVA_HOME。")
+}
+
+# 用 ProcessStartInfo 启动脱离当前窗口的后台进程；stdout/stderr 由 cmd 重定向到文件，
+# 这样本脚本退出后子进程仍能继续写日志（纯 ProcessStartInfo 管道重定向在父进程退出后会中断）。
+function Start-DetachedCommand([string]$CommandLine, [hashtable]$Environment, [string]$WorkingDirectory) {
+    $psi = New-Object System.Diagnostics.ProcessStartInfo
+    $comspec = $env:ComSpec
+    if (-not $comspec) { $comspec = 'cmd.exe' }
+    $psi.FileName = $comspec
+    $psi.Arguments = '/d /s /c "' + $CommandLine + '"'
+    $psi.WorkingDirectory = $WorkingDirectory
+    $psi.UseShellExecute = $false
+    $psi.CreateNoWindow = $true
+    # 重定向 cmd 自身的标准句柄，避免后台服务继承调用方（测试脚本 / 上层 cmd）的 stdout 管道导致调用方等待不返回。
+    # 真正的 Java / mysqld 输出已由各自命令行里的 > / 2> 直接写入日志文件。
+    $psi.RedirectStandardInput = $true
+    $psi.RedirectStandardOutput = $true
+    $psi.RedirectStandardError = $true
+    if ($Environment) {
+        foreach ($key in $Environment.Keys) {
+            $psi.EnvironmentVariables.Add([string]$key, [string]$Environment[$key])
+        }
+    }
+    $proc = [System.Diagnostics.Process]::Start($psi)
+    if (-not $proc) { throw '创建后台进程失败。' }
+    try { $proc.StandardInput.Close() } catch {}
+    try { $proc.StandardOutput.Close() } catch {}
+    try { $proc.StandardError.Close() } catch {}
+    return $proc
+}
+
+function Start-MySqlProcess([int]$Port) {
+    $outLog = Join-Path $logsDir 'mysql-stdout.log'
+    $errLog = Join-Path $logsDir 'mysql-stderr.log'
+    $line = '"{0}" --no-defaults --console --basedir="{1}" --datadir="{2}" --bind-address=127.0.0.1 --port={3} --mysqlx=0 > "{4}" 2> "{5}"' -f $mysqlServer, $mysqlHome, $dataDir, $Port, $outLog, $errLog
+    return Start-DetachedCommand -CommandLine $line -Environment @{} -WorkingDirectory $root
+}
+
+function Wait-MySqlListener([int]$Port, $Process, [int]$TimeoutSec = 60) {
+    $errLog = Join-Path $logsDir 'mysql-stderr.log'
+    $deadline = (Get-Date).AddSeconds($TimeoutSec)
+    while ((Get-Date) -lt $deadline) {
+        $l = Get-ListenerAny $Port
+        if ($l) {
+            $ownerPid = [int]$l.OwningProcess
+            $cl = Get-ProcessCommandLine $ownerPid
+            if ((Test-CommandLineHasPath $cl $dataDir) -or (Test-CommandLineHasPath $cl $mysqlServer)) { return }
+            if ($Process -and $Process.HasExited) {
+                throw ("MySQL 启动失败（退出码 " + $Process.ExitCode + "）。" + (Get-LogHint $errLog))
+            }
+            throw ("MySQL 端口 " + $Port + " 已被其他程序占用（PID " + $ownerPid + "）。请关闭占用该端口的程序后重试。")
+        }
+        if ($Process -and $Process.HasExited) {
+            throw ("MySQL 启动失败（退出码 " + $Process.ExitCode + "）。" + (Get-LogHint $errLog))
+        }
+        Start-Sleep -Milliseconds 500
+    }
+    throw ("MySQL 在 " + $TimeoutSec + " 秒内未开始监听端口 " + $Port + "。" + (Get-LogHint $errLog))
+}
+
+function Start-WebProcess([hashtable]$Settings, [string]$Java) {
+    $outLog = Join-Path $logsDir 'web-out.log'
+    $errLog = Join-Path $logsDir 'web-err.log'
+    $envVars = @{
+        'SPRING_DATASOURCE_URL'      = [string]$Settings['spring.datasource.url']
+        'SPRING_DATASOURCE_USERNAME' = [string]$Settings['spring.datasource.username']
+        'SPRING_DATASOURCE_PASSWORD' = [string]$Settings['spring.datasource.password']
+        'LOGGING_PATH'               = [string]$Settings['logging.path']
+        'SERVER_ADDRESS'             = [string]$Settings['server.address']
+        'SERVER_PORT'                = [string]$Settings['server.port']
+    }
+    $line = '"{0}" -Duser.timezone=Asia/Shanghai -Dfile.encoding=UTF-8 -Djava.net.preferIPv4Stack=true -jar "{1}" --spring.profiles.active=prod > "{2}" 2> "{3}"' -f $Java, $jar, $outLog, $errLog
+    return Start-DetachedCommand -CommandLine $line -Environment $envVars -WorkingDirectory $repo
+}
+
+function Test-HttpReady([int]$Port) {
+    $resp = $null
+    try {
+        $req = [System.Net.HttpWebRequest]::Create(("http://127.0.0.1:" + $Port + "/student/index.html"))
+        $req.Proxy = $null
+        $req.Timeout = 3000
+        $req.ReadWriteTimeout = 3000
+        $req.AllowAutoRedirect = $false
+        $resp = $req.GetResponse()
+        $code = [int]$resp.StatusCode
+        return ($code -gt 0)
+    } catch [System.Net.WebException] {
+        if ($_.Exception.Response) {
+            try {
+                $code = [int]$_.Exception.Response.StatusCode
+                return ($code -gt 0)
+            } catch {}
+        }
+        return $false
+    } catch {
+        return $false
+    } finally {
+        if ($resp) { try { $resp.Close() } catch {} }
+    }
+}
+
+function Wait-WebReady([int]$Port, $Process, [int]$TimeoutSec = 120) {
+    $errLog = Join-Path $logsDir 'web-err.log'
+    $deadline = (Get-Date).AddSeconds($TimeoutSec)
+    while ((Get-Date) -lt $deadline) {
+        $l = Get-ListenerAny $Port
+        if ($l) {
+            $ownerPid = [int]$l.OwningProcess
+            $cl = Get-ProcessCommandLine $ownerPid
+            if ($ownerPid -gt 0 -and -not (Test-CommandLineHasPath $cl $jar)) {
+                throw ("Web 端口 " + $Port + " 已被其他程序占用（PID " + $ownerPid + "），不是本项目的服务。请关闭占用该端口的程序，或删除 application-local.properties 后重新初始化。")
+            }
+            if (Test-HttpReady $Port) { return }
+        } elseif ($Process -and $Process.HasExited) {
+            throw ("Web 服务启动失败（进程已退出，退出码 " + $Process.ExitCode + "）。" + (Get-LogHint $errLog))
+        }
+        Start-Sleep -Milliseconds 700
+    }
+    throw ("Web 服务在 " + $TimeoutSec + " 秒内未就绪（端口 " + $Port + " 没有返回正常响应）。" + (Get-LogHint $errLog))
+}
+
+function Get-LanIPv4 {
+    $list = New-Object System.Collections.Generic.List[object]
+    try {
+        foreach ($nic in [System.Net.NetworkInformation.NetworkInterface]::GetAllNetworkInterfaces()) {
+            if ($nic.OperationalStatus -ne [System.Net.NetworkInformation.OperationalStatus]::Up) { continue }
+            if ($nic.NetworkInterfaceType -eq [System.Net.NetworkInformation.NetworkInterfaceType]::Loopback) { continue }
+            if ($nic.NetworkInterfaceType -eq [System.Net.NetworkInformation.NetworkInterfaceType]::Tunnel) { continue }
+            $props = $nic.GetIPProperties()
+            $hasGateway = $false
+            foreach ($gw in $props.GatewayAddresses) {
+                if ($gw.Address -and $gw.Address.AddressFamily -eq [System.Net.Sockets.AddressFamily]::InterNetwork -and $gw.Address.ToString() -ne '0.0.0.0') {
+                    $hasGateway = $true
+                }
+            }
+            if (-not $hasGateway) { continue }
+            foreach ($ua in $props.UnicastAddresses) {
+                if ($ua.Address.AddressFamily -ne [System.Net.Sockets.AddressFamily]::InterNetwork) { continue }
+                $ip = $ua.Address.ToString()
+                if ($ip -like '127.*' -or $ip -like '169.254.*') { continue }
+                $list.Add([pscustomobject]@{
+                    Name = $nic.Name
+                    Type = [string]$nic.NetworkInterfaceType
+                    IP = $ip
+                })
+            }
+        }
+    } catch {}
+    return $list
+}
+
+function Test-FirewallReady([int]$Port) {
+    try {
+        $rules = @(Get-NetFirewallRule -DisplayName ("home-quiz Web " + $Port) -ErrorAction SilentlyContinue)
+        foreach ($r in $rules) {
+            if ([string]$r.Direction -ne 'Inbound') { continue }
+            if ([string]$r.Action -ne 'Allow') { continue }
+            if ([string]$r.Enabled -ne 'True') { continue }
+            $profOk = $false
+            try {
+                if ((([int]$r.Profile) -band 2) -ne 0) { $profOk = $true }
+            } catch {}
+            if (-not $profOk -and ([string]$r.Profile -match 'Private')) { $profOk = $true }
+            if (-not $profOk) { continue }
+            $pf = $r | Get-NetFirewallPortFilter -ErrorAction SilentlyContinue
+            if (-not $pf) { continue }
+            if ([string]$pf.Protocol -ne 'TCP') { continue }
+            $ports = @($pf.LocalPort | ForEach-Object { [string]$_ })
+            if ($ports -contains [string]$Port) { return $true }
+        }
+    } catch {}
+    return $false
+}
+
+function Test-HasPublicProfile {
+    try {
+        foreach ($p in @(Get-NetConnectionProfile -ErrorAction Stop)) {
+            if ([string]$p.NetworkCategory -eq 'Public') { return $true }
+        }
+    } catch {}
+    return $false
+}
+
+function Invoke-FirewallEnsure([int]$Port) {
+    $ruleReady = Test-FirewallReady $Port
+    $publicProfile = Test-HasPublicProfile
+    if ($ruleReady -and -not $publicProfile) {
+        return @{ State = 'ready'; Detail = '' }
+    }
+    $ensureScript = Join-Path $root 'Ensure-Network.ps1'
+    if (-not (Test-Path -LiteralPath $ensureScript -PathType Leaf)) {
+        return @{ State = 'failed'; Detail = ('缺少脚本 ' + $ensureScript) }
+    }
+    $resultFile = Join-Path $logsDir 'network-result.txt'
+    if (Test-Path -LiteralPath $resultFile) { Remove-Item -LiteralPath $resultFile -Force -ErrorAction SilentlyContinue }
+    $argLine = '-NoLogo -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "{0}" -WebPort {1} -ResultFile "{2}"' -f $ensureScript, $Port, $resultFile
+    $launchError = ''
+    try {
+        $p = Start-Process -FilePath 'powershell.exe' -Verb RunAs -ArgumentList $argLine -Wait -PassThru -ErrorAction Stop
+        if ($p.ExitCode -ne 0) { $launchError = ("管理员配置脚本退出码 " + $p.ExitCode) }
+    } catch {
+        $launchError = $_.Exception.Message
+    }
+    $res = @{}
+    if (Test-Path -LiteralPath $resultFile -PathType Leaf) {
+        try {
+            foreach ($line in [IO.File]::ReadAllLines($resultFile, [Text.Encoding]::UTF8)) {
+                $idx = $line.IndexOf('=')
+                if ($idx -gt 0) { $res[$line.Substring(0, $idx).Trim()] = $line.Substring($idx + 1).Trim() }
+            }
+        } catch {}
+    }
+    $nowReady = Test-FirewallReady $Port
+    if ([string]$res['STATUS'] -eq 'OK' -or $nowReady) {
+        return @{ State = 'configured'; Detail = [string]$res['MESSAGE'] }
+    }
+    $detail = ''
+    if ($res['ERROR']) { $detail = [string]$res['ERROR'] }
+    elseif ($launchError) { $detail = $launchError }
+    return @{ State = 'failed'; Detail = $detail }
+}
+
+function Show-Addresses([int]$Port) {
+    Write-Host ''
+    Write-Host '============================================================'
+    Write-Host ' 家庭刷题服务已就绪！'
+    Write-Host '------------------------------------------------------------'
+    Write-Host ' 本机（这台笔记本）浏览器打开：'
+    Write-Host ("   学生端: http://127.0.0.1:{0}/student/index.html" -f $Port)
+    Write-Host ("   管理端: http://127.0.0.1:{0}/admin/index.html" -f $Port)
+    Write-Host ''
+    $ips = @(Get-LanIPv4)
+    if ($ips.Count -gt 0) {
+        Write-Host ' Pad（Pad 与这台笔记本连接同一个 Wi-Fi）浏览器打开学生端：'
+        foreach ($ip in $ips) {
+            if ([string]$ip.Type -eq 'Wireless80211') { $tag = '（Wi-Fi）' } else { $tag = ('（' + $ip.Name + '）') }
+            Write-Host ("   http://{0}:{1}/student/index.html  {2}" -f $ip.IP, $Port, $tag)
+        }
+        if ($ips.Count -gt 1) {
+            Write-Host '   提示：这台笔记本有多块网卡（多个地址），请使用标有（Wi-Fi）的那个地址。'
+        }
+    } else {
+        Write-Host ' 未检测到可用的局域网地址：请确认这台笔记本已连接家庭 Wi-Fi 并已获取到 192.168.x.x 之类的地址。'
+    }
+    Write-Host ''
+    Write-Host ' 使用提示：'
+    Write-Host '   1. Pad 与这台笔记本必须连接同一个 Wi-Fi。'
+    Write-Host '   2. Pad 浏览器地址以 http:// 开头（不要用 https），地址末尾不要加 /。'
+    Write-Host '   3. 本窗口可以关闭，服务会在后台继续运行。'
+    Write-Host '   4. 停止服务：双击"停止家庭刷题.cmd"；备份数据：双击"备份数据.cmd"。'
+    Write-Host '============================================================'
+    Write-Host ''
+}
+
+# ---------------------------------------------------------------------------
+# 主流程
+# ---------------------------------------------------------------------------
+$exitCode = 0
+$installed = Test-Path -LiteralPath $configFile -PathType Leaf
+$initCompleted = $installed
+$iniExistedBefore = Test-Path -LiteralPath $iniFile -PathType Leaf
+$mysqlStartedByUs = $false
+$mysqlPort = 0
+$webPort = 0
+
+try {
+    New-Item -ItemType Directory -Path $logsDir -Force | Out-Null
+
+    if (-not $installed) {
+        # ================= 首次初始化 =================
+        Write-Info '检测到首次启动，正在准备本地数据库（只需一次，请耐心等待 1~2 分钟）...'
+
+        $java = Resolve-Java
+        foreach ($dep in @($mysqlServer, $mysqlClient, $java, $jar)) {
+            if (-not (Test-Path -LiteralPath $dep -PathType Leaf)) {
+                throw ("缺少必需文件：" + $dep + "。请确认发布包已完整解压（不要在压缩包内直接运行）。")
+            }
+        }
+        $sqlSource = $null
+        if (Test-Path -LiteralPath $seedSql -PathType Leaf) { $sqlSource = $seedSql }
+        elseif (Test-Path -LiteralPath $schemaSql -PathType Leaf) { $sqlSource = $schemaSql }
+        if (-not $sqlSource) {
+            throw ("缺少初始化数据库文件：既没有 " + $seedSql + "，也没有 " + $schemaSql + "。请确认发布包完整。")
+        }
+
+        if (Test-Path -LiteralPath $dataDir) {
+            $hasData = $true
+            try {
+                $hasData = (@(Get-ChildItem -LiteralPath $dataDir -Force -ErrorAction Stop).Count -gt 0)
+            } catch { $hasData = $true }
+            if ($hasData) {
+                throw ("检测到 mysql-data 目录已有数据，但缺少配置文件 application-local.properties。为避免覆盖已有数据，本次启动已停止。如果这是上次初始化失败的残留，请先删除（或改名）文件夹 " + $dataDir + " 后重新双击启动。")
+            }
+        }
+
+        $dbProbeStart = 3308
+        if ($MysqlStartPort -gt 0) { $dbProbeStart = $MysqlStartPort }
+        elseif ($env:HOMEQUIZ_MYSQL_PORT -match '^\d+$' -and [int]$env:HOMEQUIZ_MYSQL_PORT -gt 0) { $dbProbeStart = [int]$env:HOMEQUIZ_MYSQL_PORT }
+        $webProbeStart = 8000
+        if ($WebStartPort -gt 0) { $webProbeStart = $WebStartPort }
+        elseif ($env:HOMEQUIZ_WEB_PORT -match '^\d+$' -and [int]$env:HOMEQUIZ_WEB_PORT -gt 0) { $webProbeStart = [int]$env:HOMEQUIZ_WEB_PORT }
+        if ($dbProbeStart -lt 1024 -or $dbProbeStart -gt 65535) { $dbProbeStart = 3308 }
+        if ($webProbeStart -lt 1024 -or $webProbeStart -gt 65535) { $webProbeStart = 8000 }
+
+        if ($webProbeStart -eq $dbProbeStart) { $webProbeStart = $dbProbeStart + 1 }
+        $mysqlPort = Find-FreePort -StartPort $dbProbeStart -Address ([System.Net.IPAddress]::Loopback) -Exclude @()
+        if ($mysqlPort -le 0) { throw ("无法在端口 " + $dbProbeStart + " 附近找到空闲的 MySQL 端口。") }
+        $webPort = Find-FreePort -StartPort $webProbeStart -Address ([System.Net.IPAddress]::Any) -Exclude @($mysqlPort)
+        if ($webPort -le 0) { throw ("无法在端口 " + $webProbeStart + " 附近找到空闲的 Web 端口。") }
+        if ($mysqlPort -ne $dbProbeStart) { Write-Info ("端口 " + $dbProbeStart + " 已被占用，MySQL 自动改用空闲端口 " + $mysqlPort + "。") }
+        if ($webPort -ne $webProbeStart) { Write-Info ("端口 " + $webProbeStart + " 已被占用，Web 自动改用空闲端口 " + $webPort + "。") }
+        if ($webPort -eq $mysqlPort) { throw ("Web 端口与 MySQL 端口冲突（" + $webPort + "），请释放端口后重试。") }
+
+        # 1. 初始化 MySQL 数据目录
+        Write-Info ("正在初始化 MySQL 数据目录（端口 " + $mysqlPort + "）...")
+        $initErrLog = Join-Path $logsDir 'mysql-init.log'
+        $initOutLog = Join-Path $logsDir 'mysql-init-out.log'
+        $initArgs = '--no-defaults --initialize-insecure --console --basedir="{0}" --datadir="{1}"' -f $mysqlHome, $dataDir
+        $initProc = Start-Process -FilePath $mysqlServer -ArgumentList $initArgs -WorkingDirectory $root -WindowStyle Hidden -Wait -PassThru -RedirectStandardOutput $initOutLog -RedirectStandardError $initErrLog
+        if ($initProc.ExitCode -ne 0) {
+            throw ("MySQL 数据目录初始化失败（退出码 " + $initProc.ExitCode + "）。" + (Get-LogHint -Path $initErrLog -Lines 10))
+        }
+
+        # 2. 启动 MySQL（root 无密码状态）
+        Write-Info '正在启动 MySQL 并导入题库数据（首次导入可能需要 1 分钟左右）...'
+        $mysqlProc = Start-MySqlProcess -Port $mysqlPort
+        $mysqlStartedByUs = $true
+        Wait-MySqlListener -Port $mysqlPort -Process $mysqlProc
+
+        # 3. 导入题库（优先 seed\xzs-seed.sql，其次 xzs-mysql\sql\xzs-mysql.sql）
+        $importOutLog = Join-Path $logsDir 'mysql-import-out.log'
+        $importErrLog = Join-Path $logsDir 'mysql-import-err.log'
+        $importArgs = '--no-defaults --host=127.0.0.1 --port={0} --user=root --protocol=TCP --default-character-set=utf8mb4' -f $mysqlPort
+        $importProc = Start-Process -FilePath $mysqlClient -ArgumentList $importArgs -WorkingDirectory $root -WindowStyle Hidden -Wait -PassThru -RedirectStandardInput $sqlSource -RedirectStandardOutput $importOutLog -RedirectStandardError $importErrLog
+        if ($importProc.ExitCode -ne 0) {
+            throw ("题库数据导入失败（mysql 退出码 " + $importProc.ExitCode + "，数据文件 " + $sqlSource + "）。" + (Get-LogHint -Path $importErrLog -Lines 10))
+        }
+
+        # 校验导入结果：t_question 表必须存在
+        $verifyOutLog = Join-Path $logsDir 'mysql-verify-out.log'
+        $verifyErrLog = Join-Path $logsDir 'mysql-verify-err.log'
+        $checkSql = "SELECT COUNT(*) FROM information_schema.tables WHERE table_schema='xzs' AND table_name='t_question'; SELECT COUNT(*) FROM information_schema.tables WHERE table_schema='xzs';"
+        $verifyArgs = '--no-defaults --host=127.0.0.1 --port={0} --user=root --protocol=TCP --default-character-set=utf8mb4 --database=xzs --batch --skip-column-names --execute="{1}"' -f $mysqlPort, $checkSql
+        $verifyProc = Start-Process -FilePath $mysqlClient -ArgumentList $verifyArgs -WorkingDirectory $root -WindowStyle Hidden -Wait -PassThru -RedirectStandardOutput $verifyOutLog -RedirectStandardError $verifyErrLog
+        if ($verifyProc.ExitCode -ne 0) {
+            throw ("校验数据库导入结果失败（mysql 退出码 " + $verifyProc.ExitCode + "）。" + (Get-LogHint -Path $verifyErrLog -Lines 8))
+        }
+        $vLines = @([IO.File]::ReadAllLines($verifyOutLog, [Text.Encoding]::UTF8) | Where-Object { $_.Trim().Length -gt 0 })
+        $hasQuestionTable = $false
+        $tableCount = 0
+        if ($vLines.Count -ge 2) {
+            $hasQuestionTable = ($vLines[0].Trim() -eq '1')
+            try { $tableCount = [int]$vLines[1].Trim() } catch { $tableCount = 0 }
+        }
+        if (-not $hasQuestionTable -or $tableCount -lt 1) {
+            throw ("题库数据导入后未找到核心表 t_question（当前表数量：" + $tableCount + "）。请检查数据文件 " + $sqlSource + " 是否完整，或删除 mysql-data 后重试。")
+        }
+        Write-Info ("题库数据导入完成（共 " + $tableCount + " 张表，来源：" + $sqlSource + "）。")
+
+        # 4. 创建应用账号（随机密码 + 最小权限）并设置 root 随机密码
+        $rootPassword = New-RandomPassword
+        $appPassword = New-RandomPassword
+        $userSql = "CREATE USER 'xzs_app'@'127.0.0.1' IDENTIFIED BY '$appPassword'; GRANT SELECT, INSERT, UPDATE, DELETE ON xzs.* TO 'xzs_app'@'127.0.0.1'; ALTER USER 'root'@'localhost' IDENTIFIED BY '$rootPassword'; FLUSH PRIVILEGES;"
+        $userOutLog = Join-Path $logsDir 'mysql-user-out.log'
+        $userErrLog = Join-Path $logsDir 'mysql-user-err.log'
+        $userArgs = '--no-defaults --host=127.0.0.1 --port={0} --user=root --protocol=TCP --default-character-set=utf8mb4 --execute="{1}"' -f $mysqlPort, $userSql
+        $userProc = Start-Process -FilePath $mysqlClient -ArgumentList $userArgs -WorkingDirectory $root -WindowStyle Hidden -Wait -PassThru -RedirectStandardOutput $userOutLog -RedirectStandardError $userErrLog
+        if ($userProc.ExitCode -ne 0) {
+            throw ("创建数据库账号或设置密码失败（mysql 退出码 " + $userProc.ExitCode + "）。" + (Get-LogHint -Path $userErrLog -Lines 8))
+        }
+
+        # 5. 写入配置（无 BOM UTF-8）
+        $iniText = "[client]`r`nhost=127.0.0.1`r`nport=" + $mysqlPort + "`r`nuser=root`r`npassword=" + $rootPassword + "`r`n"
+        Write-TextFileNoBom -Path $iniFile -Text $iniText
+
+        $logsPosix = $logsDir.Replace('\', '/')
+        $urlLine = "spring.datasource.url=jdbc:mysql://127.0.0.1:" + $mysqlPort + "/xzs?useSSL=false&useUnicode=true&serverTimezone=Asia/Shanghai&characterEncoding=UTF-8&allowPublicKeyRetrieval=true"
+        $configLines = @(
+            $urlLine,
+            'spring.datasource.username=xzs_app',
+            ("spring.datasource.password=" + $appPassword),
+            ("logging.path=" + $logsPosix),
+            'server.address=0.0.0.0',
+            ("server.port=" + $webPort)
+        )
+        $configText = $configLines -join "`r`n"
+        Write-TextFileNoBom -Path $configFile -Text ($configText + "`r`n")
+        $initCompleted = $true
+        Write-Info ("已生成配置文件（MySQL 端口 " + $mysqlPort + "，Web 端口 " + $webPort + "）。")
+
+        $settings = Read-Properties $configFile
+        Write-Info '正在启动学之思 Web 服务...'
+        $webProc = Start-WebProcess -Settings $settings -Java $java
+        Wait-WebReady -Port $webPort -Process $webProc
+        Write-Info ("学之思 Web 服务已启动（端口 " + $webPort + "）。")
+    }
+    else {
+        # ================= 已初始化：读取配置后启动 / 幂等检查 =================
+        $settings = Read-Properties $configFile
+        $webPort = ConvertTo-Port ([string]$settings['server.port'])
+        $mysqlPort = Get-PortFromIni $iniFile
+        if ($mysqlPort -le 0) { $mysqlPort = Get-MySqlPortFromSettings $settings }
+        if ($webPort -le 0 -or $mysqlPort -le 0) {
+            throw ("配置文件 " + $configFile + " 中缺少有效的 server.port 或数据库端口，无法继续启动。请检查该文件与 " + $iniFile + "，或恢复备份后重试。")
+        }
+
+        $java = Resolve-Java
+        foreach ($dep in @($mysqlServer, $mysqlClient, $java, $jar)) {
+            if (-not (Test-Path -LiteralPath $dep -PathType Leaf)) {
+                throw ("缺少必需文件：" + $dep + "。请确认发布包已完整解压。")
+            }
+        }
+
+        # MySQL：已在运行则校验归属，未运行则启动
+        $dbListener = Get-ListenerAny $mysqlPort
+        if ($dbListener) {
+            $ownerPid = [int]$dbListener.OwningProcess
+            $cl = Get-ProcessCommandLine $ownerPid
+            if (-not ((Test-CommandLineHasPath $cl $dataDir) -or (Test-CommandLineHasPath $cl $mysqlServer))) {
+                throw ("MySQL 端口 " + $mysqlPort + " 已被其他程序占用（PID " + $ownerPid + "），不是本项目的数据库。请关闭占用该端口的程序后重试。")
+            }
+            Write-Info ("MySQL 已在运行（端口 " + $mysqlPort + "）。")
+        } else {
+            Write-Info ("正在启动 MySQL（端口 " + $mysqlPort + "）...")
+            $mysqlProc = Start-MySqlProcess -Port $mysqlPort
+            $mysqlStartedByUs = $true
+            Wait-MySqlListener -Port $mysqlPort -Process $mysqlProc
+            Write-Info ("MySQL 已启动（端口 " + $mysqlPort + "）。")
+        }
+
+        # Web：已在运行则校验归属，未运行则启动
+        $webListener = Get-ListenerAny $webPort
+        if ($webListener) {
+            $ownerPid = [int]$webListener.OwningProcess
+            $cl = Get-ProcessCommandLine $ownerPid
+            if (-not (Test-CommandLineHasPath $cl $jar)) {
+                throw ("Web 端口 " + $webPort + " 已被其他程序占用（PID " + $ownerPid + "），不是本项目的服务。请关闭占用该端口的程序，或删除 application-local.properties 后重新初始化。")
+            }
+            if (-not (Test-HttpReady $webPort)) { Wait-WebReady -Port $webPort -Process $null }
+            Write-Info ("学之思 Web 服务已在运行（端口 " + $webPort + "），无需重复启动。")
+        } else {
+            Write-Info '正在启动学之思 Web 服务...'
+            $webProc = Start-WebProcess -Settings $settings -Java $java
+            Wait-WebReady -Port $webPort -Process $webProc
+            Write-Info ("学之思 Web 服务已启动（端口 " + $webPort + "）。")
+        }
+    }
+
+    # ================= Windows 防火墙（最小权限：仅 TCP Web 端口 + 专用网络） =================
+    if (-not $SkipFirewall) {
+        $fw = Invoke-FirewallEnsure -Port $webPort
+        if ($fw.State -eq 'configured') {
+            Write-Info ("已自动配置 Windows 防火墙：放行 TCP " + $webPort + "（仅专用网络）。")
+        } elseif ($fw.State -eq 'ready') {
+            Write-Info ("Windows 防火墙已放行 TCP " + $webPort + "（仅专用网络）。")
+        } else {
+            Write-Host ''
+            Write-Host '[提示] 未能自动配置 Windows 防火墙（可能取消了管理员授权，或系统策略限制）。' -ForegroundColor Yellow
+            Write-Host '       如果 Pad 打不开页面，请按以下任一方式处理：' -ForegroundColor Yellow
+            Write-Host ('       a) 重新双击启动，并在弹出用户账户控制/防火墙提示时选择"是"，勾选"专用网络"后允许访问；') -ForegroundColor Yellow
+            Write-Host ('       b) 在 Windows 安全中心 -> 防火墙和网络保护 -> 允许应用通过防火墙，放行 TCP 端口 ' + $webPort + '（仅专用网络）；') -ForegroundColor Yellow
+            Write-Host '       c) 在 设置 -> 网络和 Internet -> Wi-Fi -> 当前网络，将网络配置文件改为"专用网络"。' -ForegroundColor Yellow
+            Write-Host ('       （只需放行 TCP ' + $webPort + '，不要开放 3308 等数据库端口。）') -ForegroundColor Yellow
+            if ($fw.Detail) {
+                Write-Host ('       详情：' + $fw.Detail) -ForegroundColor DarkYellow
+            }
+        }
+    }
+
+    # ================= 打印地址并打开浏览器 =================
+    Show-Addresses -Port $webPort
+    if (-not $NoOpenBrowser) {
+        try { Start-Process ("http://127.0.0.1:" + $webPort + "/student/index.html") } catch {}
+    }
+}
+catch {
+    $errMsg = $_.Exception.Message
+    # 首次初始化中途失败：停掉本次启动的 MySQL 并清理本次生成的半成品，避免下次启动被残留数据卡住。
+    if ((-not $initCompleted) -and $mysqlStartedByUs) {
+        try {
+            $l = Get-ListenerAny $mysqlPort
+            if ($l) {
+                $ownerPid = [int]$l.OwningProcess
+                $cl = Get-ProcessCommandLine $ownerPid
+                if (Test-CommandLineHasPath $cl $dataDir) {
+                    Stop-Process -Id $ownerPid -Force -ErrorAction SilentlyContinue
+                    Start-Sleep -Seconds 2
+                }
+            }
+            if (Test-Path -LiteralPath $dataDir) { Remove-Item -LiteralPath $dataDir -Recurse -Force -ErrorAction SilentlyContinue }
+            if (-not $iniExistedBefore -and (Test-Path -LiteralPath $iniFile)) { Remove-Item -LiteralPath $iniFile -Force -ErrorAction SilentlyContinue }
+            if (Test-Path -LiteralPath $configFile) { Remove-Item -LiteralPath $configFile -Force -ErrorAction SilentlyContinue }
+        } catch {}
+    }
+    Write-Host ''
+    Write-Host ('[错误] ' + $errMsg) -ForegroundColor Red
+    Write-Host '[提示] 若无法解决，请截图本窗口内容以便排查。'
+    $exitCode = 1
+}
+
+if (-not $NoPause) {
+    Write-Host ''
+    if ($exitCode -eq 0) {
+        Write-Host '服务已在后台运行，按回车键关闭本窗口（不会停止服务）。'
+    } else {
+        Write-Host '启动未完成。按回车键关闭此窗口（可先截图上方错误信息）。'
+    }
+    try { [void](Read-Host) } catch {}
+}
+
+exit $exitCode
