@@ -1,0 +1,27 @@
+﻿home-quiz 1.0.0 开源组件与源码获取说明
+=====================================
+
+本离线发布包（home-quiz-1.0.0-win-x64.zip）包含以下第三方组件，均按各自许可证分发：
+
+1. xzs-mysql（学之思开源考试系统）3.9.0
+   - 包内文件：xzs-mysql\docker\release\xzs-3.9.0.jar
+   - 许可证：GNU Affero General Public License v3.0（全文见 licenses\xzs-AGPLv3.txt）
+   - 修改说明：本项目未修改 xzs-mysql 3.9.0 的 Java 程序，jar 为上游构建产物；
+     运行配置通过外部 application-local.properties / 环境变量提供，未改动 jar 内代码。
+   - 对应源码获取方式：https://github.com/mindskip/xzs-mysql （3.9.0 对应版本），
+     如上游仓库不可用，可联系发布者获取同版本完整对应源码。
+   - 依据 AGPLv3 第 6 条，使用本软件的用户有权获取对应源码。
+
+2. MySQL Community Server 8.4.13 (Win64)
+   - 包内目录：xzs-local\mysql-8.4.13-winx64\
+   - 许可证：GPLv2（见 licenses\MySQL-LICENSE.txt 及包内 LICENSE）
+   - 来源：https://dev.mysql.com/downloads/mysql/
+   - 说明：仅移除 *.pdb 调试符号文件，程序未修改。
+
+3. Eclipse Temurin JRE 11.0.33.1+1 (Win64)
+   - 包内目录：xzs-local\jre\
+   - 许可证与声明：见 xzs-local\jre\legal\ 与 xzs-local\jre\NOTICE
+   - 来源：https://adoptium.net/
+
+4. 题库内容与试卷
+   - 由发布者根据家庭自有纸质题库整理制作，仅限家庭内部学习使用。

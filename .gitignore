@@ -2,6 +2,9 @@
 /xzs-local/*
 !/xzs-local/Start-Xzs.cmd
 !/xzs-local/Start-Xzs.ps1
+!/xzs-local/Stop-Xzs.ps1
+!/xzs-local/Backup-Xzs.ps1
+!/xzs-local/Ensure-Network.ps1
 
 # Upstream xzs-mysql checkout (separate Git repository / external dependency)
 /xzs-mysql/

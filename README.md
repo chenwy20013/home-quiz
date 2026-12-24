@@ -22,6 +22,19 @@
 
 全部题目归属高三（`grade_level = 12`），题号、答案、解析与配图均已校验。
 
+## v1.0.0 离线一键发布包
+
+v1.0.0 发布分支为 `chenwy2013/release-v1.0.0`（tag `v1.0.0`），面向非技术家庭用户提供解压即用的离线安装包。
+
+- 发布包位置：`D:\05 Project\home-quiz\release\home-quiz-1.0.0-win-x64.zip`（本机构建产物，不纳入 Git；zip 约 246 MB，解压后约 715 MB、621 个文件）。
+- 发布包内置：Temurin JRE 11.0.33.1+1、MySQL 8.4.13 Win64（已删除 34 个 `.pdb` 调试符号，约 −693 MB）、`xzs-3.9.0.jar`、`seed\xzs-seed.sql`（45.8 MB 种子库）、启动/停止/备份脚本、`使用说明.txt`、`初始账号密码.txt`、许可证与源码获取说明。无需安装 Java / MySQL / Python。
+- 种子库题量与旧运行时库的差异：新种子库共 2,396 题 / 121 卷 / 2 个账号（`admin` 与 `student`，均为高三 `grade_level = 12`），其中生物 1,000 题 / 50 卷（生物 · 随机试练卷 01–50，每卷 20 题），化学 1,396 题 / 71 卷（化学选择题 · 随机试练卷 18 套 + 化学双练 · 随机试练卷 53 套，含 20 题 pilot 单独成卷）。旧运行时库为生物 51 卷（含历史 10 题试练卷）、化学 70 卷，合计同为 121 卷；种子库不包含历史 10 题试练卷、旧 `bio_trial` 账号及旧答题/日志记录，全部为全新空库。
+- 构建脚本：`tools/build-release.ps1 -Version 1.0.0 -OutDir "<repo>\release" -AssetsRoot "<assets-repo>"`（默认 `OutDir` 为当前 repo 的 `release\`、`AssetsRoot` 为当前 repo；JRE 缓存位于 `<AssetsRoot>\build-artifacts\cache\`，缺失时自动下载并校验 SHA256；每次构建校验 jar / MySQL zip / JRE zip / seed 的 SHA256，生成 `release\build-report.md`）。
+- 冒烟脚本：`tools/smoke-test.ps1 -ZipPath "<repo>\release\home-quiz-1.0.0-win-x64.zip" -CredentialsPath "<repo>\build-artifacts\seed\seed-credentials.json" -ReportPath "<repo>\release\smoke-report.md"`（Windows PowerShell 5.1 兼容；在 `C:\Users\Public\hq-smoke-*` 独立 ASCII 临时目录解压并运行，使用高位端口 `19000/19080`，不触碰主环境 `3308/8000`、主 `mysql-data` 与真实防火墙；结束后自动停止进程并清理临时目录，生成 `release\smoke-report.md`）。
+- 种子库重建脚本：`tools/build_seed.py`、`tools/build-seed.ps1`（产物在 `build-artifacts\seed\`，含 `xzs-seed.sql` 与仅限本地的 `seed-credentials.json`）。
+- 使用流程简述：把 zip 解压到全英文无空格路径（如 `D:\home-quiz`）→ 双击 `启动家庭刷题.cmd`（首次按提示允许 UAC / 防火墙“专用网络”，首次启动约 1–2 分钟）→ Pad 连接同一 Wi-Fi，打开窗口显示的学生端地址 `http://<局域网IP>:<端口>/student/index.html` → 用 `初始账号密码.txt` 中的学生账号登录，家长用管理端 `http://127.0.0.1:<端口>/admin/index.html` 并在首次登录后修改管理员密码 → 不用时双击 `停止家庭刷题.cmd`，定期双击 `备份数据.cmd`。
+- 详细发布说明、已自动验证项与待真机人工验收项见 `docs/RELEASE-v1.0.0.md`；本机构建与冒烟报告见 `release\build-report.md`、`release\smoke-report.md`（均不纳入 Git）。
+
 ## 目录说明
 
 - `AGENTS.md`：项目边界、端口、备份与验收规则。
