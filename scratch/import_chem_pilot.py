@@ -1,3 +1,4 @@
+import argparse
 import base64
 import io
 import json
@@ -6,19 +7,21 @@ import random
 import subprocess
 import sys
 from datetime import datetime
+from pathlib import Path
 from PIL import Image, ImageDraw
 import pymysql
 
-BASE_DIR = r"D:\05 Project\home-quiz"
+BASE_DIR = str(Path(__file__).resolve().parents[1])
 Q_IMG_DIR = os.path.join(BASE_DIR, "scratch", "chem_choice_q")
 CROP_DIR = os.path.join(BASE_DIR, "scratch", "chem_pilot_crops")
 BACKUP_DIR = os.path.join(BASE_DIR, "backups")
 PROPS_PATH = os.path.join(BASE_DIR, "xzs-local", "application-local.properties")
 MYSQLDUMP = os.path.join(BASE_DIR, "xzs-local", "mysql-8.4.13-winx64", "bin", "mysqldump.exe")
 MYSQL_INI = os.path.join(BASE_DIR, "xzs-local", "mysql-root.ini")
-
-os.makedirs(CROP_DIR, exist_ok=True)
-os.makedirs(BACKUP_DIR, exist_ok=True)
+DB_HOST = "127.0.0.1"
+DB_PORT = 3308
+DB_USER = None
+DB_PASSWORD = None
 
 # 20 verified questions from 《化学：选择题》+《化学：选择题_深度解析》
 QUESTIONS = [
@@ -319,6 +322,7 @@ def crop_image_to_b64(q_idx, page_file, box):
         cur_img.save(buf, format="JPEG", quality=q, optimize=True)
         b64 = base64.b64encode(buf.getvalue()).decode("ascii")
         if len(b64) <= 42000:
+            os.makedirs(CROP_DIR, exist_ok=True)
             with open(out_file, "wb") as f:
                 f.write(buf.getvalue())
             return b64, cur_img
@@ -330,6 +334,9 @@ def crop_image_to_b64(q_idx, page_file, box):
             cur_img = cur_img.resize((nw, nh), Image.Resampling.LANCZOS)
 
 def make_contact_sheet(crops):
+    if not crops:
+        print("No crops; skipping contact sheet.")
+        return
     cols = 4
     cell_w, cell_h = 360, 220
     rows = (len(crops) + cols - 1) // cols
@@ -345,22 +352,46 @@ def make_contact_sheet(crops):
         draw.rectangle([c*cell_w, r*cell_h, (c+1)*cell_w-1, (r+1)*cell_h-1], outline=(180, 180, 180))
         draw.text((c*cell_w + 8, r*cell_h + 4), label, fill=(20, 20, 20))
     sheet_path = os.path.join(CROP_DIR, "contact_sheet.jpg")
+    os.makedirs(CROP_DIR, exist_ok=True)
     sheet.save(sheet_path, format="JPEG", quality=85)
     print(f"Contact sheet saved: {sheet_path} ({len(crops)} crops)")
 
 def load_db_cfg():
     cfg = {}
-    with open(PROPS_PATH, encoding="utf-8") as f:
-        for line in f:
-            if "=" in line and not line.strip().startswith("#"):
-                k, v = line.strip().split("=", 1)
-                cfg[k.strip()] = v.strip()
+    if os.path.exists(PROPS_PATH):
+        with open(PROPS_PATH, encoding="utf-8") as f:
+            for line in f:
+                if "=" in line and not line.strip().startswith("#"):
+                    k, v = line.strip().split("=", 1)
+                    cfg[k.strip()] = v.strip()
     return cfg
 
+def get_conn():
+    cfg = load_db_cfg()
+    user = DB_USER if DB_USER is not None else cfg.get("spring.datasource.username", "root")
+    password = DB_PASSWORD if DB_PASSWORD is not None else cfg.get("spring.datasource.password", "")
+    return pymysql.connect(
+        host=DB_HOST, port=DB_PORT, user=user, password=password,
+        database="xzs", charset="utf8mb4", autocommit=False,
+        cursorclass=pymysql.cursors.DictCursor,
+    )
+
 def backup_db():
+    os.makedirs(BACKUP_DIR, exist_ok=True)
     ts = datetime.now().strftime("%Y%m%d_%H%M%S")
     out_sql = os.path.join(BACKUP_DIR, f"xzs_before_chem_pilot_{ts}.sql")
-    cmd = [MYSQLDUMP, f"--defaults-extra-file={MYSQL_INI}", "--port=3308", "--default-character-set=utf8mb4", "--databases", "xzs", f"--result-file={out_sql}"]
+    cmd = [MYSQLDUMP]
+    if MYSQL_INI and os.path.exists(MYSQL_INI):
+        cmd.append(f"--defaults-extra-file={MYSQL_INI}")
+    if DB_USER is not None:
+        cmd.append(f"--user={DB_USER}")
+    if DB_PASSWORD is not None:
+        cmd.append(f"--password={DB_PASSWORD}")
+    cmd += [
+        f"--host={DB_HOST}", f"--port={DB_PORT}",
+        "--default-character-set=utf8mb4", "--databases", "xzs",
+        f"--result-file={out_sql}",
+    ]
     res = subprocess.run(cmd, capture_output=True, text=True)
     if res.returncode != 0 or not os.path.exists(out_sql) or os.path.getsize(out_sql) < 1000:
         raise RuntimeError(f"mysqldump failed: {res.stderr}")
@@ -387,14 +418,7 @@ def build_question_content(idx, q, b64_map):
     return content_str
 
 def import_to_db(b64_map, update_existing=False):
-    cfg = load_db_cfg()
-    conn = pymysql.connect(
-        host="127.0.0.1", port=3308,
-        user=cfg["spring.datasource.username"],
-        password=cfg["spring.datasource.password"],
-        database="xzs", charset="utf8mb4", autocommit=False,
-        cursorclass=pymysql.cursors.DictCursor,
-    )
+    conn = get_conn()
     paper_name = "化学选择题 · 随机试练卷 01（20题样卷）"
     try:
         with conn.cursor() as cur:
@@ -480,7 +504,47 @@ def import_to_db(b64_map, update_existing=False):
     finally:
         conn.close()
 
-if __name__ == "__main__":
+def configure_runtime(args):
+    global BASE_DIR, Q_IMG_DIR, CROP_DIR, BACKUP_DIR, PROPS_PATH, MYSQLDUMP, MYSQL_INI
+    global DB_HOST, DB_PORT, DB_USER, DB_PASSWORD
+    if args.base_dir:
+        BASE_DIR = os.path.abspath(args.base_dir)
+        Q_IMG_DIR = os.path.join(BASE_DIR, "scratch", "chem_choice_q")
+        CROP_DIR = os.path.join(BASE_DIR, "scratch", "chem_pilot_crops")
+        BACKUP_DIR = os.path.join(BASE_DIR, "backups")
+        PROPS_PATH = os.path.join(BASE_DIR, "xzs-local", "application-local.properties")
+        MYSQLDUMP = os.path.join(BASE_DIR, "xzs-local", "mysql-8.4.13-winx64", "bin", "mysqldump.exe")
+        MYSQL_INI = os.path.join(BASE_DIR, "xzs-local", "mysql-root.ini")
+    if args.crop_dir:
+        CROP_DIR = os.path.abspath(args.crop_dir)
+    if args.backup_dir:
+        BACKUP_DIR = os.path.abspath(args.backup_dir)
+    if args.ini:
+        MYSQL_INI = os.path.abspath(args.ini)
+    if args.mysqldump:
+        MYSQLDUMP = os.path.abspath(args.mysqldump)
+    DB_HOST = args.host
+    DB_PORT = args.port
+    DB_USER = args.user
+    DB_PASSWORD = args.password
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--crop-only", action="store_true", help="Only crop images/contact sheet; skip DB")
+    parser.add_argument("--update-existing", action="store_true", help="Update an existing pilot paper in place")
+    parser.add_argument("--no-sheet", action="store_true", help="Skip contact sheet generation")
+    parser.add_argument("--no-backup", action="store_true", help="Skip mysqldump backup before importing")
+    parser.add_argument("--base-dir", default=None, help="Repo root holding scratch/ and xzs-local/ (default: derived from script path)")
+    parser.add_argument("--crop-dir", default=None, help="Directory for cropped pilot images")
+    parser.add_argument("--host", default="127.0.0.1", help="MySQL host (default: 127.0.0.1)")
+    parser.add_argument("--port", type=int, default=3308, help="MySQL port (default: 3308)")
+    parser.add_argument("--user", default=None, help="MySQL user (default: from application-local.properties)")
+    parser.add_argument("--password", default=None, help="MySQL password (default: from application-local.properties)")
+    parser.add_argument("--ini", default=None, help="MySQL client defaults-extra-file for backups")
+    parser.add_argument("--mysqldump", default=None, help="Path to mysqldump.exe")
+    parser.add_argument("--backup-dir", default=None, help="Directory for pre-import backups")
+    args = parser.parse_args()
+    configure_runtime(args)
     assert len(QUESTIONS) == 20, f"Expected 20 questions, got {len(QUESTIONS)}"
     b64_map = {}
     crops_for_sheet = []
@@ -488,9 +552,17 @@ if __name__ == "__main__":
         if "crop" in q:
             b64, im = crop_image_to_b64(idx, q["crop"][0], q["crop"][1])
             b64_map[idx] = b64
-            crops_for_sheet.append((f"Q{idx:02d} ({q['code']})", im))
+            if not args.no_sheet:
+                crops_for_sheet.append((f"Q{idx:02d} ({q['code']})", im))
             print(f"Cropped Q{idx:02d}: {im.size}, b64_len={len(b64)}")
-    make_contact_sheet(crops_for_sheet)
-    if "--crop-only" not in sys.argv:
-        backup_db()
-        import_to_db(b64_map, update_existing="--update-existing" in sys.argv)
+    if not args.no_sheet:
+        make_contact_sheet(crops_for_sheet)
+    else:
+        print("Skipped contact sheet (--no-sheet)")
+    if not args.crop_only:
+        if not args.no_backup:
+            backup_db()
+        import_to_db(b64_map, update_existing=args.update_existing)
+
+if __name__ == "__main__":
+    main()
