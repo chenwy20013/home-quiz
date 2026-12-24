@@ -8,17 +8,20 @@ import re
 import subprocess
 import sys
 from datetime import datetime
+from pathlib import Path
 from PIL import Image, ImageDraw
 import pymysql
 
-BASE_DIR = r"D:\05 Project\home-quiz"
+BASE_DIR = str(Path(__file__).resolve().parents[1])
 SCRATCH_DIR = os.path.join(BASE_DIR, "scratch")
 BACKUP_DIR = os.path.join(BASE_DIR, "backups")
 PROPS_PATH = os.path.join(BASE_DIR, "xzs-local", "application-local.properties")
 MYSQLDUMP = os.path.join(BASE_DIR, "xzs-local", "mysql-8.4.13-winx64", "bin", "mysqldump.exe")
 MYSQL_INI = os.path.join(BASE_DIR, "xzs-local", "mysql-root.ini")
-
-os.makedirs(BACKUP_DIR, exist_ok=True)
+DB_HOST = "127.0.0.1"
+DB_PORT = 3308
+DB_USER = None
+DB_PASSWORD = None
 
 
 def crop_image_to_b64(img_dir, page_name, box, max_kb=40, max_width=820):
@@ -82,21 +85,24 @@ def make_contact_sheet(crops, out_path):
 
 def load_db_cfg():
     cfg = {}
-    with open(PROPS_PATH, encoding="utf-8") as f:
-        for line in f:
-            if "=" in line and not line.strip().startswith("#"):
-                k, v = line.strip().split("=", 1)
-                cfg[k.strip()] = v.strip()
+    if os.path.exists(PROPS_PATH):
+        with open(PROPS_PATH, encoding="utf-8") as f:
+            for line in f:
+                if "=" in line and not line.strip().startswith("#"):
+                    k, v = line.strip().split("=", 1)
+                    cfg[k.strip()] = v.strip()
     return cfg
 
 
 def get_conn():
     cfg = load_db_cfg()
+    user = DB_USER if DB_USER is not None else cfg.get("spring.datasource.username", "root")
+    password = DB_PASSWORD if DB_PASSWORD is not None else cfg.get("spring.datasource.password", "")
     return pymysql.connect(
-        host="127.0.0.1",
-        port=3308,
-        user=cfg["spring.datasource.username"],
-        password=cfg["spring.datasource.password"],
+        host=DB_HOST,
+        port=DB_PORT,
+        user=user,
+        password=password,
         database="xzs",
         charset="utf8mb4",
         autocommit=False,
@@ -105,12 +111,19 @@ def get_conn():
 
 
 def backup_db(tag="chem_batch"):
+    os.makedirs(BACKUP_DIR, exist_ok=True)
     ts = datetime.now().strftime("%Y%m%d_%H%M%S")
     out_sql = os.path.join(BACKUP_DIR, f"xzs_before_{tag}_{ts}.sql")
-    cmd = [
-        MYSQLDUMP,
-        f"--defaults-extra-file={MYSQL_INI}",
-        "--port=3308",
+    cmd = [MYSQLDUMP]
+    if MYSQL_INI and os.path.exists(MYSQL_INI):
+        cmd.append(f"--defaults-extra-file={MYSQL_INI}")
+    if DB_USER is not None:
+        cmd.append(f"--user={DB_USER}")
+    if DB_PASSWORD is not None:
+        cmd.append(f"--password={DB_PASSWORD}")
+    cmd += [
+        f"--host={DB_HOST}",
+        f"--port={DB_PORT}",
         "--default-character-set=utf8mb4",
         "--databases",
         "xzs",
@@ -123,7 +136,7 @@ def backup_db(tag="chem_batch"):
     return out_sql
 
 
-def validate_and_build(questions, default_img_dir):
+def validate_and_build(questions, default_img_dir, collect_crops=True):
     built = []
     crops_for_sheet = []
     seen_codes = set()
@@ -174,14 +187,16 @@ def validate_and_build(questions, default_img_dir):
         for c_idx, (page_name, box) in enumerate(crop_specs, start=1):
             b64, im = crop_image_to_b64(img_dir, page_name, box, max_kb=max_kb)
             b64_list.append(b64)
-            tag = f"#{idx:02d} {page_name}" if len(crop_specs) == 1 else f"#{idx:02d}-{c_idx} {page_name}"
-            crops_for_sheet.append((tag, im))
+            if collect_crops:
+                tag = f"#{idx:02d} {page_name}" if len(crop_specs) == 1 else f"#{idx:02d}-{c_idx} {page_name}"
+                crops_for_sheet.append((tag, im))
 
         analyze_b64_list = []
         for a_idx, (page_name, box) in enumerate(analyze_crop_specs, start=1):
             b64, im = crop_image_to_b64(img_dir, page_name, box, max_kb=max_kb)
             analyze_b64_list.append(b64)
-            crops_for_sheet.append((f"#{idx:02d}A{a_idx} {page_name}", im))
+            if collect_crops:
+                crops_for_sheet.append((f"#{idx:02d}A{a_idx} {page_name}", im))
 
         title_html = f"<div>【{code}】{title}</div>"
         for b64 in b64_list:
@@ -325,6 +340,28 @@ def import_batches(built_items, paper_prefix="化学选择题 · 随机试练卷
         conn.close()
 
 
+def configure_runtime(args):
+    global BASE_DIR, SCRATCH_DIR, BACKUP_DIR, PROPS_PATH, MYSQLDUMP, MYSQL_INI
+    global DB_HOST, DB_PORT, DB_USER, DB_PASSWORD
+    if args.base_dir:
+        BASE_DIR = os.path.abspath(args.base_dir)
+        SCRATCH_DIR = os.path.join(BASE_DIR, "scratch")
+        BACKUP_DIR = os.path.join(BASE_DIR, "backups")
+        PROPS_PATH = os.path.join(BASE_DIR, "xzs-local", "application-local.properties")
+        MYSQLDUMP = os.path.join(BASE_DIR, "xzs-local", "mysql-8.4.13-winx64", "bin", "mysqldump.exe")
+        MYSQL_INI = os.path.join(BASE_DIR, "xzs-local", "mysql-root.ini")
+    if args.backup_dir:
+        BACKUP_DIR = os.path.abspath(args.backup_dir)
+    if args.ini:
+        MYSQL_INI = os.path.abspath(args.ini)
+    if args.mysqldump:
+        MYSQLDUMP = os.path.abspath(args.mysqldump)
+    DB_HOST = args.host
+    DB_PORT = args.port
+    DB_USER = args.user
+    DB_PASSWORD = args.password
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("batch_files", nargs="+", help="JSON files with question lists")
@@ -335,7 +372,18 @@ def main():
     parser.add_argument("--paper-prefix", default="化学选择题 · 随机试练卷", help="Exam paper name prefix")
     parser.add_argument("--backup-tag", default="chem_batch", help="Backup filename tag")
     parser.add_argument("--sheet-out", default=None, help="Path to contact sheet JPEG")
+    parser.add_argument("--no-sheet", action="store_true", help="Skip contact sheet generation")
+    parser.add_argument("--no-backup", action="store_true", help="Skip mysqldump backup before importing")
+    parser.add_argument("--base-dir", default=None, help="Repo root holding scratch/ and xzs-local/ (default: derived from script path)")
+    parser.add_argument("--host", default="127.0.0.1", help="MySQL host (default: 127.0.0.1)")
+    parser.add_argument("--port", type=int, default=3308, help="MySQL port (default: 3308)")
+    parser.add_argument("--user", default=None, help="MySQL user (default: from application-local.properties)")
+    parser.add_argument("--password", default=None, help="MySQL password (default: from application-local.properties)")
+    parser.add_argument("--ini", default=None, help="MySQL client defaults-extra-file for backups")
+    parser.add_argument("--mysqldump", default=None, help="Path to mysqldump.exe")
+    parser.add_argument("--backup-dir", default=None, help="Directory for pre-import backups")
     args = parser.parse_args()
+    configure_runtime(args)
 
     all_questions = []
     for bf in args.batch_files:
@@ -343,18 +391,22 @@ def main():
             data = json.load(f)
             all_questions.extend(data)
 
-    built, crops = validate_and_build(all_questions, args.img_dir)
+    built, crops = validate_and_build(all_questions, args.img_dir, collect_crops=not args.no_sheet)
     max_bytes = max((b[5] for b in built), default=0)
     print(f"Validated {len(built)} questions (max JSON size: {max_bytes} bytes, crops: {len(crops)})")
 
-    sheet_out = args.sheet_out
-    if not sheet_out:
-        stem = os.path.splitext(os.path.basename(args.batch_files[0]))[0]
-        sheet_out = os.path.join(os.path.dirname(os.path.abspath(args.batch_files[0])), f"{stem}_contact_sheet.jpg")
-    make_contact_sheet(crops, sheet_out)
+    if not args.no_sheet:
+        sheet_out = args.sheet_out
+        if not sheet_out:
+            stem = os.path.splitext(os.path.basename(args.batch_files[0]))[0]
+            sheet_out = os.path.join(os.path.dirname(os.path.abspath(args.batch_files[0])), f"{stem}_contact_sheet.jpg")
+        make_contact_sheet(crops, sheet_out)
+    else:
+        print("Skipped contact sheet (--no-sheet)")
 
     if not args.crop_only:
-        backup_db(tag=args.backup_tag)
+        if not args.no_backup:
+            backup_db(tag=args.backup_tag)
         import_batches(
             built,
             paper_prefix=args.paper_prefix,
