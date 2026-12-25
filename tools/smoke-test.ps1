@@ -1,4 +1,4 @@
-﻿# home-quiz v1.0.0 end-to-end smoke test (Windows PowerShell 5.1 compatible)
+﻿# home-quiz v1.0.1 end-to-end smoke test (Windows PowerShell 5.1 compatible)
 # Extracts the release zip (or copies -PackageDir) into a clean ASCII temp directory under
 # C:\Users\Public, starts the packaged launcher on high ports (default 19000/19080, never
 # 3308/8000), validates HTTP/DB/login/idempotency/backup/stop/restart, writes a markdown
@@ -29,6 +29,18 @@ if (-not $CredentialsPath) { $CredentialsPath = Join-Path $repo 'build-artifacts
 Add-Type -AssemblyName System.IO.Compression
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 
+$peImportsHelper = Join-Path $scriptDir 'Pe-Imports.ps1'
+if (-not (Test-Path -LiteralPath $peImportsHelper -PathType Leaf)) {
+    Write-Host ("[smoke] Missing helper script: " + $peImportsHelper)
+    exit 1
+}
+. $peImportsHelper
+
+$script:pkgRoot = ''
+$script:artifactsDir = ''
+$script:psExePath = Join-Path $env:SystemRoot 'System32\WindowsPowerShell\v1.0\powershell.exe'
+if (-not (Test-Path -LiteralPath $script:psExePath -PathType Leaf)) { $script:psExePath = 'powershell.exe' }
+
 $script:results = New-Object System.Collections.Generic.List[object]
 $script:failCount = 0
 $script:passCount = 0
@@ -36,6 +48,44 @@ $script:lastCheckOk = $false
 $script:reportExtra = New-Object System.Collections.Generic.List[string]
 
 function Write-Log([string]$Message) { Write-Host $Message }
+
+function Invoke-ProcessCaptured {
+    param(
+        [string]$FilePath,
+        [string]$Arguments,
+        [string]$WorkingDirectory,
+        [int]$TimeoutMs,
+        [switch]$MinimalPath
+    )
+    $psi = New-Object System.Diagnostics.ProcessStartInfo
+    $psi.FileName = $FilePath
+    $psi.Arguments = $Arguments
+    $psi.WorkingDirectory = $WorkingDirectory
+    $psi.UseShellExecute = $false
+    $psi.CreateNoWindow = $true
+    $psi.RedirectStandardOutput = $true
+    $psi.RedirectStandardError = $true
+    $utf8 = New-Object System.Text.UTF8Encoding($false)
+    $psi.StandardOutputEncoding = $utf8
+    $psi.StandardErrorEncoding = $utf8
+    if ($MinimalPath) { $psi.EnvironmentVariables['PATH'] = 'C:\Windows\System32' }
+    $p = [System.Diagnostics.Process]::Start($psi)
+    $outTask = $p.StandardOutput.ReadToEndAsync()
+    $errTask = $p.StandardError.ReadToEndAsync()
+    if (-not $p.WaitForExit($TimeoutMs)) {
+        try { $p.Kill() } catch {}
+        try { $p.Dispose() } catch {}
+        return [pscustomobject]@{ ExitCode = -999; Out = ''; Err = 'timeout' }
+    }
+    $p.WaitForExit()
+    $out = ''
+    $err = ''
+    try { $out = $outTask.GetAwaiter().GetResult() } catch {}
+    try { $err = $errTask.GetAwaiter().GetResult() } catch {}
+    $code = $p.ExitCode
+    $p.Dispose()
+    return [pscustomobject]@{ ExitCode = $code; Out = $out; Err = $err }
+}
 
 function Check([string]$Name, [bool]$Condition, [string]$Detail) {
     $status = 'FAIL'
@@ -244,61 +294,67 @@ function Get-LanIPv4 {
 $script:pkgRoot = ''
 $script:artifactsDir = ''
 
+function Invoke-ScriptProcess {
+    param(
+        [string]$ScriptPath,
+        [string]$Arguments,
+        [string]$OutFile,
+        [string]$ErrFile,
+        [int]$TimeoutMs
+    )
+    # Use file redirection (not pipes): packaged background daemons may inherit stdout
+    # handles, which would keep redirected pipes open forever after the launcher exits.
+    $argLine = '-NoLogo -NoProfile -ExecutionPolicy Bypass -File "' + $ScriptPath + '"'
+    if ($Arguments) { $argLine = $argLine + ' ' + $Arguments }
+    $savedPath = $env:PATH
+    try {
+        $env:PATH = 'C:\Windows\System32'
+        $p = Start-Process -FilePath $script:psExePath -ArgumentList $argLine -WorkingDirectory $script:pkgRoot -RedirectStandardOutput $OutFile -RedirectStandardError $ErrFile -WindowStyle Hidden -PassThru
+    } finally {
+        $env:PATH = $savedPath
+    }
+    $null = $p.Handle
+    if (-not $p.WaitForExit($TimeoutMs)) {
+        try { Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue } catch {}
+        return [pscustomobject]@{ ExitCode = -999; Out = ''; Err = 'timeout' }
+    }
+    $p.Refresh()
+    $exitCode = $p.ExitCode
+    $out = Read-TextFileRetry $OutFile
+    $err = Read-TextFileRetry $ErrFile
+    return [pscustomobject]@{ ExitCode = $exitCode; Out = $out; Err = $err }
+}
+
 function Invoke-Start([string]$Label) {
     $outFile = Join-Path $script:artifactsDir ($Label + '-start-out.txt')
     $errFile = Join-Path $script:artifactsDir ($Label + '-start-err.txt')
     $startPs1 = Join-Path $script:pkgRoot 'xzs-local\Start-Xzs.ps1'
-    $argLine = '-NoLogo -NoProfile -ExecutionPolicy Bypass -File "' + $startPs1 + '" -NoOpenBrowser -NoPause -SkipFirewall -MysqlStartPort ' + $MySqlPort + ' -WebStartPort ' + $WebPort
-    $p = Start-Process -FilePath 'powershell.exe' -ArgumentList $argLine -WorkingDirectory $script:pkgRoot -RedirectStandardOutput $outFile -RedirectStandardError $errFile -WindowStyle Hidden -PassThru
-    $null = $p.Handle
-    $exited = $p.WaitForExit($StartTimeoutSec * 1000)
-    if (-not $exited) {
-        try { Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue } catch {}
-        throw ("Start-Xzs.ps1 (" + $Label + ") did not finish within " + $StartTimeoutSec + "s")
-    }
-    $p.Refresh()
-    $exitCode = $p.ExitCode
-    $out = Read-TextFileRetry $outFile
-    $err = Read-TextFileRetry $errFile
-    return [pscustomobject]@{ ExitCode = $exitCode; Out = $out; Err = $err; Label = $Label }
+    $argsPart = '-NoOpenBrowser -NoPause -SkipFirewall -MysqlStartPort ' + $MySqlPort + ' -WebStartPort ' + $WebPort
+    $r = Invoke-ScriptProcess -ScriptPath $startPs1 -Arguments $argsPart -OutFile $outFile -ErrFile $errFile -TimeoutMs ($StartTimeoutSec * 1000)
+    if ($r.ExitCode -eq -999) { throw ("Start-Xzs.ps1 (" + $Label + ") did not finish within " + $StartTimeoutSec + "s") }
+    return [pscustomobject]@{ ExitCode = $r.ExitCode; Out = $r.Out; Err = $r.Err; Label = $Label }
 }
 
 function Invoke-Stop([string]$Label) {
     $outFile = Join-Path $script:artifactsDir ($Label + '-stop-out.txt')
     $errFile = Join-Path $script:artifactsDir ($Label + '-stop-err.txt')
     $stopPs1 = Join-Path $script:pkgRoot 'xzs-local\Stop-Xzs.ps1'
-    $argLine = '-NoLogo -NoProfile -ExecutionPolicy Bypass -File "' + $stopPs1 + '"'
-    $p = Start-Process -FilePath 'powershell.exe' -ArgumentList $argLine -WorkingDirectory $script:pkgRoot -RedirectStandardOutput $outFile -RedirectStandardError $errFile -WindowStyle Hidden -PassThru
-    $null = $p.Handle
-    $exited = $p.WaitForExit(60000)
-    if (-not $exited) {
-        try { Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue } catch {}
+    $r = Invoke-ScriptProcess -ScriptPath $stopPs1 -Arguments '' -OutFile $outFile -ErrFile $errFile -TimeoutMs 60000
+    if ($r.ExitCode -eq -999) {
         return [pscustomobject]@{ ExitCode = -999; Out = ''; Err = 'Stop-Xzs.ps1 timeout'; Label = $Label }
     }
-    $p.Refresh()
-    $stopExit = $p.ExitCode
-    $out = Read-TextFileRetry $outFile
-    $err = Read-TextFileRetry $errFile
-    return [pscustomobject]@{ ExitCode = $stopExit; Out = $out; Err = $err; Label = $Label }
+    return [pscustomobject]@{ ExitCode = $r.ExitCode; Out = $r.Out; Err = $r.Err; Label = $Label }
 }
 
 function Invoke-Backup([string]$BackupDir) {
     $outFile = Join-Path $script:artifactsDir 'backup-out.txt'
     $errFile = Join-Path $script:artifactsDir 'backup-err.txt'
     $backupPs1 = Join-Path $script:pkgRoot 'xzs-local\Backup-Xzs.ps1'
-    $argLine = '-NoLogo -NoProfile -ExecutionPolicy Bypass -File "' + $backupPs1 + '" -BackupDir "' + $BackupDir + '"'
-    $p = Start-Process -FilePath 'powershell.exe' -ArgumentList $argLine -WorkingDirectory $script:pkgRoot -RedirectStandardOutput $outFile -RedirectStandardError $errFile -WindowStyle Hidden -PassThru
-    $null = $p.Handle
-    $exited = $p.WaitForExit(120000)
-    if (-not $exited) {
-        try { Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue } catch {}
+    $r = Invoke-ScriptProcess -ScriptPath $backupPs1 -Arguments ('-BackupDir "' + $BackupDir + '"') -OutFile $outFile -ErrFile $errFile -TimeoutMs 120000
+    if ($r.ExitCode -eq -999) {
         return [pscustomobject]@{ ExitCode = -999; Out = ''; Err = 'Backup-Xzs.ps1 timeout' }
     }
-    $p.Refresh()
-    $backupExit = $p.ExitCode
-    $out = Read-TextFileRetry $outFile
-    $err = Read-TextFileRetry $errFile
-    return [pscustomobject]@{ ExitCode = $backupExit; Out = $out; Err = $err }
+    return [pscustomobject]@{ ExitCode = $r.ExitCode; Out = $r.Out; Err = $r.Err }
 }
 
 function Invoke-Sql([string]$Sql, [string]$Tag, [string]$PkgRoot, [string]$IniPath, [int]$MysqlPort) {
@@ -423,7 +479,7 @@ try {
         $PackageDir = [IO.Path]::GetFullPath($PackageDir)
         if (-not (Test-Path -LiteralPath $PackageDir -PathType Container)) { throw ('Missing PackageDir: ' + $PackageDir) }
         $sourceInfo = 'PackageDir=' + $PackageDir
-        $copyDest = Join-Path $WorkRoot 'home-quiz-1.0.0'
+        $copyDest = Join-Path $WorkRoot 'home-quiz-1.0.1'
         Copy-Item -LiteralPath $PackageDir -Destination $copyDest -Recurse -Force
         $script:pkgRoot = [IO.Path]::GetFullPath($copyDest)
     }
@@ -452,6 +508,139 @@ try {
     $preData = Join-Path $pkgRoot 'xzs-local\mysql-data'
     Check 'fresh_package_no_runtime_files' (-not (Test-Path -LiteralPath $preProps) -and -not (Test-Path -LiteralPath $preIni) -and -not (Test-Path -LiteralPath $preData)) 'no application-local.properties / mysql-root.ini / mysql-data before first start'
     Check 'ports_free_before_start' ((@(Get-Listeners $WebPort).Count -eq 0) -and (@(Get-Listeners $MySqlPort).Count -eq 0)) ('web=' + $WebPort + ' mysql=' + $MySqlPort + ' both free')
+
+    # -----------------------------------------------------------------------
+    # 1b. v1.0.1 clean-Windows runtime DLL and firewall ordering checks
+    # -----------------------------------------------------------------------
+    Write-Log '[smoke] v1.0.1 runtime DLL and firewall fix checks...'
+    $packageMysqlBin = Join-Path $pkgRoot 'xzs-local\mysql-8.4.13-winx64\bin'
+    $packageJreBin = Join-Path $pkgRoot 'xzs-local\jre\bin'
+    $mysqlPeExes = @('mysqld.exe', 'mysql.exe', 'mysqladmin.exe', 'mysqldump.exe')
+    $osSystemDlls = @('kernel32.dll', 'user32.dll', 'shell32.dll', 'advapi32.dll', 'secur32.dll', 'dbghelp.dll', 'rpcrt4.dll', 'ws2_32.dll', 'dnsapi.dll')
+    $osSet = @{}
+    foreach ($s in $osSystemDlls) { $osSet[$s] = $true }
+    $peImports = @{}
+    $peParseErrors = @()
+    foreach ($exe in $mysqlPeExes) {
+        $exePath = Join-Path $packageMysqlBin $exe
+        try {
+            $imports = @(Get-PeImportedDlls -Path $exePath)
+            if ($imports.Count -eq 0) { $peParseErrors += ($exe + ':empty') } else { $peImports[$exe] = $imports }
+        } catch {
+            $peParseErrors += ($exe + ':' + $_.Exception.Message)
+        }
+    }
+    Check 'mysql_binaries_pe_import_tables_parsed' ($peParseErrors.Count -eq 0 -and $peImports.Count -eq 4) ('binaries=4 parsed=' + $peImports.Count + ' errors=' + $peParseErrors.Count)
+
+    $runtimeDlls = @()
+    $bundledDlls = @()
+    $unresolvedImports = @()
+    foreach ($exe in $mysqlPeExes) {
+        if (-not $peImports.ContainsKey($exe)) { continue }
+        foreach ($dll in @($peImports[$exe])) {
+            $k = $dll.ToLowerInvariant()
+            if ($osSet.ContainsKey($k)) { continue }
+            $inMysql = Join-Path $packageMysqlBin $k
+            if (-not (Test-Path -LiteralPath $inMysql -PathType Leaf)) {
+                $unresolvedImports += ($exe + ' -> ' + $dll)
+                continue
+            }
+            $inJre = Join-Path $packageJreBin $k
+            if (Test-Path -LiteralPath $inJre -PathType Leaf) {
+                if ($runtimeDlls -notcontains $k) { $runtimeDlls += $k }
+            } else {
+                if ($bundledDlls -notcontains $k) { $bundledDlls += $k }
+            }
+        }
+    }
+    $runtimeDlls = @($runtimeDlls | Sort-Object)
+    $bundledDlls = @($bundledDlls | Sort-Object)
+    Check 'mysql_pe_non_system_imports_resolved' ($unresolvedImports.Count -eq 0 -and $bundledDlls.Count -ge 4 -and $runtimeDlls.Count -ge 16) ('unresolved=' + $unresolvedImports.Count + ', bundledInMysqlBin=' + $bundledDlls.Count + ' [' + ($bundledDlls -join ', ') + '], runtimeFromJre=' + $runtimeDlls.Count)
+
+    $runtimeHashMismatch = @()
+    foreach ($dll in $runtimeDlls) {
+        if ((Get-Sha256 (Join-Path $packageMysqlBin $dll)) -ne (Get-Sha256 (Join-Path $packageJreBin $dll))) { $runtimeHashMismatch += $dll }
+    }
+    $missingCore = @()
+    foreach ($dll in @('msvcp140.dll', 'vcruntime140.dll', 'vcruntime140_1.dll')) {
+        if (-not (Test-Path -LiteralPath (Join-Path $packageMysqlBin $dll) -PathType Leaf)) { $missingCore += $dll }
+        elseif (-not (Test-Path -LiteralPath (Join-Path $packageJreBin $dll) -PathType Leaf)) { $missingCore += ($dll + '(jreMissing)') }
+    }
+    $apiSetRuntime = @($runtimeDlls | Where-Object { $_ -like 'api-ms-win-crt-*' })
+    Check 'mysql_vc_runtime_dlls_complete_and_match_jre' ($runtimeHashMismatch.Count -eq 0 -and $missingCore.Count -eq 0 -and $apiSetRuntime.Count -ge 13) ('runtimeDlls=' + $runtimeDlls.Count + ' corePresent=' + ($missingCore.Count -eq 0) + ' api-ms-win-crt=' + $apiSetRuntime.Count + ' hashMismatch=' + $runtimeHashMismatch.Count + ' [' + ($runtimeDlls -join ', ') + ']')
+    $ucrtBin = Join-Path $packageMysqlBin 'ucrtbase.dll'
+    $ucrtJre = Join-Path $packageJreBin 'ucrtbase.dll'
+    $ucrtOk = (Test-Path -LiteralPath $ucrtBin -PathType Leaf) -and (Test-Path -LiteralPath $ucrtJre -PathType Leaf) -and ((Get-Sha256 $ucrtBin) -eq (Get-Sha256 $ucrtJre))
+    Check 'mysql_ucrtbase_dll_present_and_matches_jre' $ucrtOk 'ucrtbase.dll present in mysql\bin and hash equals jre\bin copy'
+
+    $versionResults = @()
+    $versionFailures = @()
+    foreach ($exe in $mysqlPeExes) {
+        $r = Invoke-ProcessCaptured -FilePath (Join-Path $packageMysqlBin $exe) -Arguments '--version' -WorkingDirectory $packageMysqlBin -TimeoutMs 30000 -MinimalPath
+        $firstLine = ''
+        if ($r.Out) {
+            $firstLine = [string](@($r.Out -split "`r?`n") | Where-Object { $_.Trim().Length -gt 0 } | Select-Object -First 1)
+            $firstLine = $firstLine.Trim()
+        }
+        $versionResults += ($exe + ':exit=' + $r.ExitCode + ' [' + $firstLine + ']')
+        if ($r.ExitCode -ne 0) {
+            $versionFailures += ($exe + ':exit=' + $r.ExitCode + $(if ($r.Err) { ' err=' + $r.Err.Trim() } else { '' }))
+        }
+    }
+    Check 'mysql_binaries_minimal_path_version_exit0' ($versionFailures.Count -eq 0) ('PATH=C:\Windows\System32 only; ' + ($versionResults -join ' | '))
+
+    $startScriptPath = Join-Path $pkgRoot 'xzs-local\Start-Xzs.ps1'
+    $stopScriptPath = Join-Path $pkgRoot 'xzs-local\Stop-Xzs.ps1'
+    $backupScriptPath = Join-Path $pkgRoot 'xzs-local\Backup-Xzs.ps1'
+    $ensureScriptPath = Join-Path $pkgRoot 'xzs-local\Ensure-Network.ps1'
+    $startScriptText = [IO.File]::ReadAllText($startScriptPath, [Text.Encoding]::UTF8)
+    $stopScriptText = [IO.File]::ReadAllText($stopScriptPath, [Text.Encoding]::UTF8)
+    $backupScriptText = [IO.File]::ReadAllText($backupScriptPath, [Text.Encoding]::UTF8)
+    $ensureScriptText = [IO.File]::ReadAllText($ensureScriptPath, [Text.Encoding]::UTF8)
+
+    $anyBindHit = [regex]::IsMatch($startScriptText, 'IPAddress\]::Any|IPAddress::Any')
+    $findFreePortAddressHit = [regex]::IsMatch($startScriptText, 'Find-FreePort[^\r\n]*-Address')
+    $loopbackBindPresent = $startScriptText.Contains('[System.Net.IPAddress]::Loopback, $Port')
+    Check 'start_script_port_probe_no_any_bind' ((-not $anyBindHit) -and (-not $findFreePortAddressHit) -and $loopbackBindPresent) ('IPAddress.Any=' + $anyBindHit + ', Find-FreePort-Address=' + $findFreePortAddressHit + ', loopbackListener=' + $loopbackBindPresent)
+
+    $startLines = @([IO.File]::ReadAllLines($startScriptPath, [Text.Encoding]::UTF8))
+    $fwLineNums = @()
+    $webStartLineNums = @()
+    for ($i = 0; $i -lt $startLines.Count; $i++) {
+        if ($startLines[$i] -match 'Invoke-FirewallEnsure -Port \$webPort -JavaPath \$java') { $fwLineNums += ($i + 1) }
+        if ($startLines[$i] -match 'Start-WebProcess -Settings') { $webStartLineNums += ($i + 1) }
+    }
+    $orderOk = ($fwLineNums.Count -eq 2 -and $webStartLineNums.Count -eq 2 -and $fwLineNums[0] -lt $webStartLineNums[0] -and $fwLineNums[1] -lt $webStartLineNums[1] -and $fwLineNums[1] -gt $webStartLineNums[0])
+    Check 'start_script_firewall_before_start_web_process' $orderOk ('firewallCalls=' + ($fwLineNums -join ',') + ' webStartCalls=' + ($webStartLineNums -join ',') + ' orderOK=' + $orderOk)
+
+    $hintPresent = ($startScriptText.Contains('-1073741515') -and $startScriptText.Contains('0xC0000135') -and $startScriptText.Contains('缺少 VC++ 运行库 DLL') -and $startScriptText.Contains('mysql-8.4.13-winx64\bin') -and $startScriptText.Contains('jre\bin'))
+    Check 'start_script_missing_vc_runtime_error_hint' $hintPresent 'handles exit -1073741515 / 0xC0000135 with clear Chinese VC++ runtime guidance'
+
+    $pathPrependOk = $true
+    foreach ($t in @($startScriptText, $stopScriptText, $backupScriptText)) {
+        if (-not ($t.Contains('function Add-JreBinToPath') -and $t.Contains('Add-JreBinToPath') -and $t.Contains('$env:PATH = $normalized'))) { $pathPrependOk = $false }
+    }
+    Check 'launcher_scripts_prepend_jre_bin_to_path' $pathPrependOk 'Start-Xzs.ps1, Stop-Xzs.ps1, Backup-Xzs.ps1 define/call Add-JreBinToPath (dedupe + prefix)'
+
+    $ensJavaParam = $ensureScriptText.Contains('[string]$JavaPath')
+    $ensProgram = $ensureScriptText.Contains('-Program $javaFull')
+    $ensAppFilter = $ensureScriptText.Contains('Get-NetFirewallApplicationFilter')
+    $idxSet = $ensureScriptText.IndexOf('Set-NetConnectionProfile')
+    $idxRemove = $ensureScriptText.IndexOf('Remove-NetFirewallRule')
+    $idxNew = $ensureScriptText.IndexOf('New-NetFirewallRule')
+    $ensOrderOk = ($idxSet -ge 0 -and $idxRemove -ge 0 -and $idxNew -ge 0 -and $idxSet -lt $idxRemove -and $idxRemove -lt $idxNew)
+    Check 'ensure_network_public_first_program_rule' ($ensJavaParam -and $ensProgram -and $ensAppFilter -and $ensOrderOk) ('JavaPath=' + $ensJavaParam + ' Program=' + $ensProgram + ' AppFilterVerify=' + $ensAppFilter + ' order(Public->RemoveOld->AddNew)=' + $ensOrderOk)
+
+    $ps1Files = @(Get-ChildItem -LiteralPath (Join-Path $pkgRoot 'xzs-local') -Filter '*.ps1' -File)
+    $parseIssues = @()
+    foreach ($pf in $ps1Files) {
+        $tokens = $null
+        $errs = $null
+        [void][System.Management.Automation.Language.Parser]::ParseFile($pf.FullName, [ref]$tokens, [ref]$errs)
+        if ($errs -and $errs.Count -gt 0) { $parseIssues += ($pf.Name + ':' + $errs.Count) }
+    }
+    $isPs51 = ($PSVersionTable.PSVersion.Major -eq 5 -and $PSVersionTable.PSVersion.Minor -eq 1)
+    Check 'package_ps1_parse_windows_powershell_51' ($ps1Files.Count -ge 4 -and $parseIssues.Count -eq 0 -and $isPs51) ('runnerPS=' + $PSVersionTable.PSVersion.ToString() + ' (PS5.1=' + $isPs51 + '), files=' + $ps1Files.Count + ', parseIssues=' + $parseIssues.Count)
 
     # -----------------------------------------------------------------------
     # 2. First start (seed init)
@@ -771,7 +960,7 @@ SELECT 'PAPER_TYPE1', COUNT(*) FROM t_exam_paper WHERE paper_type=1 AND deleted=
 
     $script:reportExtra.Insert(0, '- Package: ' + $sourceInfo)
     $script:reportExtra.Insert(1, '- Ports: web=' + $actualWebPort + ', mysql=' + $actualMysqlPort + ' (master 3308/8000 untouched)')
-    $script:reportExtra.Insert(2, '- Launcher process: Windows PowerShell 5.1 (powershell.exe), packaged JRE/MySQL only')
+    $script:reportExtra.Insert(2, '- Launcher scripts run via Windows PowerShell 5.1 (powershell.exe) with child PATH restricted to C:\Windows\System32; packaged JRE/MySQL only')
 }
 catch {
     $exitCode = 1
@@ -785,7 +974,7 @@ finally {
         if ($script:pkgRoot -and (Test-Path -LiteralPath (Join-Path $script:pkgRoot 'xzs-local\Stop-Xzs.ps1') -PathType Leaf)) {
             $stopPs1 = Join-Path $script:pkgRoot 'xzs-local\Stop-Xzs.ps1'
             $argLine = '-NoLogo -NoProfile -ExecutionPolicy Bypass -File "' + $stopPs1 + '"'
-            $p = Start-Process -FilePath 'powershell.exe' -ArgumentList $argLine -WorkingDirectory $script:pkgRoot -WindowStyle Hidden -PassThru
+            $p = Start-Process -FilePath $script:psExePath -ArgumentList $argLine -WorkingDirectory $script:pkgRoot -WindowStyle Hidden -PassThru
             $null = $p.Handle
             if (-not $p.WaitForExit(45000)) { try { Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue } catch {} }
             Start-Sleep -Milliseconds 500
@@ -813,7 +1002,7 @@ try {
     $resultText = 'FAIL'
     if ($exitCode -eq 0 -and $script:failCount -eq 0) { $resultText = 'PASS' }
     $lines = New-Object System.Collections.Generic.List[string]
-    $lines.Add('# home-quiz v1.0.0 smoke test report') | Out-Null
+    $lines.Add('# home-quiz v1.0.1 smoke test report') | Out-Null
     $lines.Add('') | Out-Null
     $lines.Add('- Result: **' + $resultText + '** (' + $script:passCount + ' passed, ' + $script:failCount + ' failed, ' + $script:results.Count + ' total checks)') | Out-Null
     $lines.Add('- Executed: ' + (Get-Date -Format 'yyyy-MM-dd HH:mm:ss zzz')) | Out-Null
@@ -840,6 +1029,7 @@ try {
     $lines.Add('') | Out-Null
     $lines.Add('- Master runtime (main worktree xzs-local/mysql-data, its config files) and ports 3308/8000 were never used or modified.') | Out-Null
     $lines.Add('- Firewall/UAC path was intentionally skipped via `-SkipFirewall`; real firewall rule creation and Public->Private profile switch remain manual acceptance items.') | Out-Null
+    $lines.Add('- v1.0.1 coverage: PE import tables of the 4 MySQL binaries parsed, app-local VC++ runtime DLLs from bundled JRE verified (presence + SHA256 match), `--version` of all 4 MySQL binaries run with child PATH=C:\Windows\System32 only, packaged Start/Stop/Backup scripts also run with child PATH=C:\Windows\System32 only, firewall-before-Web ordering and loopback-only port probing statically asserted, all packaged .ps1 parsed under Windows PowerShell 5.1.') | Out-Null
     $lines.Add('- Real Pad/browser UI interaction and real mouse double-click are manual acceptance items; this script validates HTTP/API/SQL end-to-end.') | Out-Null
     $lines.Add('') | Out-Null
     [IO.File]::WriteAllText($ReportPath, (($lines -join "`r`n") + "`r`n"), (New-Object System.Text.UTF8Encoding($false)))

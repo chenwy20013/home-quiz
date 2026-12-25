@@ -22,6 +22,17 @@
 
 全部题目归属高三（`grade_level = 12`），题号、答案、解析与配图均已校验。
 
+## v1.0.1 离线一键发布包（当前修复版）
+
+针对干净 Windows 11 虚拟机验收发现的问题，v1.0.1 在 `4f3fffc`（v1.0.0）基础上修复并重新打包，发布分支 `chenwy2013/release-v1.0.1`（tag `v1.0.1`）：
+
+- 发布包位置：`D:\05 Project\home-quiz\release\home-quiz-1.0.1-win-x64.zip`（本机构建产物，不纳入 Git；大小 **259,134,835 字节 / 247.13 MB**，SHA256 `7c8df15770a74bf1e2374e5c96c1acd638a3e9b4380534a244dd98c5af519190`，**638 个文件**；上一版 v1.0.0 zip 保持不变）。
+- P0 修复（干净 Win11 缺少 VC++ 运行库导致 MySQL 退出码 `-1073741515` / `0xC0000135`）：构建脚本用 `tools/Pe-Imports.ps1` 解析 `mysqld.exe` / `mysql.exe` / `mysqladmin.exe` / `mysqldump.exe` 全部 PE 导入表，从包内 `jre\bin` 复制 17 个 app-local 运行库 DLL（`msvcp140.dll`、`vcruntime140.dll`、`vcruntime140_1.dll`、`ucrtbase.dll` 及 13 个 `api-ms-win-crt-*`）到 `mysql-8.4.13-winx64\bin\` 并校验 SHA256；`Start-Xzs.ps1` / `Stop-Xzs.ps1` / `Backup-Xzs.ps1` 启动时前置去重写入 `jre\bin` 到 PATH；`Start-Xzs.ps1` 对 `-1073741515` / `0xC0000135` 输出清晰中文提示。
+- P1 修复（防火墙多余弹窗）：端口探测仅用 `Get-ListenerAny` + `TcpListener(Loopback, Port)`，不再绑定 `0.0.0.0`；防火墙配置提前到 `Start-WebProcess` 之前执行，`Ensure-Network.ps1` 先切换 Public→Private、再清理旧规则并创建绑定当前包内 `java.exe` 的专用网络规则（`-Program $javaFull`），`Test-FirewallReady` 同步校验 `Program` 路径，失败/取消 UAC 仍优雅降级继续本机启动。
+- 版本与文档：`tools/build-release.ps1` 默认 `1.0.1`，包内 `VERSION` / `使用说明.txt` / `licenses\xzs-SOURCE-OFFER.txt` 同步更新；详细修复说明、实测结果与干净机人工复测项见 `docs/RELEASE-v1.0.1.md`。
+- 构建/冒烟命令：`tools/build-release.ps1 -Version 1.0.1 -OutDir "<repo>\release" -AssetsRoot "<assets-repo>"`；`tools/smoke-test.ps1 -ZipPath "<repo>\release\home-quiz-1.0.1-win-x64.zip" -CredentialsPath "<repo>\build-artifacts\seed\seed-credentials.json" -ReportPath "<repo>\release\smoke-report.md" -UseExpandArchive`（Windows PowerShell 5.1，86 项断言全部 PASS；报告见 `release\build-report.md`、`release\smoke-report.md`，不纳入 Git）。
+- 种子库、题量（2,396 题 / 121 卷 / 2 账号）与日常使用流程同 v1.0.0；见下方 v1.0.0 章节与包内 `使用说明.txt`。
+
 ## v1.0.0 离线一键发布包
 
 v1.0.0 发布分支为 `chenwy2013/release-v1.0.0`（tag `v1.0.0`），面向非技术家庭用户提供解压即用的离线安装包。

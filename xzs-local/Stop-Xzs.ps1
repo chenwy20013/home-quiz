@@ -12,6 +12,26 @@ $scriptDir = $PSScriptRoot
 if (-not $scriptDir) { $scriptDir = Split-Path -Parent $MyInvocation.MyCommand.Definition }
 $root = [IO.Path]::GetFullPath($scriptDir)
 $repo = [IO.Path]::GetFullPath((Join-Path $root '..'))
+$jreBinDir = Join-Path $root 'jre\bin'
+
+function Add-JreBinToPath {
+    if (-not (Test-Path -LiteralPath $jreBinDir -PathType Container)) { return }
+    $normalized = [IO.Path]::GetFullPath($jreBinDir).TrimEnd('\')
+    $current = [string]$env:PATH
+    $kept = New-Object System.Collections.Generic.List[string]
+    if ($current) {
+        foreach ($part in ($current -split ';')) {
+            $t = $part.Trim()
+            if (-not $t) { continue }
+            $u = $t.Trim('"').TrimEnd('\')
+            if ($u.Equals($normalized, [StringComparison]::OrdinalIgnoreCase)) { continue }
+            $kept.Add($part) | Out-Null
+        }
+    }
+    if ($kept.Count -gt 0) { $env:PATH = $normalized + ';' + ($kept -join ';') }
+    else { $env:PATH = $normalized }
+}
+Add-JreBinToPath
 
 $mysqlHome = Join-Path $root 'mysql-8.4.13-winx64'
 $mysqlAdmin = Join-Path $mysqlHome 'bin\mysqladmin.exe'

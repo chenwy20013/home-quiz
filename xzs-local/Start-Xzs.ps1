@@ -48,12 +48,41 @@ $logsDir = Join-Path $root 'logs'
 $configFile = Join-Path $root 'application-local.properties'
 $iniFile = Join-Path $root 'mysql-root.ini'
 $jreJava = Join-Path $root 'jre\bin\java.exe'
+$jreBinDir = Join-Path $root 'jre\bin'
 
 # ---------------------------------------------------------------------------
 # 通用辅助函数
 # ---------------------------------------------------------------------------
 function Write-Info([string]$Message) {
     Write-Host ("[home-quiz] " + $Message)
+}
+
+# 纵深防御：把包内 jre\bin 前置到当前进程 PATH（去重），
+# 后端数据库工具在缺少系统 VC++ 运行库时也能借助包内运行库启动。
+function Add-JreBinToPath {
+    if (-not (Test-Path -LiteralPath $jreBinDir -PathType Container)) { return }
+    $normalized = [IO.Path]::GetFullPath($jreBinDir).TrimEnd('\')
+    $current = [string]$env:PATH
+    $kept = New-Object System.Collections.Generic.List[string]
+    if ($current) {
+        foreach ($part in ($current -split ';')) {
+            $t = $part.Trim()
+            if (-not $t) { continue }
+            $u = $t.Trim('"').TrimEnd('\')
+            if ($u.Equals($normalized, [StringComparison]::OrdinalIgnoreCase)) { continue }
+            $kept.Add($part) | Out-Null
+        }
+    }
+    if ($kept.Count -gt 0) { $env:PATH = $normalized + ';' + ($kept -join ';') }
+    else { $env:PATH = $normalized }
+}
+Add-JreBinToPath
+
+function Get-MySqlExitHint([int]$ExitCode) {
+    if ($ExitCode -eq -1073741515 -or $ExitCode -eq 3221225781) {
+        return ("缺少 VC++ 运行库 DLL（退出码 " + $ExitCode + " / 0xC0000135）。请确认发布包已完整解压，且 xzs-local\mysql-8.4.13-winx64\bin 与 xzs-local\jre\bin 中的运行库文件完整。")
+    }
+    return ''
 }
 
 function Write-TextFileNoBom([string]$Path, [string]$Text) {
@@ -82,11 +111,12 @@ function Get-ListenerAny([int]$Port) {
     return $null
 }
 
-function Test-PortFree([int]$Port, [System.Net.IPAddress]$Address) {
+function Test-PortFree([int]$Port) {
     if (Get-ListenerAny $Port) { return $false }
     $listener = $null
     try {
-        $listener = New-Object -TypeName System.Net.Sockets.TcpListener -ArgumentList @($Address, $Port)
+        # 只用本地回环做可绑定校验，禁止绑定 0.0.0.0，避免 powershell.exe 触发 Windows 防火墙拦截弹窗。
+        $listener = New-Object -TypeName System.Net.Sockets.TcpListener -ArgumentList @([System.Net.IPAddress]::Loopback, $Port)
         $listener.Start()
         return $true
     } catch {
@@ -96,12 +126,12 @@ function Test-PortFree([int]$Port, [System.Net.IPAddress]$Address) {
     }
 }
 
-function Find-FreePort([int]$StartPort, [System.Net.IPAddress]$Address, [int[]]$Exclude = @(), [int]$MaxTries = 60) {
+function Find-FreePort([int]$StartPort, [int[]]$Exclude = @(), [int]$MaxTries = 60) {
     for ($i = 0; $i -lt $MaxTries; $i++) {
         $p = $StartPort + $i
         if ($p -gt 65535) { break }
         if ($Exclude -contains $p) { continue }
-        if (Test-PortFree -Port $p -Address $Address) { return $p }
+        if (Test-PortFree -Port $p) { return $p }
     }
     return 0
 }
@@ -258,12 +288,12 @@ function Wait-MySqlListener([int]$Port, $Process, [int]$TimeoutSec = 60) {
             $cl = Get-ProcessCommandLine $ownerPid
             if ((Test-CommandLineHasPath $cl $dataDir) -or (Test-CommandLineHasPath $cl $mysqlServer)) { return }
             if ($Process -and $Process.HasExited) {
-                throw ("MySQL 启动失败（退出码 " + $Process.ExitCode + "）。" + (Get-LogHint $errLog))
+                throw ("MySQL 启动失败（退出码 " + $Process.ExitCode + "）。" + (Get-MySqlExitHint ([int]$Process.ExitCode)) + (Get-LogHint $errLog))
             }
             throw ("MySQL 端口 " + $Port + " 已被其他程序占用（PID " + $ownerPid + "）。请关闭占用该端口的程序后重试。")
         }
         if ($Process -and $Process.HasExited) {
-            throw ("MySQL 启动失败（退出码 " + $Process.ExitCode + "）。" + (Get-LogHint $errLog))
+            throw ("MySQL 启动失败（退出码 " + $Process.ExitCode + "）。" + (Get-MySqlExitHint ([int]$Process.ExitCode)) + (Get-LogHint $errLog))
         }
         Start-Sleep -Milliseconds 500
     }
@@ -361,7 +391,13 @@ function Get-LanIPv4 {
     return $list
 }
 
-function Test-FirewallReady([int]$Port) {
+function Test-FirewallReady([int]$Port, [string]$JavaPath = '') {
+    $javaFull = ''
+    if ($JavaPath) {
+        try {
+            if (Test-Path -LiteralPath $JavaPath -PathType Leaf) { $javaFull = [IO.Path]::GetFullPath($JavaPath) }
+        } catch {}
+    }
     try {
         $rules = @(Get-NetFirewallRule -DisplayName ("home-quiz Web " + $Port) -ErrorAction SilentlyContinue)
         foreach ($r in $rules) {
@@ -378,7 +414,16 @@ function Test-FirewallReady([int]$Port) {
             if (-not $pf) { continue }
             if ([string]$pf.Protocol -ne 'TCP') { continue }
             $ports = @($pf.LocalPort | ForEach-Object { [string]$_ })
-            if ($ports -contains [string]$Port) { return $true }
+            if ($ports -notcontains [string]$Port) { continue }
+            if ($javaFull) {
+                $af = $r | Get-NetFirewallApplicationFilter -ErrorAction SilentlyContinue
+                if (-not $af) { continue }
+                $prog = [string]$af.Program
+                if ([string]::IsNullOrEmpty($prog)) { continue }
+                try { $progNorm = [IO.Path]::GetFullPath($prog) } catch { $progNorm = $prog }
+                if (-not $progNorm.Equals($javaFull, [StringComparison]::OrdinalIgnoreCase)) { continue }
+            }
+            return $true
         }
     } catch {}
     return $false
@@ -393,8 +438,8 @@ function Test-HasPublicProfile {
     return $false
 }
 
-function Invoke-FirewallEnsure([int]$Port) {
-    $ruleReady = Test-FirewallReady $Port
+function Invoke-FirewallEnsure([int]$Port, [string]$JavaPath = '') {
+    $ruleReady = Test-FirewallReady $Port $JavaPath
     $publicProfile = Test-HasPublicProfile
     if ($ruleReady -and -not $publicProfile) {
         return @{ State = 'ready'; Detail = '' }
@@ -405,7 +450,11 @@ function Invoke-FirewallEnsure([int]$Port) {
     }
     $resultFile = Join-Path $logsDir 'network-result.txt'
     if (Test-Path -LiteralPath $resultFile) { Remove-Item -LiteralPath $resultFile -Force -ErrorAction SilentlyContinue }
-    $argLine = '-NoLogo -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "{0}" -WebPort {1} -ResultFile "{2}"' -f $ensureScript, $Port, $resultFile
+    if ($JavaPath) {
+        $argLine = '-NoLogo -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "{0}" -WebPort {1} -JavaPath "{2}" -ResultFile "{3}"' -f $ensureScript, $Port, $JavaPath, $resultFile
+    } else {
+        $argLine = '-NoLogo -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "{0}" -WebPort {1} -ResultFile "{2}"' -f $ensureScript, $Port, $resultFile
+    }
     $launchError = ''
     try {
         $p = Start-Process -FilePath 'powershell.exe' -Verb RunAs -ArgumentList $argLine -Wait -PassThru -ErrorAction Stop
@@ -422,7 +471,7 @@ function Invoke-FirewallEnsure([int]$Port) {
             }
         } catch {}
     }
-    $nowReady = Test-FirewallReady $Port
+    $nowReady = Test-FirewallReady $Port $JavaPath
     if ([string]$res['STATUS'] -eq 'OK' -or $nowReady) {
         return @{ State = 'configured'; Detail = [string]$res['MESSAGE'] }
     }
@@ -430,6 +479,25 @@ function Invoke-FirewallEnsure([int]$Port) {
     if ($res['ERROR']) { $detail = [string]$res['ERROR'] }
     elseif ($launchError) { $detail = $launchError }
     return @{ State = 'failed'; Detail = $detail }
+}
+
+function Show-FirewallResult([hashtable]$Result, [int]$Port) {
+    if ($Result.State -eq 'configured') {
+        Write-Info ("已自动配置 Windows 防火墙：放行 TCP " + $Port + "（仅专用网络）。")
+    } elseif ($Result.State -eq 'ready') {
+        Write-Info ("Windows 防火墙已放行 TCP " + $Port + "（仅专用网络）。")
+    } else {
+        Write-Host ''
+        Write-Host '[提示] 未能自动配置 Windows 防火墙（可能取消了管理员授权，或系统策略限制）。' -ForegroundColor Yellow
+        Write-Host '       如果 Pad 打不开页面，请按以下任一方式处理：' -ForegroundColor Yellow
+        Write-Host ('       a) 重新双击启动，并在弹出用户账户控制/防火墙提示时选择"是"，勾选"专用网络"后允许访问；') -ForegroundColor Yellow
+        Write-Host ('       b) 在 Windows 安全中心 -> 防火墙和网络保护 -> 允许应用通过防火墙，放行 TCP 端口 ' + $Port + '（仅专用网络）；') -ForegroundColor Yellow
+        Write-Host '       c) 在 设置 -> 网络和 Internet -> Wi-Fi -> 当前网络，将网络配置文件改为"专用网络"。' -ForegroundColor Yellow
+        Write-Host ('       （只需放行 TCP ' + $Port + '，不要开放 3308 等数据库端口。）') -ForegroundColor Yellow
+        if ($Result.Detail) {
+            Write-Host ('       详情：' + $Result.Detail) -ForegroundColor DarkYellow
+        }
+    }
 }
 
 function Show-Addresses([int]$Port) {
@@ -515,9 +583,9 @@ try {
         if ($webProbeStart -lt 1024 -or $webProbeStart -gt 65535) { $webProbeStart = 8000 }
 
         if ($webProbeStart -eq $dbProbeStart) { $webProbeStart = $dbProbeStart + 1 }
-        $mysqlPort = Find-FreePort -StartPort $dbProbeStart -Address ([System.Net.IPAddress]::Loopback) -Exclude @()
+        $mysqlPort = Find-FreePort -StartPort $dbProbeStart -Exclude @()
         if ($mysqlPort -le 0) { throw ("无法在端口 " + $dbProbeStart + " 附近找到空闲的 MySQL 端口。") }
-        $webPort = Find-FreePort -StartPort $webProbeStart -Address ([System.Net.IPAddress]::Any) -Exclude @($mysqlPort)
+        $webPort = Find-FreePort -StartPort $webProbeStart -Exclude @($mysqlPort)
         if ($webPort -le 0) { throw ("无法在端口 " + $webProbeStart + " 附近找到空闲的 Web 端口。") }
         if ($mysqlPort -ne $dbProbeStart) { Write-Info ("端口 " + $dbProbeStart + " 已被占用，MySQL 自动改用空闲端口 " + $mysqlPort + "。") }
         if ($webPort -ne $webProbeStart) { Write-Info ("端口 " + $webProbeStart + " 已被占用，Web 自动改用空闲端口 " + $webPort + "。") }
@@ -530,7 +598,7 @@ try {
         $initArgs = '--no-defaults --initialize-insecure --console --basedir="{0}" --datadir="{1}"' -f $mysqlHome, $dataDir
         $initProc = Start-Process -FilePath $mysqlServer -ArgumentList $initArgs -WorkingDirectory $root -WindowStyle Hidden -Wait -PassThru -RedirectStandardOutput $initOutLog -RedirectStandardError $initErrLog
         if ($initProc.ExitCode -ne 0) {
-            throw ("MySQL 数据目录初始化失败（退出码 " + $initProc.ExitCode + "）。" + (Get-LogHint -Path $initErrLog -Lines 10))
+            throw ("MySQL 数据目录初始化失败（退出码 " + $initProc.ExitCode + "）。" + (Get-MySqlExitHint ([int]$initProc.ExitCode)) + (Get-LogHint -Path $initErrLog -Lines 10))
         }
 
         # 2. 启动 MySQL（root 无密码状态）
@@ -545,7 +613,7 @@ try {
         $importArgs = '--no-defaults --host=127.0.0.1 --port={0} --user=root --protocol=TCP --default-character-set=utf8mb4' -f $mysqlPort
         $importProc = Start-Process -FilePath $mysqlClient -ArgumentList $importArgs -WorkingDirectory $root -WindowStyle Hidden -Wait -PassThru -RedirectStandardInput $sqlSource -RedirectStandardOutput $importOutLog -RedirectStandardError $importErrLog
         if ($importProc.ExitCode -ne 0) {
-            throw ("题库数据导入失败（mysql 退出码 " + $importProc.ExitCode + "，数据文件 " + $sqlSource + "）。" + (Get-LogHint -Path $importErrLog -Lines 10))
+            throw ("题库数据导入失败（mysql 退出码 " + $importProc.ExitCode + "，数据文件 " + $sqlSource + "）。" + (Get-MySqlExitHint ([int]$importProc.ExitCode)) + (Get-LogHint -Path $importErrLog -Lines 10))
         }
 
         # 校验导入结果：t_question 表必须存在
@@ -555,7 +623,7 @@ try {
         $verifyArgs = '--no-defaults --host=127.0.0.1 --port={0} --user=root --protocol=TCP --default-character-set=utf8mb4 --database=xzs --batch --skip-column-names --execute="{1}"' -f $mysqlPort, $checkSql
         $verifyProc = Start-Process -FilePath $mysqlClient -ArgumentList $verifyArgs -WorkingDirectory $root -WindowStyle Hidden -Wait -PassThru -RedirectStandardOutput $verifyOutLog -RedirectStandardError $verifyErrLog
         if ($verifyProc.ExitCode -ne 0) {
-            throw ("校验数据库导入结果失败（mysql 退出码 " + $verifyProc.ExitCode + "）。" + (Get-LogHint -Path $verifyErrLog -Lines 8))
+            throw ("校验数据库导入结果失败（mysql 退出码 " + $verifyProc.ExitCode + "）。" + (Get-MySqlExitHint ([int]$verifyProc.ExitCode)) + (Get-LogHint -Path $verifyErrLog -Lines 8))
         }
         $vLines = @([IO.File]::ReadAllLines($verifyOutLog, [Text.Encoding]::UTF8) | Where-Object { $_.Trim().Length -gt 0 })
         $hasQuestionTable = $false
@@ -578,7 +646,7 @@ try {
         $userArgs = '--no-defaults --host=127.0.0.1 --port={0} --user=root --protocol=TCP --default-character-set=utf8mb4 --execute="{1}"' -f $mysqlPort, $userSql
         $userProc = Start-Process -FilePath $mysqlClient -ArgumentList $userArgs -WorkingDirectory $root -WindowStyle Hidden -Wait -PassThru -RedirectStandardOutput $userOutLog -RedirectStandardError $userErrLog
         if ($userProc.ExitCode -ne 0) {
-            throw ("创建数据库账号或设置密码失败（mysql 退出码 " + $userProc.ExitCode + "）。" + (Get-LogHint -Path $userErrLog -Lines 8))
+            throw ("创建数据库账号或设置密码失败（mysql 退出码 " + $userProc.ExitCode + "）。" + (Get-MySqlExitHint ([int]$userProc.ExitCode)) + (Get-LogHint -Path $userErrLog -Lines 8))
         }
 
         # 5. 写入配置（无 BOM UTF-8）
@@ -599,6 +667,12 @@ try {
         Write-TextFileNoBom -Path $configFile -Text ($configText + "`r`n")
         $initCompleted = $true
         Write-Info ("已生成配置文件（MySQL 端口 " + $mysqlPort + "，Web 端口 " + $webPort + "）。")
+
+        # 先配置防火墙（含 java.exe 程序规则），再启动 Web，避免先弹 OpenJDK 授权框。
+        if (-not $SkipFirewall) {
+            $fw = Invoke-FirewallEnsure -Port $webPort -JavaPath $java
+            Show-FirewallResult -Result $fw -Port $webPort
+        }
 
         $settings = Read-Properties $configFile
         Write-Info '正在启动学之思 Web 服务...'
@@ -640,6 +714,12 @@ try {
             Write-Info ("MySQL 已启动（端口 " + $mysqlPort + "）。")
         }
 
+        # 先配置防火墙（含 java.exe 程序规则），再检查/启动 Web，避免先弹 OpenJDK 授权框。
+        if (-not $SkipFirewall) {
+            $fw = Invoke-FirewallEnsure -Port $webPort -JavaPath $java
+            Show-FirewallResult -Result $fw -Port $webPort
+        }
+
         # Web：已在运行则校验归属，未运行则启动
         $webListener = Get-ListenerAny $webPort
         if ($webListener) {
@@ -655,27 +735,6 @@ try {
             $webProc = Start-WebProcess -Settings $settings -Java $java
             Wait-WebReady -Port $webPort -Process $webProc
             Write-Info ("学之思 Web 服务已启动（端口 " + $webPort + "）。")
-        }
-    }
-
-    # ================= Windows 防火墙（最小权限：仅 TCP Web 端口 + 专用网络） =================
-    if (-not $SkipFirewall) {
-        $fw = Invoke-FirewallEnsure -Port $webPort
-        if ($fw.State -eq 'configured') {
-            Write-Info ("已自动配置 Windows 防火墙：放行 TCP " + $webPort + "（仅专用网络）。")
-        } elseif ($fw.State -eq 'ready') {
-            Write-Info ("Windows 防火墙已放行 TCP " + $webPort + "（仅专用网络）。")
-        } else {
-            Write-Host ''
-            Write-Host '[提示] 未能自动配置 Windows 防火墙（可能取消了管理员授权，或系统策略限制）。' -ForegroundColor Yellow
-            Write-Host '       如果 Pad 打不开页面，请按以下任一方式处理：' -ForegroundColor Yellow
-            Write-Host ('       a) 重新双击启动，并在弹出用户账户控制/防火墙提示时选择"是"，勾选"专用网络"后允许访问；') -ForegroundColor Yellow
-            Write-Host ('       b) 在 Windows 安全中心 -> 防火墙和网络保护 -> 允许应用通过防火墙，放行 TCP 端口 ' + $webPort + '（仅专用网络）；') -ForegroundColor Yellow
-            Write-Host '       c) 在 设置 -> 网络和 Internet -> Wi-Fi -> 当前网络，将网络配置文件改为"专用网络"。' -ForegroundColor Yellow
-            Write-Host ('       （只需放行 TCP ' + $webPort + '，不要开放 3308 等数据库端口。）') -ForegroundColor Yellow
-            if ($fw.Detail) {
-                Write-Host ('       详情：' + $fw.Detail) -ForegroundColor DarkYellow
-            }
         }
     }
 

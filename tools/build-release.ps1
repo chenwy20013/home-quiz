@@ -4,7 +4,7 @@
 # All messages are ASCII so this script stays safe to parse without a BOM in PS 5.1.
 [CmdletBinding()]
 param(
-    [string]$Version = '1.0.0',
+    [string]$Version = '1.0.1',
     [string]$OutDir = '',
     [string]$AssetsRoot = '',
     [string]$MysqlZip = '',
@@ -49,6 +49,10 @@ $Expected = @{
 
 Add-Type -AssemblyName System.IO.Compression
 Add-Type -AssemblyName System.IO.Compression.FileSystem
+
+$peImportsPath = Join-Path $scriptDir 'Pe-Imports.ps1'
+if (-not (Test-Path -LiteralPath $peImportsPath -PathType Leaf)) { throw ("Missing helper script: " + $peImportsPath) }
+. $peImportsPath
 
 function Write-Step([string]$Message) { Write-Host ("[build] " + $Message) }
 function Format-Bytes([int64]$Bytes) {
@@ -248,6 +252,81 @@ try {
     Move-Item -LiteralPath $mysqlTopDir -Destination $mysqlTarget
     Remove-Item -LiteralPath $mysqlTmp -Recurse -Force -ErrorAction SilentlyContinue
     Write-Step ("Stripped " + $pdbFiles.Count + " .pdb files, saved " + (Format-Bytes $pdbBytes))
+
+    # ------------------------------------------------------------------
+    # 3b. MySQL PE dependency check + copy bundled VC++ runtime DLLs app-local
+    # ------------------------------------------------------------------
+    Write-Step 'Checking MySQL PE imports and copying bundled VC++ runtime DLLs...'
+    $mysqlBinDir = Join-Path $mysqlTarget 'bin'
+    $jreBinDir = Join-Path $jreTarget 'bin'
+    $mysqlPeExes = @('mysqld.exe', 'mysql.exe', 'mysqladmin.exe', 'mysqldump.exe')
+    $osSystemDlls = @('kernel32.dll', 'user32.dll', 'shell32.dll', 'advapi32.dll', 'secur32.dll', 'dbghelp.dll', 'rpcrt4.dll', 'ws2_32.dll', 'dnsapi.dll')
+    $osSet = @{}
+    foreach ($s in $osSystemDlls) { $osSet[$s.ToLowerInvariant()] = $true }
+    $peImportsByExe = @{}
+    $allImports = New-Object System.Collections.Generic.List[string]
+    foreach ($exe in $mysqlPeExes) {
+        $exePath = Join-Path $mysqlBinDir $exe
+        if (-not (Test-Path -LiteralPath $exePath -PathType Leaf)) { throw ("Missing MySQL binary: " + $exePath) }
+        $imports = @(Get-PeImportedDlls -Path $exePath)
+        if ($imports.Count -eq 0) { throw ("Failed to parse PE import table: " + $exePath) }
+        $peImportsByExe[$exe] = $imports
+        foreach ($dll in $imports) {
+            $key = $dll.ToLowerInvariant()
+            if (-not $allImports.Contains($key)) { $allImports.Add($key) | Out-Null }
+        }
+    }
+
+    $copiedRuntime = New-Object System.Collections.Generic.List[object]
+    foreach ($dllLower in $allImports) {
+        $destDll = Join-Path $mysqlBinDir $dllLower
+        if (Test-Path -LiteralPath $destDll -PathType Leaf) { continue }
+        if ($osSet.ContainsKey($dllLower)) { continue }
+        $candidate = Join-Path $jreBinDir $dllLower
+        if (-not (Test-Path -LiteralPath $candidate -PathType Leaf)) {
+            throw ("MySQL binary imports DLL not found in mysql\bin, jre\bin or OS allowlist: " + $dllLower)
+        }
+        $srcHash = Get-Sha256 $candidate
+        Copy-Item -LiteralPath $candidate -Destination $destDll -Force
+        if ((Get-Sha256 $destDll) -ne $srcHash) { throw ("Copied runtime DLL hash mismatch: " + $dllLower) }
+        $copiedRuntime.Add([pscustomobject]@{
+            Name   = $dllLower
+            Source = ('xzs-local\jre\bin\' + $dllLower)
+            Size   = (Get-Item -LiteralPath $destDll).Length
+            Sha256 = $srcHash
+        }) | Out-Null
+    }
+
+    # Companion UCRT base so app-local api-ms-win-crt-* imports are complete on clean systems.
+    $ucrtSrc = Join-Path $jreBinDir 'ucrtbase.dll'
+    $ucrtDest = Join-Path $mysqlBinDir 'ucrtbase.dll'
+    if ((Test-Path -LiteralPath $ucrtSrc -PathType Leaf) -and -not (Test-Path -LiteralPath $ucrtDest -PathType Leaf)) {
+        $ucrtHash = Get-Sha256 $ucrtSrc
+        Copy-Item -LiteralPath $ucrtSrc -Destination $ucrtDest -Force
+        if ((Get-Sha256 $ucrtDest) -ne $ucrtHash) { throw 'Copied ucrtbase.dll hash mismatch.' }
+        $copiedRuntime.Add([pscustomobject]@{
+            Name   = 'ucrtbase.dll'
+            Source = 'xzs-local\jre\bin\ucrtbase.dll'
+            Size   = (Get-Item -LiteralPath $ucrtDest).Length
+            Sha256 = $ucrtHash
+        }) | Out-Null
+    }
+
+    $unresolvedImports = New-Object System.Collections.Generic.List[string]
+    foreach ($exe in $mysqlPeExes) {
+        foreach ($dll in @($peImportsByExe[$exe])) {
+            $key = $dll.ToLowerInvariant()
+            if ($osSet.ContainsKey($key)) { continue }
+            if (Test-Path -LiteralPath (Join-Path $mysqlBinDir $key) -PathType Leaf) { continue }
+            $unresolvedImports.Add($exe + ' -> ' + $dll) | Out-Null
+        }
+    }
+    Add-Check 'mysql_pe_imports_resolved' ($unresolvedImports.Count -eq 0 -and $copiedRuntime.Count -gt 0) ("binaries=" + $mysqlPeExes.Count + ", copiedRuntimeDlls=" + $copiedRuntime.Count + ", unresolved=" + $unresolvedImports.Count + $(if ($unresolvedImports.Count -gt 0) { " -> " + ($unresolvedImports -join '; ') } else { '' }))
+    $copiedNames = @($copiedRuntime | ForEach-Object { $_.Name })
+    foreach ($reqDll in @('msvcp140.dll', 'vcruntime140.dll', 'vcruntime140_1.dll', 'api-ms-win-crt-runtime-l1-1-0.dll', 'ucrtbase.dll')) {
+        if ($copiedNames -notcontains $reqDll) { throw ("Required VC++ runtime DLL was not copied: " + $reqDll) }
+    }
+    Write-Step ("Copied " + $copiedRuntime.Count + " runtime DLLs from jre\bin -> mysql\bin: " + ($copiedNames -join ', '))
 
     # ------------------------------------------------------------------
     # 4. xzs jar, schema, seed, licenses
@@ -480,6 +559,35 @@ try {
     $lines += ('- MySQL tree before strip: ' + (Format-Bytes $mysqlBefore))
     $lines += ('- PDB bytes removed: ' + (Format-Bytes $pdbBytes))
     $lines += ('- MySQL tree after strip: ' + (Format-Bytes $mysqlAfter))
+    $lines += ''
+    $lines += '## MySQL VC++ runtime DLLs (app-local copied from bundled JRE)'
+    $lines += ''
+    $lines += ('- Source: `xzs-local\jre\bin\` (Temurin JRE 11.0.33.1+1) -> `xzs-local\mysql-8.4.13-winx64\bin\`')
+    $lines += ('- Copied runtime DLL count: ' + $copiedRuntime.Count)
+    $lines += ''
+    $lines += '| DLL | Size (bytes) | SHA256 |'
+    $lines += '|---|---:|---|'
+    foreach ($rt in $copiedRuntime) {
+        $lines += ('| `' + $rt.Name + '` | ' + $rt.Size + ' | `' + $rt.Sha256 + '` |')
+    }
+    $lines += ''
+    $lines += '### PE import verification (4 MySQL binaries)'
+    $lines += ''
+    $lines += '| Binary | Direct imports | Resolved in mysql\bin or OS allowlist |'
+    $lines += '|---|---:|---|'
+    foreach ($exe in $mysqlPeExes) {
+        $imports = @($peImportsByExe[$exe])
+        $resolvedCount = 0
+        foreach ($dll in $imports) {
+            $key = $dll.ToLowerInvariant()
+            if ($osSet.ContainsKey($key) -or (Test-Path -LiteralPath (Join-Path $mysqlBinDir $key) -PathType Leaf)) { $resolvedCount++ }
+        }
+        $lines += ('| `' + $exe + '` | ' + $imports.Count + ' | ' + $resolvedCount + '/' + $imports.Count + ' |')
+    }
+    $lines += ''
+    foreach ($exe in $mysqlPeExes) {
+        $lines += ('- `' + $exe + '` imports: ' + (@($peImportsByExe[$exe]) -join ', '))
+    }
     $lines += ''
     $lines += '## Automated checks'
     $lines += ''
