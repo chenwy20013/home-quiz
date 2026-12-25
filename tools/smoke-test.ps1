@@ -616,6 +616,29 @@ try {
     $hintPresent = ($startScriptText.Contains('-1073741515') -and $startScriptText.Contains('0xC0000135') -and $startScriptText.Contains('缺少 VC++ 运行库 DLL') -and $startScriptText.Contains('mysql-8.4.13-winx64\bin') -and $startScriptText.Contains('jre\bin'))
     Check 'start_script_missing_vc_runtime_error_hint' $hintPresent 'handles exit -1073741515 / 0xC0000135 with clear Chinese VC++ runtime guidance'
 
+    # F1 (v1.0.1 patch): cold-start timeout and first-init failure cleanup regression guards
+    $waitTimeout = 0
+    if ($startScriptText -match 'function\s+Wait-MySqlListener\s*\([^\)]*\$TimeoutSec\s*=\s*(\d+)') {
+        try { $waitTimeout = [int]$Matches[1] } catch { $waitTimeout = 0 }
+    }
+    Check 'start_script_mysql_wait_timeout_ge_180' ($waitTimeout -ge 180) ('Wait-MySqlListener default TimeoutSec=' + $waitTimeout + ' (required >=180)')
+
+    $patienceHint = ($startScriptText.Contains('请耐心等待') -and $startScriptText.Contains('不要关闭窗口') -and $startScriptText.Contains('3 分钟'))
+    Check 'start_script_first_init_patience_hint' $patienceHint 'first-start prints patience hint (3 minutes / do not close window)'
+
+    $stopperDefined = [regex]::IsMatch($startScriptText, 'function\s+Stop-MySqlByDataDir\s*\(\[string\]\$TargetDataDir')
+    $stopperUsesWin32 = [regex]::IsMatch($startScriptText, "function\s+Stop-MySqlByDataDir[\s\S]*?Get-CimInstance\s+Win32_Process\s+-Filter\s+""Name='mysqld\.exe'""")
+    $stopperMatchesDataDir = [regex]::IsMatch($startScriptText, 'function\s+Stop-MySqlByDataDir[\s\S]*?Test-CommandLineHasPath\s+\$cl\s+\$target')
+    $initFailIdx = $startScriptText.IndexOf('if ((-not $initCompleted) -and')
+    $initFailBlock = ''
+    if ($initFailIdx -ge 0) { $initFailBlock = $startScriptText.Substring($initFailIdx) }
+    $cleanupUsesStopper = $initFailBlock.Contains('Stop-MySqlByDataDir -TargetDataDir $dataDir -Process $mysqlProc')
+    $cleanupNoListenerDependency = ($initFailBlock.IndexOf('Get-ListenerAny') -lt 0)
+    $cleanupRetry = [regex]::IsMatch($initFailBlock, 'for\s*\(\s*\$try\s*=\s*1;\s*\$try\s*-le\s*5\s*;')
+    $cleanupManualHint = ($initFailBlock.Contains('手动删除') -and $initFailBlock.Contains('mysql-data'))
+    $f1CleanupOk = ($stopperDefined -and $stopperUsesWin32 -and $stopperMatchesDataDir -and $cleanupUsesStopper -and $cleanupNoListenerDependency -and $cleanupRetry -and $cleanupManualHint)
+    Check 'start_script_init_failure_cleanup_by_datadir' $f1CleanupOk ('Stop-MySqlByDataDir=' + $stopperDefined + ' Win32_Process=' + $stopperUsesWin32 + ' dataDirMatch=' + $stopperMatchesDataDir + ' cleanupCall=' + $cleanupUsesStopper + ' noListenerOnly=' + $cleanupNoListenerDependency + ' retry5=' + $cleanupRetry + ' manualHint=' + $cleanupManualHint)
+
     $pathPrependOk = $true
     foreach ($t in @($startScriptText, $stopScriptText, $backupScriptText)) {
         if (-not ($t.Contains('function Add-JreBinToPath') -and $t.Contains('Add-JreBinToPath') -and $t.Contains('$env:PATH = $normalized'))) { $pathPrependOk = $false }

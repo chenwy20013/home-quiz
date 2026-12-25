@@ -9,6 +9,18 @@
 
 本版本基于项目测试工程师在干净 Windows 11 虚拟机（未安装 VC++ 2015–2022 Redistributable、公用网络、无防火墙规则）实测 v1.0.0 发现的 1 个 P0 阻断缺陷与 2 个 P1 体验缺陷，完成打包层与脚本层的根治修复，并重新打包、扩展冒烟断言后全部通过。
 
+### 干净 Win11 虚拟机验收结论与 F1 补丁（2026-12-25 后续）
+
+- 项目测试工程师在干净 Windows 11 虚拟机对 `855f48d` 构建的 v1.0.1 完成全量实测：三项专项修复（P0 内置 VC++ 运行库 DLL、P1 消除 PowerShell 端口探测防火墙弹窗、P1 消除 OpenJDK 防火墙弹窗）**全部实测 PASS**；T1–T8 全流程在最终有效轮**全部 PASS**。
+- 在第 2 次干净快照冷启动中暴露 F1 健壮性竞态：冷启动（可能叠加 Defender 扫描）时 `mysqld.exe` 从启动到开始 InnoDB 初始化停滞约 88 秒；`Wait-MySqlListener` 默认 60 秒超时后进入 `catch`，旧逻辑仅在 `Get-ListenerAny` 找到端口监听者时才 `Stop-Process`，未监听时直接 `Remove-Item mysql-data`，导致后台仍在启动的 `mysqld.exe` 锁住 `#ib_16384_*.dblwr` 并报 InnoDB OS error 3，且残留半成品 `mysql-data` 阻塞下次双击启动。
+- F1 修复（`xzs-local/Start-Xzs.ps1`）：
+  1. `Wait-MySqlListener` 默认超时由 60 秒提高到 **180 秒**（3 分钟），首次启动等待时打印“请耐心等待、不要关闭窗口”的提示；
+  2. 新增 `Stop-MySqlByDataDir([string]$TargetDataDir, $Process)`：通过 `Get-CimInstance Win32_Process -Filter "Name='mysqld.exe'"` 按命令行中的目标 `dataDir` 查找全部 `mysqld.exe`（不依赖端口监听，未监听也能杀），结束传入的包装进程树并最多等待 5 秒（200ms 轮询）确认退出；
+  3. 首次初始化失败清理条件扩展为 `(-not $initCompleted)` 且（`$mysqlStartedByUs` 或 `$dataDir` 为本次新建）；清理顺序改为先 `Stop-MySqlByDataDir`，再对 `mysql-data` 最多重试 5 次（间隔 500ms）删除，并清理本次新建的 `mysql-root.ini` / `application-local.properties`；若最终仍有残留则列出路径并输出明确中文提示，请用户手动删除 `mysql-data` 后再双击重试，不再静默吞错；
+  4. 未改动已验证通过的三项修复逻辑（内置运行库 DLL / 仅回环端口探测 / 先防火墙后 Web）。
+- 配套文档微调（F3/F4）：`使用说明.txt` 将后续启动时间放宽为“一般只需十几秒到一分钟左右（电脑刚开机或首次被安全软件扫描时会稍慢，请耐心等待窗口显示就绪）”，并补充首次自动打开 Edge 出现欢迎引导页时点击‘在不使用你的数据情况下开始’的提示。
+- `tools/smoke-test.ps1` 新增 3 项 F1 回归静态断言（`Wait-MySqlListener` 默认超时 `>=180`、首次启动耐心提示、初始化失败清理按 `Win32_Process`/`dataDir` 停止 `mysqld` 且带重试与手动删除提示），总断言数由 86 增至 **89**，全量实跑 **89/89 PASS**。
+
 ## 1. 缺陷 1（P0 阻断）：干净 Win11 缺少 VC++ 运行库导致 MySQL 系列二进制启动崩溃（`-1073741515` / `0xC0000135`）
 
 ### 根因
@@ -76,24 +88,24 @@
 
 - `tools/build-release.ps1` 默认 `-Version` 升级为 `1.0.1`，生成包内 `VERSION` 为 `home-quiz 1.0.1`；新增 `tools/Pe-Imports.ps1` 并在 `build-report.md` 增加 VC++ 运行库清单/PE 导入核验报表。
 - `docs/release/使用说明.txt` 更新版本与目录提示（`home-quiz v1.0.1`、`home-quiz-1.0.1-win-x64.zip`、`D:\home-quiz-1.0.1`）；`docs/release/xzs-SOURCE-OFFER.txt` 更新为 1.0.1；`README.md` 增加 v1.0.1 说明。
-- `tools/smoke-test.ps1` 保留原有 75 项断言并新增 11 项（共 86 项）：PE 导入表解析与依赖解析、17 个运行库 DLL 齐全且与 JRE 哈希一致、`ucrtbase.dll` 一致性、极简 PATH 下 4 个 MySQL 二进制 `--version`、`Start-Xzs.ps1` 禁止 `IPAddress.Any` 与仅回环探测、防火墙先于 Web 启动、缺少 VC++ 运行库错误提示、3 个脚本 PATH 前置、`Ensure-Network.ps1` 顺序/Program 契约、全部包内 `.ps1` 在 Windows PowerShell 5.1 下解析 0 错误。另将打包脚本的启动/停止/备份及 4 个 `--version` 检查统一在子进程 `PATH=C:\Windows\System32` 极简环境下执行（脚本内部自行前置 `jre\bin`），验证不依赖外部 PATH 工具或 Python/PS7。
+- `tools/smoke-test.ps1` 保留原有 75 项断言，新增 11 项 v1.0.1 专项断言与 3 项 F1 回归断言（共 **89 项**）：PE 导入表解析与依赖解析、17 个运行库 DLL 齐全且与 JRE 哈希一致、`ucrtbase.dll` 一致性、极简 PATH 下 4 个 MySQL 二进制 `--version`、`Start-Xzs.ps1` 禁止 `IPAddress.Any` 与仅回环探测、防火墙先于 Web 启动、缺少 VC++ 运行库错误提示、3 个脚本 PATH 前置、`Ensure-Network.ps1` 顺序/Program 契约、全部包内 `.ps1` 在 Windows PowerShell 5.1 下解析 0 错误；以及 F1 的默认超时 `>=180`、首次启动耐心提示、按 `Win32_Process`/`dataDir` 清理失败初始化等断言。另将打包脚本的启动/停止/备份及 4 个 `--version` 检查统一在子进程 `PATH=C:\Windows\System32` 极简环境下执行（脚本内部自行前置 `jre\bin`），验证不依赖外部 PATH 工具或 Python/PS7。
 
 ## 5. 构建与冒烟结果（2026-12-25 实际执行）
 
 ### 发布包
 
-- Zip：`D:\05 Project\home-quiz\release\home-quiz-1.0.1-win-x64.zip`
-- 大小：**259,134,835 字节（247.13 MB）**
-- SHA256：**`7c8df15770a74bf1e2374e5c96c1acd638a3e9b4380534a244dd98c5af519190`**
+- Zip：`D:\05 Project\home-quiz\release\home-quiz-1.0.1-win-x64.zip`（F1 补丁后重新构建，覆盖旧 v1.0.1 zip）
+- 大小：**259,136,089 字节（247.13 MB）**
+- SHA256：**`b95741624c5efbb74dc5b4d0d4c94e60d795c87525305d459f46c98a735df321`**
 - 文件数：**638**（v1.0.0 的 621 + 新增 17 个运行库 DLL）；条目均以 `/` 分隔位于 `home-quiz-1.0.1/` 下，中文文件名 UTF-8 保持正常
-- Staging：`release\staging\home-quiz-1.0.1\`，**751,729,124 字节（716.90 MB）**，638 文件，`CHECKSUMS.sha256` 637 条
+- Staging：`release\staging\home-quiz-1.0.1\`，**751,734,167 字节（716.91 MB）**，638 文件，`CHECKSUMS.sha256` 637 条
 - 构建断言全部 PASS：4 个输入资产 SHA256 匹配、PE 导入 0 未解析、禁止项 0、个人路径泄漏扫描 17 文件 0 命中、ps1 BOM/CRLF 与 cmd ASCII 契约 0 问题、必需文件 29 项齐全、zip 全量解压往返 638 文件 0 不一致
 - 报告：`D:\05 Project\home-quiz\release\build-report.md`
 
 ### 冒烟测试（`release\smoke-report.md`）
 
-- 结果：**PASS（86 通过 / 0 失败）**；Windows PowerShell 5.1.26100.10248；`Expand-Archive` 解压 zip 到 `C:\Users\Public\hq-smoke-*` 独立 ASCII 临时目录，使用 19000/19080 高位端口，结束后清理临时目录（主环境 3308/8000 与主 `mysql-data` 未触碰）。
-- v1.0.1 新增 11 项断言实测：
+- 结果：**PASS（89 通过 / 0 失败）**；Windows PowerShell 5.1.26100.10248；`Expand-Archive` 解压 zip 到 `C:\Users\Public\hq-smoke-*` 独立 ASCII 临时目录，使用 19000/19080 高位端口，结束后清理临时目录（主环境 3308/8000 与主 `mysql-data` 未触碰）。
+- v1.0.1 新增 14 项断言实测（11 项专项 + 3 项 F1 回归）：
 
 | 断言 | 结果 | 实测详情 |
 |---|---|---|
@@ -108,18 +120,25 @@
 | `launcher_scripts_prepend_jre_bin_to_path` | PASS | `Start-Xzs.ps1` / `Stop-Xzs.ps1` / `Backup-Xzs.ps1` 均定义并调用 `Add-JreBinToPath`（去重前置） |
 | `ensure_network_public_first_program_rule` | PASS | `-JavaPath`=True、`-Program $javaFull`=True、`Get-NetFirewallApplicationFilter`=True、顺序 Public→清理旧规则→新建规则=True |
 | `package_ps1_parse_windows_powershell_51` | PASS | runnerPS=5.1.26100.10248，包内 4 个 `.ps1` 解析错误 0 |
+| `start_script_mysql_wait_timeout_ge_180` | PASS | Wait-MySqlListener 默认 TimeoutSec=180（要求 >=180） |
+| `start_script_first_init_patience_hint` | PASS | 首次启动输出“请耐心等待 / 3 分钟 / 不要关闭窗口”提示 |
+| `start_script_init_failure_cleanup_by_datadir` | PASS | Stop-MySqlByDataDir=True、Win32_Process=True、dataDirMatch=True、cleanupCall=True、noListenerOnly=True、retry5=True、manualHint=True |
 
 - 原有 75 项全部通过（子进程同样在极简 PATH 下运行打包脚本）：首次启动退出码 0 且来源 `seed\xzs-seed.sql`；配置无 BOM、`server.address=0.0.0.0`、`server.port=19000`、JDBC `127.0.0.1:19080/xzs`；mysqld 仅 `127.0.0.1:19080`、java 为包内 JRE 监听 `0.0.0.0:19000`；本机与局域网 `192.168.2.12:19000` 的 `/student/index.html`、`/admin/index.html` 均 HTTP 200（len 3237 / 4827）；题库 2396（生物 1000 / 化学 1396）、试卷 121（50/71）、用户 2、表 13、入卷 2396 且无遗漏重复、运行表全空；admin/student 登录 HTTP 200 code=1，学生可见 121 卷；幂等重启配置哈希/mtime/PID 不变；备份 45,766,826 字节且包含 `CREATE TABLE` / `INSERT INTO` 及 `USE xzs` 语句；停止端口释放且残留 0；停止后再启动无重导库、HTTP 200、数据仍在（2396/2/事件 2）；最终停止与重复停止均退出 0。
 
-## 6. 待人工验收项（重点为干净 Win11 真机复测）
+## 6. 干净 Win11 验收进展与后续复测重点
 
-1. **干净 Win11 虚拟机（无 System32 VC++ 运行库）关键复测**：重新解压 v1.0.1 zip 并双击 `启动家庭刷题.cmd`；预期首次初始化不再出现 `mysqld.exe` 退出码 `-1073741515`，窗口正常完成初始化并输出地址；单独测试 `停止家庭刷题.cmd`、`备份数据.cmd` 也不再崩溃。
-   - 说明：本次自动化冒烟所在开发机 `System32` 自带 `vcruntime140/140_1/msvcp140/ucrtbase`，即使将子进程 PATH 限制为 `C:\Windows\System32`，Windows DLL 搜索仍会命中系统目录；因此“极简 PATH 退出码 0”在本机不能单独证明缺系统运行库场景。缺库场景的自动证据是 PE 导入表全覆盖 + 17 个 app-local DLL 与 JRE 哈希一致 + 目录内文件存在；最终确认须在干净 VM 上复测。
-2. **真实 UAC / 防火墙弹窗体验**：在干净/公用网络环境首次启动，确认先出现 UAC 询问（`home-quiz` 防火墙配置），同意后规则 `home-quiz Web <端口>` 绑定当前 `java.exe` 且仅专用网络；确认不再出现多余的 `Windows PowerShell` 端口绑定弹窗与随后的 OpenJDK 弹窗（规则已提前含程序+端口）；验证点“否”时只打印手动指引并继续本机启动；验证 Public→Private 网络切换结果；将整个目录移动到新路径再启动时确认会重新触发规则更新。
-3. 真实 Pad / 手机浏览器访问、作答交卷、查看解析；电脑重启后再启动；笔记本休眠策略；访客 Wi-Fi/AP 隔离场景；真实鼠标双击 `.cmd` 与浏览器自动打开（同 v1.0.0 待验收项）。
+- 已由项目测试工程师在干净 Win11 虚拟机完成（`855f48d` 构建的 v1.0.1）：三项专项修复（VC++ 运行库 DLL、消除 PowerShell 防火墙弹窗、消除 OpenJDK 防火墙弹窗）**全部实测 PASS**；T1–T8 全流程在最终有效轮**全部 PASS**。
+- 本轮 F1 补丁修改了 `Start-Xzs.ps1` 的等待超时与失败清理逻辑并重新打包；脚本语法解析与 89 项自动化冒烟全部 PASS，但仍建议在干净 VM 冷启动场景复测以下内容：
+
+1. **F1 冷启动与失败清理复测（干净 Win11 快照，建议叠加 Defender 首扫）**：首次双击 `启动家庭刷题.cmd` 应最多等待 180 秒，窗口显示“请耐心等待……最长等待约 3 分钟”提示，不再在 60 秒时误判超时；冷启动缓慢时最终能完成初始化并显示地址。若人为制造初始化失败/超时，确认 `mysqld.exe`（即使尚未监听端口）被按 `dataDir` 杀干净、`mysql-data` 重试删除成功且无残留阻塞下次启动；若仍无法清理，窗口应明确列出残留路径并提示手动删除 `mysql-data` 后再双击重试。
+   - 自动化限制说明：本次自动化冒烟所在开发机 `System32` 自带 `vcruntime140/140_1/msvcp140/ucrtbase`，即使将子进程 PATH 限制为 `C:\Windows\System32`，Windows DLL 搜索仍会命中系统目录；缺库场景的自动证据是 PE 导入表全覆盖 + 17 个 app-local DLL 与 JRE 哈希一致 + 目录内文件存在，最终确认以项目测试工程师在干净 VM 的实测为准。
+2. **真实 UAC / 防火墙弹窗体验（已在干净 VM 实测 PASS，可在不同网络环境继续抽测）**：首次启动先出现 UAC 询问，同意后规则 `home-quiz Web <端口>` 绑定当前 `java.exe` 且仅专用网络；不再出现多余的 Windows PowerShell 端口绑定弹窗与 OpenJDK 弹窗；点“否”时只打印手动指引并继续本机启动；Public→Private 切换正常；移动整个目录后重新启动会触发规则更新。
+3. **真实 Pad / 手机浏览器访问、作答交卷、查看解析；电脑重启后再启动；笔记本休眠策略；访客 Wi-Fi/AP 隔离场景；真实鼠标双击 `.cmd` 与 Edge 首次欢迎引导页提示（同 v1.0.0 待验收项）。**
 
 ## 7. 已知残留风险与边界
 
 - 本版修复未改变 v1.0.0 的其余安全边界：HTTP 明文、同 Wi-Fi 可访问管理端、上游开放学生注册接口、上游 jar 未修改、`mysql-root.ini`/`application-local.properties`/`初始账号密码.txt` 含明文凭据、家庭自用不公开传播与 AGPLv3 合规要求（见 `docs/RELEASE-v1.0.0.md` 第 6 节）。
 - 防火墙规则 `-Program` 绑定 `java.exe` 的绝对路径：移动安装目录后首次启动会重新请求管理员权限更新规则；这是预期行为，但会增加一次 UAC 提示。
-- 自动化未实际提权修改防火墙、未真正切换网络配置；相关代码经过语法解析与静态契约断言，实际 Windows 防火墙/网络配置行为仍须按第 6 节人工验收。
+- 自动化未实际提权修改防火墙、未真正切换网络配置；相关代码经过语法解析、静态契约断言及项目测试工程师的干净 VM 实测，不同 Windows/网络环境仍建议抽测。
+- 冷启动等待上限已提高到 180 秒；极端慢盘或安全软件长时间阻塞超过 180 秒时仍会超时失败，但失败清理现会先按 `dataDir` 清理 `mysqld.exe` 并重试删除残留，无法删除时会明确提示手动处理。F1 补丁的冷启动场景尚待干净 VM 最终复测确认。

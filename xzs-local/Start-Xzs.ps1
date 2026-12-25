@@ -278,7 +278,73 @@ function Start-MySqlProcess([int]$Port) {
     return Start-DetachedCommand -CommandLine $line -Environment @{} -WorkingDirectory $root
 }
 
-function Wait-MySqlListener([int]$Port, $Process, [int]$TimeoutSec = 60) {
+function Stop-MySqlByDataDir([string]$TargetDataDir, $Process = $null) {
+    $killed = New-Object System.Collections.Generic.List[int]
+    $target = ''
+    try { $target = [IO.Path]::GetFullPath($TargetDataDir) } catch { $target = $TargetDataDir }
+    if (-not $target) { return @() }
+
+    # 可选的启动器/包装进程（Start-MySqlProcess 返回的 cmd 进程）连同其进程树一起结束
+    if ($Process) {
+        try {
+            $procObj = $Process
+            if (-not $procObj.HasExited) {
+                $taskkill = Join-Path $env:SystemRoot 'System32\taskkill.exe'
+                if (Test-Path -LiteralPath $taskkill -PathType Leaf) {
+                    try { & $taskkill /PID ([string]$procObj.Id) /T /F 2>$null | Out-Null } catch {}
+                }
+                try {
+                    $procObj.Refresh()
+                    if (-not $procObj.HasExited) { Stop-Process -Id ([int]$procObj.Id) -Force -ErrorAction SilentlyContinue }
+                } catch {}
+                if (-not $killed.Contains([int]$procObj.Id)) { $killed.Add([int]$procObj.Id) | Out-Null }
+            }
+        } catch {}
+    }
+
+    # 不依赖端口监听：按命令行中的目标 dataDir 找全所有 mysqld.exe（含尚未监听端口的进程）
+    $deadline = (Get-Date).AddSeconds(5)
+    while ($true) {
+        $matched = @()
+        try {
+            $all = @(Get-CimInstance Win32_Process -Filter "Name='mysqld.exe'" -ErrorAction SilentlyContinue)
+            foreach ($p in $all) {
+                $cl = [string]$p.CommandLine
+                if ($cl -and (Test-CommandLineHasPath $cl $target)) { $matched += $p }
+            }
+        } catch {}
+        foreach ($mp in $matched) {
+            $mpid = [int]$mp.ProcessId
+            try {
+                Stop-Process -Id $mpid -Force -ErrorAction Stop
+                if (-not $killed.Contains($mpid)) { $killed.Add($mpid) | Out-Null }
+            } catch {}
+        }
+        $stillThere = $false
+        try {
+            $check = @(Get-CimInstance Win32_Process -Filter "Name='mysqld.exe'" -ErrorAction SilentlyContinue)
+            foreach ($p in $check) {
+                $cl = [string]$p.CommandLine
+                if ($cl -and (Test-CommandLineHasPath $cl $target)) { $stillThere = $true; break }
+            }
+        } catch { $stillThere = $false }
+        $procStillAlive = $false
+        if ($Process) {
+            try {
+                $Process.Refresh()
+                if (-not $Process.HasExited) {
+                    $procStillAlive = $true
+                    try { Stop-Process -Id ([int]$Process.Id) -Force -ErrorAction SilentlyContinue } catch {}
+                }
+            } catch {}
+        }
+        if (((-not $stillThere) -and (-not $procStillAlive)) -or (Get-Date) -ge $deadline) { break }
+        Start-Sleep -Milliseconds 200
+    }
+    return $killed.ToArray()
+}
+
+function Wait-MySqlListener([int]$Port, $Process, [int]$TimeoutSec = 180) {
     $errLog = Join-Path $logsDir 'mysql-stderr.log'
     $deadline = (Get-Date).AddSeconds($TimeoutSec)
     while ((Get-Date) -lt $deadline) {
@@ -540,6 +606,8 @@ $installed = Test-Path -LiteralPath $configFile -PathType Leaf
 $initCompleted = $installed
 $iniExistedBefore = Test-Path -LiteralPath $iniFile -PathType Leaf
 $mysqlStartedByUs = $false
+$mysqlProc = $null
+$dataDirExistedBefore = Test-Path -LiteralPath $dataDir
 $mysqlPort = 0
 $webPort = 0
 
@@ -605,6 +673,7 @@ try {
         Write-Info '正在启动 MySQL 并导入题库数据（首次导入可能需要 1 分钟左右）...'
         $mysqlProc = Start-MySqlProcess -Port $mysqlPort
         $mysqlStartedByUs = $true
+        Write-Info '正在等待 MySQL 完成首次初始化（电脑刚开机或被安全软件扫描时可能较慢，最长等待约 3 分钟，请耐心等待，不要关闭窗口）...'
         Wait-MySqlListener -Port $mysqlPort -Process $mysqlProc
 
         # 3. 导入题库（优先 seed\xzs-seed.sql，其次 xzs-mysql\sql\xzs-mysql.sql）
@@ -746,22 +815,47 @@ try {
 }
 catch {
     $errMsg = $_.Exception.Message
-    # 首次初始化中途失败：停掉本次启动的 MySQL 并清理本次生成的半成品，避免下次启动被残留数据卡住。
-    if ((-not $initCompleted) -and $mysqlStartedByUs) {
+    # 首次初始化中途失败：不依赖端口监听，按 dataDir 杀干净所有 mysqld.exe 并清理本次生成的半成品，
+    # 避免尚未监听端口的 mysqld 锁住数据文件或残留 mysql-data 阻塞下次双击启动。
+    $dataDirCreatedByUs = (-not $dataDirExistedBefore) -and (Test-Path -LiteralPath $dataDir)
+    if ((-not $initCompleted) -and ($mysqlStartedByUs -or $dataDirCreatedByUs)) {
+        $residualItems = New-Object System.Collections.Generic.List[string]
+        Write-Info '首次初始化未完成，正在停止 MySQL 并清理本次生成的临时数据...'
         try {
-            $l = Get-ListenerAny $mysqlPort
-            if ($l) {
-                $ownerPid = [int]$l.OwningProcess
-                $cl = Get-ProcessCommandLine $ownerPid
-                if (Test-CommandLineHasPath $cl $dataDir) {
-                    Stop-Process -Id $ownerPid -Force -ErrorAction SilentlyContinue
-                    Start-Sleep -Seconds 2
-                }
+            $stoppedPids = @(Stop-MySqlByDataDir -TargetDataDir $dataDir -Process $mysqlProc)
+            if ($stoppedPids.Count -gt 0) {
+                Write-Info ("已停止未完成的 MySQL 进程（PID " + ($stoppedPids -join ', ') + "）。")
             }
-            if (Test-Path -LiteralPath $dataDir) { Remove-Item -LiteralPath $dataDir -Recurse -Force -ErrorAction SilentlyContinue }
-            if (-not $iniExistedBefore -and (Test-Path -LiteralPath $iniFile)) { Remove-Item -LiteralPath $iniFile -Force -ErrorAction SilentlyContinue }
-            if (Test-Path -LiteralPath $configFile) { Remove-Item -LiteralPath $configFile -Force -ErrorAction SilentlyContinue }
-        } catch {}
+        } catch {
+            $residualItems.Add('停止 MySQL 进程失败：' + $_.Exception.Message) | Out-Null
+        }
+
+        if (-not $iniExistedBefore -and (Test-Path -LiteralPath $iniFile)) {
+            try { Remove-Item -LiteralPath $iniFile -Force -ErrorAction Stop } catch {}
+            if (Test-Path -LiteralPath $iniFile) { $residualItems.Add($iniFile) | Out-Null }
+        }
+        if (Test-Path -LiteralPath $configFile) {
+            try { Remove-Item -LiteralPath $configFile -Force -ErrorAction Stop } catch {}
+            if (Test-Path -LiteralPath $configFile) { $residualItems.Add($configFile) | Out-Null }
+        }
+
+        $dataRemoved = $false
+        for ($try = 1; $try -le 5; $try++) {
+            if (-not (Test-Path -LiteralPath $dataDir)) { $dataRemoved = $true; break }
+            try { Remove-Item -LiteralPath $dataDir -Recurse -Force -ErrorAction Stop } catch {}
+            if (-not (Test-Path -LiteralPath $dataDir)) { $dataRemoved = $true; break }
+            Start-Sleep -Milliseconds 500
+        }
+        if (-not $dataRemoved) { $residualItems.Add($dataDir) | Out-Null }
+
+        if ($residualItems.Count -gt 0) {
+            Write-Host ''
+            Write-Host '[提示] 首次初始化失败后的残留文件未能全部自动清理：' -ForegroundColor Yellow
+            foreach ($ri in ($residualItems | Select-Object -Unique)) {
+                Write-Host ('       - ' + $ri) -ForegroundColor Yellow
+            }
+            Write-Host '       请确认没有程序占用后，手动删除上面列出的 mysql-data 文件夹（以及列出的配置文件），再双击"启动家庭刷题.cmd"重试。' -ForegroundColor Yellow
+        }
     }
     Write-Host ''
     Write-Host ('[错误] ' + $errMsg) -ForegroundColor Red
