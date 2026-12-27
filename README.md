@@ -22,7 +22,19 @@
 
 全部题目归属高三（`grade_level = 12`），题号、答案、解析与配图均已校验。
 
-## v1.0.1 离线一键发布包（当前修复版）
+## v1.0.2 离线一键发布包（当前修复版）
+
+在 v1.0.1（`f3a4ab3`）基础上完成 4 项 P1/P2 缺陷修复并重新打包，发布分支 `chenwy2013/release-v1.0.2`（未合并 `main`、未打 tag、未 push，待项目架构师终审）：
+
+- 发布包位置：`D:\05 Project\home-quiz\release\home-quiz-1.0.2-win-x64.zip`（本机构建产物，不纳入 Git；大小 **259,137,821 字节 / 247.13 MB**，SHA256 `897f1bcf6f3ee0ded69ac0f92ea8d1375686753a6edb483cd84020639a0d1b83`，**638 个文件**；v1.0.0 与 v1.0.1 zip 保持不变）。
+- P1 防火墙降级修复：`Ensure-Network.ps1` 在 Public→Private 切换失败时写 `STATUS=PARTIAL`（不写 `OK`）；`Invoke-FirewallEnsure` 在提权后重新核验规则与 Public 网络，仅规则就绪且无 Public/非 `PARTIAL` 才返回 `configured`，否则返回 `partial`/`failed`；`Show-FirewallResult` 对 `partial` 输出全黄色提示、手动将 Wi-Fi 改为“专用网络”的步骤及 `Detail`，不阻断本机 Web 启动。
+- P1 进程路径边界与 MySQL 清理修复：`Start-Xzs.ps1` / `Stop-Xzs.ps1` 的 `Test-CommandLineHasPath` 改为精确边界匹配，拒绝 `mysql-data-v2`、`mysql-data2`、`mysql-data_bak` 及子路径误杀；`Stop-MySqlByDataDir` 仅在确认进程退出后记入已停止列表、每轮仅查询一次 `Win32_Process`，5 秒超时仍存活时抛出含残留 PID 的中文异常并进入外层残留清理提示。
+- P2 空 `mysql-data` 首启失败清理与退出码修复：主流程入口记录 `$dataDirWasEmptyBefore`，预先存在空 `mysql-data` 时首次初始化失败也会停止 MySQL、清理本次配置并重试删除数据目录；`Get-MySqlExitHint([int64])` 同时支持 `-1073741515` 与 `3221225781`，无位宽溢出。
+- 合规、文档与冒烟：`docs/release/xzs-SOURCE-OFFER.txt` 升至 `1.0.2` 并披露向 `mysql-8.4.13-winx64\bin\` 复制的 17 个 VC++/UCRT 运行库 DLL；`docs/release/使用说明.txt` 更新为 1.0.2；`tools/build-release.ps1` 默认版本升至 `1.0.2` 并实检 `.ps1` BOM/CRLF/PS5.1 解析；`tools/smoke-test.ps1` 修复 `Add-JreBinToPath` 恒真断言并新增 14 项 v1.0.2 回归断言。
+- 构建/冒烟命令：`powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File tools\build-release.ps1 -Version 1.0.2 -OutDir "D:\05 Project\home-quiz\release" -AssetsRoot "D:\05 Project\home-quiz"`；`powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File tools\smoke-test.ps1 -ZipPath "D:\05 Project\home-quiz\release\home-quiz-1.0.2-win-x64.zip" -CredentialsPath "D:\05 Project\home-quiz\build-artifacts\seed\seed-credentials.json" -ReportPath "D:\05 Project\home-quiz\release\smoke-report.md" -UseExpandArchive`（Windows PowerShell 5.1，**103 项断言全部 PASS / 0 FAIL**；报告见 `release\build-report.md`、`release\smoke-report.md`，不纳入 Git）。
+- 验收边界：自动化冒烟对真实防火墙/UAC 使用 `-SkipFirewall`，EDGE-01/02/05 等由隔离桩测与假 `mysqld.exe` 假包验证，未修改宿主机真实防火墙；干净 Win11 虚拟机的真实 UAC/防火墙与 Pad 人工验收项见 `docs/RELEASE-v1.0.2.md`。
+
+## v1.0.1 离线一键发布包（历史版本）
 
 针对干净 Windows 11 虚拟机验收发现的问题，v1.0.1 在 `4f3fffc`（v1.0.0）基础上修复并重新打包，发布分支 `chenwy2013/release-v1.0.1`（tag `v1.0.1`）：
 
