@@ -114,6 +114,10 @@ try {
     elseif ($profiles.Count -eq 0) { $msg += "；未检测到网络连接配置，请确认已连接 Wi-Fi" }
     if ($failed.Count -gt 0) {
         $msg += "；部分网络配置自动切换失败：" + ($failed -join '；') + "，请手动将 Wi-Fi 设为专用网络"
+        $partialError = "以下网络未能自动切换为专用网络：" + ($failed -join '；') + '。请手动将 Wi-Fi 改为"专用网络"后再使用 Pad。'
+        Write-Result 'PARTIAL' $msg $partialError
+        Write-Host ("[警告] " + $msg) -ForegroundColor Yellow
+        exit 0
     }
     Write-Result 'OK' $msg ''
     Write-Host ("[home-quiz] " + $msg)

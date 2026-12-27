@@ -111,8 +111,44 @@ function Get-ProcessCommandLine([int]$ProcessId) {
 function Test-CommandLineHasPath([string]$CommandLine, [string]$Path) {
     if ([string]::IsNullOrEmpty($CommandLine) -or [string]::IsNullOrEmpty($Path)) { return $false }
     $cmd = $CommandLine.Replace('\', '/').ToLowerInvariant()
-    $p = [IO.Path]::GetFullPath($Path).Replace('\', '/').ToLowerInvariant()
-    return $cmd.Contains($p)
+    $p = ''
+    try { $p = [IO.Path]::GetFullPath($Path).Replace('\', '/').TrimEnd('/').ToLowerInvariant() } catch { return $false }
+    if (-not $p) { return $false }
+    $from = 0
+    while ($from -lt $cmd.Length) {
+        $idx = $cmd.IndexOf($p, $from)
+        if ($idx -lt 0) { break }
+        $startOk = $false
+        if ($idx -eq 0) {
+            $startOk = $true
+        } else {
+            $prev = $cmd[$idx - 1]
+            if ([char]::IsWhiteSpace($prev) -or $prev -eq [char]34 -or $prev -eq [char]39 -or $prev -eq [char]61) { $startOk = $true }
+        }
+        if ($startOk) {
+            $end = $idx + $p.Length
+            $endOk = $false
+            if ($end -eq $cmd.Length) {
+                $endOk = $true
+            } else {
+                $next = $cmd[$end]
+                if ([char]::IsWhiteSpace($next) -or $next -eq [char]34 -or $next -eq [char]39) {
+                    $endOk = $true
+                } elseif ($next -eq [char]47) {
+                    $afterSlash = $end + 1
+                    if ($afterSlash -eq $cmd.Length) {
+                        $endOk = $true
+                    } else {
+                        $next2 = $cmd[$afterSlash]
+                        if ([char]::IsWhiteSpace($next2) -or $next2 -eq [char]34 -or $next2 -eq [char]39) { $endOk = $true }
+                    }
+                }
+            }
+            if ($endOk) { return $true }
+        }
+        $from = $idx + 1
+    }
+    return $false
 }
 
 function Wait-PortClosed([int]$Port, [int]$TimeoutSec = 10) {

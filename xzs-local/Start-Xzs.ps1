@@ -78,7 +78,7 @@ function Add-JreBinToPath {
 }
 Add-JreBinToPath
 
-function Get-MySqlExitHint([int]$ExitCode) {
+function Get-MySqlExitHint([int64]$ExitCode) {
     if ($ExitCode -eq -1073741515 -or $ExitCode -eq 3221225781) {
         return ("缺少 VC++ 运行库 DLL（退出码 " + $ExitCode + " / 0xC0000135）。请确认发布包已完整解压，且 xzs-local\mysql-8.4.13-winx64\bin 与 xzs-local\jre\bin 中的运行库文件完整。")
     }
@@ -188,8 +188,44 @@ function Get-ProcessCommandLine([int]$ProcessId) {
 function Test-CommandLineHasPath([string]$CommandLine, [string]$Path) {
     if ([string]::IsNullOrEmpty($CommandLine) -or [string]::IsNullOrEmpty($Path)) { return $false }
     $cmd = $CommandLine.Replace('\', '/').ToLowerInvariant()
-    $p = [IO.Path]::GetFullPath($Path).Replace('\', '/').ToLowerInvariant()
-    return $cmd.Contains($p)
+    $p = ''
+    try { $p = [IO.Path]::GetFullPath($Path).Replace('\', '/').TrimEnd('/').ToLowerInvariant() } catch { return $false }
+    if (-not $p) { return $false }
+    $from = 0
+    while ($from -lt $cmd.Length) {
+        $idx = $cmd.IndexOf($p, $from)
+        if ($idx -lt 0) { break }
+        $startOk = $false
+        if ($idx -eq 0) {
+            $startOk = $true
+        } else {
+            $prev = $cmd[$idx - 1]
+            if ([char]::IsWhiteSpace($prev) -or $prev -eq [char]34 -or $prev -eq [char]39 -or $prev -eq [char]61) { $startOk = $true }
+        }
+        if ($startOk) {
+            $end = $idx + $p.Length
+            $endOk = $false
+            if ($end -eq $cmd.Length) {
+                $endOk = $true
+            } else {
+                $next = $cmd[$end]
+                if ([char]::IsWhiteSpace($next) -or $next -eq [char]34 -or $next -eq [char]39) {
+                    $endOk = $true
+                } elseif ($next -eq [char]47) {
+                    $afterSlash = $end + 1
+                    if ($afterSlash -eq $cmd.Length) {
+                        $endOk = $true
+                    } else {
+                        $next2 = $cmd[$afterSlash]
+                        if ([char]::IsWhiteSpace($next2) -or $next2 -eq [char]34 -or $next2 -eq [char]39) { $endOk = $true }
+                    }
+                }
+            }
+            if ($endOk) { return $true }
+        }
+        $from = $idx + 1
+    }
+    return $false
 }
 
 function Get-LogTail([string]$Path, [int]$Lines = 6) {
@@ -284,64 +320,102 @@ function Stop-MySqlByDataDir([string]$TargetDataDir, $Process = $null) {
     try { $target = [IO.Path]::GetFullPath($TargetDataDir) } catch { $target = $TargetDataDir }
     if (-not $target) { return @() }
 
-    # 可选的启动器/包装进程（Start-MySqlProcess 返回的 cmd 进程）连同其进程树一起结束
+    # 可选的启动器/包装进程（Start-MySqlProcess 返回的 cmd 进程）终止前不记入已停止列表
+    $procObj = $null
+    $wrapperPid = 0
+    $wrapperAttempted = $false
     if ($Process) {
-        try {
-            $procObj = $Process
-            if (-not $procObj.HasExited) {
-                $taskkill = Join-Path $env:SystemRoot 'System32\taskkill.exe'
-                if (Test-Path -LiteralPath $taskkill -PathType Leaf) {
-                    try { & $taskkill /PID ([string]$procObj.Id) /T /F 2>$null | Out-Null } catch {}
+        $procObj = $Process
+        try { $wrapperPid = [int]$procObj.Id } catch { $wrapperPid = 0 }
+        if ($wrapperPid -gt 0) {
+            try {
+                $procObj.Refresh()
+                if (-not $procObj.HasExited) {
+                    $wrapperAttempted = $true
+                    $taskkill = Join-Path $env:SystemRoot 'System32\taskkill.exe'
+                    if (Test-Path -LiteralPath $taskkill -PathType Leaf) {
+                        try { & $taskkill /PID ([string]$wrapperPid) /T /F 2>$null | Out-Null } catch {}
+                    }
+                    try {
+                        $procObj.Refresh()
+                        if (-not $procObj.HasExited) { Stop-Process -Id $wrapperPid -Force -ErrorAction SilentlyContinue }
+                    } catch {}
                 }
-                try {
-                    $procObj.Refresh()
-                    if (-not $procObj.HasExited) { Stop-Process -Id ([int]$procObj.Id) -Force -ErrorAction SilentlyContinue }
-                } catch {}
-                if (-not $killed.Contains([int]$procObj.Id)) { $killed.Add([int]$procObj.Id) | Out-Null }
+            } catch {
+                $wrapperAttempted = $true
+                try { Stop-Process -Id $wrapperPid -Force -ErrorAction SilentlyContinue } catch {}
             }
-        } catch {}
+        }
     }
 
     # 不依赖端口监听：按命令行中的目标 dataDir 找全所有 mysqld.exe（含尚未监听端口的进程）
+    # 每轮仅查询一次 Win32_Process；PID 在下一轮确认已消失后才计入已停止列表。
     $deadline = (Get-Date).AddSeconds(5)
+    $pendingMysql = @{}
+    $lastMatchedPids = @()
+    $lastQueryOk = $false
     while ($true) {
         $matched = @()
+        $queryOk = $true
         try {
-            $all = @(Get-CimInstance Win32_Process -Filter "Name='mysqld.exe'" -ErrorAction SilentlyContinue)
+            $all = @(Get-CimInstance Win32_Process -Filter "Name='mysqld.exe'" -ErrorAction Stop)
             foreach ($p in $all) {
                 $cl = [string]$p.CommandLine
                 if ($cl -and (Test-CommandLineHasPath $cl $target)) { $matched += $p }
             }
-        } catch {}
-        foreach ($mp in $matched) {
-            $mpid = [int]$mp.ProcessId
-            try {
-                Stop-Process -Id $mpid -Force -ErrorAction Stop
-                if (-not $killed.Contains($mpid)) { $killed.Add($mpid) | Out-Null }
-            } catch {}
-        }
-        $stillThere = $false
-        try {
-            $check = @(Get-CimInstance Win32_Process -Filter "Name='mysqld.exe'" -ErrorAction SilentlyContinue)
-            foreach ($p in $check) {
-                $cl = [string]$p.CommandLine
-                if ($cl -and (Test-CommandLineHasPath $cl $target)) { $stillThere = $true; break }
-            }
-        } catch { $stillThere = $false }
-        $procStillAlive = $false
-        if ($Process) {
-            try {
-                $Process.Refresh()
-                if (-not $Process.HasExited) {
-                    $procStillAlive = $true
-                    try { Stop-Process -Id ([int]$Process.Id) -Force -ErrorAction SilentlyContinue } catch {}
+        } catch { $queryOk = $false }
+
+        if ($queryOk) {
+            $matchedPids = @($matched | ForEach-Object { [int]$_.ProcessId })
+            foreach ($pendingPid in @($pendingMysql.Keys)) {
+                if ($matchedPids -notcontains [int]$pendingPid) {
+                    if (-not $killed.Contains([int]$pendingPid)) { $killed.Add([int]$pendingPid) | Out-Null }
+                    $pendingMysql.Remove($pendingPid)
                 }
-            } catch {}
+            }
+            foreach ($mp in $matched) {
+                $mpid = [int]$mp.ProcessId
+                $pendingMysql[$mpid] = $true
+                try { Stop-Process -Id $mpid -Force -ErrorAction Stop } catch {}
+            }
+            $lastMatchedPids = $matchedPids
+        } else {
+            $lastMatchedPids = @()
         }
-        if (((-not $stillThere) -and (-not $procStillAlive)) -or (Get-Date) -ge $deadline) { break }
+        $lastQueryOk = $queryOk
+
+        $wrapperStillAlive = $false
+        if ($wrapperAttempted -and $wrapperPid -gt 0 -and (-not $killed.Contains($wrapperPid))) {
+            try {
+                $procObj.Refresh()
+                if ($procObj.HasExited) { $killed.Add($wrapperPid) | Out-Null }
+                else { $wrapperStillAlive = $true }
+            } catch { $wrapperStillAlive = $true }
+        }
+
+        if ($queryOk -and $matched.Count -eq 0 -and (-not $wrapperStillAlive)) {
+            return $killed.ToArray()
+        }
+        if ((Get-Date) -ge $deadline) { break }
         Start-Sleep -Milliseconds 200
     }
-    return $killed.ToArray()
+
+    $remaining = New-Object System.Collections.Generic.List[int]
+    if ($lastQueryOk) {
+        foreach ($rp in $lastMatchedPids) {
+            if (-not $remaining.Contains([int]$rp)) { $remaining.Add([int]$rp) | Out-Null }
+        }
+    }
+    if ($wrapperStillAlive -and $wrapperPid -gt 0 -and (-not $remaining.Contains($wrapperPid))) {
+        $remaining.Add($wrapperPid) | Out-Null
+    }
+    if ($remaining.Count -gt 0) {
+        throw ("停止 MySQL 超时：以下进程在 5 秒内未退出（PID " + ($remaining -join ', ') + "），可能仍占用数据目录 " + $target + "。请手动结束残留进程或重启电脑后重试。")
+    }
+    if (-not $lastQueryOk) {
+        throw ("停止 MySQL 超时：无法确认是否仍有 mysqld.exe 占用数据目录 " + $target + "（进程查询失败）。请手动检查并结束残留的 mysqld.exe 后重试。")
+    }
+    throw ("停止 MySQL 超时：数据目录 " + $target + " 上的 mysqld.exe 未能确认退出。请手动检查并结束残留进程后重试。")
 }
 
 function Wait-MySqlListener([int]$Port, $Process, [int]$TimeoutSec = 180) {
@@ -537,13 +611,26 @@ function Invoke-FirewallEnsure([int]$Port, [string]$JavaPath = '') {
             }
         } catch {}
     }
-    $nowReady = Test-FirewallReady $Port $JavaPath
-    if ([string]$res['STATUS'] -eq 'OK' -or $nowReady) {
-        return @{ State = 'configured'; Detail = [string]$res['MESSAGE'] }
-    }
+    $ruleReadyNow = Test-FirewallReady $Port $JavaPath
+    $publicNow = Test-HasPublicProfile
+    $status = [string]$res['STATUS']
     $detail = ''
     if ($res['ERROR']) { $detail = [string]$res['ERROR'] }
+    elseif ($res['MESSAGE']) { $detail = [string]$res['MESSAGE'] }
     elseif ($launchError) { $detail = $launchError }
+    if ((($status -eq 'OK' -or $ruleReadyNow) -and (-not $publicNow) -and ($status -ne 'PARTIAL'))) {
+        return @{ State = 'configured'; Detail = [string]$res['MESSAGE'] }
+    }
+    if ($ruleReadyNow -and ($publicNow -or $status -eq 'PARTIAL')) {
+        if (-not $detail) {
+            $detail = '防火墙规则已就绪，但检测到当前网络仍为公用网络，未能自动切换为专用网络。请手动将 Wi-Fi 设为"专用网络"。'
+        }
+        return @{ State = 'partial'; Detail = $detail }
+    }
+    if (-not $detail) {
+        if ($launchError) { $detail = $launchError }
+        else { $detail = '未能自动配置 Windows 防火墙，且未能确认规则已就绪。' }
+    }
     return @{ State = 'failed'; Detail = $detail }
 }
 
@@ -552,6 +639,16 @@ function Show-FirewallResult([hashtable]$Result, [int]$Port) {
         Write-Info ("已自动配置 Windows 防火墙：放行 TCP " + $Port + "（仅专用网络）。")
     } elseif ($Result.State -eq 'ready') {
         Write-Info ("Windows 防火墙已放行 TCP " + $Port + "（仅专用网络）。")
+    } elseif ($Result.State -eq 'partial') {
+        Write-Host ''
+        Write-Host '[提示] 防火墙规则已就绪，但当前网络仍为公用网络（可能取消了管理员授权或自动切换失败），Pad 可能无法访问。' -ForegroundColor Yellow
+        Write-Host '       请手动将 Wi-Fi 设为"专用网络"：' -ForegroundColor Yellow
+        Write-Host '       1) 打开 设置 -> 网络和 Internet -> Wi-Fi -> 当前网络属性（或"管理已知网络"中的当前网络）。' -ForegroundColor Yellow
+        Write-Host '       2) 将"网络配置文件类型"改为"专用网络"。' -ForegroundColor Yellow
+        Write-Host '       3) 返回启动窗口，用窗口显示的 Pad 地址重试；如仍无法访问，再参考防火墙手动放行指引。' -ForegroundColor Yellow
+        if ($Result.Detail) {
+            Write-Host ('       详情：' + $Result.Detail) -ForegroundColor Yellow
+        }
     } else {
         Write-Host ''
         Write-Host '[提示] 未能自动配置 Windows 防火墙（可能取消了管理员授权，或系统策略限制）。' -ForegroundColor Yellow
@@ -608,6 +705,14 @@ $iniExistedBefore = Test-Path -LiteralPath $iniFile -PathType Leaf
 $mysqlStartedByUs = $false
 $mysqlProc = $null
 $dataDirExistedBefore = Test-Path -LiteralPath $dataDir
+$dataDirWasEmptyBefore = $false
+if ($dataDirExistedBefore) {
+    try {
+        if (Test-Path -LiteralPath $dataDir -PathType Container) {
+            $dataDirWasEmptyBefore = (@(Get-ChildItem -LiteralPath $dataDir -Force -ErrorAction Stop).Count -eq 0)
+        }
+    } catch { $dataDirWasEmptyBefore = $false }
+}
 $mysqlPort = 0
 $webPort = 0
 
@@ -818,16 +923,18 @@ catch {
     # 首次初始化中途失败：不依赖端口监听，按 dataDir 杀干净所有 mysqld.exe 并清理本次生成的半成品，
     # 避免尚未监听端口的 mysqld 锁住数据文件或残留 mysql-data 阻塞下次双击启动。
     $dataDirCreatedByUs = (-not $dataDirExistedBefore) -and (Test-Path -LiteralPath $dataDir)
-    if ((-not $initCompleted) -and ($mysqlStartedByUs -or $dataDirCreatedByUs)) {
+    if ((-not $initCompleted) -and ($mysqlStartedByUs -or $dataDirCreatedByUs -or $dataDirWasEmptyBefore)) {
         $residualItems = New-Object System.Collections.Generic.List[string]
         Write-Info '首次初始化未完成，正在停止 MySQL 并清理本次生成的临时数据...'
-        try {
-            $stoppedPids = @(Stop-MySqlByDataDir -TargetDataDir $dataDir -Process $mysqlProc)
-            if ($stoppedPids.Count -gt 0) {
-                Write-Info ("已停止未完成的 MySQL 进程（PID " + ($stoppedPids -join ', ') + "）。")
+        if (Test-Path -LiteralPath $dataDir) {
+            try {
+                $stoppedPids = @(Stop-MySqlByDataDir -TargetDataDir $dataDir -Process $mysqlProc)
+                if ($stoppedPids.Count -gt 0) {
+                    Write-Info ("已停止未完成的 MySQL 进程（PID " + ($stoppedPids -join ', ') + "）。")
+                }
+            } catch {
+                $residualItems.Add('停止 MySQL 进程失败：' + $_.Exception.Message) | Out-Null
             }
-        } catch {
-            $residualItems.Add('停止 MySQL 进程失败：' + $_.Exception.Message) | Out-Null
         }
 
         if (-not $iniExistedBefore -and (Test-Path -LiteralPath $iniFile)) {
