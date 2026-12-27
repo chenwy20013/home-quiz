@@ -1,4 +1,4 @@
-﻿# home-quiz v1.0.1 end-to-end smoke test (Windows PowerShell 5.1 compatible)
+﻿# home-quiz v1.0.2 end-to-end smoke test (Windows PowerShell 5.1 compatible)
 # Extracts the release zip (or copies -PackageDir) into a clean ASCII temp directory under
 # C:\Users\Public, starts the packaged launcher on high ports (default 19000/19080, never
 # 3308/8000), validates HTTP/DB/login/idempotency/backup/stop/restart, writes a markdown
@@ -93,6 +93,42 @@ function Check([string]$Name, [bool]$Condition, [string]$Detail) {
     $script:results.Add([pscustomobject]@{ Result = $status; Name = $Name; Detail = $Detail }) | Out-Null
     Write-Log ("[" + $status + "] " + $Name + " :: " + $Detail)
     $script:lastCheckOk = [bool]$Condition
+}
+
+function Get-FunctionTextFromScript([string]$Path, [string]$FunctionName) {
+    if (-not (Test-Path -LiteralPath $Path -PathType Leaf)) { return '' }
+    $tokens = $null
+    $errors = $null
+    $ast = [System.Management.Automation.Language.Parser]::ParseFile($Path, [ref]$tokens, [ref]$errors)
+    if ($errors -and $errors.Count -gt 0) { return '' }
+    foreach ($fn in $ast.FindAll({ param($node) $node -is [System.Management.Automation.Language.FunctionDefinitionAst] }, $true)) {
+        if ($fn.Name -eq $FunctionName) { return $fn.Extent.Text }
+    }
+    return ''
+}
+
+function Test-AddJreBinCallPresent([string]$Text) {
+    if ([string]::IsNullOrEmpty($Text)) { return $false }
+    if (-not [regex]::IsMatch($Text, '(?m)^[ \t]*function[ \t]+Add-JreBinToPath\b')) { return $false }
+    if (-not [regex]::IsMatch($Text, '(?m)^[ \t]*Add-JreBinToPath[ \t]*(?:#.*)?\r?$')) { return $false }
+    return $true
+}
+
+function Get-Ps1ContractIssues([string]$Path) {
+    $issues = @()
+    if (-not (Test-Path -LiteralPath $Path -PathType Leaf)) { return @('missing') }
+    $b = [IO.File]::ReadAllBytes($Path)
+    if ($b.Length -lt 3 -or $b[0] -ne 0xEF -or $b[1] -ne 0xBB -or $b[2] -ne 0xBF) { $issues += 'missing UTF-8 BOM' }
+    $bareLf = 0
+    for ($i = 0; $i -lt $b.Length; $i++) {
+        if ($b[$i] -eq 10 -and ($i -eq 0 -or $b[$i - 1] -ne 13)) { $bareLf++ }
+    }
+    if ($bareLf -gt 0) { $issues += ('bare LF=' + $bareLf) }
+    $tokens = $null
+    $parseErrors = $null
+    [void][System.Management.Automation.Language.Parser]::ParseFile($Path, [ref]$tokens, [ref]$parseErrors)
+    if ($parseErrors -and $parseErrors.Count -gt 0) { $issues += ('parse errors=' + $parseErrors.Count) }
+    return $issues
 }
 
 # ---------------------------------------------------------------------------
@@ -479,7 +515,7 @@ try {
         $PackageDir = [IO.Path]::GetFullPath($PackageDir)
         if (-not (Test-Path -LiteralPath $PackageDir -PathType Container)) { throw ('Missing PackageDir: ' + $PackageDir) }
         $sourceInfo = 'PackageDir=' + $PackageDir
-        $copyDest = Join-Path $WorkRoot 'home-quiz-1.0.1'
+        $copyDest = Join-Path $WorkRoot 'home-quiz-1.0.2'
         Copy-Item -LiteralPath $PackageDir -Destination $copyDest -Recurse -Force
         $script:pkgRoot = [IO.Path]::GetFullPath($copyDest)
     }
@@ -510,9 +546,9 @@ try {
     Check 'ports_free_before_start' ((@(Get-Listeners $WebPort).Count -eq 0) -and (@(Get-Listeners $MySqlPort).Count -eq 0)) ('web=' + $WebPort + ' mysql=' + $MySqlPort + ' both free')
 
     # -----------------------------------------------------------------------
-    # 1b. v1.0.1 clean-Windows runtime DLL and firewall ordering checks
+    # 1b. v1.0.2 clean-Windows runtime DLL, firewall ordering and encoding checks
     # -----------------------------------------------------------------------
-    Write-Log '[smoke] v1.0.1 runtime DLL and firewall fix checks...'
+    Write-Log '[smoke] v1.0.2 runtime DLL and firewall fix checks...'
     $packageMysqlBin = Join-Path $pkgRoot 'xzs-local\mysql-8.4.13-winx64\bin'
     $packageJreBin = Join-Path $pkgRoot 'xzs-local\jre\bin'
     $mysqlPeExes = @('mysqld.exe', 'mysql.exe', 'mysqladmin.exe', 'mysqldump.exe')
@@ -616,7 +652,7 @@ try {
     $hintPresent = ($startScriptText.Contains('-1073741515') -and $startScriptText.Contains('0xC0000135') -and $startScriptText.Contains('缺少 VC++ 运行库 DLL') -and $startScriptText.Contains('mysql-8.4.13-winx64\bin') -and $startScriptText.Contains('jre\bin'))
     Check 'start_script_missing_vc_runtime_error_hint' $hintPresent 'handles exit -1073741515 / 0xC0000135 with clear Chinese VC++ runtime guidance'
 
-    # F1 (v1.0.1 patch): cold-start timeout and first-init failure cleanup regression guards
+    # F1 baseline regression guards kept in v1.0.2: cold-start timeout and first-init failure cleanup
     $waitTimeout = 0
     if ($startScriptText -match 'function\s+Wait-MySqlListener\s*\([^\)]*\$TimeoutSec\s*=\s*(\d+)') {
         try { $waitTimeout = [int]$Matches[1] } catch { $waitTimeout = 0 }
@@ -641,9 +677,9 @@ try {
 
     $pathPrependOk = $true
     foreach ($t in @($startScriptText, $stopScriptText, $backupScriptText)) {
-        if (-not ($t.Contains('function Add-JreBinToPath') -and $t.Contains('Add-JreBinToPath') -and $t.Contains('$env:PATH = $normalized'))) { $pathPrependOk = $false }
+        if (-not ((Test-AddJreBinCallPresent $t) -and $t.Contains('function Add-JreBinToPath') -and $t.Contains('$env:PATH = $normalized'))) { $pathPrependOk = $false }
     }
-    Check 'launcher_scripts_prepend_jre_bin_to_path' $pathPrependOk 'Start-Xzs.ps1, Stop-Xzs.ps1, Backup-Xzs.ps1 define/call Add-JreBinToPath (dedupe + prefix)'
+    Check 'launcher_scripts_prepend_jre_bin_to_path' $pathPrependOk 'Start-Xzs.ps1, Stop-Xzs.ps1, Backup-Xzs.ps1 define and actually call Add-JreBinToPath (dedupe + prefix)'
 
     $ensJavaParam = $ensureScriptText.Contains('[string]$JavaPath')
     $ensProgram = $ensureScriptText.Contains('-Program $javaFull')
@@ -664,6 +700,427 @@ try {
     }
     $isPs51 = ($PSVersionTable.PSVersion.Major -eq 5 -and $PSVersionTable.PSVersion.Minor -eq 1)
     Check 'package_ps1_parse_windows_powershell_51' ($ps1Files.Count -ge 4 -and $parseIssues.Count -eq 0 -and $isPs51) ('runnerPS=' + $PSVersionTable.PSVersion.ToString() + ' (PS5.1=' + $isPs51 + '), files=' + $ps1Files.Count + ', parseIssues=' + $parseIssues.Count)
+
+    $pkgPs1Issues = @()
+    foreach ($pf in $ps1Files) {
+        $iss = @(Get-Ps1ContractIssues $pf.FullName)
+        if ($iss.Count -gt 0) { $pkgPs1Issues += ($pf.Name + ':' + ($iss -join ',')) }
+    }
+    Check 'package_ps1_bom_crlf_ps51_contract' ($ps1Files.Count -ge 4 -and $pkgPs1Issues.Count -eq 0) ('files=' + $ps1Files.Count + ', issues=' + $pkgPs1Issues.Count + $(if ($pkgPs1Issues.Count -gt 0) { ' -> ' + ($pkgPs1Issues -join '; ') } else { '' }))
+
+    $repoPs1Rel = @('xzs-local\Start-Xzs.ps1', 'xzs-local\Stop-Xzs.ps1', 'xzs-local\Ensure-Network.ps1', 'tools\build-release.ps1', 'tools\smoke-test.ps1')
+    $repoPs1Issues = @()
+    foreach ($rp in $repoPs1Rel) {
+        $iss = @(Get-Ps1ContractIssues (Join-Path $repo $rp))
+        if ($iss.Count -gt 0) { $repoPs1Issues += ($rp + ':' + ($iss -join ',')) }
+    }
+    Check 'repo_modified_ps1_bom_crlf_ps51_contract' ($repoPs1Issues.Count -eq 0) ('files=' + $repoPs1Rel.Count + ', issues=' + $repoPs1Issues.Count + $(if ($repoPs1Issues.Count -gt 0) { ' -> ' + ($repoPs1Issues -join '; ') } else { '' }))
+
+    $pkgCmdFiles = @(Get-ChildItem -LiteralPath $pkgRoot -Recurse -Filter '*.cmd' -File -ErrorAction SilentlyContinue)
+    $pkgCmdIssues = @()
+    foreach ($cf in $pkgCmdFiles) {
+        $cb = [IO.File]::ReadAllBytes($cf.FullName)
+        $nonAscii = 0
+        for ($ci = 0; $ci -lt $cb.Length; $ci++) { if ($cb[$ci] -gt 127) { $nonAscii++ } }
+        $hasCmdBom = ($cb.Length -ge 3 -and $cb[0] -eq 0xEF -and $cb[1] -eq 0xBB -and $cb[2] -eq 0xBF)
+        if ($nonAscii -gt 0 -or $hasCmdBom) { $pkgCmdIssues += ($cf.Name + ':nonAscii=' + $nonAscii + ',bom=' + $hasCmdBom) }
+    }
+    Check 'package_cmd_ascii_no_bom' ($pkgCmdFiles.Count -ge 5 -and $pkgCmdIssues.Count -eq 0) ('files=' + $pkgCmdFiles.Count + ', issues=' + $pkgCmdIssues.Count + $(if ($pkgCmdIssues.Count -gt 0) { ' -> ' + ($pkgCmdIssues -join '; ') } else { '' }))
+
+    $pkgVersionText = ([IO.File]::ReadAllText((Join-Path $pkgRoot 'VERSION'), [Text.Encoding]::UTF8)).Trim()
+    $pkgUsageText = [IO.File]::ReadAllText((Join-Path $pkgRoot '使用说明.txt'), [Text.Encoding]::UTF8)
+    $pkgOfferText = [IO.File]::ReadAllText((Join-Path $pkgRoot 'licenses\xzs-SOURCE-OFFER.txt'), [Text.Encoding]::UTF8)
+    $docsV102Ok = ($pkgVersionText -eq 'home-quiz 1.0.2') -and $pkgUsageText.Contains('home-quiz v1.0.2') -and $pkgUsageText.Contains('home-quiz-1.0.2-win-x64.zip') -and $pkgUsageText.Contains('D:\home-quiz-1.0.2') -and (-not $pkgUsageText.Contains('1.0.1')) -and $pkgOfferText.Contains('home-quiz 1.0.2') -and $pkgOfferText.Contains('home-quiz-1.0.2-win-x64.zip') -and $pkgOfferText.Contains('17 个 Microsoft VC++/UCRT 运行库 DLL') -and $pkgOfferText.Contains('mysql-8.4.13-winx64') -and $pkgOfferText.Contains('jre\bin') -and $pkgOfferText.Contains('*.pdb') -and $pkgOfferText.Contains('MySQL 主程序未修改')
+    Check 'package_docs_version_and_dll_disclosure_102' $docsV102Ok ('VERSION=' + $pkgVersionText + ', usageV102=' + $pkgUsageText.Contains('home-quiz v1.0.2') + ', offerDllDisclosure=' + $pkgOfferText.Contains('17 个 Microsoft VC++/UCRT 运行库 DLL'))
+
+    # EDGE-07: make sure the Add-JreBinToPath check is not vacuous (definition-only text must fail)
+    $addJreSelfTestOk = $true
+    foreach ($t in @($startScriptText, $stopScriptText, $backupScriptText)) {
+        $fullPass = Test-AddJreBinCallPresent $t
+        $removedText = [regex]::Replace($t, '(?m)^[ \t]*Add-JreBinToPath[ \t]*(?:#.*)?\r?\n?', '')
+        $removedRejected = -not (Test-AddJreBinCallPresent $removedText)
+        if (-not ($fullPass -and $removedRejected)) { $addJreSelfTestOk = $false }
+    }
+    $defOnlySample = @'
+function Add-JreBinToPath {
+    if ($true) { $env:PATH = $normalized }
+}
+'@
+    $defOnlyRejected = -not (Test-AddJreBinCallPresent $defOnlySample)
+    Check 'add_jre_bin_assertion_not_vacuous' ($addJreSelfTestOk -and $defOnlyRejected) ('fullScriptsPassAndCallRemovedRejected=' + $addJreSelfTestOk + ', definitionOnlyRejected=' + $defOnlyRejected)
+
+    # -----------------------------------------------------------------------
+    # 1c. v1.0.2 isolated regression checks (no real firewall / master DB)
+    # -----------------------------------------------------------------------
+    $unitDir = Join-Path $WorkRoot 'unit'
+    New-Item -ItemType Directory -Path $unitDir -Force | Out-Null
+
+    # EDGE-02 protocol: stubbed Ensure-Network.ps1 must write STATUS=PARTIAL when Public->Private fails
+    $ensPartialOk = $false
+    $ensPartialDetail = ''
+    try {
+        $ensAdminPattern = 'if \(-not \$principal\.IsInRole\(\[Security\.Principal\.WindowsBuiltInRole\]::Administrator\)\) \{\s*throw ''[^'']*''\s*\}'
+        if (-not [regex]::IsMatch($ensureScriptText, $ensAdminPattern)) { throw 'admin check pattern not found' }
+        $ensStubs = @'
+$script:__stubRuleCreated = $false
+function Get-NetConnectionProfile {
+    [CmdletBinding()]
+    param()
+    return @([pscustomobject]@{ Name = 'HomeWiFi'; InterfaceIndex = 7; NetworkCategory = 'Public' })
+}
+function Set-NetConnectionProfile {
+    [CmdletBinding()]
+    param([int]$InterfaceIndex, [string]$NetworkCategory)
+    throw '拒绝访问（模拟切换失败）'
+}
+function Get-NetFirewallRule {
+    [CmdletBinding()]
+    param([string]$DisplayName)
+    if ($DisplayName -eq 'home-quiz Web *') { return @() }
+    if ($DisplayName -eq 'home-quiz Web 19000' -and $script:__stubRuleCreated) {
+        return [pscustomobject]@{ Direction = 'Inbound'; Action = 'Allow'; Enabled = 'True'; Profile = 'Private' }
+    }
+    return @()
+}
+function Remove-NetFirewallRule {
+    [CmdletBinding()]
+    param([Parameter(ValueFromPipeline = $true)]$InputObject)
+    process {}
+}
+function New-NetFirewallRule {
+    [CmdletBinding()]
+    param([string]$DisplayName, [string]$Description, [string]$Direction, [string]$Action, [string]$Protocol, [int]$LocalPort, [string]$Profile, [string]$Program, [string]$Enabled)
+    $script:__stubRuleCreated = $true
+}
+function Get-NetFirewallPortFilter {
+    [CmdletBinding()]
+    param([Parameter(ValueFromPipeline = $true)]$InputObject)
+    process { return [pscustomobject]@{ Protocol = 'TCP'; LocalPort = 19000 } }
+}
+function Get-NetFirewallApplicationFilter {
+    [CmdletBinding()]
+    param([Parameter(ValueFromPipeline = $true)]$InputObject)
+    process { return [pscustomobject]@{ Program = $null } }
+}
+'@
+        $ensMut = [regex]::Replace($ensureScriptText, $ensAdminPattern, '# mocked administrator check for isolated protocol test')
+        $ensMut = $ensMut.Replace('$ErrorActionPreference = ''Stop''', '$ErrorActionPreference = ''Stop''' + "`r`n" + $ensStubs)
+        $ensTestScript = Join-Path $unitDir 'Ensure-Network-stub.ps1'
+        [IO.File]::WriteAllText($ensTestScript, $ensMut, (New-Object System.Text.UTF8Encoding($true)))
+        $ensResultFile = Join-Path $unitDir 'network-result.txt'
+        $ensArgLine = '-NoLogo -NoProfile -ExecutionPolicy Bypass -File "' + $ensTestScript + '" -WebPort 19000 -ResultFile "' + $ensResultFile + '"'
+        $ensRun = Invoke-ProcessCaptured -FilePath $script:psExePath -Arguments $ensArgLine -WorkingDirectory $unitDir -TimeoutMs 30000
+        $ensMap = @{}
+        if (Test-Path -LiteralPath $ensResultFile -PathType Leaf) {
+            foreach ($line in [IO.File]::ReadAllLines($ensResultFile, [Text.Encoding]::UTF8)) {
+                $idx = $line.IndexOf('=')
+                if ($idx -gt 0) { $ensMap[$line.Substring(0, $idx)] = $line.Substring($idx + 1) }
+            }
+        }
+        $ensStatus = [string]$ensMap['STATUS']
+        $ensMsg = [string]$ensMap['MESSAGE']
+        $ensErr = [string]$ensMap['ERROR']
+        $ensPartialOk = ($ensRun.ExitCode -eq 0 -and $ensStatus -eq 'PARTIAL' -and $ensMsg.Contains('HomeWiFi') -and $ensMsg.Contains('手动') -and $ensMsg.Contains('专用网络') -and $ensErr.Contains('HomeWiFi') -and $ensErr.Contains('手动') -and $ensErr.Contains('专用网络'))
+        $ensPartialDetail = 'exit=' + $ensRun.ExitCode + ', STATUS=' + $ensStatus + ', messageHasNetwork=' + $ensMsg.Contains('HomeWiFi') + ', errorHasNetwork=' + $ensErr.Contains('HomeWiFi')
+    } catch {
+        $ensPartialOk = $false
+        $ensPartialDetail = 'harness error: ' + $_.Exception.Message
+    }
+    Check 'ensure_network_partial_protocol_on_switch_failure' $ensPartialOk $ensPartialDetail
+
+    # EDGE-01 / EDGE-02: Invoke-FirewallEnsure partial + Show-FirewallResult yellow guidance
+    $fwTest = $null
+    $fwHarnessError = ''
+    try {
+        $fwFuncs = @(
+            (Get-FunctionTextFromScript $startScriptPath 'Write-Info'),
+            (Get-FunctionTextFromScript $startScriptPath 'Invoke-FirewallEnsure'),
+            (Get-FunctionTextFromScript $startScriptPath 'Show-FirewallResult')
+        )
+        foreach ($ff in $fwFuncs) { if (-not $ff) { throw 'missing firewall function text' } }
+        $fwRoot = Join-Path $unitDir 'fw-stub'
+        New-Item -ItemType Directory -Path (Join-Path $fwRoot 'logs') -Force | Out-Null
+        [IO.File]::WriteAllText((Join-Path $fwRoot 'Ensure-Network.ps1'), '# stub', (New-Object System.Text.UTF8Encoding($false)))
+        $fwHarness = ($fwFuncs -join "`r`n") + "`r`n" + @'
+$ErrorActionPreference = 'Stop'
+$root = '__FWROOT__'
+$logsDir = Join-Path $root 'logs'
+$script:readyBefore = $false
+$script:readyAfter = $false
+$script:publicBefore = $false
+$script:publicAfter = $false
+$script:readyCalls = 0
+$script:publicCalls = 0
+$script:scenario = 'cancel'
+$script:hostLines = New-Object System.Collections.Generic.List[object]
+function Write-Host {
+    param([Parameter(Position=0, ValueFromRemainingArguments=$true)][object[]]$Object, [ConsoleColor]$ForegroundColor = [ConsoleColor]::Gray)
+    $msg = ($Object | ForEach-Object { [string]$_ }) -join ' '
+    $script:hostLines.Add([pscustomobject]@{ Text = $msg; Color = [string]$ForegroundColor }) | Out-Null
+}
+function Test-FirewallReady {
+    param([int]$Port, [string]$JavaPath = '')
+    $script:readyCalls++
+    if ($script:readyCalls -eq 1) { return [bool]$script:readyBefore }
+    return [bool]$script:readyAfter
+}
+function Test-HasPublicProfile {
+    $script:publicCalls++
+    if ($script:publicCalls -eq 1) { return [bool]$script:publicBefore }
+    return [bool]$script:publicAfter
+}
+function Start-Process {
+    [CmdletBinding()]
+    param([string]$FilePath, [string]$Verb, [string]$ArgumentList, [switch]$Wait, [switch]$PassThru)
+    if ($script:scenario -eq 'cancel') { throw '操作已被用户取消（模拟 UAC 取消）。' }
+    if ($script:scenario -eq 'partial') {
+        $rf = Join-Path $logsDir 'network-result.txt'
+        $lines = @('STATUS=PARTIAL', 'MESSAGE=已添加防火墙规则；部分网络配置自动切换失败：HomeWiFi，请手动将 Wi-Fi 设为专用网络', 'ERROR=以下网络未能自动切换为专用网络：HomeWiFi: 拒绝访问。请手动将 Wi-Fi 改为"专用网络"后再使用 Pad。', 'WEBPORT=19000')
+        [IO.File]::WriteAllText($rf, (($lines -join "`r`n") + "`r`n"), (New-Object System.Text.UTF8Encoding($false)))
+        return [pscustomobject]@{ ExitCode = 0 }
+    }
+    return [pscustomobject]@{ ExitCode = 0 }
+}
+$script:readyBefore = $true; $script:readyAfter = $true
+$script:publicBefore = $true; $script:publicAfter = $true
+$script:readyCalls = 0; $script:publicCalls = 0; $script:scenario = 'cancel'
+$r1 = Invoke-FirewallEnsure -Port 19000 -JavaPath 'C:\fake\java.exe'
+$script:hostLines.Clear()
+Show-FirewallResult -Result $r1 -Port 19000
+$out1 = @($script:hostLines | Where-Object { $_.Text.Trim().Length -gt 0 } | ForEach-Object { [pscustomobject]@{ Text = $_.Text; Color = $_.Color } })
+$script:readyBefore = $false; $script:readyAfter = $true
+$script:publicBefore = $true; $script:publicAfter = $true
+$script:readyCalls = 0; $script:publicCalls = 0; $script:scenario = 'partial'
+$r2 = Invoke-FirewallEnsure -Port 19000 -JavaPath 'C:\fake\java.exe'
+$script:hostLines.Clear()
+Show-FirewallResult -Result $r2 -Port 19000
+$out2 = @($script:hostLines | Where-Object { $_.Text.Trim().Length -gt 0 } | ForEach-Object { [pscustomobject]@{ Text = $_.Text; Color = $_.Color } })
+[pscustomobject]@{ R1State = [string]$r1.State; R1Detail = [string]$r1.Detail; Out1 = $out1; R2State = [string]$r2.State; R2Detail = [string]$r2.Detail; Out2 = $out2 }
+'@
+        $fwHarness = $fwHarness.Replace('__FWROOT__', $fwRoot.Replace("'", "''"))
+        $fwTest = & ([scriptblock]::Create($fwHarness))
+    } catch {
+        $fwHarnessError = $_.Exception.Message
+    }
+    $fw1Ok = $false
+    $fw2Ok = $false
+    if ($fwTest) {
+        $fw1Out = @($fwTest.Out1)
+        $fw2Out = @($fwTest.Out2)
+        $fw1Text = (@($fw1Out | ForEach-Object { [string]$_.Text }) -join "`n")
+        $fw2Text = (@($fw2Out | ForEach-Object { [string]$_.Text }) -join "`n")
+        $fw1Yellow = ($fw1Out.Count -gt 0 -and @($fw1Out | Where-Object { [string]$_.Color -ne 'Yellow' }).Count -eq 0)
+        $fw2Yellow = ($fw2Out.Count -gt 0 -and @($fw2Out | Where-Object { [string]$_.Color -ne 'Yellow' }).Count -eq 0)
+        $fw1Ok = ($fwTest.R1State -eq 'partial' -and -not [string]::IsNullOrWhiteSpace($fwTest.R1Detail) -and $fw1Yellow -and $fw1Text.Contains('防火墙规则已就绪') -and $fw1Text.Contains('当前网络仍为公用网络') -and $fw1Text.Contains('可能取消了管理员授权或自动切换失败') -and $fw1Text.Contains('Pad 可能无法访问') -and $fw1Text.Contains('专用网络') -and $fw1Text.Contains('详情：' + $fwTest.R1Detail))
+        $fw2Ok = ($fwTest.R2State -eq 'partial' -and $fwTest.R2Detail.Contains('HomeWiFi') -and $fwTest.R2Detail.Contains('专用网络') -and $fw2Yellow -and $fw2Text.Contains('防火墙规则已就绪') -and $fw2Text.Contains('网络配置文件类型') -and $fw2Text.Contains('专用网络') -and $fw2Text.Contains('详情：' + $fwTest.R2Detail))
+    }
+    Check 'firewall_public_cancel_uac_returns_partial_yellow_guidance' $fw1Ok ('state=' + $(if ($fwTest) { $fwTest.R1State } else { '' }) + ', yellow=' + $(if ($fwTest) { $fw1Yellow } else { $false }) + ', detailNonEmpty=' + $(if ($fwTest) { -not [string]::IsNullOrWhiteSpace($fwTest.R1Detail) } else { $false }) + $(if ($fwHarnessError) { ', error=' + $fwHarnessError } else { '' }))
+    Check 'firewall_partial_protocol_result_shows_detail_and_manual_steps' $fw2Ok ('state=' + $(if ($fwTest) { $fwTest.R2State } else { '' }) + ', yellow=' + $(if ($fwTest) { $fw2Yellow } else { $false }) + ', detailHasNetwork=' + $(if ($fwTest) { $fwTest.R2Detail.Contains('HomeWiFi') } else { $false }) + $(if ($fwHarnessError) { ', error=' + $fwHarnessError } else { '' }))
+
+    # EDGE-03: exact path boundary matching in both Start-Xzs.ps1 and Stop-Xzs.ps1
+    $pathCasesTemplate = @'
+$target = 'D:\home-quiz\xzs-local\mysql-data'
+$cases = @(
+    @('--datadir="D:\home-quiz\xzs-local\mysql-data"', $true),
+    @('--datadir=D:\home-quiz\xzs-local\mysql-data\', $true),
+    @('--datadir="D:\home-quiz\xzs-local\mysql-data-v2"', $false),
+    @('--datadir="D:\home-quiz\xzs-local\mysql-data2"', $false),
+    @('--datadir="D:\home-quiz\xzs-local\mysql-data_bak"', $false),
+    @('--datadir="D:\home-quiz\xzs-local\mysql-data\sub"', $false),
+    @('D:\home-quiz\xzs-local\mysql-data', $true),
+    @('--datadir="D:\home-quiz\xzs-local\mysql-data\"', $true),
+    @('--datadir="D:\home-quiz\xzs-local\mysql-data" --console', $true),
+    @('x=D:\home-quiz\xzs-local\mysql-data x', $true),
+    @('xD:\home-quiz\xzs-local\mysql-data', $false)
+)
+$bad = @()
+foreach ($c in $cases) {
+    $got = Test-CommandLineHasPath $c[0] $target
+    if ($got -ne $c[1]) { $bad += ($c[0] + ' => ' + $got + ' expected ' + $c[1]) }
+}
+$bad
+'@
+    $pathStartFunc = Get-FunctionTextFromScript $startScriptPath 'Test-CommandLineHasPath'
+    $pathStopFunc = Get-FunctionTextFromScript $stopScriptPath 'Test-CommandLineHasPath'
+    $pathStartBad = @()
+    $pathStopBad = @()
+    try {
+        if (-not $pathStartFunc) { throw 'missing Start function' }
+        $pathStartBad = @(& ([scriptblock]::Create($pathStartFunc + "`r`n" + $pathCasesTemplate)))
+    } catch { $pathStartBad = @('harness error: ' + $_.Exception.Message) }
+    try {
+        if (-not $pathStopFunc) { throw 'missing Stop function' }
+        $pathStopBad = @(& ([scriptblock]::Create($pathStopFunc + "`r`n" + $pathCasesTemplate)))
+    } catch { $pathStopBad = @('harness error: ' + $_.Exception.Message) }
+    Check 'cmdline_path_boundary_exact_start' ($pathStartBad.Count -eq 0) ('cases=11, failures=' + $pathStartBad.Count + $(if ($pathStartBad.Count -gt 0) { ' -> ' + ($pathStartBad -join '; ') } else { '' }))
+    Check 'cmdline_path_boundary_exact_stop' ($pathStopBad.Count -eq 0) ('cases=11, failures=' + $pathStopBad.Count + $(if ($pathStopBad.Count -gt 0) { ' -> ' + ($pathStopBad -join '; ') } else { '' }))
+
+    # EDGE-04: Stop-MySqlByDataDir confirms exit, throws on timeout with residual PIDs, single query per poll
+    $stopMysqlFunc = Get-FunctionTextFromScript $startScriptPath 'Stop-MySqlByDataDir'
+    $stopMysqlTest = $null
+    $stopMysqlError = ''
+    try {
+        if (-not $pathStartFunc -or -not $stopMysqlFunc) { throw 'missing Stop function text' }
+        $stopMysqlHarness = $pathStartFunc + "`r`n" + $stopMysqlFunc + "`r`n" + @'
+$ErrorActionPreference = 'Stop'
+$savedRoot = $env:SystemRoot
+$script:fakeMysql = @()
+$script:fakeWrapperExited = $false
+$script:stopMode = 'success'
+$script:queryCount = 0
+function Get-CimInstance {
+    [CmdletBinding()]
+    param([string]$ClassName, [string]$Filter)
+    $script:queryCount++
+    return $script:fakeMysql
+}
+function Stop-Process {
+    [CmdletBinding()]
+    param([int]$Id, [switch]$Force)
+    if ($script:stopMode -eq 'success') {
+        if ($Id -eq 43210) { $script:fakeMysql = @() }
+        if ($Id -eq 40001) { $script:fakeWrapperExited = $true }
+    }
+}
+function New-FakeWrapper {
+    $w = [pscustomobject]@{ Id = 40001; HasExited = $false }
+    $w | Add-Member -MemberType ScriptMethod -Name Refresh -Value { $this.HasExited = [bool]$script:fakeWrapperExited }
+    return $w
+}
+$env:SystemRoot = Join-Path $env:TEMP ('fake-winroot-' + [guid]::NewGuid().ToString('N'))
+$target = 'D:\home-quiz\xzs-local\mysql-data'
+$successKilled = @()
+$successThrew = $false
+$successMessage = ''
+$successQueries = 0
+$successWrapperExited = $false
+$failKilled = @()
+$failThrew = $false
+$failMessage = ''
+$failQueries = 0
+try {
+    $script:stopMode = 'success'
+    $script:queryCount = 0
+    $script:fakeMysql = @([pscustomobject]@{ ProcessId = 43210; CommandLine = '--datadir="D:\home-quiz\xzs-local\mysql-data"' })
+    $script:fakeWrapperExited = $false
+    $wrapper1 = New-FakeWrapper
+    try { $successKilled = @(Stop-MySqlByDataDir -TargetDataDir $target -Process $wrapper1) } catch { $successThrew = $true; $successMessage = $_.Exception.Message }
+    $successQueries = $script:queryCount
+    $successWrapperExited = [bool]$script:fakeWrapperExited
+    $script:stopMode = 'fail'
+    $script:queryCount = 0
+    $script:fakeMysql = @([pscustomobject]@{ ProcessId = 43211; CommandLine = '--datadir="D:\home-quiz\xzs-local\mysql-data"' })
+    $script:fakeWrapperExited = $false
+    $wrapper2 = New-FakeWrapper
+    try { $failKilled = @(Stop-MySqlByDataDir -TargetDataDir $target -Process $wrapper2) } catch { $failThrew = $true; $failMessage = $_.Exception.Message }
+    $failQueries = $script:queryCount
+} finally {
+    $env:SystemRoot = $savedRoot
+}
+[pscustomobject]@{
+    SuccessThrew = $successThrew
+    SuccessMessage = $successMessage
+    SuccessKilled = $successKilled
+    SuccessQueries = $successQueries
+    SuccessWrapperExited = $successWrapperExited
+    FailThrew = $failThrew
+    FailMessage = $failMessage
+    FailKilled = $failKilled
+    FailQueries = $failQueries
+}
+'@
+        $stopMysqlTest = & ([scriptblock]::Create($stopMysqlHarness))
+    } catch {
+        $stopMysqlError = $_.Exception.Message
+    }
+    $stopSuccessOk = $false
+    $stopFailOk = $false
+    $stopSingleQueryOk = ([regex]::Matches($stopMysqlFunc, 'Get-CimInstance\s+Win32_Process').Count -eq 1)
+    if ($stopMysqlTest) {
+        $stopSuccessOk = (-not $stopMysqlTest.SuccessThrew) -and (@($stopMysqlTest.SuccessKilled) -contains 43210) -and (@($stopMysqlTest.SuccessKilled) -contains 40001) -and $stopMysqlTest.SuccessWrapperExited -and ([int]$stopMysqlTest.SuccessQueries -le 3)
+        $stopFailOk = $stopMysqlTest.FailThrew -and ([string]$stopMysqlTest.FailMessage).Contains('43211') -and ([string]$stopMysqlTest.FailMessage).Contains('40001') -and ([string]$stopMysqlTest.FailMessage).Contains('超时') -and (@($stopMysqlTest.FailKilled).Count -eq 0)
+    }
+    Check 'mysql_stop_confirms_exit_and_single_process_query' ($stopSuccessOk -and $stopSingleQueryOk) ('success=' + $stopSuccessOk + ', killed=' + $(if ($stopMysqlTest) { @($stopMysqlTest.SuccessKilled) -join ',' } else { '' }) + ', queries=' + $(if ($stopMysqlTest) { $stopMysqlTest.SuccessQueries } else { '' }) + ', singleWin32Query=' + $stopSingleQueryOk + $(if ($stopMysqlError) { ', error=' + $stopMysqlError } else { '' }))
+    Check 'mysql_stop_timeout_throws_residual_pids' $stopFailOk ('threw=' + $(if ($stopMysqlTest) { $stopMysqlTest.FailThrew } else { $false }) + ', hasMysqlPid=' + $(if ($stopMysqlTest) { ([string]$stopMysqlTest.FailMessage).Contains('43211') } else { $false }) + ', hasWrapperPid=' + $(if ($stopMysqlTest) { ([string]$stopMysqlTest.FailMessage).Contains('40001') } else { $false }) + $(if ($stopMysqlError) { ', error=' + $stopMysqlError } else { '' }))
+
+    # EDGE-06: Get-MySqlExitHint accepts int64 signed/unsigned exit codes without overflow
+    $hintFunc = Get-FunctionTextFromScript $startScriptPath 'Get-MySqlExitHint'
+    $hintTest = $null
+    $hintError = ''
+    try {
+        if (-not $hintFunc) { throw 'missing Get-MySqlExitHint text' }
+        $hintHarness = $hintFunc + "`r`n" + @'
+$ErrorActionPreference = 'Stop'
+try {
+    $a = [string](Get-MySqlExitHint -ExitCode ([int64]-1073741515))
+    $b = [string](Get-MySqlExitHint -ExitCode ([int64]3221225781))
+    $c = [string](Get-MySqlExitHint -ExitCode ([int64]1))
+    [pscustomobject]@{ Threw = $false; Error = ''; A = $a; B = $b; C = $c }
+} catch {
+    [pscustomobject]@{ Threw = $true; Error = $_.Exception.Message; A = ''; B = ''; C = '' }
+}
+'@
+        $hintTest = & ([scriptblock]::Create($hintHarness))
+    } catch { $hintError = $_.Exception.Message }
+    $hintOk = $false
+    if ($hintTest) {
+        $hintOk = (-not $hintTest.Threw) -and $hintTest.A.Contains('缺少 VC++ 运行库 DLL') -and $hintTest.B.Contains('缺少 VC++ 运行库 DLL') -and $hintTest.A.Contains('-1073741515') -and $hintTest.B.Contains('3221225781') -and $hintTest.C -eq ''
+    }
+    Check 'mysql_exit_hint_int64_signed_unsigned' $hintOk ('threw=' + $(if ($hintTest) { $hintTest.Threw } else { $true }) + ', signedHint=' + $(if ($hintTest) { $hintTest.A.Contains('0xC0000135') } else { $false }) + ', unsignedHint=' + $(if ($hintTest) { $hintTest.B.Contains('0xC0000135') } else { $false }) + ', code1Empty=' + $(if ($hintTest) { $hintTest.C -eq '' } else { $false }) + $(if ($hintError) { ', error=' + $hintError } elseif ($hintTest -and $hintTest.Error) { ', error=' + $hintTest.Error } else { '' }))
+
+    # EDGE-05: pre-existing empty mysql-data + failed --initialize-insecure must clean datadir/config
+    $e5Ok = $false
+    $e5Detail = ''
+    try {
+        $e5Root = Join-Path $unitDir 'edge05'
+        $e5Pkg = Join-Path $e5Root 'home-quiz'
+        $e5Xzs = Join-Path $e5Pkg 'xzs-local'
+        $e5MysqlBin = Join-Path $e5Xzs 'mysql-8.4.13-winx64\bin'
+        $e5JreBin = Join-Path $e5Xzs 'jre\bin'
+        $e5JarDir = Join-Path $e5Pkg 'xzs-mysql\docker\release'
+        $e5SeedDir = Join-Path $e5Pkg 'seed'
+        New-Item -ItemType Directory -Path $e5MysqlBin, $e5JreBin, $e5JarDir, $e5SeedDir -Force | Out-Null
+        Copy-Item -LiteralPath $startScriptPath -Destination (Join-Path $e5Xzs 'Start-Xzs.ps1')
+        [IO.File]::WriteAllBytes((Join-Path $e5JreBin 'java.exe'), [byte[]]@())
+        [IO.File]::WriteAllBytes((Join-Path $e5MysqlBin 'mysql.exe'), [byte[]]@())
+        [IO.File]::WriteAllBytes((Join-Path $e5JarDir 'xzs-3.9.0.jar'), [byte[]]@())
+        [IO.File]::WriteAllText((Join-Path $e5SeedDir 'xzs-seed.sql'), 'SELECT 1;', (New-Object System.Text.UTF8Encoding($false)))
+        $e5FakeCs = @'
+using System;
+using System.IO;
+public class HomeQuizSmokeFakeMysqld {
+    public static int Main(string[] args) {
+        string dataDir = null;
+        foreach (string raw in args) {
+            if (raw.StartsWith("--datadir=")) dataDir = raw.Substring("--datadir=".Length).Trim('"');
+        }
+        if (!string.IsNullOrEmpty(dataDir)) {
+            Directory.CreateDirectory(dataDir);
+            File.WriteAllText(Path.Combine(dataDir, "half-written.ibd"), "partial");
+            string parent = Path.GetDirectoryName(dataDir.TrimEnd(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar));
+            if (!string.IsNullOrEmpty(parent)) File.WriteAllText(Path.Combine(parent, "fake-mysqld-ran.marker"), "written");
+        }
+        return 1;
+    }
+}
+'@
+        $e5FakeExe = Join-Path $e5MysqlBin 'mysqld.exe'
+        Add-Type -TypeDefinition $e5FakeCs -OutputAssembly $e5FakeExe -OutputType ConsoleApplication
+        $e5DataDir = Join-Path $e5Xzs 'mysql-data'
+        New-Item -ItemType Directory -Path $e5DataDir -Force | Out-Null
+        $e5Args = '-NoLogo -NoProfile -ExecutionPolicy Bypass -File "' + (Join-Path $e5Xzs 'Start-Xzs.ps1') + '" -NoOpenBrowser -NoPause -SkipFirewall -MysqlStartPort 19110 -WebStartPort 19111'
+        $e5Run = Invoke-ProcessCaptured -FilePath $script:psExePath -Arguments $e5Args -WorkingDirectory $e5Pkg -TimeoutMs 60000
+        $e5Runner = Test-Path -LiteralPath (Join-Path $e5Xzs 'fake-mysqld-ran.marker') -PathType Leaf
+        $e5DataGone = -not (Test-Path -LiteralPath $e5DataDir)
+        $e5CfgGone = (-not (Test-Path -LiteralPath (Join-Path $e5Xzs 'application-local.properties'))) -and (-not (Test-Path -LiteralPath (Join-Path $e5Xzs 'mysql-root.ini')))
+        $e5OutText = [string]$e5Run.Out
+        $e5Ok = ($e5Run.ExitCode -ne 0 -and $e5Runner -and $e5DataGone -and $e5CfgGone -and $e5OutText.Contains('首次初始化未完成') -and $e5OutText.Contains('MySQL 数据目录初始化失败'))
+        $e5Detail = 'exit=' + $e5Run.ExitCode + ', fakeWroteHalfFile=' + $e5Runner + ', dataDirRemoved=' + $e5DataGone + ', configRemoved=' + $e5CfgGone + ', cleanupPathShown=' + $e5OutText.Contains('首次初始化未完成')
+    } catch {
+        $e5Ok = $false
+        $e5Detail = 'harness error: ' + $_.Exception.Message
+    }
+    Check 'first_start_empty_mysql_data_init_failure_cleanup' $e5Ok $e5Detail
 
     # -----------------------------------------------------------------------
     # 2. First start (seed init)
@@ -1025,7 +1482,7 @@ try {
     $resultText = 'FAIL'
     if ($exitCode -eq 0 -and $script:failCount -eq 0) { $resultText = 'PASS' }
     $lines = New-Object System.Collections.Generic.List[string]
-    $lines.Add('# home-quiz v1.0.1 smoke test report') | Out-Null
+    $lines.Add('# home-quiz v1.0.2 smoke test report') | Out-Null
     $lines.Add('') | Out-Null
     $lines.Add('- Result: **' + $resultText + '** (' + $script:passCount + ' passed, ' + $script:failCount + ' failed, ' + $script:results.Count + ' total checks)') | Out-Null
     $lines.Add('- Executed: ' + (Get-Date -Format 'yyyy-MM-dd HH:mm:ss zzz')) | Out-Null
@@ -1052,7 +1509,7 @@ try {
     $lines.Add('') | Out-Null
     $lines.Add('- Master runtime (main worktree xzs-local/mysql-data, its config files) and ports 3308/8000 were never used or modified.') | Out-Null
     $lines.Add('- Firewall/UAC path was intentionally skipped via `-SkipFirewall`; real firewall rule creation and Public->Private profile switch remain manual acceptance items.') | Out-Null
-    $lines.Add('- v1.0.1 coverage: PE import tables of the 4 MySQL binaries parsed, app-local VC++ runtime DLLs from bundled JRE verified (presence + SHA256 match), `--version` of all 4 MySQL binaries run with child PATH=C:\Windows\System32 only, packaged Start/Stop/Backup scripts also run with child PATH=C:\Windows\System32 only, firewall-before-Web ordering and loopback-only port probing statically asserted, all packaged .ps1 parsed under Windows PowerShell 5.1.') | Out-Null
+    $lines.Add('- v1.0.2 coverage: baseline PE import tables, app-local 17 VC++/UCRT DLLs and minimal-PATH checks retained; new isolated checks cover Ensure-Network PARTIAL protocol, firewall cancel-UAC/partial yellow guidance, exact command-line path boundaries, MySQL stop timeout/exit confirmation, int64 exit hint, pre-existing empty mysql-data init-failure cleanup, non-vacuous Add-JreBinToPath assertion, package docs/DLL disclosure and BOM/CRLF/PS5.1 parse contracts. Real firewall/UAC changes remain skipped in this automated run.') | Out-Null
     $lines.Add('- Real Pad/browser UI interaction and real mouse double-click are manual acceptance items; this script validates HTTP/API/SQL end-to-end.') | Out-Null
     $lines.Add('') | Out-Null
     [IO.File]::WriteAllText($ReportPath, (($lines -join "`r`n") + "`r`n"), (New-Object System.Text.UTF8Encoding($false)))

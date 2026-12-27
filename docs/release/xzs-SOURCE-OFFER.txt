@@ -1,7 +1,7 @@
-﻿home-quiz 1.0.1 开源组件与源码获取说明
+﻿home-quiz 1.0.2 开源组件与源码获取说明
 =====================================
 
-本离线发布包（home-quiz-1.0.1-win-x64.zip）包含以下第三方组件，均按各自许可证分发：
+本离线发布包（home-quiz-1.0.2-win-x64.zip）包含以下第三方组件，均按各自许可证分发：
 
 1. xzs-mysql（学之思开源考试系统）3.9.0
    - 包内文件：xzs-mysql\docker\release\xzs-3.9.0.jar
@@ -16,7 +16,7 @@
    - 包内目录：xzs-local\mysql-8.4.13-winx64\
    - 许可证：GPLv2（见 licenses\MySQL-LICENSE.txt 及包内 LICENSE）
    - 来源：https://dev.mysql.com/downloads/mysql/
-   - 说明：仅移除 *.pdb 调试符号文件，程序未修改。
+   - 说明：xzs-local\mysql-8.4.13-winx64\ 除移除 *.pdb 调试符号文件外，另在 bin\ 目录附带从包内 Temurin JRE（xzs-local\jre\bin\）复制的 17 个 Microsoft VC++/UCRT 运行库 DLL，以支持在未安装 VC++ 运行库的干净 Windows 上启动；MySQL 主程序未修改。
 
 3. Eclipse Temurin JRE 11.0.33.1+1 (Win64)
    - 包内目录：xzs-local\jre\

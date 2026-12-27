@@ -4,7 +4,7 @@
 # All messages are ASCII so this script stays safe to parse without a BOM in PS 5.1.
 [CmdletBinding()]
 param(
-    [string]$Version = '1.0.1',
+    [string]$Version = '1.0.2',
     [string]$OutDir = '',
     [string]$AssetsRoot = '',
     [string]$MysqlZip = '',
@@ -406,6 +406,15 @@ try {
         $b = [IO.File]::ReadAllBytes($p)
         if ($b.Length -lt 3 -or $b[0] -ne 0xEF -or $b[1] -ne 0xBB -or $b[2] -ne 0xBF) { $encodingProblems.Add($f + ': missing UTF-8 BOM') | Out-Null }
         if ($b -contains 0) { $encodingProblems.Add($f + ': contains NUL') | Out-Null }
+        $bareLf = 0
+        for ($bi = 0; $bi -lt $b.Length; $bi++) {
+            if ($b[$bi] -eq 10 -and ($bi -eq 0 -or $b[$bi - 1] -ne 13)) { $bareLf++ }
+        }
+        if ($bareLf -gt 0) { $encodingProblems.Add($f + ': bare LF count=' + $bareLf) | Out-Null }
+        $parseTokens = $null
+        $parseErrors = $null
+        [void][System.Management.Automation.Language.Parser]::ParseFile($p, [ref]$parseTokens, [ref]$parseErrors)
+        if ($parseErrors -and $parseErrors.Count -gt 0) { $encodingProblems.Add($f + ': PS parse errors=' + $parseErrors.Count) | Out-Null }
     }
     $cmdFiles = @()
     foreach ($f in $rootCmds) { $cmdFiles += (Join-Path $stagingDir $f) }
