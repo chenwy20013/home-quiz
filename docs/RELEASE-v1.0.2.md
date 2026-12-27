@@ -1,10 +1,11 @@
 # home-quiz v1.0.2 发布说明（防火墙降级与失败清理加固）
 
 - 发布分支：`chenwy2013/release-v1.0.2`
+- 发布 tag：`v1.0.2`（annotated tag，本地创建，不 push）
 - 基线提交：`f3a4ab3e0eeaaf681c556cb6152c48d4f981206a`（`main` / v1.0.1）
 - 发布日期：2026-12-27
 - 发布包：`D:\05 Project\home-quiz\release\home-quiz-1.0.2-win-x64.zip`（本机构建产物，不纳入 Git）
-- 说明：本版只做缺陷修复、文档合规更新、重新打包与冒烟回归；未合并 `main`、未打 tag、未 push（由项目架构师终审后处理）。
+- 验收状态：已通过项目测试工程师独立黑盒盲测（AC 4/4、EDGE 7/7、两轮 Windows PowerShell 5.1 103 项独立冒烟全绿，P0/P1/P2 缺陷均为 0）及项目架构师终审，已合入 `main` 并打本地 tag `v1.0.2`。
 
 ## 1. 缺陷修复
 

@@ -24,7 +24,7 @@
 
 ## v1.0.2 离线一键发布包（当前修复版）
 
-在 v1.0.1（`f3a4ab3`）基础上完成 4 项 P1/P2 缺陷修复并重新打包，发布分支 `chenwy2013/release-v1.0.2`（未合并 `main`、未打 tag、未 push，待项目架构师终审）：
+在 v1.0.1（`f3a4ab3`）基础上完成 4 项 P1/P2 缺陷修复并重新打包，已通过黑盒盲测（AC 4/4、EDGE 7/7、两轮 103 项独立冒烟全过）与架构师终审，合入 `main` 并打本地 tag `v1.0.2`（发布分支 `chenwy2013/release-v1.0.2`）：
 
 - 发布包位置：`D:\05 Project\home-quiz\release\home-quiz-1.0.2-win-x64.zip`（本机构建产物，不纳入 Git；大小 **259,137,821 字节 / 247.13 MB**，SHA256 `897f1bcf6f3ee0ded69ac0f92ea8d1375686753a6edb483cd84020639a0d1b83`，**638 个文件**；v1.0.0 与 v1.0.1 zip 保持不变）。
 - P1 防火墙降级修复：`Ensure-Network.ps1` 在 Public→Private 切换失败时写 `STATUS=PARTIAL`（不写 `OK`）；`Invoke-FirewallEnsure` 在提权后重新核验规则与 Public 网络，仅规则就绪且无 Public/非 `PARTIAL` 才返回 `configured`，否则返回 `partial`/`failed`；`Show-FirewallResult` 对 `partial` 输出全黄色提示、手动将 Wi-Fi 改为“专用网络”的步骤及 `Detail`，不阻断本机 Web 启动。
