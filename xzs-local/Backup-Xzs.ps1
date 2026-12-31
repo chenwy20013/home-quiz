@@ -1,5 +1,5 @@
-﻿# home-quiz 备份脚本（Windows PowerShell 5.1 兼容，不依赖 Python）
-# 读取实际端口与 mysql-root.ini，用 mysqldump 导出 xzs 库到 <repo>\backups\home-quiz-backup-<yyyyMMdd-HHmmss>.sql。
+﻿# qingjuan 备份脚本（Windows PowerShell 5.1 兼容，不依赖 Python）
+# 读取实际端口与 mysql-root.ini，用 mysqldump 导出 xzs 库到 <repo>\backups\qingjuan-backup-<yyyyMMdd-HHmmss>.sql。
 [CmdletBinding()]
 param(
     [string]$BackupDir = ''
@@ -41,7 +41,7 @@ $iniFile = Join-Path $root 'mysql-root.ini'
 
 if (-not $BackupDir) { $BackupDir = Join-Path $repo 'backups' }
 
-function Write-Info([string]$Message) { Write-Host ("[home-quiz] " + $Message) }
+function Write-Info([string]$Message) { Write-Host ("[青卷] " + $Message) }
 
 function Read-Properties([string]$Path) {
     $map = @{}
@@ -86,7 +86,7 @@ function Get-LogTail([string]$Path, [int]$Lines = 8) {
 $exitCode = 0
 try {
     if (-not (Test-Path -LiteralPath $iniFile -PathType Leaf)) {
-        throw ("找不到数据库凭据文件 " + $iniFile + "。请先双击启动一次家庭刷题（首次启动会自动初始化）。")
+        throw ("找不到数据库凭据文件 " + $iniFile + "。请先双击启动一次青卷（首次启动会自动初始化）。")
     }
     if (-not (Test-Path -LiteralPath $mysqldump -PathType Leaf)) {
         throw ("缺少备份工具：" + $mysqldump + "。请确认发布包已完整解压。")
@@ -100,7 +100,7 @@ try {
     $listener = $null
     try { $listener = Get-NetTCPConnection -LocalPort $mysqlPort -State Listen -ErrorAction SilentlyContinue | Select-Object -First 1 } catch {}
     if (-not $listener) {
-        throw ("MySQL 未在运行（端口 " + $mysqlPort + "），无法备份。请先启动家庭刷题，再重新运行备份。")
+        throw ("MySQL 未在运行（端口 " + $mysqlPort + "），无法备份。请先启动青卷，再重新运行备份。")
     }
 
     if (-not (Test-Path -LiteralPath $BackupDir -PathType Container)) {
@@ -111,7 +111,7 @@ try {
     }
 
     $stamp = Get-Date -Format 'yyyyMMdd-HHmmss'
-    $outFile = Join-Path $BackupDir ("home-quiz-backup-" + $stamp + ".sql")
+    $outFile = Join-Path $BackupDir ("qingjuan-backup-" + $stamp + ".sql")
     $tmpOut = Join-Path $logsDir 'backup-last-out.txt'
     $tmpErr = Join-Path $logsDir 'backup-last-err.txt'
 
@@ -166,7 +166,7 @@ catch {
     $exitCode = 1
     Write-Host ''
     Write-Host ('[错误] 备份未完成：' + $_.Exception.Message) -ForegroundColor Red
-    Write-Host '[提示] 请确认家庭刷题服务已启动，然后重新运行备份；如仍失败请截图本窗口。'
+    Write-Host '[提示] 请确认青卷服务已启动，然后重新运行备份；如仍失败请截图本窗口。'
 }
 
 exit $exitCode

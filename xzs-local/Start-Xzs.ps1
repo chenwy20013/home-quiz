@@ -1,4 +1,4 @@
-﻿# home-quiz 本地启动脚本（Windows PowerShell 5.1 兼容，不依赖 PowerShell 7 / Codex）
+﻿# qingjuan 本地启动脚本（Windows PowerShell 5.1 兼容，不依赖 PowerShell 7 / Codex）
 # 流程：首次初始化（初始化 MySQL 数据目录 -> 导入题库 -> 创建应用账号 -> 写配置）-> 启动 MySQL / Web
 #       -> 放行 Windows 防火墙（仅专用网络 + TCP Web 端口）-> 打印本机 / Pad 访问地址并打开浏览器。
 [CmdletBinding()]
@@ -6,6 +6,7 @@ param(
     [switch]$NoOpenBrowser,
     [switch]$NoPause,
     [switch]$SkipFirewall,
+    [switch]$LoopbackOnly,
     [int]$MysqlStartPort = 0,
     [int]$WebStartPort = 0
 )
@@ -22,11 +23,11 @@ public static extern IntPtr GetStdHandle(int nStdHandle);
 [DllImport("kernel32.dll", SetLastError = true)]
 public static extern bool SetHandleInformation(IntPtr hObject, int dwMask, int dwFlags);
 '@
-    $hqNative = Add-Type -MemberDefinition $nativeSig -Name 'StdHandleNative' -Namespace 'HomeQuiz' -PassThru -ErrorAction Stop
+    $qjNative = Add-Type -MemberDefinition $nativeSig -Name 'StdHandleNative' -Namespace 'Qingjuan' -PassThru -ErrorAction Stop
     foreach ($stdId in -10, -11, -12) {
-        $stdHandle = $hqNative::GetStdHandle($stdId)
+        $stdHandle = $qjNative::GetStdHandle($stdId)
         if ($stdHandle -ne [IntPtr]::Zero -and $stdHandle -ne [IntPtr](-1)) {
-            [void]$hqNative::SetHandleInformation($stdHandle, 1, 0)
+            [void]$qjNative::SetHandleInformation($stdHandle, 1, 0)
         }
     }
 } catch {}
@@ -54,7 +55,7 @@ $jreBinDir = Join-Path $root 'jre\bin'
 # 通用辅助函数
 # ---------------------------------------------------------------------------
 function Write-Info([string]$Message) {
-    Write-Host ("[home-quiz] " + $Message)
+    Write-Host ("[青卷] " + $Message)
 }
 
 # 纵深防御：把包内 jre\bin 前置到当前进程 PATH（去重），
@@ -260,11 +261,14 @@ function New-RandomPassword {
 function Resolve-Java {
     $candidates = New-Object System.Collections.Generic.List[string]
     $candidates.Add($jreJava)
-    if ($env:HOMEQUIZ_JAVA) {
-        if (Test-Path -LiteralPath $env:HOMEQUIZ_JAVA -PathType Container) {
-            $candidates.Add((Join-Path $env:HOMEQUIZ_JAVA 'bin\java.exe'))
+    # QINGJUAN_JAVA 为主环境变量；兼容旧变量名 HOMEQUIZ_JAVA 作为回退。
+    $javaEnv = $env:QINGJUAN_JAVA
+    if (-not $javaEnv) { $javaEnv = $env:HOMEQUIZ_JAVA }
+    if ($javaEnv) {
+        if (Test-Path -LiteralPath $javaEnv -PathType Container) {
+            $candidates.Add((Join-Path $javaEnv 'bin\java.exe'))
         } else {
-            $candidates.Add($env:HOMEQUIZ_JAVA)
+            $candidates.Add($javaEnv)
         }
     }
     if ($env:JAVA_HOME) {
@@ -275,7 +279,7 @@ function Resolve-Java {
             return [IO.Path]::GetFullPath($c)
         }
     }
-    throw ("未找到 Java 运行环境（需要 Java 11）。已依次查找：`r`n  1. " + $jreJava + "`r`n  2. 环境变量 HOMEQUIZ_JAVA（java.exe 路径或 JDK/JRE 目录）`r`n  3. 环境变量 JAVA_HOME\bin\java.exe`r`n请确认发布包中的 jre 文件夹完整，或安装 Java 11 后设置 JAVA_HOME。")
+    throw ("未找到 Java 运行环境（需要 Java 11）。已依次查找：`r`n  1. " + $jreJava + "`r`n  2. 环境变量 QINGJUAN_JAVA（兼容旧名 HOMEQUIZ_JAVA；java.exe 路径或 JDK/JRE 目录）`r`n  3. 环境变量 JAVA_HOME\bin\java.exe`r`n请确认发布包中的 jre 文件夹完整，或安装 Java 11 后设置 JAVA_HOME。")
 }
 
 # 用 ProcessStartInfo 启动脱离当前窗口的后台进程；stdout/stderr 由 cmd 重定向到文件，
@@ -440,7 +444,7 @@ function Wait-MySqlListener([int]$Port, $Process, [int]$TimeoutSec = 180) {
     throw ("MySQL 在 " + $TimeoutSec + " 秒内未开始监听端口 " + $Port + "。" + (Get-LogHint $errLog))
 }
 
-function Start-WebProcess([hashtable]$Settings, [string]$Java) {
+function Start-WebProcess([hashtable]$Settings, [string]$Java, [switch]$LoopbackOnly) {
     $outLog = Join-Path $logsDir 'web-out.log'
     $errLog = Join-Path $logsDir 'web-err.log'
     $envVars = @{
@@ -451,7 +455,11 @@ function Start-WebProcess([hashtable]$Settings, [string]$Java) {
         'SERVER_ADDRESS'             = [string]$Settings['server.address']
         'SERVER_PORT'                = [string]$Settings['server.port']
     }
-    $line = '"{0}" -Duser.timezone=Asia/Shanghai -Dfile.encoding=UTF-8 -Djava.net.preferIPv4Stack=true -jar "{1}" --spring.profiles.active=prod > "{2}" 2> "{3}"' -f $Java, $jar, $outLog, $errLog
+    # -LoopbackOnly：用命令行参数将 server.address 覆盖为 127.0.0.1，仅监听本机回环，不触发 Windows 防火墙入站弹窗；
+    # 未传该开关时保持配置文件中的 server.address=0.0.0.0，保证局域网 Pad 正常访问。
+    $addressArg = ''
+    if ($LoopbackOnly) { $addressArg = ' --server.address=127.0.0.1' }
+    $line = '"{0}" -Duser.timezone=Asia/Shanghai -Dfile.encoding=UTF-8 -Djava.net.preferIPv4Stack=true -jar "{1}" --spring.profiles.active=prod{2} > "{3}" 2> "{4}"' -f $Java, $jar, $addressArg, $outLog, $errLog
     return Start-DetachedCommand -CommandLine $line -Environment $envVars -WorkingDirectory $repo
 }
 
@@ -539,7 +547,7 @@ function Test-FirewallReady([int]$Port, [string]$JavaPath = '') {
         } catch {}
     }
     try {
-        $rules = @(Get-NetFirewallRule -DisplayName ("home-quiz Web " + $Port) -ErrorAction SilentlyContinue)
+        $rules = @(Get-NetFirewallRule -DisplayName ("qingjuan Web " + $Port) -ErrorAction SilentlyContinue)
         foreach ($r in $rules) {
             if ([string]$r.Direction -ne 'Inbound') { continue }
             if ([string]$r.Action -ne 'Allow') { continue }
@@ -663,17 +671,19 @@ function Show-FirewallResult([hashtable]$Result, [int]$Port) {
     }
 }
 
-function Show-Addresses([int]$Port) {
+function Show-Addresses([int]$Port, [switch]$LoopbackOnly) {
     Write-Host ''
     Write-Host '============================================================'
-    Write-Host ' 家庭刷题服务已就绪！'
+    Write-Host ' 青卷服务已就绪！'
     Write-Host '------------------------------------------------------------'
     Write-Host ' 本机（这台笔记本）浏览器打开：'
     Write-Host ("   学生端: http://127.0.0.1:{0}/student/index.html" -f $Port)
     Write-Host ("   管理端: http://127.0.0.1:{0}/admin/index.html" -f $Port)
     Write-Host ''
     $ips = @(Get-LanIPv4)
-    if ($ips.Count -gt 0) {
+    if ($LoopbackOnly) {
+        Write-Host ' 当前为仅本机回环模式（127.0.0.1），仅本机可访问，不向局域网 / Pad 开放。'
+    } elseif ($ips.Count -gt 0) {
         Write-Host ' Pad（Pad 与这台笔记本连接同一个 Wi-Fi）浏览器打开学生端：'
         foreach ($ip in $ips) {
             if ([string]$ip.Type -eq 'Wireless80211') { $tag = '（Wi-Fi）' } else { $tag = ('（' + $ip.Name + '）') }
@@ -690,7 +700,7 @@ function Show-Addresses([int]$Port) {
     Write-Host '   1. Pad 与这台笔记本必须连接同一个 Wi-Fi。'
     Write-Host '   2. Pad 浏览器地址以 http:// 开头（不要用 https），地址末尾不要加 /。'
     Write-Host '   3. 本窗口可以关闭，服务会在后台继续运行。'
-    Write-Host '   4. 停止服务：双击"停止家庭刷题.cmd"；备份数据：双击"备份数据.cmd"。'
+    Write-Host '   4. 停止服务：双击"停止青卷.cmd"；备份数据：双击"备份数据.cmd"。'
     Write-Host '============================================================'
     Write-Host ''
 }
@@ -746,12 +756,20 @@ try {
             }
         }
 
+        $dbEnvPort = 0
+        foreach ($cand in @($env:QINGJUAN_MYSQL_PORT, $env:HOMEQUIZ_MYSQL_PORT)) {
+            if ($cand -match '^\d+$' -and [int]$cand -gt 0) { $dbEnvPort = [int]$cand; break }
+        }
+        $webEnvPort = 0
+        foreach ($cand in @($env:QINGJUAN_WEB_PORT, $env:HOMEQUIZ_WEB_PORT)) {
+            if ($cand -match '^\d+$' -and [int]$cand -gt 0) { $webEnvPort = [int]$cand; break }
+        }
         $dbProbeStart = 3308
         if ($MysqlStartPort -gt 0) { $dbProbeStart = $MysqlStartPort }
-        elseif ($env:HOMEQUIZ_MYSQL_PORT -match '^\d+$' -and [int]$env:HOMEQUIZ_MYSQL_PORT -gt 0) { $dbProbeStart = [int]$env:HOMEQUIZ_MYSQL_PORT }
+        elseif ($dbEnvPort -gt 0) { $dbProbeStart = $dbEnvPort }
         $webProbeStart = 8000
         if ($WebStartPort -gt 0) { $webProbeStart = $WebStartPort }
-        elseif ($env:HOMEQUIZ_WEB_PORT -match '^\d+$' -and [int]$env:HOMEQUIZ_WEB_PORT -gt 0) { $webProbeStart = [int]$env:HOMEQUIZ_WEB_PORT }
+        elseif ($webEnvPort -gt 0) { $webProbeStart = $webEnvPort }
         if ($dbProbeStart -lt 1024 -or $dbProbeStart -gt 65535) { $dbProbeStart = 3308 }
         if ($webProbeStart -lt 1024 -or $webProbeStart -gt 65535) { $webProbeStart = 8000 }
 
@@ -843,14 +861,14 @@ try {
         Write-Info ("已生成配置文件（MySQL 端口 " + $mysqlPort + "，Web 端口 " + $webPort + "）。")
 
         # 先配置防火墙（含 java.exe 程序规则），再启动 Web，避免先弹 OpenJDK 授权框。
-        if (-not $SkipFirewall) {
+        if (-not $SkipFirewall -and -not $LoopbackOnly) {
             $fw = Invoke-FirewallEnsure -Port $webPort -JavaPath $java
             Show-FirewallResult -Result $fw -Port $webPort
         }
 
         $settings = Read-Properties $configFile
         Write-Info '正在启动学之思 Web 服务...'
-        $webProc = Start-WebProcess -Settings $settings -Java $java
+        $webProc = Start-WebProcess -Settings $settings -Java $java -LoopbackOnly:$LoopbackOnly
         Wait-WebReady -Port $webPort -Process $webProc
         Write-Info ("学之思 Web 服务已启动（端口 " + $webPort + "）。")
     }
@@ -889,7 +907,7 @@ try {
         }
 
         # 先配置防火墙（含 java.exe 程序规则），再检查/启动 Web，避免先弹 OpenJDK 授权框。
-        if (-not $SkipFirewall) {
+        if (-not $SkipFirewall -and -not $LoopbackOnly) {
             $fw = Invoke-FirewallEnsure -Port $webPort -JavaPath $java
             Show-FirewallResult -Result $fw -Port $webPort
         }
@@ -906,14 +924,14 @@ try {
             Write-Info ("学之思 Web 服务已在运行（端口 " + $webPort + "），无需重复启动。")
         } else {
             Write-Info '正在启动学之思 Web 服务...'
-            $webProc = Start-WebProcess -Settings $settings -Java $java
+            $webProc = Start-WebProcess -Settings $settings -Java $java -LoopbackOnly:$LoopbackOnly
             Wait-WebReady -Port $webPort -Process $webProc
             Write-Info ("学之思 Web 服务已启动（端口 " + $webPort + "）。")
         }
     }
 
     # ================= 打印地址并打开浏览器 =================
-    Show-Addresses -Port $webPort
+    Show-Addresses -Port $webPort -LoopbackOnly:$LoopbackOnly
     if (-not $NoOpenBrowser) {
         try { Start-Process ("http://127.0.0.1:" + $webPort + "/student/index.html") } catch {}
     }
@@ -961,7 +979,7 @@ catch {
             foreach ($ri in ($residualItems | Select-Object -Unique)) {
                 Write-Host ('       - ' + $ri) -ForegroundColor Yellow
             }
-            Write-Host '       请确认没有程序占用后，手动删除上面列出的 mysql-data 文件夹（以及列出的配置文件），再双击"启动家庭刷题.cmd"重试。' -ForegroundColor Yellow
+            Write-Host '       请确认没有程序占用后，手动删除上面列出的 mysql-data 文件夹（以及列出的配置文件），再双击"启动青卷.cmd"重试。' -ForegroundColor Yellow
         }
     }
     Write-Host ''

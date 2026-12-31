@@ -570,7 +570,7 @@ def verify_seed_dump(verify_port, seed_path, credentials, creds_path, jar_privat
         ("D:\\05", re.compile(r"D:\\05", re.IGNORECASE)),
         ("D:/05", re.compile(r"D:/05", re.IGNORECASE)),
         ("XiaoXin", re.compile(r"XiaoXin", re.IGNORECASE)),
-        ("home-quiz", re.compile(r"home-quiz", re.IGNORECASE)),
+        ("qingjuan", re.compile(r"qingjuan", re.IGNORECASE)),
         ("bio_trial", re.compile(r"bio_trial", re.IGNORECASE)),
         ("chem_trial", re.compile(r"chem_trial", re.IGNORECASE)),
         ("*_trial username", re.compile(r"[A-Za-z0-9_]+_trial\b", re.IGNORECASE)),

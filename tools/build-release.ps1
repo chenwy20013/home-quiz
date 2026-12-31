@@ -1,6 +1,6 @@
-﻿# home-quiz release builder (Windows PowerShell 5.1 compatible)
+﻿# qingjuan release builder (Windows PowerShell 5.1 compatible)
 # Assembles the offline one-click package staging tree, verifies inputs and contents,
-# creates release\home-quiz-<version>-win-x64.zip (UTF-8 names) and release\build-report.md.
+# creates release\qingjuan-<version>-win-x64.zip (UTF-8 names) and release\build-report.md.
 # All messages are ASCII so this script stays safe to parse without a BOM in PS 5.1.
 [CmdletBinding()]
 param(
@@ -36,7 +36,7 @@ $JreCacheDir = [IO.Path]::GetFullPath($JreCacheDir)
 if (-not $MysqlZip) { $MysqlZip = Join-Path $AssetsRoot 'xzs-local\mysql-8.4.13-winx64.zip' }
 if (-not $JarPath) { $JarPath = Join-Path $AssetsRoot 'xzs-mysql\docker\release\xzs-3.9.0.jar' }
 if (-not $XzsLicensePath) { $XzsLicensePath = Join-Path $AssetsRoot 'xzs-mysql\LICENSE' }
-if (-not $XzsPatchPath) { $XzsPatchPath = Join-Path $AssetsRoot 'docs\release\xzs-3.9.0-home-quiz-v1.0.3.patch' }
+if (-not $XzsPatchPath) { $XzsPatchPath = Join-Path $AssetsRoot 'docs\release\xzs-3.9.0-qingjuan-v1.0.3.patch' }
 if (-not $SchemaPath) { $SchemaPath = Join-Path $AssetsRoot 'xzs-mysql\sql\xzs-mysql.sql' }
 if (-not $SeedPath) { $SeedPath = Join-Path $AssetsRoot 'build-artifacts\seed\xzs-seed.sql' }
 if (-not $CredentialsPath) { $CredentialsPath = Join-Path $AssetsRoot 'build-artifacts\seed\seed-credentials.json' }
@@ -125,8 +125,8 @@ try {
     Write-Step ("OutDir  " + $OutDir)
 
     if ($Version -notmatch '^[0-9A-Za-z._-]+$') { throw ("Invalid -Version: " + $Version) }
-    $pkgName = "home-quiz-$Version"
-    $zipName = "home-quiz-$Version-win-x64.zip"
+    $pkgName = "qingjuan-$Version"
+    $zipName = "qingjuan-$Version-win-x64.zip"
 
     # ------------------------------------------------------------------
     # 1. Validate inputs
@@ -178,7 +178,7 @@ try {
         throw ("Credentials JSON is missing admin/student username or password: " + $CredentialsPath)
     }
 
-    $rootCmds = @('启动家庭刷题.cmd', '停止家庭刷题.cmd', '备份数据.cmd', 'Start-Local.cmd', 'Stop-All.cmd')
+    $rootCmds = @('启动青卷.cmd', '停止青卷.cmd', '备份数据.cmd', 'Start-Local.cmd', 'Stop-All.cmd')
     $xzsScripts = @('Start-Xzs.ps1', 'Start-Xzs.cmd', 'Stop-Xzs.ps1', 'Backup-Xzs.ps1', 'Ensure-Network.ps1')
     foreach ($f in $rootCmds) {
         $p = Join-Path $repo $f
@@ -216,7 +216,7 @@ try {
     [IO.File]::WriteAllText((Join-Path $stagingDir '初始账号密码.txt'), $credText, (New-Object System.Text.UTF8Encoding($true)))
 
     # VERSION
-    [IO.File]::WriteAllText((Join-Path $stagingDir 'VERSION'), "home-quiz $Version`r`n", (New-Object System.Text.UTF8Encoding($false)))
+    [IO.File]::WriteAllText((Join-Path $stagingDir 'VERSION'), "qingjuan $Version`r`n", (New-Object System.Text.UTF8Encoding($false)))
 
     # xzs-local scripts
     $stagingXzsLocal = Join-Path $stagingDir 'xzs-local'
@@ -349,7 +349,7 @@ try {
     Copy-FileStrict (Join-Path $mysqlTarget 'LICENSE') (Join-Path $licDir 'MySQL-LICENSE.txt')
     Copy-FileStrict (Join-Path $mysqlTarget 'README') (Join-Path $licDir 'MySQL-README.txt')
     Copy-FileStrict (Join-Path $templateDir 'xzs-SOURCE-OFFER.txt') (Join-Path $licDir 'xzs-SOURCE-OFFER.txt')
-    Copy-FileStrict $XzsPatchPath (Join-Path $licDir 'xzs-3.9.0-home-quiz-v1.0.3.patch')
+    Copy-FileStrict $XzsPatchPath (Join-Path $licDir 'xzs-3.9.0-qingjuan-v1.0.3.patch')
 
     # ------------------------------------------------------------------
     # 5. Forbidden content checks
@@ -358,7 +358,7 @@ try {
     $allFiles = @(Get-ChildItem -LiteralPath $stagingDir -Recurse -File -Force)
     $allDirs = @(Get-ChildItem -LiteralPath $stagingDir -Recurse -Directory -Force)
     $prohibitedHits = New-Object System.Collections.Generic.List[string]
-    $allowedTopFiles = @('启动家庭刷题.cmd', '停止家庭刷题.cmd', '备份数据.cmd', 'Start-Local.cmd', 'Stop-All.cmd', '使用说明.txt', '初始账号密码.txt', 'VERSION', 'CHECKSUMS.sha256')
+    $allowedTopFiles = @('启动青卷.cmd', '停止青卷.cmd', '备份数据.cmd', 'Start-Local.cmd', 'Stop-All.cmd', '使用说明.txt', '初始账号密码.txt', 'VERSION', 'CHECKSUMS.sha256')
     $allowedTopDirs = @('xzs-local', 'xzs-mysql', 'seed', 'licenses')
 
     foreach ($item in @($allFiles) + @($allDirs)) {
@@ -433,7 +433,7 @@ try {
 
     # Required files
     $required = @(
-        '启动家庭刷题.cmd', '停止家庭刷题.cmd', '备份数据.cmd', 'Start-Local.cmd', 'Stop-All.cmd',
+        '启动青卷.cmd', '停止青卷.cmd', '备份数据.cmd', 'Start-Local.cmd', 'Stop-All.cmd',
         '使用说明.txt', '初始账号密码.txt', 'VERSION',
         'xzs-local\Start-Xzs.cmd', 'xzs-local\Start-Xzs.ps1', 'xzs-local\Stop-Xzs.ps1', 'xzs-local\Backup-Xzs.ps1', 'xzs-local\Ensure-Network.ps1',
         'xzs-local\jre\bin\java.exe', 'xzs-local\jre\NOTICE',
@@ -442,7 +442,7 @@ try {
         'xzs-local\mysql-8.4.13-winx64\LICENSE', 'xzs-local\mysql-8.4.13-winx64\README',
         'xzs-mysql\docker\release\xzs-3.9.0.jar', 'xzs-mysql\LICENSE', 'xzs-mysql\sql\xzs-mysql.sql',
         'seed\xzs-seed.sql',
-        'licenses\xzs-AGPLv3.txt', 'licenses\MySQL-LICENSE.txt', 'licenses\MySQL-README.txt', 'licenses\xzs-SOURCE-OFFER.txt', 'licenses\xzs-3.9.0-home-quiz-v1.0.3.patch'
+        'licenses\xzs-AGPLv3.txt', 'licenses\MySQL-LICENSE.txt', 'licenses\MySQL-README.txt', 'licenses\xzs-SOURCE-OFFER.txt', 'licenses\xzs-3.9.0-qingjuan-v1.0.3.patch'
     )
     $missing = @()
     foreach ($r in $required) {
@@ -511,9 +511,9 @@ try {
 
     $hasChineseEntry = $false
     foreach ($e in $zipEntries) {
-        if ($e.FullName -eq ($pkgName + '/启动家庭刷题.cmd')) { $hasChineseEntry = $true }
+        if ($e.FullName -eq ($pkgName + '/启动青卷.cmd')) { $hasChineseEntry = $true }
     }
-    Add-Check 'zip_chinese_entry_names' $hasChineseEntry ("entry " + $pkgName + "/启动家庭刷题.cmd present=" + $hasChineseEntry)
+    Add-Check 'zip_chinese_entry_names' $hasChineseEntry ("entry " + $pkgName + "/启动青卷.cmd present=" + $hasChineseEntry)
 
     # Round-trip extraction and hash verification
     Write-Step 'Verifying zip by full extraction...'
@@ -535,7 +535,7 @@ try {
         }
     }
     Add-Check 'zip_roundtrip_extract' ($mismatch.Count -eq 0) ("extractedFiles=" + $verifyFiles.Count + ", mismatches=" + $mismatch.Count + $(if ($mismatch.Count -gt 0) { " -> " + ($mismatch -join '; ') } else { '' }))
-    Add-Check 'zip_chinese_on_disk' ((Test-Path -LiteralPath (Join-Path $verifyRoot '启动家庭刷题.cmd') -PathType Leaf) -and (Test-Path -LiteralPath (Join-Path $verifyRoot '初始账号密码.txt') -PathType Leaf)) 'Extracted 启动家庭刷题.cmd and 初始账号密码.txt found'
+    Add-Check 'zip_chinese_on_disk' ((Test-Path -LiteralPath (Join-Path $verifyRoot '启动青卷.cmd') -PathType Leaf) -and (Test-Path -LiteralPath (Join-Path $verifyRoot '初始账号密码.txt') -PathType Leaf)) 'Extracted 启动青卷.cmd and 初始账号密码.txt found'
     if (Test-Path -LiteralPath $verifyDir) { Remove-Item -LiteralPath $verifyDir -Recurse -Force -ErrorAction SilentlyContinue }
 
     # ------------------------------------------------------------------
@@ -543,7 +543,7 @@ try {
     # ------------------------------------------------------------------
     $reportPath = Join-Path $OutDir 'build-report.md'
     $lines = @()
-    $lines += '# home-quiz v' + $Version + ' build report'
+    $lines += '# qingjuan v' + $Version + ' build report'
     $lines += ''
     $lines += '- Generated: ' + (Get-Date -Format 'yyyy-MM-dd HH:mm:ss zzz')
     $lines += '- Version: ' + $Version

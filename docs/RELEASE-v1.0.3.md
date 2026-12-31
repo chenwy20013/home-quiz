@@ -1,10 +1,10 @@
-# 青卷（home-quiz）v1.0.3 发布说明（Phase 2 UI 重设计 + Phase 1 后端安全修复）
+# 青卷（qingjuan）v1.0.3 发布说明（Phase 2 UI 重设计 + Phase 1 后端安全修复）
 
 - 发布分支：`chenwy2013/release-v1.0.3`（基于 `main @ 722ed47` / tag `v1.0.2`，未合入 `main`、未 push）
-- 上游二开分支：`home-quiz/v1.0.3`（位于 `xzs-mysql`，最新提交 `9ceaae3`，基于上游 `3b95aa8`）
-- 应用正式名称：**青卷**（学生端无副标，页面 `<title>` 为 `青卷`）；管理端：**青卷 · 管理端**（页面 `<title>` 为 `青卷 · 管理端`）；仓库/目录名保持 `home-quiz`
+- 上游二开：`xzs-mysql` 的 v1.0.3 二开分支（最新提交 `9ceaae3`，基于上游 `3b95aa8`）
+- 应用正式名称：**青卷**（学生端无副标，页面 `<title>` 为 `青卷`）；管理端：**青卷 · 管理端**（页面 `<title>` 为 `青卷 · 管理端`）；仓库/目录名统一为 `qingjuan`
 - 发布日期：2026-12-31
-- 发布包：`release\home-quiz-1.0.3-win-x64.zip`（本机构建产物，不纳入 Git）
+- 发布包：`release\qingjuan-1.0.3-win-x64.zip`（本机构建产物，不纳入 Git）
 - 验收状态：开发自测（可复现构建 + Windows PowerShell 5.1 全量冒烟 124/124 PASS + Edge headless 1280×800/800×1280 80 项 UI 检查 PASS）完成；正式黑盒/真机验收待测试工程师与架构设计师执行。
 
 ## 1. 需求与范围
@@ -15,7 +15,7 @@
 
 ## 2. 后端二开（`xzs-mysql`，保留 Phase 1）
 
-对应补丁 `docs/release/xzs-3.9.0-home-quiz-v1.0.3.patch`（342,951 字节，仅源码可读改动，排除 `static/` 构建产物与二进制 jar）：
+对应补丁 `docs/release/xzs-3.9.0-qingjuan-v1.0.3.patch`（342,951 字节，仅源码可读改动，排除 `static/` 构建产物与二进制 jar）：
 
 - **B-01 学生拿卷去答案**：`POST /api/student/exam/paper/select/{id}` 走 `ExamPaperService.studentExamPaperToVM(id)`，返回前将全部题目 `correct`、`correctArray`、`analyze` 置为 `null`；试卷不存在返回 `RestResponse.fail(2, "试卷不存在")`，不再 NPE 500；管理端 `examPaperToVM` 与交卷后 `/read/{id}` 保持完整答案与解析返回。
 - **B-02 答卷 read/edit 越权与不存在友好错误**：`read/{id}` 与 `edit` 校验答卷存在且 `createUser == 当前用户`，越权或不存在统一返回 `code=403`（“无权访问该答卷”/“无权操作该答卷”），不返回 500、不泄露存在性。
@@ -55,12 +55,18 @@
 ## 4. 构建、合规与实测结果
 
 - 二开 jar：`xzs-mysql\docker\release\xzs-3.9.0.jar`，大小 **40,020,039 字节**，SHA256 **`bdf68d9443320a6ff8ef7c4c5a123f9f83b4ea129d96a8b1c65a800134be6985`**。
-- 发布包：`release\home-quiz-1.0.3-win-x64.zip`，大小 **258,715,548 字节（246.73 MB）**，SHA256 **`62b6b440e2682a00ec34781872174ba6aee7d513ce0433ca3256a2f9cbeb577a`**，**639 个文件**；staging 639 文件（751,572,523 字节）；既有 `1.0.0`/`1.0.1`/`1.0.2` zip 未覆盖。
+- 发布包：`release\qingjuan-1.0.3-win-x64.zip`，大小 **258,714,671 字节（246.73 MB）**，SHA256 **`4fe8c7004035ef1a01e1534d51570630bd5d0b655115e718c0537e783158bfc7`**，**639 个文件**；staging 639 文件（751,573,785 字节）；既有 `1.0.0`/`1.0.1`/`1.0.2` 历史 zip 未覆盖。
 - 构建脚本：`tools/build-xzs.ps1`（Vue 生产构建并同步静态资源 → `mvnw.cmd clean package` → 复制 jar 并打印 SHA256）；`tools/build-release.ps1` 更新 `$Expected.Jar` 为最新 jar SHA256，版本 `1.0.3`，强制项全部 PASS（禁止路径 0 命中、个人路径泄漏 0 命中、launcher 编码契约 0 问题、必需文件 30 项齐全、zip 全量解压往返 639 文件 0 不一致）。
 - 发布包文档：`docs/release/使用说明.txt`（“青卷 v1.0.3”说明与 Phase 1/2 变更、弱口令/强密码/公网隧道/清晰度风险说明）、`docs/release/xzs-SOURCE-OFFER.txt`（1.0.3 二开事实、Phase 1 后端修复 + Phase 2 UI 重设计摘要、补丁/源码获取）、`docs/release/初始账号密码.template.txt`（标题改“青卷”，保留弱口令/同密/隧道风险提示）；`docs/handoff/PRD.md`（LOCKED）纳入主仓库本分支提交；`TEST_REPORT.md` 与临时证据不提交。
 - 冒烟（Windows PowerShell 5.1，`tools/smoke-test.ps1 -ZipPath ... -UseExpandArchive`）：**124 通过 / 0 失败 / 124 项断言**，退出号 0，报告 `release\smoke-report.md`。在原有 121 项断言上：更新 `package_jar_static_no_baidu` 标题期望为青卷/青卷 · 管理端；新增 `package_jar_static_qingjuan_student_title`、`package_jar_static_qingjuan_admin_title`、`package_jar_static_brand_no_baidu_or_legacy` 三项；T-AC-01 后端拿卷去答案/越权 403/主观题批改闭环与 DB 更新/无 SQL 报错全部回归 PASS。
-- 开发自测 UI（Edge headless CDP，隔离 `release\staging\home-quiz-1.0.3` 种子空库，线程/端口 19100/19010，日志与脚本存 `D:\05 Project\90 临时文件\qingjuan-ui-*`，不纳入仓库）：**80 项检查全部 PASS**。覆盖：登录品牌/触控/显隐/忘记密码/错误保留账号；首页无轮播、双学科卡、推荐卷、主题与字号切换、advisory sticky；试卷中心搜索不失焦/清空/空态重置/学科计数/分页；答题页 sticky 顶栏与横屏侧栏/竖屏底栏、单列 ≥52px 选项与 16px 文字、灯箱 1.0×→2.0×、多选取消复位、草稿恢复提示与首页继续练习、清空重做、交卷确认未答数、记录→批改→完成→解析闭环；错题本分栏/筛选/详情切换/竖屏单列滚动；管理端登录安全提示、4 KPI+双图表、侧栏 sticky/竖屏横向、学生/试卷列表筛选不失焦/空态重置/表格内滚动/按钮 ≥44px；所有遍历页面 1280×800 与 800×1280 均 `scrollWidth <= clientWidth` 且无未捕获运行时错误。
+- 开发自测 UI（Edge headless CDP，隔离 `release\staging\qingjuan-1.0.3` 种子空库，线程/端口 19100/19010，日志与脚本存 `D:\05 Project\90 临时文件\qingjuan-ui-*`，不纳入仓库）：**80 项检查全部 PASS**。覆盖：登录品牌/触控/显隐/忘记密码/错误保留账号；首页无轮播、双学科卡、推荐卷、主题与字号切换、advisory sticky；试卷中心搜索不失焦/清空/空态重置/学科计数/分页；答题页 sticky 顶栏与横屏侧栏/竖屏底栏、单列 ≥52px 选项与 16px 文字、灯箱 1.0×→2.0×、多选取消复位、草稿恢复提示与首页继续练习、清空重做、交卷确认未答数、记录→批改→完成→解析闭环；错题本分栏/筛选/详情切换/竖屏单列滚动；管理端登录安全提示、4 KPI+双图表、侧栏 sticky/竖屏横向、学生/试卷列表筛选不失焦/空态重置/表格内滚动/按钮 ≥44px；所有遍历页面 1280×800 与 800×1280 均 `scrollWidth <= clientWidth` 且无未捕获运行时错误。
 - 红线核对：`git diff main -- Start-Tunnel.cmd` 为空；`xzs-local/mysql-data` 与 `build-artifacts/seed/*` 未修改；无新增后端接口/库表迁移；未合入 `main`、未 push。
+
+### 4.1 Phase 3 收尾：全量更名（青卷 / qingjuan）、目录重命名与冒烟防火墙弹窗修复
+
+- **目录与命名**：项目根目录由旧名重命名为 `D:\05 Project\qingjuan`（完整保留 `.git`、`docs/handoff`、`xzs-mysql`、`build-artifacts`、`release`、`backups`、`源题库PDF` 等）；根目录中文启动脚本更名为 `启动青卷.cmd` / `停止青卷.cmd`；包名、补丁名（`xzs-3.9.0-qingjuan-v1.0.3.patch`）、备份前缀（`qingjuan-backup-*.sql`）、`VERSION=qingjuan 1.0.3` 与现役文档统一为 `青卷` / `qingjuan`；历史归档 `docs\RELEASE-v1.0.0~1.0.2.md` 未篡改历史产物名，`Start-Tunnel.cmd` 未修改。
+- **冒烟防弹窗修复**：`xzs-local\Start-Xzs.ps1` 新增 `-LoopbackOnly` 开关，开启时附加 `--server.address=127.0.0.1` 仅监听回环并跳过防火墙配置，未开启时保持 `server.address=0.0.0.0`；`tools\smoke-test.ps1` 默认固定工作目录 `C:\Users\Public\qingjuan-smoke`（测前清空复用、测后清理）并传入 `-LoopbackOnly`，报告与断言输出 `java.exe` 完整路径及 `127.0.0.1` 仅回环监听；未清理或修改宿主机已有防火墙规则。
+- **新路径实测（Windows PowerShell 5.1）**：`tools\build-release.ps1 -Version 1.0.3` 全部断言 PASS，生成 `release\qingjuan-1.0.3-win-x64.zip`（258,714,671 字节，SHA256 见上，639 文件）；连续两次执行 `tools\smoke-test.ps1` 均 **124/124 PASS**，解压后的 `java.exe` 路径两次一致：`C:\Users\Public\qingjuan-smoke\unzipped\qingjuan-1.0.3\xzs-local\jre\bin\java.exe`，Web 监听仅为 `127.0.0.1:19000`；本机 `xzs-local\Start-Xzs.cmd -NoPause -NoOpenBrowser -SkipFirewall` 启动就绪（学生端/管理端 HTTP 200）后经 `xzs-local\Stop-Xzs.ps1` 优雅停止，端口 `3308`/`8000` 释放且无残留 `java.exe`/`mysqld.exe` 进程（本机 `xzs-local` 无内置 JRE，实测通过 `QINGJUAN_JAVA` 指定运行环境；旧名 `HOMEQUIZ_JAVA` 保留回退兼容）。
 
 ## 5. 风险说明
 

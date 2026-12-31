@@ -1,4 +1,4 @@
-﻿# home-quiz 停止脚本（Windows PowerShell 5.1 兼容）
+﻿# qingjuan 停止脚本（Windows PowerShell 5.1 兼容）
 # 只停止本项目实例：按配置读取实际端口，精确匹配本安装目录的 jar / mysql-data，绝不误杀其他 java / mysqld。
 [CmdletBinding()]
 param(
@@ -42,7 +42,7 @@ $logsDir = Join-Path $root 'logs'
 $configFile = Join-Path $root 'application-local.properties'
 $iniFile = Join-Path $root 'mysql-root.ini'
 
-function Write-Info([string]$Message) { Write-Host ("[home-quiz] " + $Message) }
+function Write-Info([string]$Message) { Write-Host ("[青卷] " + $Message) }
 function Write-Warn([string]$Message) { Write-Host ("[警告] " + $Message) -ForegroundColor Yellow }
 
 function Read-Properties([string]$Path) {
@@ -171,7 +171,7 @@ $webPort = ConvertTo-Port ([string]$settings['server.port'])
 $mysqlPort = Get-PortFromIni $iniFile
 if ($mysqlPort -le 0) { $mysqlPort = Get-MySqlPortFromSettings $settings }
 
-Write-Info '正在停止家庭刷题服务...'
+Write-Info '正在停止青卷服务...'
 
 # 2. 停止 Web（仅结束命令行包含本安装目录 jar 路径的 java.exe）
 $webFound = $false

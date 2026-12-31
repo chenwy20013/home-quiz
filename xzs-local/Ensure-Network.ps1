@@ -1,7 +1,7 @@
-﻿# home-quiz 网络/防火墙配置脚本（需要管理员权限，由 Start-Xzs.ps1 通过 UAC 调起，也可单独以管理员运行）
+﻿# qingjuan 网络/防火墙配置脚本（需要管理员权限，由 Start-Xzs.ps1 通过 UAC 调起，也可单独以管理员运行）
 # 行为（幂等）：
 #   1. 先将 Public（公用网络）连接配置改为 Private（专用网络），否则专用网络规则不生效。
-#   2. 再移除本项目旧的 home-quiz Web * 规则，仅保留一条 TCP 入站放行当前 Web 端口、Profile=Private 的规则；
+#   2. 再移除本项目旧的 qingjuan Web * 规则，仅保留一条 TCP 入站放行当前 Web 端口、Profile=Private 的规则；
 #      传入有效 -JavaPath 时同时用 -Program 绑定包内 java.exe（最小权限，提前放行避免 OpenJDK 防火墙弹窗）。
 #   3. 不开放 MySQL 端口。
 # 结果写入 -ResultFile（UTF-8 无 BOM，每行 KEY=VALUE），并返回退出码 0/1。
@@ -68,17 +68,17 @@ try {
     }
 
     # 2. 移除本项目旧的防火墙规则（含旧端口/旧程序路径），保持规则唯一
-    $oldRules = @(Get-NetFirewallRule -DisplayName 'home-quiz Web *' -ErrorAction SilentlyContinue)
+    $oldRules = @(Get-NetFirewallRule -DisplayName 'qingjuan Web *' -ErrorAction SilentlyContinue)
     foreach ($old in $oldRules) {
         try { $old | Remove-NetFirewallRule -ErrorAction Stop } catch {}
     }
 
     # 3. 添加最小权限规则：仅当前 Web 端口的 TCP 入站、仅专用网络；有 JavaPath 时绑定包内 java.exe
-    $ruleName = "home-quiz Web $WebPort"
+    $ruleName = "qingjuan Web $WebPort"
     if ($useJava) {
-        New-NetFirewallRule -DisplayName $ruleName -Description 'home-quiz local web (LAN, private network only)' -Direction Inbound -Action Allow -Protocol TCP -LocalPort $WebPort -Profile Private -Program $javaFull -Enabled True -ErrorAction Stop | Out-Null
+        New-NetFirewallRule -DisplayName $ruleName -Description 'qingjuan local web (LAN, private network only)' -Direction Inbound -Action Allow -Protocol TCP -LocalPort $WebPort -Profile Private -Program $javaFull -Enabled True -ErrorAction Stop | Out-Null
     } else {
-        New-NetFirewallRule -DisplayName $ruleName -Description 'home-quiz local web (LAN, private network only)' -Direction Inbound -Action Allow -Protocol TCP -LocalPort $WebPort -Profile Private -Enabled True -ErrorAction Stop | Out-Null
+        New-NetFirewallRule -DisplayName $ruleName -Description 'qingjuan local web (LAN, private network only)' -Direction Inbound -Action Allow -Protocol TCP -LocalPort $WebPort -Profile Private -Enabled True -ErrorAction Stop | Out-Null
     }
 
     # 4. 校验规则（方向/动作/启用状态/Profile/协议/端口/程序）
@@ -120,7 +120,7 @@ try {
         exit 0
     }
     Write-Result 'OK' $msg ''
-    Write-Host ("[home-quiz] " + $msg)
+    Write-Host ("[青卷] " + $msg)
     exit 0
 }
 catch {

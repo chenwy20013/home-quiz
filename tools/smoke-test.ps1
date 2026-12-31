@@ -1,4 +1,4 @@
-﻿# home-quiz v1.0.2 end-to-end smoke test (Windows PowerShell 5.1 compatible)
+﻿# qingjuan v1.0.3 end-to-end smoke test (Windows PowerShell 5.1 compatible)
 # Extracts the release zip (or copies -PackageDir) into a clean ASCII temp directory under
 # C:\Users\Public, starts the packaged launcher on high ports (default 19000/19080, never
 # 3308/8000), validates HTTP/DB/login/idempotency/backup/stop/restart, writes a markdown
@@ -365,7 +365,7 @@ function Invoke-Start([string]$Label) {
     $outFile = Join-Path $script:artifactsDir ($Label + '-start-out.txt')
     $errFile = Join-Path $script:artifactsDir ($Label + '-start-err.txt')
     $startPs1 = Join-Path $script:pkgRoot 'xzs-local\Start-Xzs.ps1'
-    $argsPart = '-NoOpenBrowser -NoPause -SkipFirewall -MysqlStartPort ' + $MySqlPort + ' -WebStartPort ' + $WebPort
+    $argsPart = '-NoOpenBrowser -NoPause -SkipFirewall -LoopbackOnly -MysqlStartPort ' + $MySqlPort + ' -WebStartPort ' + $WebPort
     $r = Invoke-ScriptProcess -ScriptPath $startPs1 -Arguments $argsPart -OutFile $outFile -ErrFile $errFile -TimeoutMs ($StartTimeoutSec * 1000)
     if ($r.ExitCode -eq -999) { throw ("Start-Xzs.ps1 (" + $Label + ") did not finish within " + $StartTimeoutSec + "s") }
     return [pscustomobject]@{ ExitCode = $r.ExitCode; Out = $r.Out; Err = $r.Err; Label = $Label }
@@ -470,7 +470,7 @@ try {
     if ($WebPort -eq $MySqlPort) { throw 'WebPort and MySqlPort must differ.' }
     if ($WebPort -le 1024 -or $MySqlPort -le 1024 -or $WebPort -gt 65535 -or $MySqlPort -gt 65535) { throw 'Ports must be in 1025..65535.' }
     if ($WebPort -eq 3308 -or $MySqlPort -eq 3308 -or $WebPort -eq 8000 -or $MySqlPort -eq 8000) { throw 'Smoke test refuses to use master ports 3308/8000.' }
-    if (-not $WorkRoot) { $WorkRoot = Join-Path $env:PUBLIC ("hq-smoke-" + (Get-Date -Format 'yyyyMMdd-HHmmss') + "-" + $PID) }
+    if (-not $WorkRoot) { $WorkRoot = 'C:\Users\Public\qingjuan-smoke' }
     $WorkRoot = [IO.Path]::GetFullPath($WorkRoot)
     if ($WorkRoot -match '[^\x20-\x7E]' -or $WorkRoot.Contains(' ')) { throw ('WorkRoot must be an ASCII path without spaces: ' + $WorkRoot) }
     if ($WorkRoot.Length -lt 10) { throw ('Unsafe WorkRoot: ' + $WorkRoot) }
@@ -511,15 +511,15 @@ try {
         $candidates = @($extractDir) + @(Get-ChildItem -LiteralPath $extractDir -Directory | ForEach-Object { $_.FullName })
         $found = $null
         foreach ($c in $candidates) {
-            if (Test-Path -LiteralPath (Join-Path $c '启动家庭刷题.cmd') -PathType Leaf) { $found = $c; break }
+            if (Test-Path -LiteralPath (Join-Path $c '启动青卷.cmd') -PathType Leaf) { $found = $c; break }
         }
-        if (-not $found) { throw 'Extracted package root not found (missing 启动家庭刷题.cmd).' }
+        if (-not $found) { throw 'Extracted package root not found (missing 启动青卷.cmd).' }
         $script:pkgRoot = [IO.Path]::GetFullPath($found)
     } else {
         $PackageDir = [IO.Path]::GetFullPath($PackageDir)
         if (-not (Test-Path -LiteralPath $PackageDir -PathType Container)) { throw ('Missing PackageDir: ' + $PackageDir) }
         $sourceInfo = 'PackageDir=' + $PackageDir
-        $copyDest = Join-Path $WorkRoot 'home-quiz-package'
+        $copyDest = Join-Path $WorkRoot 'qingjuan-package'
         Copy-Item -LiteralPath $PackageDir -Destination $copyDest -Recurse -Force
         $script:pkgRoot = [IO.Path]::GetFullPath($copyDest)
     }
@@ -532,10 +532,10 @@ try {
     # 1. Package layout & clean initial state
     # -----------------------------------------------------------------------
     Check 'workroot_ascii_no_spaces' ($WorkRoot -notmatch '[^\x20-\x7E]' -and -not $WorkRoot.Contains(' ')) ('WorkRoot=' + $WorkRoot)
-    $layoutItems = @('启动家庭刷题.cmd', '停止家庭刷题.cmd', '备份数据.cmd', 'Start-Local.cmd', 'Stop-All.cmd', '使用说明.txt', '初始账号密码.txt', 'VERSION', 'CHECKSUMS.sha256',
+    $layoutItems = @('启动青卷.cmd', '停止青卷.cmd', '备份数据.cmd', 'Start-Local.cmd', 'Stop-All.cmd', '使用说明.txt', '初始账号密码.txt', 'VERSION', 'CHECKSUMS.sha256',
         'xzs-local\Start-Xzs.ps1', 'xzs-local\Start-Xzs.cmd', 'xzs-local\Stop-Xzs.ps1', 'xzs-local\Backup-Xzs.ps1', 'xzs-local\Ensure-Network.ps1',
         'xzs-local\jre\bin\java.exe', 'xzs-local\mysql-8.4.13-winx64\bin\mysqld.exe',
-        'xzs-mysql\docker\release\xzs-3.9.0.jar', 'seed\xzs-seed.sql', 'licenses\xzs-AGPLv3.txt', 'licenses\xzs-SOURCE-OFFER.txt', 'licenses\xzs-3.9.0-home-quiz-v1.0.3.patch')
+        'xzs-mysql\docker\release\xzs-3.9.0.jar', 'seed\xzs-seed.sql', 'licenses\xzs-AGPLv3.txt', 'licenses\xzs-SOURCE-OFFER.txt', 'licenses\xzs-3.9.0-qingjuan-v1.0.3.patch')
     $missingLayout = @()
     foreach ($it in $layoutItems) { if (-not (Test-Path -LiteralPath (Join-Path $pkgRoot $it) -PathType Leaf)) { $missingLayout += $it } }
     Check 'package_layout_chinese_names' ($missingLayout.Count -eq 0) ('checked=' + $layoutItems.Count + ' missing=' + $missingLayout.Count)
@@ -642,6 +642,10 @@ try {
     $findFreePortAddressHit = [regex]::IsMatch($startScriptText, 'Find-FreePort[^\r\n]*-Address')
     $loopbackBindPresent = $startScriptText.Contains('[System.Net.IPAddress]::Loopback, $Port')
     Check 'start_script_port_probe_no_any_bind' ((-not $anyBindHit) -and (-not $findFreePortAddressHit) -and $loopbackBindPresent) ('IPAddress.Any=' + $anyBindHit + ', Find-FreePort-Address=' + $findFreePortAddressHit + ', loopbackListener=' + $loopbackBindPresent)
+    $loopbackParamOk = $startScriptText.Contains('[switch]$LoopbackOnly')
+    $loopbackArgOk = $startScriptText.Contains('--server.address=127.0.0.1')
+    $loopbackCallCount = ([regex]::Matches($startScriptText, 'Start-WebProcess -Settings \$settings -Java \$java -LoopbackOnly:\$LoopbackOnly')).Count
+    Check 'start_script_loopback_only_option' ($loopbackParamOk -and $loopbackArgOk -and $loopbackCallCount -eq 2) ('param=' + $loopbackParamOk + ', addressArg127=' + $loopbackArgOk + ', callSites=' + $loopbackCallCount)
 
     $startLines = @([IO.File]::ReadAllLines($startScriptPath, [Text.Encoding]::UTF8))
     $fwLineNums = @()
@@ -734,13 +738,19 @@ try {
     $pkgVersionText = ([IO.File]::ReadAllText((Join-Path $pkgRoot 'VERSION'), [Text.Encoding]::UTF8)).Trim()
     $pkgUsageText = [IO.File]::ReadAllText((Join-Path $pkgRoot '使用说明.txt'), [Text.Encoding]::UTF8)
     $pkgOfferText = [IO.File]::ReadAllText((Join-Path $pkgRoot 'licenses\xzs-SOURCE-OFFER.txt'), [Text.Encoding]::UTF8)
-    $docsV103Ok = ($pkgVersionText -eq 'home-quiz 1.0.3') -and $pkgUsageText.Contains('home-quiz v1.0.3') -and $pkgUsageText.Contains('home-quiz-1.0.3-win-x64.zip') -and $pkgUsageText.Contains('D:\home-quiz-1.0.3') -and (-not $pkgUsageText.Contains('home-quiz v1.0.2')) -and $pkgOfferText.Contains('home-quiz 1.0.3') -and $pkgOfferText.Contains('home-quiz-1.0.3-win-x64.zip') -and $pkgOfferText.Contains('17 个 Microsoft VC++/UCRT 运行库 DLL') -and $pkgOfferText.Contains('mysql-8.4.13-winx64') -and $pkgOfferText.Contains('jre\bin') -and $pkgOfferText.Contains('*.pdb') -and $pkgOfferText.Contains('MySQL 主程序未修改') -and $pkgOfferText.Contains('xzs-3.9.0-home-quiz-v1.0.3.patch') -and $pkgOfferText.Contains('build-xzs.ps1') -and $pkgOfferText.Contains('二开')
-    Check 'package_docs_version_and_dll_disclosure_103' $docsV103Ok ('VERSION=' + $pkgVersionText + ', usageV103=' + $pkgUsageText.Contains('home-quiz v1.0.3') + ', offerV103=' + $pkgOfferText.Contains('home-quiz 1.0.3') + ', offerDllDisclosure=' + $pkgOfferText.Contains('17 个 Microsoft VC++/UCRT 运行库 DLL') + ', offerPatch=' + $pkgOfferText.Contains('xzs-3.9.0-home-quiz-v1.0.3.patch'))
+    $legacyFamilyWord = '家庭' + '刷题'
+    $legacyFamilySystem = $legacyFamilyWord + '系统'
+    $legacyQingjuanBrand = '青卷答题系统'
+    $legacyProductToken = 'home-' + 'quiz'
+    $usageClean = (-not $pkgUsageText.Contains($legacyProductToken)) -and (-not $pkgUsageText.Contains($legacyFamilyWord))
+    $offerClean = (-not $pkgOfferText.Contains($legacyProductToken)) -and (-not $pkgOfferText.Contains($legacyFamilyWord))
+    $docsV103Ok = ($pkgVersionText -eq 'qingjuan 1.0.3') -and $pkgUsageText.Contains('青卷') -and $pkgUsageText.Contains('qingjuan v1.0.3') -and $pkgUsageText.Contains('qingjuan-1.0.3-win-x64.zip') -and $pkgUsageText.Contains('D:\qingjuan-1.0.3') -and $pkgUsageText.Contains('启动青卷.cmd') -and $usageClean -and (-not $pkgUsageText.Contains('qingjuan v1.0.2')) -and $pkgOfferText.Contains('qingjuan 1.0.3') -and $pkgOfferText.Contains('qingjuan-1.0.3-win-x64.zip') -and $pkgOfferText.Contains('17 个 Microsoft VC++/UCRT 运行库 DLL') -and $pkgOfferText.Contains('mysql-8.4.13-winx64') -and $pkgOfferText.Contains('jre\bin') -and $pkgOfferText.Contains('*.pdb') -and $pkgOfferText.Contains('MySQL 主程序未修改') -and $pkgOfferText.Contains('xzs-3.9.0-qingjuan-v1.0.3.patch') -and $pkgOfferText.Contains('build-xzs.ps1') -and $pkgOfferText.Contains('二开') -and $offerClean
+    Check 'package_docs_version_and_dll_disclosure_103' $docsV103Ok ('VERSION=' + $pkgVersionText + ', usageV103=' + $pkgUsageText.Contains('qingjuan v1.0.3') + ', usageClean=' + $usageClean + ', offerV103=' + $pkgOfferText.Contains('qingjuan 1.0.3') + ', offerClean=' + $offerClean + ', offerDllDisclosure=' + $pkgOfferText.Contains('17 个 Microsoft VC++/UCRT 运行库 DLL') + ', offerPatch=' + $pkgOfferText.Contains('xzs-3.9.0-qingjuan-v1.0.3.patch'))
 
     $riskDocsOk = $pkgUsageText.Contains('弱口令') -and $pkgUsageText.Contains('强密码') -and $pkgUsageText.Contains('Start-Tunnel.cmd') -and $pkgUsageText.Contains('公网隧道') -and $pkgUsageText.Contains('管理端') -and $pkgUsageText.Contains('清晰度')
     Check 'package_docs_risk_disclosure_103' $riskDocsOk ('usageHasWeakPassword=' + $pkgUsageText.Contains('弱口令') + ', usageHasTunnelRisk=' + $pkgUsageText.Contains('公网隧道') + ', usageHasImageLimit=' + $pkgUsageText.Contains('清晰度'))
 
-    $patchFile = Join-Path $pkgRoot 'licenses\xzs-3.9.0-home-quiz-v1.0.3.patch'
+    $patchFile = Join-Path $pkgRoot 'licenses\xzs-3.9.0-qingjuan-v1.0.3.patch'
     $patchText = ''
     if (Test-Path -LiteralPath $patchFile -PathType Leaf) { $patchText = [IO.File]::ReadAllText($patchFile, [Text.Encoding]::UTF8) }
     $patchOk = ($patchText.Length -gt 5000) -and $patchText.Contains('studentExamPaperToVM') -and $patchText.Contains('updateScoreById') -and ($patchText.Contains('ExamPaperAnswerController.java')) -and ($patchText.Contains('xzs-student'))
@@ -771,19 +781,21 @@ try {
         $baiduHits = 0
         $legacyBrandHits = 0
         $brandQingjuanHits = 0
+        $legacyFamilySystemText = '家庭' + '刷题系统'
+        $legacyQingjuanBrandText = '青卷答题系统'
         foreach ($e in $jarZip.Entries) {
             if ($e.FullName -notlike 'BOOT-INF/classes/static/*') { continue }
             if ($e.FullName -notmatch '\.(html|js)$') { continue }
             $sr = New-Object System.IO.StreamReader($e.Open(), [Text.Encoding]::UTF8)
             try { $t = $sr.ReadToEnd() } finally { $sr.Close() }
             if ($t.Contains('hm.baidu.com') -or $t.Contains('_hmt.push')) { $baiduHits++ }
-            if ($t.Contains('家庭刷题系统') -or $t.Contains('青卷答题系统')) { $legacyBrandHits++ }
+            if ($t.Contains($legacyFamilySystemText) -or $t.Contains($legacyQingjuanBrandText)) { $legacyBrandHits++ }
             if ($t.Contains('青卷')) { $brandQingjuanHits++ }
         }
         $studentTitleOk = $studentHtml.Contains('<title>青卷</title>')
         $adminTitleOk = $adminHtml.Contains('<title>青卷 · 管理端</title>')
-        $studentNoLegacy = (-not $studentHtml.Contains('家庭刷题系统')) -and (-not $studentHtml.Contains('青卷答题系统'))
-        $adminNoLegacy = (-not $adminHtml.Contains('家庭刷题系统')) -and (-not $adminHtml.Contains('青卷答题系统'))
+        $studentNoLegacy = (-not $studentHtml.Contains($legacyFamilySystemText)) -and (-not $studentHtml.Contains($legacyQingjuanBrandText))
+        $adminNoLegacy = (-not $adminHtml.Contains($legacyFamilySystemText)) -and (-not $adminHtml.Contains($legacyQingjuanBrandText))
         $jarStaticOk = ($studentIndex -ne $null -and $adminIndex -ne $null -and $studentTitleOk -and $adminTitleOk -and $baiduHits -eq 0)
         $jarStaticDetail = 'studentIndex=' + ($studentIndex -ne $null) + ', adminIndex=' + ($adminIndex -ne $null) + ', studentTitle=' + $studentTitleOk + ', adminTitle=' + $adminTitleOk + ', baiduHits=' + $baiduHits
     } catch {
@@ -843,8 +855,8 @@ function Set-NetConnectionProfile {
 function Get-NetFirewallRule {
     [CmdletBinding()]
     param([string]$DisplayName)
-    if ($DisplayName -eq 'home-quiz Web *') { return @() }
-    if ($DisplayName -eq 'home-quiz Web 19000' -and $script:__stubRuleCreated) {
+    if ($DisplayName -eq 'qingjuan Web *') { return @() }
+    if ($DisplayName -eq 'qingjuan Web 19000' -and $script:__stubRuleCreated) {
         return [pscustomobject]@{ Direction = 'Inbound'; Action = 'Allow'; Enabled = 'True'; Profile = 'Private' }
     }
     return @()
@@ -986,19 +998,19 @@ $out2 = @($script:hostLines | Where-Object { $_.Text.Trim().Length -gt 0 } | For
 
     # EDGE-03: exact path boundary matching in both Start-Xzs.ps1 and Stop-Xzs.ps1
     $pathCasesTemplate = @'
-$target = 'D:\home-quiz\xzs-local\mysql-data'
+$target = 'D:\qingjuan\xzs-local\mysql-data'
 $cases = @(
-    @('--datadir="D:\home-quiz\xzs-local\mysql-data"', $true),
-    @('--datadir=D:\home-quiz\xzs-local\mysql-data\', $true),
-    @('--datadir="D:\home-quiz\xzs-local\mysql-data-v2"', $false),
-    @('--datadir="D:\home-quiz\xzs-local\mysql-data2"', $false),
-    @('--datadir="D:\home-quiz\xzs-local\mysql-data_bak"', $false),
-    @('--datadir="D:\home-quiz\xzs-local\mysql-data\sub"', $false),
-    @('D:\home-quiz\xzs-local\mysql-data', $true),
-    @('--datadir="D:\home-quiz\xzs-local\mysql-data\"', $true),
-    @('--datadir="D:\home-quiz\xzs-local\mysql-data" --console', $true),
-    @('x=D:\home-quiz\xzs-local\mysql-data x', $true),
-    @('xD:\home-quiz\xzs-local\mysql-data', $false)
+    @('--datadir="D:\qingjuan\xzs-local\mysql-data"', $true),
+    @('--datadir=D:\qingjuan\xzs-local\mysql-data\', $true),
+    @('--datadir="D:\qingjuan\xzs-local\mysql-data-v2"', $false),
+    @('--datadir="D:\qingjuan\xzs-local\mysql-data2"', $false),
+    @('--datadir="D:\qingjuan\xzs-local\mysql-data_bak"', $false),
+    @('--datadir="D:\qingjuan\xzs-local\mysql-data\sub"', $false),
+    @('D:\qingjuan\xzs-local\mysql-data', $true),
+    @('--datadir="D:\qingjuan\xzs-local\mysql-data\"', $true),
+    @('--datadir="D:\qingjuan\xzs-local\mysql-data" --console', $true),
+    @('x=D:\qingjuan\xzs-local\mysql-data x', $true),
+    @('xD:\qingjuan\xzs-local\mysql-data', $false)
 )
 $bad = @()
 foreach ($c in $cases) {
@@ -1055,7 +1067,7 @@ function New-FakeWrapper {
     return $w
 }
 $env:SystemRoot = Join-Path $env:TEMP ('fake-winroot-' + [guid]::NewGuid().ToString('N'))
-$target = 'D:\home-quiz\xzs-local\mysql-data'
+$target = 'D:\qingjuan\xzs-local\mysql-data'
 $successKilled = @()
 $successThrew = $false
 $successMessage = ''
@@ -1068,7 +1080,7 @@ $failQueries = 0
 try {
     $script:stopMode = 'success'
     $script:queryCount = 0
-    $script:fakeMysql = @([pscustomobject]@{ ProcessId = 43210; CommandLine = '--datadir="D:\home-quiz\xzs-local\mysql-data"' })
+    $script:fakeMysql = @([pscustomobject]@{ ProcessId = 43210; CommandLine = '--datadir="D:\qingjuan\xzs-local\mysql-data"' })
     $script:fakeWrapperExited = $false
     $wrapper1 = New-FakeWrapper
     try { $successKilled = @(Stop-MySqlByDataDir -TargetDataDir $target -Process $wrapper1) } catch { $successThrew = $true; $successMessage = $_.Exception.Message }
@@ -1076,7 +1088,7 @@ try {
     $successWrapperExited = [bool]$script:fakeWrapperExited
     $script:stopMode = 'fail'
     $script:queryCount = 0
-    $script:fakeMysql = @([pscustomobject]@{ ProcessId = 43211; CommandLine = '--datadir="D:\home-quiz\xzs-local\mysql-data"' })
+    $script:fakeMysql = @([pscustomobject]@{ ProcessId = 43211; CommandLine = '--datadir="D:\qingjuan\xzs-local\mysql-data"' })
     $script:fakeWrapperExited = $false
     $wrapper2 = New-FakeWrapper
     try { $failKilled = @(Stop-MySqlByDataDir -TargetDataDir $target -Process $wrapper2) } catch { $failThrew = $true; $failMessage = $_.Exception.Message }
@@ -1140,7 +1152,7 @@ try {
     $e5Detail = ''
     try {
         $e5Root = Join-Path $unitDir 'edge05'
-        $e5Pkg = Join-Path $e5Root 'home-quiz'
+        $e5Pkg = Join-Path $e5Root 'qingjuan'
         $e5Xzs = Join-Path $e5Pkg 'xzs-local'
         $e5MysqlBin = Join-Path $e5Xzs 'mysql-8.4.13-winx64\bin'
         $e5JreBin = Join-Path $e5Xzs 'jre\bin'
@@ -1155,7 +1167,7 @@ try {
         $e5FakeCs = @'
 using System;
 using System.IO;
-public class HomeQuizSmokeFakeMysqld {
+public class QingjuanSmokeFakeMysqld {
     public static int Main(string[] args) {
         string dataDir = null;
         foreach (string raw in args) {
@@ -1258,7 +1270,7 @@ public class HomeQuizSmokeFakeMysqld {
     $webPid = 0
     if ($webAddrOk) {
         foreach ($l in $webL) {
-            if ([string]$l.LocalAddress -ne '0.0.0.0') { $webAddrOk = $false }
+            if ([string]$l.LocalAddress -ne '127.0.0.1') { $webAddrOk = $false }
         }
         $webPid = [int]$webL[0].OwningProcess
     }
@@ -1268,8 +1280,15 @@ public class HomeQuizSmokeFakeMysqld {
     $webExe = ''
     if ($webProc) { $webProcName = [string]$webProc.Name; $webCmd = [string]$webProc.CommandLine; $webExe = [string]$webProc.ExecutablePath }
     $expectedJavaExe = Join-Path $pkgRoot 'xzs-local\jre\bin\java.exe'
-    Check 'web_listener_all_interfaces' ($webL.Count -ge 1 -and $webAddrOk) ('listeners=' + $webL.Count + ' addresses=' + (($webL | ForEach-Object { [string]$_.LocalAddress }) -join ',') + ' port=' + $actualWebPort)
-    Check 'web_process_is_packaged_jre' ($webProcName -ieq 'java.exe' -and $webExe -ieq $expectedJavaExe -and $webCmd.IndexOf($pkgRoot, [StringComparison]::OrdinalIgnoreCase) -ge 0) ('pid=' + $webPid + ' name=' + $webProcName + ' exe=' + $webExe)
+    $fixedExpectedJavaExe = 'C:\Users\Public\qingjuan-smoke\unzipped\qingjuan-1.0.3\xzs-local\jre\bin\java.exe'
+    $defaultWorkRootUsed = ($WorkRoot -ieq 'C:\Users\Public\qingjuan-smoke')
+    $webListenerSummary = (($webL | ForEach-Object { [string]$_.LocalAddress + ':' + [string]$_.LocalPort }) -join ', ')
+    Check 'web_listener_loopback_only' ($webL.Count -ge 1 -and $webAddrOk) ('listeners=' + $webL.Count + ' addresses=' + (($webL | ForEach-Object { [string]$_.LocalAddress }) -join ',') + ' ports=' + (($webL | ForEach-Object { [string]$_.LocalPort }) -join ',') + ' port=' + $actualWebPort)
+    Check 'web_process_is_packaged_jre' ($webProcName -ieq 'java.exe' -and $webExe -ieq $expectedJavaExe -and $webCmd.IndexOf($pkgRoot, [StringComparison]::OrdinalIgnoreCase) -ge 0) ('pid=' + $webPid + ' name=' + $webProcName + ' exe=' + $webExe + ' expected=' + $expectedJavaExe)
+    Check 'web_java_path_fixed_workroot_stable' ($webExe -ieq $expectedJavaExe -and ((-not $defaultWorkRootUsed) -or ($webExe -ieq $fixedExpectedJavaExe))) ('javaExe=' + $webExe + ' defaultWorkRoot=' + $defaultWorkRootUsed + ' fixedExpected=' + $(if ($defaultWorkRootUsed) { $fixedExpectedJavaExe } else { $expectedJavaExe }))
+    Check 'web_process_loopback_address_arg' ([bool]($webCmd -and $webCmd.Contains('--server.address=127.0.0.1'))) ('cmdlineHasLoopbackArg=' + [bool]($webCmd -and $webCmd.Contains('--server.address=127.0.0.1')))
+    $script:reportExtra.Add('- Web java.exe observed: `' + [string]$webExe + '` (expected `' + [string]$expectedJavaExe + '`)') | Out-Null
+    $script:reportExtra.Add('- Web listener observed: `' + $webListenerSummary + '` (LoopbackOnly, expected 127.0.0.1 only)') | Out-Null
 
     # HTTP checks
     foreach ($ep in @('student/index.html', 'admin/index.html')) {
@@ -1277,15 +1296,7 @@ public class HomeQuizSmokeFakeMysqld {
         $r = Get-HttpStatus $urlLocal
         Check ('http_local_' + ($ep -replace '[/.]', '_')) ($r.Status -eq 200) ('GET ' + $urlLocal + ' -> HTTP ' + $r.Status + ' len=' + $r.Length + $(if ($r.Error) { ' err=' + $r.Error } else { '' }))
     }
-    $lanIps = @(Get-LanIPv4)
-    Check 'lan_ip_detected' ($lanIps.Count -ge 1) ('LAN IPv4=' + ($lanIps -join ', '))
-    foreach ($ip in $lanIps) {
-        foreach ($ep in @('student/index.html', 'admin/index.html')) {
-            $urlLan = 'http://' + $ip + ':' + $actualWebPort + '/' + $ep
-            $r = Get-HttpStatus $urlLan
-            Check ('http_lan_' + ($ip -replace '\.', '_') + '_' + ($ep -replace '[/.]', '_')) ($r.Status -eq 200) ('GET ' + $urlLan + ' -> HTTP ' + $r.Status + ' len=' + $r.Length + $(if ($r.Error) { ' err=' + $r.Error } else { '' }))
-        }
-    }
+
 
     # -----------------------------------------------------------------------
     # 3. Database assertions (before login writes t_user_event_log)
@@ -1673,7 +1684,7 @@ SELECT 'PAPER_TYPE1', COUNT(*) FROM t_exam_paper WHERE paper_type=1 AND deleted=
     New-Item -ItemType Directory -Path $backupDir -Force | Out-Null
     $backup = Invoke-Backup -BackupDir $backupDir
     Check 'backup_exit0' ($backup.ExitCode -eq 0) ('Backup-Xzs.ps1 exit=' + $backup.ExitCode)
-    $backupFiles = @(Get-ChildItem -LiteralPath $backupDir -Filter 'home-quiz-backup-*.sql' -File -ErrorAction SilentlyContinue | Sort-Object LastWriteTimeUtc -Descending)
+    $backupFiles = @(Get-ChildItem -LiteralPath $backupDir -Filter 'qingjuan-backup-*.sql' -File -ErrorAction SilentlyContinue | Sort-Object LastWriteTimeUtc -Descending)
     Check 'backup_file_created' ($backupFiles.Count -ge 1) ('backup files=' + $backupFiles.Count)
     if ($backupFiles.Count -ge 1) {
         $bf = $backupFiles[0]
@@ -1786,7 +1797,7 @@ try {
     $resultText = 'FAIL'
     if ($exitCode -eq 0 -and $script:failCount -eq 0) { $resultText = 'PASS' }
     $lines = New-Object System.Collections.Generic.List[string]
-    $lines.Add('# home-quiz v1.0.3 smoke test report') | Out-Null
+    $lines.Add('# qingjuan v1.0.3 smoke test report') | Out-Null
     $lines.Add('') | Out-Null
     $lines.Add('- Result: **' + $resultText + '** (' + $script:passCount + ' passed, ' + $script:failCount + ' failed, ' + $script:results.Count + ' total checks)') | Out-Null
     $lines.Add('- Executed: ' + (Get-Date -Format 'yyyy-MM-dd HH:mm:ss zzz')) | Out-Null
@@ -1815,6 +1826,7 @@ try {
     $lines.Add('- Firewall/UAC path was intentionally skipped via `-SkipFirewall`; real firewall rule creation and Public->Private profile switch remain manual acceptance items.') | Out-Null
     $lines.Add('- v1.0.2 coverage: baseline PE import tables, app-local 17 VC++/UCRT DLLs and minimal-PATH checks retained; new isolated checks cover Ensure-Network PARTIAL protocol, firewall cancel-UAC/partial yellow guidance, exact command-line path boundaries, MySQL stop timeout/exit confirmation, int64 exit hint, pre-existing empty mysql-data init-failure cleanup, non-vacuous Add-JreBinToPath assertion, package docs/DLL disclosure and BOM/CRLF/PS5.1 parse contracts. Real firewall/UAC changes remain skipped in this automated run.') | Out-Null
     $lines.Add('- v1.0.3 coverage: student paper select strips correct/correctArray/analyze, missing paper friendly code 2, read/edit cross-user and missing answer return code 403 without existence leak, subjective answer submit -> wait-judge -> full-score edit -> completed with DB user_score/question_correct/customer_score/do_right updates and no SQL syntax error in logs, tampered answer-item id rejected, pageList exposes examPaperId/status, release docs risk disclosure, jar static no hm.baidu, source patch present.') | Out-Null
+    $lines.Add('- Phase 3 coverage: package/launcher renamed to qingjuan (启动青卷.cmd / 停止青卷.cmd, qingjuan-1.0.3-win-x64.zip, VERSION=qingjuan 1.0.3, patch xzs-3.9.0-qingjuan-v1.0.3.patch); default WorkRoot is fixed at C:\Users\Public\qingjuan-smoke (cleared before reuse; java.exe path stable across runs); launcher is started with -LoopbackOnly so Web listens on 127.0.0.1 only; host Windows firewall rules are never modified.') | Out-Null
     $lines.Add('- Real Pad/browser UI interaction and real mouse double-click are manual acceptance items; this script validates HTTP/API/SQL end-to-end.') | Out-Null
     $lines.Add('') | Out-Null
     [IO.File]::WriteAllText($ReportPath, (($lines -join "`r`n") + "`r`n"), (New-Object System.Text.UTF8Encoding($false)))
