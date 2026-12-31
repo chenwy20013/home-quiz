@@ -1,0 +1,2767 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="paper" data-fontsize="normal">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>青卷</title>
+<style>
+/* =========================================================
+   Design Tokens — Paper Study (暖纸静学)
+   Derived from ui-ux-pro-max (e-ink-paper + Minimalism Swiss
+   + Book/Reading Tracker + Knowledge Base) & web-design-engineer
+   ========================================================= */
+:root {
+  /* Palette: Warm Paper */
+  --bg-canvas: #F7F5F0;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #EFECE5;
+  --bg-hover: #EAE6DD;
+  --border-default: #E4DFD5;
+  --border-strong: #CFC8BA;
+
+  /* Ink */
+  --ink-primary: #1C242B;
+  --ink-secondary: #52606D;
+  --ink-muted: #7B8794;
+  --ink-on-primary: #FFFFFF;
+
+  /* Brand: Deep Academic Teal */
+  --brand-primary: #1E5F5C;
+  --brand-hover: #164947;
+  --brand-soft: #E8F3F2;
+  --brand-border: #B8DAD7;
+
+  /* Subjects */
+  --bio-fg: #1F7A5A;
+  --bio-bg: #E7F6EF;
+  --bio-border: #B7E4D1;
+  --chem-fg: #2B5B9E;
+  --chem-bg: #EBF2FC;
+  --chem-border: #C4D9F7;
+
+  /* Semantics */
+  --ok-fg: #1F7A5A;
+  --ok-bg: #E7F6EF;
+  --ok-border: #B7E4D1;
+  --err-fg: #C23B2B;
+  --err-bg: #FDF0EE;
+  --err-border: #F4C7C1;
+  --warn-fg: #B86B11;
+  --warn-bg: #FEF6E8;
+  --warn-border: #F5DAA7;
+
+  /* Admin Shell */
+  --admin-shell: #1E2A32;
+  --admin-shell-hover: #2A3A45;
+  --admin-shell-active: #1E5F5C;
+
+  /* Typography */
+  --font-sans: "PingFang SC", "MiSans", "HarmonyOS Sans SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+
+  --text-stem: 17px;
+  --text-option: 16px;
+  --text-body: 15px;
+  --text-sm: 14px;
+  --text-xs: 13px;
+
+  /* Spacing (8pt grid) */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+
+  /* Radius & Elevation */
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  --shadow-sm: 0 1px 2px rgba(28, 36, 43, 0.05);
+  --shadow-md: 0 6px 20px rgba(28, 36, 43, 0.08);
+  --shadow-lg: 0 16px 40px rgba(28, 36, 43, 0.16);
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur: 180ms;
+
+  /* Touch */
+  --touch-min: 44px;
+  --touch-opt: 52px;
+}
+
+/* Theme Variant: Soft Green Eye-Care (豆沙护眼纸) */
+[data-theme="sage"] {
+  --bg-canvas: #EEF3EC;
+  --bg-surface: #FBFDF9;
+  --bg-subtle: #E3EBE0;
+  --bg-hover: #DAE4D6;
+  --border-default: #D2DFCE;
+  --border-strong: #B8CBB2;
+}
+
+/* Theme Variant: Warm Night Ink (夜间柔墨) */
+[data-theme="night"] {
+  --bg-canvas: #161B1F;
+  --bg-surface: #1F262C;
+  --bg-subtle: #283138;
+  --bg-hover: #313C45;
+  --border-default: #34404A;
+  --border-strong: #465562;
+  --ink-primary: #EDF2F7;
+  --ink-secondary: #B8C4CE;
+  --ink-muted: #8494A1;
+  --brand-primary: #399691;
+  --brand-hover: #49ACA6;
+  --brand-soft: #1E3536;
+  --brand-border: #2C5152;
+  --bio-fg: #52C49A;
+  --bio-bg: #1A332A;
+  --bio-border: #285243;
+  --chem-fg: #7AA7EB;
+  --chem-bg: #1C2B40;
+  --chem-border: #2D4669;
+  --ok-fg: #52C49A;
+  --ok-bg: #1A332A;
+  --ok-border: #285243;
+  --err-fg: #F08074;
+  --err-bg: #381F1D;
+  --err-border: #5E322E;
+  --warn-fg: #E9A94B;
+  --warn-bg: #362B1A;
+  --warn-border: #5B4726;
+}
+
+[data-fontsize="large"] {
+  --text-stem: 19px;
+  --text-option: 18px;
+  --text-body: 16px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  min-height: 100%;
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  color: var(--ink-primary);
+  background: #DCE0E5;
+  -webkit-font-smoothing: antialiased;
+  text-wrap: pretty;
+}
+button, input, textarea, select {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+button { cursor: pointer; border: none; background: none; }
+button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+  outline: 2px solid var(--brand-primary);
+  outline-offset: 2px;
+}
+
+/* =========================================================
+   Prototype Review Shell & Viewport Simulator
+   ========================================================= */
+.proto-bar {
+  position: relative;
+  z-index: 900;
+  background: #182026;
+  color: #E2E8F0;
+  padding: 8px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #2D3748;
+  font-size: 13px;
+}
+.proto-bar-group {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.proto-brand {
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-right: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.proto-pill {
+  padding: 5px 11px;
+  border-radius: 6px;
+  background: #27323D;
+  color: #CBD5E1;
+  font-size: 12px;
+  font-weight: 500;
+  transition: background var(--dur) var(--ease), color var(--dur) var(--ease);
+}
+.proto-pill:hover { background: #364554; color: #FFFFFF; }
+.proto-pill.active { background: #1E5F5C; color: #FFFFFF; }
+
+.viewport-stage {
+  min-height: calc(100vh - 46px);
+  display: flex;
+  justify-content: center;
+  padding: 0;
+  background: #CBD2D9;
+}
+.viewport-stage.framed { padding: 20px; }
+
+.app-frame {
+  width: 100%;
+  min-height: calc(100vh - 46px);
+  background: var(--bg-canvas);
+  color: var(--ink-primary);
+  display: flex;
+  flex-direction: column;
+  overflow-x: clip;
+  transition: width 220ms var(--ease);
+}
+.app-frame.vp-landscape {
+  width: 1280px;
+  max-width: 100%;
+  min-height: 800px;
+  border-radius: 18px;
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.25);
+  border: 6px solid #1E293B;
+  overflow: clip;
+}
+.app-frame.vp-portrait {
+  width: 800px;
+  max-width: 100%;
+  min-height: 1120px;
+  border-radius: 18px;
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.25);
+  border: 6px solid #1E293B;
+  overflow: clip;
+}
+
+/* =========================================================
+   Common Components
+   ========================================================= */
+.icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.icon-sm { width: 16px; height: 16px; }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: var(--touch-min);
+  min-width: var(--touch-min);
+  padding: 0 18px;
+  border-radius: var(--r-md);
+  font-size: 15px;
+  font-weight: 600;
+  transition: background var(--dur) var(--ease), border-color var(--dur) var(--ease), transform 100ms ease;
+  white-space: nowrap;
+}
+.btn:active:not(:disabled) { transform: scale(0.98); }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.btn-primary { background: var(--brand-primary); color: var(--ink-on-primary); }
+.btn-primary:hover:not(:disabled) { background: var(--brand-hover); }
+.btn-secondary { background: var(--bg-surface); color: var(--ink-primary); border: 1px solid var(--border-strong); }
+.btn-secondary:hover:not(:disabled) { background: var(--bg-subtle); }
+.btn-ghost { background: transparent; color: var(--ink-secondary); }
+.btn-ghost:hover:not(:disabled) { background: var(--bg-subtle); color: var(--ink-primary); }
+.btn-danger { background: var(--err-fg); color: #FFFFFF; }
+.btn-danger:hover:not(:disabled) { opacity: 0.92; }
+.btn-soft { background: var(--brand-soft); color: var(--brand-primary); border: 1px solid var(--brand-border); }
+.btn-soft:hover:not(:disabled) { filter: brightness(0.96); }
+
+.card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.badge-bio { background: var(--bio-bg); color: var(--bio-fg); border: 1px solid var(--bio-border); }
+.badge-chem { background: var(--chem-bg); color: var(--chem-fg); border: 1px solid var(--chem-border); }
+.badge-ok { background: var(--ok-bg); color: var(--ok-fg); border: 1px solid var(--ok-border); }
+.badge-warn { background: var(--warn-bg); color: var(--warn-fg); border: 1px solid var(--warn-border); }
+.badge-err { background: var(--err-bg); color: var(--err-fg); border: 1px solid var(--err-border); }
+.badge-muted { background: var(--bg-subtle); color: var(--ink-secondary); border: 1px solid var(--border-default); }
+
+.input {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 14px;
+  border-radius: var(--r-md);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  font-size: 16px;
+  transition: border-color var(--dur) var(--ease), box-shadow var(--dur) var(--ease);
+}
+.input:focus {
+  outline: none;
+  border-color: var(--brand-primary);
+  box-shadow: 0 0 0 3px var(--brand-soft);
+}
+.input.error { border-color: var(--err-fg); }
+.field-error { color: var(--err-fg); font-size: 13px; margin-top: 6px; }
+
+.tabular { font-variant-numeric: tabular-nums; font-family: var(--font-mono); }
+
+/* =========================================================
+   Student Top Navigation
+   ========================================================= */
+.student-header {
+  height: 64px;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border-default);
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.brand-lockup {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--ink-primary);
+}
+.brand-mark {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--brand-primary);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.brand-sub {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink-muted);
+  margin-left: 2px;
+}
+
+.student-nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.nav-tab {
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: var(--r-md);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: background var(--dur) var(--ease), color var(--dur) var(--ease);
+}
+.nav-tab:hover { background: var(--bg-subtle); color: var(--ink-primary); }
+.nav-tab.active { background: var(--brand-soft); color: var(--brand-primary); }
+
+.user-chip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  background: var(--brand-soft);
+  color: var(--brand-primary);
+  border: 1px solid var(--brand-border);
+  font-weight: 700;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.student-main {
+  flex: 1;
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.student-footer {
+  padding: 18px 24px;
+  border-top: 1px solid var(--border-default);
+  text-align: center;
+  font-size: 13px;
+  color: var(--ink-muted);
+  background: var(--bg-surface);
+}
+
+/* =========================================================
+   Page: Login (Student & Admin)
+   ========================================================= */
+.login-shell {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 20px;
+}
+.login-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 36px 32px;
+}
+.login-head {
+  margin-bottom: 28px;
+}
+.login-title {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+  margin-top: 14px;
+}
+.login-desc {
+  font-size: 15px;
+  color: var(--ink-secondary);
+  margin-top: 6px;
+}
+.form-group { margin-bottom: 18px; }
+.form-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink-primary);
+  margin-bottom: 8px;
+}
+.pwd-wrap { position: relative; }
+.pwd-wrap .input { padding-right: 48px; }
+.pwd-toggle {
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink-secondary);
+}
+.pwd-toggle:hover { background: var(--bg-subtle); color: var(--ink-primary); }
+.login-foot {
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14px;
+}
+.link-btn {
+  min-height: 44px;
+  padding: 0 8px;
+  color: var(--brand-primary);
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+}
+.link-btn:hover { text-decoration: underline; }
+
+/* =========================================================
+   Page: Student Dashboard
+   ========================================================= */
+.dash-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+.dash-greeting { font-size: 28px; font-weight: 700; letter-spacing: -0.4px; }
+.dash-sub { color: var(--ink-secondary); margin-top: 6px; font-size: 15px; }
+
+.resume-banner {
+  background: var(--brand-soft);
+  border: 1px solid var(--brand-border);
+  border-radius: var(--r-lg);
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+.resume-title { font-size: 17px; font-weight: 700; color: var(--ink-primary); }
+.resume-meta { font-size: 14px; color: var(--ink-secondary); margin-top: 4px; }
+
+.subject-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.subject-card {
+  padding: 22px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: border-color var(--dur) var(--ease), box-shadow var(--dur) var(--ease);
+}
+.subject-card:hover { border-color: var(--brand-border); box-shadow: var(--shadow-md); }
+.subject-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.subject-name { font-size: 20px; font-weight: 700; }
+.subject-stats { font-size: 14px; color: var(--ink-secondary); }
+.progress-track {
+  height: 8px;
+  background: var(--bg-subtle);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.progress-fill { height: 100%; border-radius: 999px; transition: width 300ms var(--ease); }
+.progress-fill.bio { background: var(--bio-fg); }
+.progress-fill.chem { background: var(--chem-fg); }
+
+.section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  gap: 12px;
+}
+.section-title {
+  font-size: 18px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.section-dot {
+  width: 4px;
+  height: 18px;
+  border-radius: 4px;
+  background: var(--brand-primary);
+}
+
+.paper-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 28px;
+}
+.paper-tile {
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+}
+.paper-tile-title {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--ink-primary);
+}
+.paper-tile-meta {
+  font-size: 13px;
+  color: var(--ink-secondary);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* =========================================================
+   Page: Paper Center
+   ========================================================= */
+.filter-bar {
+  padding: 16px 20px;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.segmented {
+  display: inline-flex;
+  background: var(--bg-subtle);
+  padding: 4px;
+  border-radius: var(--r-md);
+  gap: 4px;
+}
+.seg-btn {
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+.seg-btn.active {
+  background: var(--bg-surface);
+  color: var(--ink-primary);
+  box-shadow: var(--shadow-sm);
+}
+.search-box {
+  position: relative;
+  flex: 1;
+  min-width: 240px;
+  max-width: 360px;
+}
+.search-box .input { padding-left: 42px; padding-right: 40px; min-height: 44px; font-size: 15px; }
+.search-ico {
+  position: absolute;
+  left: 13px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--ink-muted);
+  pointer-events: none;
+}
+.search-clear {
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  color: var(--ink-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.search-clear:hover { background: var(--bg-subtle); color: var(--ink-primary); }
+
+.paper-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.paper-row {
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.paper-row-info { flex: 1; min-width: 240px; }
+.paper-row-title { font-size: 16px; font-weight: 600; margin-bottom: 6px; }
+.paper-row-meta { font-size: 14px; color: var(--ink-secondary); display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+
+.pagination-bar {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 14px;
+  color: var(--ink-secondary);
+}
+
+/* =========================================================
+   Page: Exam Do (Tablet-First Split Layout)
+   ========================================================= */
+.exam-topbar {
+  height: 64px;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border-default);
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  position: sticky;
+  top: 0;
+  z-index: 120;
+}
+.exam-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  flex: 1;
+}
+.exam-title-text {
+  font-size: 17px;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.timer-pill {
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-default);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 700;
+}
+.timer-pill.urgent {
+  background: var(--warn-bg);
+  color: var(--warn-fg);
+  border-color: var(--warn-border);
+}
+
+.draft-notice {
+  background: var(--ok-bg);
+  border-bottom: 1px solid var(--ok-border);
+  color: var(--ok-fg);
+  padding: 10px 20px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.exam-body {
+  flex: 1;
+  width: 100%;
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 20px 24px 80px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 296px;
+  gap: 24px;
+  align-items: start;
+}
+
+.question-sheet {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 820px;
+}
+
+.q-card {
+  padding: 24px 26px;
+}
+.q-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.q-num {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--brand-primary);
+}
+.q-stem {
+  font-size: var(--text-stem);
+  line-height: 1.75;
+  color: var(--ink-primary);
+  margin-bottom: 16px;
+}
+
+.q-figure-box {
+  background: #FFFFFF;
+  border: 1px solid var(--border-default);
+  border-radius: var(--r-md);
+  padding: 14px;
+  margin-bottom: 18px;
+  position: relative;
+}
+.q-figure-box svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  max-height: 260px;
+}
+.q-figure-bar {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  color: var(--ink-secondary);
+}
+
+/* Single-Column Touch-First Options (>=48px) */
+.option-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.option-item {
+  width: 100%;
+  min-height: var(--touch-opt);
+  padding: 12px 16px;
+  border-radius: var(--r-md);
+  border: 1.5px solid var(--border-default);
+  background: var(--bg-surface);
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  text-align: left;
+  transition: border-color var(--dur) var(--ease), background var(--dur) var(--ease);
+}
+.option-item:hover:not(:disabled) {
+  border-color: var(--brand-border);
+  background: var(--bg-subtle);
+}
+.option-item.selected {
+  border-color: var(--brand-primary);
+  background: var(--brand-soft);
+}
+.option-item.correct {
+  border-color: var(--ok-fg);
+  background: var(--ok-bg);
+}
+.option-item.wrong {
+  border-color: var(--err-fg);
+  background: var(--err-bg);
+}
+.option-key {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  border: 1.5px solid var(--border-strong);
+  background: var(--bg-surface);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+.option-item.selected .option-key {
+  background: var(--brand-primary);
+  border-color: var(--brand-primary);
+  color: #FFFFFF;
+}
+.option-item.correct .option-key {
+  background: var(--ok-fg);
+  border-color: var(--ok-fg);
+  color: #FFFFFF;
+}
+.option-item.wrong .option-key {
+  background: var(--err-fg);
+  border-color: var(--err-fg);
+  color: #FFFFFF;
+}
+.option-text {
+  font-size: var(--text-option);
+  line-height: 1.6;
+  color: var(--ink-primary);
+  flex: 1;
+}
+
+.short-textarea {
+  width: 100%;
+  min-height: 120px;
+  padding: 14px 16px;
+  border-radius: var(--r-md);
+  border: 1.5px solid var(--border-strong);
+  background: var(--bg-surface);
+  font-size: 16px;
+  line-height: 1.65;
+  resize: vertical;
+}
+.short-textarea:focus {
+  outline: none;
+  border-color: var(--brand-primary);
+  box-shadow: 0 0 0 3px var(--brand-soft);
+}
+
+/* Sticky Answer Sheet Sidebar */
+.sheet-sidebar {
+  position: sticky;
+  top: 84px;
+  padding: 20px;
+}
+.sheet-title {
+  font-size: 15px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+.sheet-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.sheet-cell {
+  height: 44px;
+  min-width: 44px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--dur) var(--ease);
+}
+.sheet-cell:hover { border-color: var(--brand-primary); color: var(--brand-primary); }
+.sheet-cell.done {
+  background: var(--ok-bg);
+  border-color: var(--ok-fg);
+  color: var(--ok-fg);
+}
+.sheet-cell.wrong {
+  background: var(--err-bg);
+  border-color: var(--err-fg);
+  color: var(--err-fg);
+}
+.sheet-cell.pending {
+  background: var(--warn-bg);
+  border-color: var(--warn-fg);
+  color: var(--warn-fg);
+}
+.sheet-cell.active {
+  box-shadow: 0 0 0 2px var(--brand-primary);
+}
+.sheet-legend {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--ink-secondary);
+  margin-bottom: 16px;
+}
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  display: inline-block;
+  margin-right: 4px;
+}
+
+.exam-mobile-dock {
+  display: none;
+  position: sticky;
+  bottom: 0;
+  z-index: 120;
+  background: var(--bg-surface);
+  border-top: 1px solid var(--border-default);
+  padding: 10px 16px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+/* =========================================================
+   Analysis / Result / Grading Box
+   ========================================================= */
+.score-hero {
+  padding: 24px 28px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.score-big {
+  font-size: 42px;
+  font-weight: 800;
+  color: var(--brand-primary);
+  line-height: 1;
+}
+.score-metrics {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.metric-item { display: flex; flex-direction: column; gap: 4px; }
+.metric-label { font-size: 13px; color: var(--ink-muted); }
+.metric-val { font-size: 18px; font-weight: 700; }
+
+.analysis-box {
+  margin-top: 16px;
+  padding: 16px 18px;
+  border-radius: var(--r-md);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-default);
+  font-size: 15px;
+  line-height: 1.7;
+}
+.analysis-row { margin-bottom: 8px; }
+.analysis-row:last-child { margin-bottom: 0; }
+.analysis-label { font-weight: 700; color: var(--ink-primary); margin-right: 6px; }
+
+.grade-bar {
+  margin-top: 14px;
+  padding: 14px 16px;
+  border-radius: var(--r-md);
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.score-chips { display: flex; gap: 8px; flex-wrap: wrap; }
+.score-chip {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--warn-border);
+  background: var(--bg-surface);
+  font-weight: 700;
+  font-size: 14px;
+}
+.score-chip.active {
+  background: var(--brand-primary);
+  color: #FFFFFF;
+  border-color: var(--brand-primary);
+}
+
+/* =========================================================
+   Page: Wrongbook (Split View)
+   ========================================================= */
+.wrong-grid {
+  display: grid;
+  grid-template-columns: 340px minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+.wrong-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.wrong-item {
+  width: 100%;
+  text-align: left;
+  padding: 14px 16px;
+  border-radius: var(--r-md);
+  border: 1px solid var(--border-default);
+  background: var(--bg-surface);
+  min-height: 68px;
+  transition: border-color var(--dur) var(--ease), background var(--dur) var(--ease);
+}
+.wrong-item:hover { background: var(--bg-subtle); }
+.wrong-item.active {
+  border-color: var(--brand-primary);
+  background: var(--brand-soft);
+}
+.wrong-item-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* =========================================================
+   Page: Admin Shell & Tables
+   ========================================================= */
+.admin-shell {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 236px minmax(0, 1fr);
+  min-height: 100%;
+}
+.admin-side {
+  background: var(--admin-shell);
+  color: #E2E8F0;
+  padding: 20px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  position: sticky;
+  top: 0;
+  align-self: start;
+  min-height: 100vh;
+}
+.admin-brand {
+  padding: 8px 12px 18px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  margin-bottom: 8px;
+}
+.admin-nav-btn {
+  width: 100%;
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: var(--r-md);
+  color: #CBD5E1;
+  font-size: 15px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+}
+.admin-nav-btn:hover { background: var(--admin-shell-hover); color: #FFFFFF; }
+.admin-nav-btn.active { background: var(--admin-shell-active); color: #FFFFFF; }
+
+.admin-content {
+  padding: 24px 28px;
+  background: var(--bg-canvas);
+  min-width: 0;
+}
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.kpi-card { padding: 20px; }
+.kpi-label { font-size: 14px; color: var(--ink-secondary); }
+.kpi-num { font-size: 30px; font-weight: 800; margin-top: 8px; color: var(--ink-primary); }
+.kpi-sub { font-size: 13px; color: var(--ink-muted); margin-top: 4px; }
+
+.table-wrap { width: 100%; overflow-x: auto; }
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+.data-table th {
+  text-align: left;
+  padding: 13px 16px;
+  background: var(--bg-subtle);
+  color: var(--ink-secondary);
+  font-size: 13px;
+  font-weight: 700;
+  border-bottom: 1px solid var(--border-default);
+}
+.data-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border-default);
+  vertical-align: middle;
+}
+.data-table tr:last-child td { border-bottom: none; }
+
+/* =========================================================
+   States: Loading / Empty / Network Error
+   ========================================================= */
+.state-panel {
+  padding: 56px 24px;
+  text-align: center;
+  max-width: 520px;
+  margin: 28px auto;
+}
+.state-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background: var(--bg-subtle);
+  color: var(--ink-secondary);
+  margin: 0 auto 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.state-icon.err { background: var(--err-bg); color: var(--err-fg); }
+.state-title { font-size: 19px; font-weight: 700; margin-bottom: 8px; }
+.state-desc { font-size: 15px; color: var(--ink-secondary); line-height: 1.6; margin-bottom: 20px; }
+
+.skeleton-line {
+  height: 18px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, var(--bg-subtle) 25%, var(--bg-hover) 50%, var(--bg-subtle) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+}
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* =========================================================
+   Modal, Lightbox & Toast
+   ========================================================= */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(15, 23, 42, 0.52);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.modal-card {
+  width: 100%;
+  max-width: 460px;
+  padding: 26px;
+  box-shadow: var(--shadow-lg);
+}
+.modal-title { font-size: 20px; font-weight: 700; margin-bottom: 10px; }
+.modal-body { font-size: 15px; color: var(--ink-secondary); line-height: 1.65; margin-bottom: 22px; }
+.modal-actions { display: flex; justify-content: flex-end; gap: 10px; flex-wrap: wrap; }
+
+.lightbox-card {
+  width: 100%;
+  max-width: 960px;
+  max-height: 90vh;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.lightbox-stage {
+  background: #FFFFFF;
+  border: 1px solid var(--border-default);
+  border-radius: var(--r-md);
+  overflow: auto;
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.toast {
+  position: fixed;
+  top: 64px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1200;
+  background: #1C242B;
+  color: #FFFFFF;
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* =========================================================
+   Tweaks Panel (Bottom-Right, Hidden When Closed)
+   ========================================================= */
+.tweaks-fab {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 950;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: #182026;
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: var(--shadow-lg);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.tweaks-panel {
+  position: fixed;
+  right: 20px;
+  bottom: 74px;
+  z-index: 950;
+  width: 300px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-lg);
+  padding: 18px;
+  display: none;
+  flex-direction: column;
+  gap: 14px;
+}
+.tweaks-panel.open { display: flex; }
+.tweaks-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 700;
+  font-size: 15px;
+}
+.tweaks-label { font-size: 12px; font-weight: 700; color: var(--ink-muted); margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.4px; }
+.tweaks-row { display: flex; gap: 6px; flex-wrap: wrap; }
+.tweak-opt {
+  flex: 1;
+  min-height: 44px;
+  padding: 0 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border-strong);
+  font-size: 13px;
+  font-weight: 600;
+  background: var(--bg-surface);
+}
+.tweak-opt.active {
+  background: var(--brand-primary);
+  color: #FFFFFF;
+  border-color: var(--brand-primary);
+}
+
+/* =========================================================
+   Responsive: Portrait Tablet (<= 960px or .vp-portrait)
+   ========================================================= */
+.app-frame.vp-portrait .brand-sub { display: none; }
+.app-frame.vp-portrait .student-header { padding: 0 14px; gap: 8px; }
+.app-frame.vp-portrait .nav-tab { padding: 0 12px; font-size: 14px; }
+.app-frame.vp-portrait .exam-progress-pill { display: none; }
+.app-frame.vp-portrait .paper-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.app-frame.vp-portrait .exam-body { grid-template-columns: minmax(0, 1fr); padding-bottom: 24px; }
+.app-frame.vp-portrait .sheet-sidebar { display: none; }
+.app-frame.vp-portrait .exam-mobile-dock { display: flex; }
+.app-frame.vp-portrait .wrong-grid { grid-template-columns: minmax(0, 1fr); }
+.app-frame.vp-portrait .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.app-frame.vp-portrait .admin-shell { grid-template-columns: minmax(0, 1fr); }
+.app-frame.vp-portrait .admin-side { flex-direction: row; overflow-x: auto; padding: 12px; position: sticky; top: 0; z-index: 100; min-height: auto; align-self: stretch; }
+.app-frame.vp-portrait .admin-brand { display: none; }
+
+@media (max-width: 960px) {
+  .brand-sub { display: none; }
+  .exam-progress-pill { display: none; }
+  .paper-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .exam-body { grid-template-columns: minmax(0, 1fr); padding-bottom: 24px; }
+  .sheet-sidebar { display: none; }
+  .exam-mobile-dock { display: flex; }
+  .wrong-grid { grid-template-columns: minmax(0, 1fr); }
+  .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .admin-shell { grid-template-columns: minmax(0, 1fr); }
+  .admin-side { flex-direction: row; overflow-x: auto; padding: 12px; position: sticky; top: 0; z-index: 100; min-height: auto; align-self: stretch; }
+  .admin-brand { display: none; }
+}
+@media (max-width: 640px) {
+  .subject-grid, .paper-card-grid { grid-template-columns: minmax(0, 1fr); }
+  .student-header { padding: 0 12px; }
+  .student-main { padding: 16px; }
+  .brand-sub { display: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- Prototype Top Control Bar -->
+<div class="proto-bar" role="region" aria-label="原型演练控制条">
+  <div class="proto-bar-group">
+    <span class="proto-brand">青卷 · 重设计原型</span>
+    <button class="proto-pill active" id="mode-student" onclick="setAppMode('student')">学生端（高三平板）</button>
+    <button class="proto-pill" id="mode-admin" onclick="setAppMode('admin')">管理端（家长）</button>
+    <select id="quick-jump" class="proto-pill" style="border:none;cursor:pointer;" onchange="quickJump(this.value)" aria-label="快捷跳转页面">
+      <option value="student:login">学生·登录页</option>
+      <option value="student:dashboard" selected>学生·首页</option>
+      <option value="student:paper">学生·试卷中心</option>
+      <option value="student:do">学生·答题页</option>
+      <option value="student:result">学生·结果与批改</option>
+      <option value="student:record">学生·考试记录</option>
+      <option value="student:wrong">学生·错题本</option>
+      <option value="admin:login">管理·家长登录</option>
+      <option value="admin:dashboard">管理·概览首页</option>
+      <option value="admin:students">管理·学生列表</option>
+      <option value="admin:papers">管理·试卷列表</option>
+    </select>
+  </div>
+  <div class="proto-bar-group">
+    <span>视口：</span>
+    <button class="proto-pill active" id="vp-auto" onclick="setViewport('auto')">自适应</button>
+    <button class="proto-pill" id="vp-landscape" onclick="setViewport('landscape')">平板横屏 1280×800</button>
+    <button class="proto-pill" id="vp-portrait" onclick="setViewport('portrait')">平板竖屏 800×1280</button>
+  </div>
+  <div class="proto-bar-group">
+    <span>状态模拟：</span>
+    <button class="proto-pill active" id="st-normal" onclick="setSimState('normal')">正常</button>
+    <button class="proto-pill" id="st-loading" onclick="setSimState('loading')">加载中</button>
+    <button class="proto-pill" id="st-empty" onclick="setSimState('empty')">空态</button>
+    <button class="proto-pill" id="st-error" onclick="setSimState('error')">断网异常</button>
+  </div>
+</div>
+
+<!-- Main App Stage -->
+<div class="viewport-stage" id="viewport-stage">
+  <div class="app-frame" id="app-frame"></div>
+</div>
+
+<!-- Modal Root -->
+<div id="modal-root"></div>
+<!-- Toast Root -->
+<div id="toast-root"></div>
+
+<!-- Tweaks Panel -->
+<button class="tweaks-fab" onclick="toggleTweaks()" aria-label="打开设计参数面板">
+  <svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>
+  Tweaks
+</button>
+<div class="tweaks-panel" id="tweaks-panel" role="dialog" aria-label="Tweaks 设计参数">
+  <div class="tweaks-head">
+    <span>Tweaks</span>
+    <button class="btn-ghost" style="min-height:32px;min-width:32px;border-radius:8px;" onclick="toggleTweaks()" aria-label="关闭 Tweaks">✕</button>
+  </div>
+  <div>
+    <div class="tweaks-label">护眼纸色变体</div>
+    <div class="tweaks-row">
+      <button class="tweak-opt active" id="th-paper" onclick="setTheme('paper')">暖纸白</button>
+      <button class="tweak-opt" id="th-sage" onclick="setTheme('sage')">柔绿纸</button>
+      <button class="tweak-opt" id="th-night" onclick="setTheme('night')">夜间墨</button>
+    </div>
+  </div>
+  <div>
+    <div class="tweaks-label">题干字号档位</div>
+    <div class="tweaks-row">
+      <button class="tweak-opt active" id="fs-normal" onclick="setFontSize('normal')">标准 17px</button>
+      <button class="tweak-opt" id="fs-large" onclick="setFontSize('large')">大字 19px</button>
+    </div>
+  </div>
+  <div>
+    <div class="tweaks-label">答题阅读模式</div>
+    <div class="tweaks-row">
+      <button class="tweak-opt active" id="em-scroll" onclick="setExamViewMode('scroll')">整卷滚动</button>
+      <button class="tweak-opt" id="em-single" onclick="setExamViewMode('single')">逐题专注</button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* =========================================================
+   Mock Data — Grounded in real home-quiz dataset
+   (2396 questions: Bio 1000 / 50 papers, Chem 1396 / 71 papers)
+   ========================================================= */
+const MOCK_PAPERS = [
+  { id: 118, subject: 'bio', subjectName: '生物', title: '李林生物真题 · 随机试练卷 47（20题）', count: 20, totalScore: 100, suggestTime: 45, done: true, lastStatus: 'pending', lastScore: 76 },
+  { id: 101, subject: 'bio', subjectName: '生物', title: '李林生物真题 · 随机试练卷 01（20题）', count: 20, totalScore: 100, suggestTime: 45, done: true, lastStatus: 'done', lastScore: 88 },
+  { id: 102, subject: 'bio', subjectName: '生物', title: '李林生物真题 · 随机试练卷 02（20题）', count: 20, totalScore: 100, suggestTime: 45, done: false },
+  { id: 103, subject: 'bio', subjectName: '生物', title: '李林生物真题 · 随机试练卷 03（20题）', count: 20, totalScore: 100, suggestTime: 45, done: false },
+  { id: 104, subject: 'bio', subjectName: '生物', title: '李林生物真题 · 随机试练卷 04（20题）', count: 20, totalScore: 100, suggestTime: 45, done: true, lastStatus: 'done', lastScore: 92 },
+  { id: 201, subject: 'chem', subjectName: '化学', title: '化学双练 · 随机试练卷 01（20题）', count: 20, totalScore: 100, suggestTime: 45, done: false },
+  { id: 202, subject: 'chem', subjectName: '化学', title: '化学选择题 · 随机试练卷 05（20题）', count: 20, totalScore: 60, suggestTime: 30, done: true, lastStatus: 'done', lastScore: 54 },
+  { id: 203, subject: 'chem', subjectName: '化学', title: '化学双练 · 随机试练卷 12（20题）', count: 20, totalScore: 100, suggestTime: 45, done: false },
+  { id: 204, subject: 'chem', subjectName: '化学', title: '化学选择题 · 随机试练卷 18（20题）', count: 20, totalScore: 60, suggestTime: 30, done: false }
+];
+
+const EXAM_QUESTIONS = [
+  {
+    id: 1, type: 'single', typeLabel: '单选题', score: 3,
+    stem: '（读图题）某研究小组探究不同浓度 NaHCO₃ 溶液对叶圆片上浮平均时长的影响，实验结果如图所示。下列分析错误的是（  ）',
+    hasFigure: true,
+    figureCaption: '图 1：不同 NaHCO₃ 浓度下叶圆片上浮平均时长（单位：s）',
+    options: [
+      { key: 'A', text: '在 0.5%～2.0% 范围内，随 NaHCO₃ 浓度升高，净光合速率逐渐增大' },
+      { key: 'B', text: '浓度超过 3.0% 时叶圆片上浮变慢，可能与叶肉细胞失水有关' },
+      { key: 'C', text: '0% 对照组叶圆片未上浮，说明黑暗条件下叶片无法进行细胞呼吸' },
+      { key: 'D', text: '实验中需提前用注射器抽出叶圆片细胞间隙内的气体' }
+    ],
+    correct: ['C'],
+    analyze: '0% NaHCO₃ 对照组缺乏 CO₂ 供应导致光合作用释放 O₂ 不足，叶圆片无法上浮，与细胞呼吸无关，故 C 错误。',
+    source: '高三生物真题库 · 光合作用专题'
+  },
+  {
+    id: 2, type: 'single', typeLabel: '单选题', score: 3,
+    stem: '关于植物激素 IAA 与赤霉素（GA）在调控茎伸长过程中的相互作用，下列叙述正确的是（  ）',
+    options: [
+      { key: 'A', text: 'IAA 可促进活性 GA 的合成，从而协同促进节间伸长' },
+      { key: 'B', text: 'IAA 与 GA 均通过直接催化纤维素合成使细胞壁松弛' },
+      { key: 'C', text: '去除顶芽后外施 IAA 会显著抑制侧枝内 GA 的含量' },
+      { key: 'D', text: '两种激素在植物体内均只能由形态学上端向形态学下端运输' }
+    ],
+    correct: ['A'],
+    analyze: '研究表明生长素（IAA）能够诱导赤霉素合成酶基因表达，提高活性 GA 水平，二者在促进茎伸长上表现协同作用。植物激素起调节作用而非催化作用，故 B 错。',
+    source: '高三生物真题库 · 植物生命活动调节'
+  },
+  {
+    id: 3, type: 'multi', typeLabel: '多选题', score: 4,
+    stem: '（不定项选择，漏选或错选得 0 分）下列关于真核细胞有丝分裂与减数分裂的比较，正确的有（  ）',
+    options: [
+      { key: 'A', text: '二者在分裂间期均发生核 DNA 复制与相关蛋白质合成' },
+      { key: 'B', text: '同源染色体联会与互换仅发生在减数第一次分裂前期' },
+      { key: 'C', text: '着丝粒分裂导致染色体数目加倍仅发生在有丝分裂后期' },
+      { key: 'D', text: '姐妹染色单体分离后移向细胞两极均依赖纺锤丝牵引' }
+    ],
+    correct: ['A', 'B', 'D'],
+    analyze: '着丝粒分裂在有丝分裂后期和减数第二次分裂后期均会发生，故 C 错误；A、B、D 均正确。注意：多选漏选计 0 分。',
+    source: '高三生物真题库 · 细胞增殖'
+  },
+  {
+    id: 4, type: 'multi', typeLabel: '多选题', score: 4,
+    stem: '（不定项选择）在恒定容积培养液中培养酵母菌，定时检测种群密度并绘制曲线。下列措施中能使环境容纳量（K 值）发生变化的是（  ）',
+    options: [
+      { key: 'A', text: '适当提高培养液中葡萄糖和氮源的初始浓度' },
+      { key: 'B', text: '仅将初始接种的酵母菌数量增加一倍' },
+      { key: 'C', text: '定期更换新鲜培养液并排出代谢废物' },
+      { key: 'D', text: '将培养温度由最适温度 28℃ 调整为 15℃' }
+    ],
+    correct: ['A', 'C', 'D'],
+    analyze: 'K 值取决于环境条件（营养、空间、温度、代谢废物等），与初始接种量无关，故 B 不会改变 K 值。',
+    source: '高三生物真题库 · 种群数量变化'
+  },
+  {
+    id: 5, type: 'short', typeLabel: '综合简答题', score: 6,
+    stem: '（综合简答题 · 需交卷后自评打分）在低 CO₂ 浓度与高磷（LC+HP）条件下，某种绿藻细胞内 ATP 水解酶相对活性显著升高。请简述该变化对绿藻暗反应阶段碳固定的生理意义。',
+    correct: ['提供更多能量以驱动无机碳主动吸收与浓缩，提高胞内 CO₂ 浓度，维持暗反应碳固定速率'],
+    analyze: '参考要点：① 低 CO₂ 环境下，绿藻需通过主动运输将胞外无机碳（HCO₃⁻）转运至胞内（3 分）；② ATP 水解酶活性升高加速 ATP 水解供能，维持高效碳浓缩机制，从而保障卡尔文循环中 CO₂ 的固定（3 分）。',
+    source: '高三生物真题库 · 实验综合题'
+  }
+];
+
+const MOCK_RECORDS = [
+  { id: 9, paperId: 118, subject: 'bio', subjectName: '生物', title: '李林生物真题 · 随机试练卷 47（20题）', date: '2026-12-30 23:08', duration: '18分31秒', score: 11, totalScore: 20, status: 'pending' },
+  { id: 4, paperId: 101, subject: 'bio', subjectName: '生物', title: '李林生物真题 · 随机试练卷 01（20题）', date: '2026-12-29 20:15', duration: '34分12秒', score: 88, totalScore: 100, status: 'done' },
+  { id: 3, paperId: 202, subject: 'chem', subjectName: '化学', title: '化学选择题 · 随机试练卷 05（20题）', date: '2026-12-28 19:40', duration: '24分05秒', score: 54, totalScore: 60, status: 'done' }
+];
+
+const MOCK_WRONGS = [
+  { id: 1, subject: 'bio', subjectName: '生物', typeLabel: '单选题', date: '2026-12-30', q: EXAM_QUESTIONS[0], myAns: ['A'] },
+  { id: 2, subject: 'bio', subjectName: '生物', typeLabel: '多选题', date: '2026-12-30', q: EXAM_QUESTIONS[2], myAns: ['A', 'B'] },
+  { id: 3, subject: 'chem', subjectName: '化学', typeLabel: '单选题', date: '2026-12-28', q: {
+      id: 99, type: 'single', typeLabel: '单选题', score: 3,
+      stem: '常温下，向 20 mL 0.1 mol·L⁻¹ CH₃COOH 溶液中逐滴加入 0.1 mol·L⁻¹ NaOH 溶液，当溶液 pH = 7 时，下列离子浓度关系正确的是（  ）',
+      options: [
+        { key: 'A', text: 'c(Na⁺) > c(CH₃COO⁻) > c(H⁺) = c(OH⁻)' },
+        { key: 'B', text: 'c(Na⁺) = c(CH₃COO⁻) > c(H⁺) = c(OH⁻)' },
+        { key: 'C', text: 'c(CH₃COO⁻) > c(Na⁺) > c(H⁺) = c(OH⁻)' },
+        { key: 'D', text: 'c(Na⁺) + c(H⁺) > c(CH₃COO⁻) + c(OH⁻)' }
+      ],
+      correct: ['B'],
+      analyze: '依据电荷守恒：c(Na⁺) + c(H⁺) = c(CH₃COO⁻) + c(OH⁻)。常温下 pH = 7 时 c(H⁺) = c(OH⁻)，因此必有 c(Na⁺) = c(CH₃COO⁻)。',
+      source: '高三化学真题库 · 水溶液离子平衡'
+    }, myAns: ['A'] }
+];
+
+/* =========================================================
+   App State
+   ========================================================= */
+const state = {
+  appMode: 'student',       // student | admin
+  viewport: 'auto',         // auto | landscape | portrait
+  simState: 'normal',       // normal | loading | empty | error
+  studentPage: 'dashboard', // login | dashboard | paper | do | result | record | wrong
+  adminPage: 'dashboard',   // login | dashboard | students | papers
+  examViewMode: 'scroll',   // scroll | single
+  singleIdx: 0,
+
+  // Login state
+  showPwd: false,
+  loginUser: 'student',
+  loginPwd: '••••••',
+  loginErr: '',
+
+  // Paper center filters
+  paperSubject: 'bio',
+  paperStatus: 'all', // all | todo | done
+  paperSearch: '',
+
+  // Exam state
+  examPaper: MOCK_PAPERS[0],
+  answers: { 1: ['C'], 3: ['A', 'B'] }, // pre-seeded draft to demo recovery
+  draftRestored: true,
+  remainSec: 2648,
+  timerHandle: null,
+  onlyUnanswered: false,
+  activeQId: 1,
+
+  // Result / grading state
+  resultFilter: 'all', // all | wrong | pending
+  subjectiveScore: 4,
+  gradingSubmitted: false,
+
+  // Wrongbook state
+  wrongFilter: 'all',
+  activeWrongId: 1,
+
+  // Admin state
+  adminSearch: '',
+  adminStudentSearch: ''
+};
+
+const MOCK_STUDENTS = [
+  { id: 1, username: 'student', realName: '高三学生', grade: '高三（12）', status: '启用' },
+  { id: 3, username: 'bio_trial', realName: '试练账号', grade: '高三（12）', status: '启用' }
+];
+
+/* =========================================================
+   Icons (Clean Inline SVG — Zero Emoji)
+   ========================================================= */
+const ICONS = {
+  book: '<svg class="icon" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>',
+  home: '<svg class="icon" viewBox="0 0 24 24"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>',
+  list: '<svg class="icon" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>',
+  clock: '<svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>',
+  alert: '<svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>',
+  search: '<svg class="icon icon-sm" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>',
+  eye: '<svg class="icon" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>',
+  eyeOff: '<svg class="icon" viewBox="0 0 24 24"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"/><path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"/><line x1="1" y1="1" x2="23" y2="23"/></svg>',
+  back: '<svg class="icon" viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>',
+  zoom: '<svg class="icon icon-sm" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>',
+  users: '<svg class="icon" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>',
+  wifiOff: '<svg class="icon" viewBox="0 0 24 24"><line x1="1" y1="1" x2="23" y2="23"/><path d="M16.72 11.06A10.94 10.94 0 0 1 19 12.55"/><path d="M5 12.55a10.94 10.94 0 0 1 5.17-2.39"/><path d="M10.71 5.05A16 16 0 0 1 22.58 9"/><path d="M1.42 9a15.91 15.91 0 0 1 4.7-2.88"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>',
+  check: '<svg class="icon icon-sm" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>',
+  shield: '<svg class="icon" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>'
+};
+
+const BIO_FIGURE_SVG = `
+<svg viewBox="0 0 560 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="不同 NaHCO3 浓度下叶圆片上浮平均时长柱状图">
+  <rect width="560" height="230" fill="#FFFFFF"/>
+  <!-- Gridlines -->
+  <g stroke="#E5E7EB" stroke-width="1">
+    <line x1="74" y1="30" x2="520" y2="30"/>
+    <line x1="74" y1="70" x2="520" y2="70"/>
+    <line x1="74" y1="110" x2="520" y2="110"/>
+    <line x1="74" y1="150" x2="520" y2="150"/>
+  </g>
+  <!-- Axes -->
+  <line x1="74" y1="24" x2="74" y2="190" stroke="#1C242B" stroke-width="1.6"/>
+  <line x1="74" y1="190" x2="524" y2="190" stroke="#1C242B" stroke-width="1.6"/>
+  <!-- Y Labels -->
+  <g fill="#52606D" font-size="12" text-anchor="end" font-family="monospace">
+    <text x="66" y="34">400</text>
+    <text x="66" y="74">300</text>
+    <text x="66" y="114">200</text>
+    <text x="66" y="154">100</text>
+    <text x="66" y="194">0</text>
+  </g>
+  <text x="20" y="115" fill="#1C242B" font-size="12" font-weight="600" transform="rotate(-90 20 115)" text-anchor="middle">上浮平均时长 / s</text>
+  <!-- Bars -->
+  <g fill="#1E5F5C">
+    <rect x="108" y="42" width="44" height="148" rx="4" fill="#94A3B8"/>
+    <rect x="188" y="88" width="44" height="102" rx="4"/>
+    <rect x="268" y="128" width="44" height="62" rx="4"/>
+    <rect x="348" y="144" width="44" height="46" rx="4"/>
+    <rect x="428" y="96" width="44" height="94" rx="4" fill="#2B5B9E"/>
+  </g>
+  <!-- Bar Values -->
+  <g fill="#1C242B" font-size="12" font-weight="600" text-anchor="middle" font-family="monospace">
+    <text x="130" y="36">未上浮</text>
+    <text x="210" y="82">255</text>
+    <text x="290" y="122">155</text>
+    <text x="370" y="138">115</text>
+    <text x="450" y="90">235</text>
+  </g>
+  <!-- X Labels -->
+  <g fill="#1C242B" font-size="12" text-anchor="middle">
+    <text x="130" y="210">0%</text>
+    <text x="210" y="210">0.5%</text>
+    <text x="290" y="210">1.0%</text>
+    <text x="370" y="210">2.0%</text>
+    <text x="450" y="210">4.0%</text>
+  </g>
+  <text x="295" y="226" fill="#52606D" font-size="12" text-anchor="middle">NaHCO₃ 溶液质量分数（%）</text>
+</svg>`;
+
+/* =========================================================
+   Helpers
+   ========================================================= */
+function fmtTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+}
+function isAnswered(q) {
+  const v = state.answers[q.id];
+  if (!v) return false;
+  if (Array.isArray(v)) return v.length > 0;
+  return String(v).trim().length > 0;
+}
+function answeredCount() {
+  return EXAM_QUESTIONS.filter(isAnswered).length;
+}
+function showToast(msg) {
+  const root = document.getElementById('toast-root');
+  root.innerHTML = `<div class="toast" role="status" aria-live="polite">${ICONS.check}<span>${msg}</span></div>`;
+  clearTimeout(window.__toastT);
+  window.__toastT = setTimeout(() => { root.innerHTML = ''; }, 2600);
+}
+function openModal({ title, body, actions }) {
+  const root = document.getElementById('modal-root');
+  root.innerHTML = `
+    <div class="modal-backdrop" onclick="if(event.target===this)closeModal()">
+      <div class="card modal-card" role="dialog" aria-modal="true" aria-label="${title}">
+        <div class="modal-title">${title}</div>
+        <div class="modal-body">${body}</div>
+        <div class="modal-actions">${actions}</div>
+      </div>
+    </div>`;
+}
+function closeModal() { document.getElementById('modal-root').innerHTML = ''; }
+
+function openLightbox() {
+  let zoom = 1;
+  window.__setZoom = function(z) {
+    zoom = z;
+    const svg = document.getElementById('lb-svg-wrap');
+    if (svg) svg.style.width = (560 * zoom) + 'px';
+    document.querySelectorAll('.lb-z').forEach(b => b.classList.remove('active'));
+    const btn = document.getElementById('lb-z-' + String(z).replace('.', '_'));
+    if (btn) btn.classList.add('active');
+  };
+  document.getElementById('modal-root').innerHTML = `
+    <div class="modal-backdrop" onclick="if(event.target===this)closeModal()">
+      <div class="card lightbox-card" role="dialog" aria-modal="true" aria-label="读图放大查看">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+          <div style="font-weight:700;font-size:16px;">配图放大查看 · 可拖动滚动查看坐标轴与图例</div>
+          <div style="display:flex;gap:8px;align-items:center;">
+            <button class="tweak-opt lb-z active" id="lb-z-1" onclick="__setZoom(1)">1.0×</button>
+            <button class="tweak-opt lb-z" id="lb-z-1_5" onclick="__setZoom(1.5)">1.5×</button>
+            <button class="tweak-opt lb-z" id="lb-z-2" onclick="__setZoom(2)">2.0×</button>
+            <button class="btn btn-secondary" onclick="closeModal()">关闭</button>
+          </div>
+        </div>
+        <div class="lightbox-stage">
+          <div id="lb-svg-wrap" style="width:560px;max-width:none;transition:width 160ms ease;">${BIO_FIGURE_SVG}</div>
+        </div>
+      </div>
+    </div>`;
+}
+
+/* =========================================================
+   State Renderers (Loading / Empty / Network Error)
+   ========================================================= */
+function renderSimStateOverlay(contextName) {
+  if (state.simState === 'loading') {
+    return `
+      <div class="card" style="padding:28px;display:flex;flex-direction:column;gap:16px;">
+        <div class="skeleton-line" style="width:36%;height:26px;"></div>
+        <div class="skeleton-line" style="width:100%;height:72px;"></div>
+        <div class="skeleton-line" style="width:100%;height:72px;"></div>
+        <div class="skeleton-line" style="width:82%;height:72px;"></div>
+      </div>`;
+  }
+  if (state.simState === 'empty') {
+    return `
+      <div class="card state-panel">
+        <div class="state-icon">${ICONS.book}</div>
+        <div class="state-title">当前还没有${contextName}</div>
+        <div class="state-desc">去试卷中心挑一套生物或化学真题开始练习吧，做完后这里会自动汇总你的学习记录。</div>
+        <button class="btn btn-primary" onclick="setSimState('normal');goStudent('paper')">前往试卷中心</button>
+      </div>`;
+  }
+  if (state.simState === 'error') {
+    return `
+      <div class="card state-panel" role="alert">
+        <div class="state-icon err">${ICONS.wifiOff}</div>
+        <div class="state-title">网络连接失败，暂时无法读取数据</div>
+        <div class="state-desc">请确认电脑端的「启动家庭刷题」服务正在运行，且平板与电脑连接在同一家庭 Wi-Fi 下。</div>
+        <div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap;">
+          <button class="btn btn-primary" onclick="setSimState('normal');showToast('已重新连接本地服务')">重新加载</button>
+          <button class="btn btn-secondary" onclick="setSimState('normal');goStudent('dashboard')">返回首页</button>
+        </div>
+      </div>`;
+  }
+  return '';
+}
+
+/* =========================================================
+   Student Shell & Pages
+   ========================================================= */
+function renderStudentHeader() {
+  const navs = [
+    { id: 'dashboard', label: '首页', icon: ICONS.home },
+    { id: 'paper', label: '试卷中心', icon: ICONS.list },
+    { id: 'record', label: '考试记录', icon: ICONS.clock },
+    { id: 'wrong', label: '错题本', icon: ICONS.alert }
+  ];
+  return `
+    <header class="student-header">
+      <div class="brand-lockup">
+        <div class="brand-mark">${ICONS.book}</div>
+        <div>青卷</div>
+      </div>
+      <nav class="student-nav" aria-label="主导航">
+        ${navs.map(n => `
+          <button class="nav-tab ${state.studentPage === n.id ? 'active' : ''}" onclick="goStudent('${n.id}')">
+            ${n.icon}<span>${n.label}</span>
+          </button>`).join('')}
+      </nav>
+      <div class="user-chip">
+        <div class="avatar" title="高三学生账号">学</div>
+        <button class="btn btn-ghost" style="padding:0 12px;" onclick="goStudent('login')">退出</button>
+      </div>
+    </header>`;
+}
+
+function renderStudentLogin() {
+  return `
+    <div class="login-shell">
+      <div class="card login-card">
+        <div class="login-head">
+          <div class="brand-mark" style="width:44px;height:44px;">${ICONS.book}</div>
+          <h1 class="login-title">青卷</h1>
+          <p class="login-desc">高三生物 · 化学真题练习（局域网离线版）</p>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="stu-user">学生账号</label>
+          <input id="stu-user" class="input" value="${state.loginUser}" oninput="state.loginUser=this.value" placeholder="请输入学生账号">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="stu-pwd">登录密码</label>
+          <div class="pwd-wrap">
+            <input id="stu-pwd" class="input ${state.loginErr ? 'error' : ''}" type="${state.showPwd ? 'text' : 'password'}" value="${state.loginPwd}" oninput="state.loginPwd=this.value;state.loginErr=''" placeholder="请输入密码">
+            <button type="button" class="pwd-toggle" onclick="state.showPwd=!state.showPwd;render()" aria-label="${state.showPwd ? '隐藏密码' : '显示密码'}">
+              ${state.showPwd ? ICONS.eyeOff : ICONS.eye}
+            </button>
+          </div>
+          ${state.loginErr ? `<div class="field-error" role="alert">${state.loginErr}</div>` : ''}
+        </div>
+        <button class="btn btn-primary" style="width:100%;min-height:48px;" onclick="handleStudentLogin()">开始刷题</button>
+        <div class="login-foot">
+          <button type="button" class="link-btn" onclick="showForgetPwdModal()">忘记密码？</button>
+          <span style="color:var(--ink-muted);font-size:13px;">仅限家庭内部账号登录</span>
+        </div>
+      </div>
+    </div>
+    <footer class="student-footer">青卷 · 基于 xzs 开源考试系统本地定制 © 2019-2026</footer>`;
+}
+
+function renderStudentDashboard() {
+  const sim = renderSimStateOverlay('学习记录');
+  const content = sim || `
+    <div class="dash-hero">
+      <div>
+        <h1 class="dash-greeting">晚上好，继续今天的高三刷题</h1>
+        <p class="dash-sub">题库共 2,396 道真题 · 121 套试卷（生物 50 套 / 化学 71 套）</p>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <button class="btn btn-primary" onclick="goStudent('paper')">进入试卷中心</button>
+        <button class="btn btn-secondary" onclick="goStudent('wrong')">复习错题本（${MOCK_WRONGS.length}）</button>
+      </div>
+    </div>
+
+    <div class="resume-banner">
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:4px;">
+          <span class="badge badge-warn">未交卷草稿</span>
+          <span class="badge badge-bio">生物</span>
+        </div>
+        <div class="resume-title">${state.examPaper.title}</div>
+        <div class="resume-meta">已保存 ${answeredCount()} / ${EXAM_QUESTIONS.length} 题作答进度 · 剩余时间 <span class="tabular">${fmtTime(state.remainSec)}</span></div>
+      </div>
+      <button class="btn btn-primary" onclick="startExam(118)">继续答题</button>
+    </div>
+
+    <div class="subject-grid">
+      <div class="card subject-card">
+        <div class="subject-top">
+          <div>
+            <span class="badge badge-bio">生物</span>
+            <div class="subject-name" style="margin-top:8px;">高三生物真题</div>
+          </div>
+          <button class="btn btn-soft" onclick="state.paperSubject='bio';goStudent('paper')">刷生物卷</button>
+        </div>
+        <div class="subject-stats">已完成 3 / 50 套卷 · 共 1,000 题（含读图实验与综合简答）</div>
+        <div class="progress-track"><div class="progress-fill bio" style="width:14%;"></div></div>
+      </div>
+      <div class="card subject-card">
+        <div class="subject-top">
+          <div>
+            <span class="badge badge-chem">化学</span>
+            <div class="subject-name" style="margin-top:8px;">高三化学真题</div>
+          </div>
+          <button class="btn btn-soft" onclick="state.paperSubject='chem';goStudent('paper')">刷化学卷</button>
+        </div>
+        <div class="subject-stats">已完成 1 / 71 套卷 · 共 1,396 题（选择题 18 套 + 双练 53 套）</div>
+        <div class="progress-track"><div class="progress-fill chem" style="width:8%;"></div></div>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <h2 class="section-title"><span class="section-dot"></span>推荐试卷（固定试卷）</h2>
+      <button class="link-btn" onclick="goStudent('paper')">查看全部 121 套 →</button>
+    </div>
+    <div class="paper-card-grid">
+      ${MOCK_PAPERS.slice(0, 6).map(p => `
+        <div class="card paper-tile">
+          <div>
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;">
+              <span class="badge ${p.subject==='bio'?'badge-bio':'badge-chem'}">${p.subjectName}</span>
+              ${p.done ? (p.lastStatus==='pending' ? '<span class="badge badge-warn">待批改</span>' : `<span class="badge badge-ok">已做 ${p.lastScore}分</span>`) : '<span class="badge badge-muted">未做</span>'}
+            </div>
+            <div class="paper-tile-title">${p.title}</div>
+          </div>
+          <div>
+            <div class="paper-tile-meta" style="margin-bottom:12px;">
+              <span>${p.count} 题</span>
+              <span>满分 ${p.totalScore} 分</span>
+              <span>建议 ${p.suggestTime} 分钟</span>
+            </div>
+            <button class="btn ${p.done ? 'btn-secondary' : 'btn-primary'}" style="width:100%;" onclick="startExam(${p.id})">${p.done ? '再刷一次' : '开始做题'}</button>
+          </div>
+        </div>`).join('')}
+    </div>
+
+    <div class="section-head">
+      <h2 class="section-title"><span class="section-dot"></span>最近练习记录</h2>
+      <button class="link-btn" onclick="goStudent('record')">全部记录 →</button>
+    </div>
+    <div class="paper-list">
+      ${MOCK_RECORDS.slice(0, 2).map(r => `
+        <div class="card paper-row">
+          <div class="paper-row-info">
+            <div class="paper-row-title">${r.title}</div>
+            <div class="paper-row-meta">
+              <span class="badge ${r.subject==='bio'?'badge-bio':'badge-chem'}">${r.subjectName}</span>
+              <span>${r.date}</span>
+              <span>耗时 ${r.duration}</span>
+              <span class="tabular" style="font-weight:700;color:var(--ink-primary);">得分 ${r.score} / ${r.totalScore}</span>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;">
+            ${r.status==='pending' ? '<span class="badge badge-warn">待批改</span>' : '<span class="badge badge-ok">已完成</span>'}
+            <button class="btn btn-secondary" onclick="goStudent('result')">${r.status==='pending' ? '去批改' : '看解析'}</button>
+          </div>
+        </div>`).join('')}
+    </div>
+  `;
+  return `${renderStudentHeader()}<main class="student-main">${content}</main><footer class="student-footer">青卷 · 本地离线运行 © 2019-2026</footer>`;
+}
+
+function renderPaperCenter() {
+  const sim = renderSimStateOverlay('符合条件的试卷');
+  const filtered = MOCK_PAPERS.filter(p => {
+    if (p.subject !== state.paperSubject) return false;
+    if (state.paperStatus === 'todo' && p.done) return false;
+    if (state.paperStatus === 'done' && !p.done) return false;
+    if (state.paperSearch.trim() && !p.title.toLowerCase().includes(state.paperSearch.trim().toLowerCase())) return false;
+    return true;
+  });
+
+  const body = sim || `
+    <div class="section-head" style="margin-bottom:16px;">
+      <div>
+        <h1 style="font-size:24px;font-weight:700;">试卷中心</h1>
+        <p style="font-size:14px;color:var(--ink-secondary);margin-top:4px;">按学科、做题状态与试卷名称快速定位</p>
+      </div>
+    </div>
+
+    <div class="card filter-bar">
+      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+        <div class="segmented" role="tablist" aria-label="学科切换">
+          <button class="seg-btn ${state.paperSubject==='bio'?'active':''}" onclick="state.paperSubject='bio';render()">生物（50套）</button>
+          <button class="seg-btn ${state.paperSubject==='chem'?'active':''}" onclick="state.paperSubject='chem';render()">化学（71套）</button>
+        </div>
+        <div class="segmented" role="group" aria-label="做题状态筛选">
+          <button class="seg-btn ${state.paperStatus==='all'?'active':''}" onclick="state.paperStatus='all';render()">全部</button>
+          <button class="seg-btn ${state.paperStatus==='todo'?'active':''}" onclick="state.paperStatus='todo';render()">未做</button>
+          <button class="seg-btn ${state.paperStatus==='done'?'active':''}" onclick="state.paperStatus='done';render()">已做</button>
+        </div>
+      </div>
+      <div class="search-box">
+        <span class="search-ico">${ICONS.search}</span>
+        <input id="paper-search-input" class="input" value="${state.paperSearch}" oninput="onSearchInput('paperSearch', 'paper-search-input', this.value)" placeholder="搜索卷名，如：试练卷 47 / 选择题">
+        ${state.paperSearch ? `<button class="search-clear" style="width:44px;height:44px;" onclick="state.paperSearch='';render()" aria-label="清空搜索">✕</button>` : ''}
+      </div>
+    </div>
+
+    ${filtered.length === 0 ? `
+      <div class="card state-panel">
+        <div class="state-title">没有找到匹配的试卷</div>
+        <div class="state-desc">尝试清空搜索关键词或切换到“全部”状态查看所有试卷。</div>
+        <button class="btn btn-secondary" onclick="state.paperSearch='';state.paperStatus='all';render()">重置筛选</button>
+      </div>
+    ` : `
+      <div class="paper-list">
+        ${filtered.map(p => `
+          <div class="card paper-row">
+            <div class="paper-row-info">
+              <div class="paper-row-title">${p.title}</div>
+              <div class="paper-row-meta">
+                <span class="badge ${p.subject==='bio'?'badge-bio':'badge-chem'}">${p.subjectName}</span>
+                <span>共 ${p.count} 题</span>
+                <span>总分 ${p.totalScore} 分</span>
+                <span>建议 ${p.suggestTime} 分钟</span>
+                ${p.done ? (p.lastStatus==='pending' ? '<span class="badge badge-warn">已交卷 · 待批改</span>' : `<span class="badge badge-ok">已做 · 最近 ${p.lastScore} 分</span>`) : '<span class="badge badge-muted">未做</span>'}
+              </div>
+            </div>
+            <button class="btn ${p.done ? 'btn-secondary' : 'btn-primary'}" onclick="startExam(${p.id})">${p.done ? '重新作答' : '开始答题'}</button>
+          </div>`).join('')}
+      </div>
+      <div class="pagination-bar">
+        <span>显示当前学科示例 ${filtered.length} 套（实际题库生物 50 套 / 化学 71 套，前端分页 20 套/页）</span>
+        <div style="display:flex;gap:8px;">
+          <button class="btn btn-secondary" disabled>上一页</button>
+          <button class="btn btn-soft">第 1 / 3 页</button>
+          <button class="btn btn-secondary" onclick="showToast('演示原型已展示核心样本卷')">下一页</button>
+        </div>
+      </div>
+    `}
+  `;
+  return `${renderStudentHeader()}<main class="student-main">${body}</main><footer class="student-footer">青卷 · 本地离线运行 © 2019-2026</footer>`;
+}
+
+function renderExamDo() {
+  if (state.simState !== 'normal') {
+    return `${renderStudentHeader()}<main class="student-main">${renderSimStateOverlay('试卷内容')}</main>`;
+  }
+
+  const visibleQs = state.onlyUnanswered
+    ? EXAM_QUESTIONS.filter(q => !isAnswered(q))
+    : (state.examViewMode === 'single' ? [EXAM_QUESTIONS[state.singleIdx]] : EXAM_QUESTIONS);
+
+  const renderQCard = (q, idx) => {
+    const val = state.answers[q.id];
+    let bodyHtml = '';
+    if (q.type === 'single' || q.type === 'multi') {
+      const selectedArr = Array.isArray(val) ? val : [];
+      bodyHtml = `
+        <div class="option-list">
+          ${q.options.map(opt => {
+            const isSel = selectedArr.includes(opt.key);
+            return `
+              <button type="button" class="option-item ${isSel ? 'selected' : ''}" onclick="toggleOption(${q.id}, '${opt.key}', '${q.type}')">
+                <span class="option-key">${opt.key}</span>
+                <span class="option-text">${opt.text}</span>
+              </button>`;
+          }).join('')}
+        </div>`;
+    } else {
+      bodyHtml = `
+        <textarea class="short-textarea" placeholder="在此输入你的简答要点（交卷后可对照参考答案自评打分）..." oninput="setShortAnswer(${q.id}, this.value)">${val || ''}</textarea>
+        <div style="font-size:13px;color:var(--ink-muted);margin-top:6px;">已自动保存至本机草稿，误刷新不会丢失内容。</div>`;
+    }
+
+    return `
+      <article class="card q-card" id="q-card-${q.id}">
+        <div class="q-head">
+          <div class="q-num">
+            <span>第 ${q.id} 题</span>
+            <span class="badge badge-muted">${q.typeLabel}</span>
+            <span style="font-size:13px;color:var(--ink-muted);font-weight:500;">${q.score} 分</span>
+          </div>
+          ${isAnswered(q) ? '<span class="badge badge-ok">已作答</span>' : '<span class="badge badge-muted">未作答</span>'}
+        </div>
+        <div class="q-stem">${q.stem}</div>
+        ${q.hasFigure ? `
+          <div class="q-figure-box">
+            ${BIO_FIGURE_SVG}
+            <div class="q-figure-bar">
+              <span>${q.figureCaption}</span>
+              <button type="button" class="btn btn-soft" style="min-height:44px;padding:0 14px;font-size:14px;" onclick="openLightbox()">${ICONS.zoom} 放大读图</button>
+            </div>
+          </div>` : ''}
+        ${bodyHtml}
+      </article>`;
+  };
+
+  return `
+    <header class="exam-topbar">
+      <div class="exam-title-wrap">
+        <button class="btn btn-ghost" style="padding:0 12px;" onclick="confirmLeaveExam()">${ICONS.back}<span>返回</span></button>
+        <span class="badge badge-bio">生物</span>
+        <div class="exam-title-text">${state.examPaper.title}</div>
+      </div>
+      <div style="display:flex;align-items:center;gap:10px;">
+        <div class="timer-pill ${state.remainSec <= 300 ? 'urgent' : ''}" title="剩余时间">
+          ${ICONS.clock}<span class="tabular" id="exam-timer-val">${fmtTime(state.remainSec)}</span>
+        </div>
+        <span class="badge badge-muted tabular exam-progress-pill" style="min-height:38px;">已答 ${answeredCount()}/${EXAM_QUESTIONS.length}</span>
+        <button class="btn btn-primary" onclick="confirmSubmitExam()">交卷</button>
+      </div>
+    </header>
+
+    ${state.draftRestored ? `
+      <div class="draft-notice">
+        <span>已自动恢复上次未交卷草稿（已保留 ${answeredCount()} 题作答与剩余计时）</span>
+        <div style="display:flex;gap:8px;">
+          <button class="btn btn-ghost" style="min-height:44px;font-size:14px;color:var(--ok-fg);" onclick="clearDraft()">清空重做</button>
+          <button class="btn btn-ghost" style="min-height:44px;font-size:14px;color:var(--ok-fg);" onclick="state.draftRestored=false;render()">知道了</button>
+        </div>
+      </div>` : ''}
+
+    <div class="exam-body">
+      <section class="question-sheet">
+        ${visibleQs.length === 0 ? `
+          <div class="card state-panel">
+            <div class="state-title">全部题目均已作答</div>
+            <div class="state-desc">可以取消“只看未答”复查一遍，或直接点击右上角交卷。</div>
+            <button class="btn btn-secondary" onclick="state.onlyUnanswered=false;render()">显示全部题目</button>
+          </div>
+        ` : visibleQs.map((q, i) => renderQCard(q, i)).join('')}
+
+        ${state.examViewMode === 'single' && !state.onlyUnanswered ? `
+          <div style="display:flex;justify-content:space-between;gap:12px;">
+            <button class="btn btn-secondary" ${state.singleIdx===0?'disabled':''} onclick="state.singleIdx--;state.activeQId=EXAM_QUESTIONS[state.singleIdx].id;render()">上一题</button>
+            ${state.singleIdx < EXAM_QUESTIONS.length - 1
+              ? `<button class="btn btn-primary" onclick="state.singleIdx++;state.activeQId=EXAM_QUESTIONS[state.singleIdx].id;render()">下一题</button>`
+              : `<button class="btn btn-primary" onclick="confirmSubmitExam()">完成并交卷</button>`}
+          </div>
+        ` : `
+          <div class="card" style="padding:20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+            <div style="font-size:15px;color:var(--ink-secondary);">已答 <strong style="color:var(--ink-primary);">${answeredCount()}</strong> / ${EXAM_QUESTIONS.length} 题，确认无误后即可交卷</div>
+            <div style="display:flex;gap:10px;">
+              <button class="btn btn-secondary" onclick="confirmLeaveExam()">取消返回</button>
+              <button class="btn btn-primary" onclick="confirmSubmitExam()">提交试卷</button>
+            </div>
+          </div>
+        `}
+      </section>
+
+      <aside class="card sheet-sidebar" aria-label="答题卡">
+        <div class="sheet-title">
+          <span>答题卡</span>
+          <span class="tabular" style="font-size:13px;color:var(--ink-secondary);">${answeredCount()}/${EXAM_QUESTIONS.length}</span>
+        </div>
+        <div class="sheet-legend">
+          <span><span class="legend-dot" style="background:var(--ok-bg);border:1px solid var(--ok-fg);"></span>已答</span>
+          <span><span class="legend-dot" style="background:var(--bg-surface);border:1px solid var(--border-strong);"></span>未答</span>
+        </div>
+        <div class="sheet-grid">
+          ${EXAM_QUESTIONS.map((q, idx) => `
+            <button type="button" class="sheet-cell tabular ${isAnswered(q) ? 'done' : ''} ${state.activeQId===q.id ? 'active' : ''}" onclick="jumpToQuestion(${q.id}, ${idx})">${q.id}</button>
+          `).join('')}
+        </div>
+        <div style="display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--border-default);padding-top:14px;">
+          <button class="btn ${state.onlyUnanswered ? 'btn-soft' : 'btn-secondary'}" style="width:100%;" onclick="state.onlyUnanswered=!state.onlyUnanswered;render()">
+            ${state.onlyUnanswered ? '显示全部题目' : '只看未答题'}
+          </button>
+          <button class="btn btn-ghost" style="width:100%;font-size:14px;" onclick="simulateRefreshRecovery()">模拟刷新恢复草稿</button>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Portrait Mobile Dock -->
+    <div class="exam-mobile-dock">
+      <button class="btn btn-secondary" onclick="openMobileSheetModal()">答题卡（${answeredCount()}/${EXAM_QUESTIONS.length}）</button>
+      <button class="btn btn-primary" onclick="confirmSubmitExam()">交卷</button>
+    </div>`;
+}
+
+function renderResultPage() {
+  const sim = renderSimStateOverlay('答卷解析');
+  // Calculate objective score
+  let objScore = 0;
+  let rightCnt = 0;
+  const evals = EXAM_QUESTIONS.map(q => {
+    const val = state.answers[q.id];
+    if (q.type === 'short') {
+      return { q, status: state.gradingSubmitted ? 'done' : 'pending', earned: state.gradingSubmitted ? state.subjectiveScore : 0, my: val || '（未作答）' };
+    }
+    const arr = Array.isArray(val) ? [...val].sort() : [];
+    const cor = [...q.correct].sort();
+    const ok = arr.length === cor.length && arr.every((v, i) => v === cor[i]);
+    if (ok) { objScore += q.score; rightCnt++; }
+    return { q, status: ok ? 'ok' : 'wrong', earned: ok ? q.score : 0, my: arr };
+  });
+  const totalEarned = objScore + (state.gradingSubmitted ? state.subjectiveScore : 0);
+  const filtered = evals.filter(e => {
+    if (state.resultFilter === 'wrong') return e.status === 'wrong';
+    if (state.resultFilter === 'pending') return e.status === 'pending';
+    return true;
+  });
+
+  const body = sim || `
+    <div style="margin-bottom:14px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+      <button class="btn btn-ghost" style="padding:0 10px;" onclick="goStudent('record')">${ICONS.back}<span>返回考试记录</span></button>
+      <span class="badge ${state.gradingSubmitted ? 'badge-ok' : 'badge-warn'}">${state.gradingSubmitted ? '已完成批改' : '含综合简答题 · 待批改'}</span>
+    </div>
+
+    <div class="card score-hero">
+      <div>
+        <div style="font-size:14px;color:var(--ink-secondary);margin-bottom:6px;">${state.examPaper.title}</div>
+        <div style="display:flex;align-items:baseline;gap:8px;">
+          <span class="score-big tabular">${totalEarned}</span>
+          <span style="font-size:16px;color:var(--ink-secondary);">/ 20 分（示例 5 题）</span>
+        </div>
+      </div>
+      <div class="score-metrics">
+        <div class="metric-item"><span class="metric-label">客观题答对</span><span class="metric-val tabular">${rightCnt} / 4</span></div>
+        <div class="metric-item"><span class="metric-label">本次耗时</span><span class="metric-val tabular">18分31秒</span></div>
+        <div class="metric-item"><span class="metric-label">主观题得分</span><span class="metric-val tabular">${state.gradingSubmitted ? state.subjectiveScore + ' 分' : '待自评'}</span></div>
+      </div>
+    </div>
+
+    <div class="card filter-bar">
+      <div class="segmented">
+        <button class="seg-btn ${state.resultFilter==='all'?'active':''}" onclick="state.resultFilter='all';render()">全部题目（5）</button>
+        <button class="seg-btn ${state.resultFilter==='wrong'?'active':''}" onclick="state.resultFilter='wrong';render()">只看错题</button>
+        <button class="seg-btn ${state.resultFilter==='pending'?'active':''}" onclick="state.resultFilter='pending';render()">待批改主观题</button>
+      </div>
+      ${!state.gradingSubmitted ? `<button class="btn btn-primary" onclick="submitGrading()">提交主观题批改（+${state.subjectiveScore}分）</button>` : `<button class="btn btn-secondary" onclick="startExam(118)">再刷一次</button>`}
+    </div>
+
+    <div class="question-sheet" style="max-width:none;">
+      ${filtered.map(e => `
+        <article class="card q-card">
+          <div class="q-head">
+            <div class="q-num">
+              <span>第 ${e.q.id} 题</span>
+              <span class="badge badge-muted">${e.q.typeLabel}</span>
+            </div>
+            ${e.status==='ok' ? `<span class="badge badge-ok">回答正确 +${e.earned}分</span>`
+              : e.status==='wrong' ? '<span class="badge badge-err">回答错误 0分</span>'
+              : e.status==='pending' ? '<span class="badge badge-warn">待自评打分</span>'
+              : `<span class="badge badge-ok">已批改 +${e.earned}分</span>`}
+          </div>
+          <div class="q-stem">${e.q.stem}</div>
+          ${e.q.type !== 'short' ? `
+            <div class="option-list">
+              ${e.q.options.map(opt => {
+                const isCor = e.q.correct.includes(opt.key);
+                const isMine = e.my.includes(opt.key);
+                const cls = isCor ? 'correct' : (isMine && !isCor ? 'wrong' : '');
+                return `
+                  <button type="button" class="option-item ${cls}" disabled style="opacity:1;cursor:default;">
+                    <span class="option-key">${opt.key}</span>
+                    <span class="option-text">${opt.text}</span>
+                  </button>`;
+              }).join('')}
+            </div>` : `
+            <div style="padding:14px 16px;border-radius:12px;background:var(--bg-subtle);font-size:15px;">
+              <strong>我的作答：</strong>${e.my}
+            </div>
+            ${!state.gradingSubmitted ? `
+              <div class="grade-bar">
+                <div><strong>对照解析自评打分（满分 ${e.q.score} 分）：</strong></div>
+                <div class="score-chips">
+                  ${[0, 2, 4, 6].map(sc => `<button class="score-chip tabular ${state.subjectiveScore===sc?'active':''}" onclick="state.subjectiveScore=${sc};render()">${sc} 分</button>`).join('')}
+                </div>
+              </div>` : ''}
+          `}
+          <div class="analysis-box">
+            <div class="analysis-row"><span class="analysis-label">正确答案：</span><span style="color:var(--ok-fg);font-weight:700;">${e.q.correct.join('、')}</span></div>
+            <div class="analysis-row"><span class="analysis-label">题目解析：</span>${e.q.analyze}</div>
+            <div class="analysis-row" style="font-size:13px;color:var(--ink-muted);"><span class="analysis-label">出处：</span>${e.q.source}</div>
+          </div>
+        </article>`).join('')}
+    </div>
+  `;
+  return `${renderStudentHeader()}<main class="student-main">${body}</main>`;
+}
+
+function renderRecordPage() {
+  const sim = renderSimStateOverlay('考试记录');
+  const body = sim || `
+    <div class="section-head" style="margin-bottom:16px;">
+      <div>
+        <h1 style="font-size:24px;font-weight:700;">考试记录</h1>
+        <p style="font-size:14px;color:var(--ink-secondary);margin-top:4px;">查看历次交卷成绩、批改状态与完整解析</p>
+      </div>
+    </div>
+    <div class="paper-list">
+      ${MOCK_RECORDS.map(r => `
+        <div class="card paper-row">
+          <div class="paper-row-info">
+            <div class="paper-row-title">${r.title}</div>
+            <div class="paper-row-meta">
+              <span class="badge ${r.subject==='bio'?'badge-bio':'badge-chem'}">${r.subjectName}</span>
+              <span>提交：${r.date}</span>
+              <span>耗时：${r.duration}</span>
+              <span class="tabular" style="font-weight:700;color:var(--ink-primary);">得分：${r.score} / ${r.totalScore}</span>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;">
+            ${r.status==='pending' ? '<span class="badge badge-warn">待批改</span>' : '<span class="badge badge-ok">已完成</span>'}
+            <button class="btn ${r.status==='pending'?'btn-primary':'btn-secondary'}" onclick="state.gradingSubmitted=${r.status==='done'};goStudent('result')">
+              ${r.status==='pending' ? '去批改' : '查看解析'}
+            </button>
+          </div>
+        </div>`).join('')}
+    </div>`;
+  return `${renderStudentHeader()}<main class="student-main">${body}</main><footer class="student-footer">青卷 · 本地离线运行 © 2019-2026</footer>`;
+}
+
+function renderWrongPage() {
+  const sim = renderSimStateOverlay('错题记录');
+  const list = MOCK_WRONGS.filter(w => state.wrongFilter === 'all' || w.subject === state.wrongFilter);
+  const current = list.find(w => w.id === state.activeWrongId) || list[0];
+
+  const body = sim || `
+    <div class="section-head" style="margin-bottom:16px;">
+      <div>
+        <h1 style="font-size:24px;font-weight:700;">错题本</h1>
+        <p style="font-size:14px;color:var(--ink-secondary);margin-top:4px;">点击左侧错题即可对照原图、我的误选与标准解析</p>
+      </div>
+      <div class="segmented">
+        <button class="seg-btn ${state.wrongFilter==='all'?'active':''}" onclick="state.wrongFilter='all';render()">全部（${MOCK_WRONGS.length}）</button>
+        <button class="seg-btn ${state.wrongFilter==='bio'?'active':''}" onclick="state.wrongFilter='bio';render()">生物</button>
+        <button class="seg-btn ${state.wrongFilter==='chem'?'active':''}" onclick="state.wrongFilter='chem';render()">化学</button>
+      </div>
+    </div>
+
+    <div class="wrong-grid">
+      <div class="wrong-list">
+        ${list.map(w => `
+          <button type="button" class="wrong-item ${current && current.id===w.id ? 'active' : ''}" onclick="selectWrong(${w.id})">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px;">
+              <span class="badge ${w.subject==='bio'?'badge-bio':'badge-chem'}">${w.subjectName} · ${w.typeLabel}</span>
+              <span style="font-size:12px;color:var(--ink-muted);">${w.date}</span>
+            </div>
+            <div class="wrong-item-title">${w.q.stem}</div>
+          </button>`).join('')}
+      </div>
+
+      ${current ? `
+        <article class="card q-card" id="wrong-detail-card">
+          <div class="q-head">
+            <div class="q-num">
+              <span class="badge ${current.subject==='bio'?'badge-bio':'badge-chem'}">${current.subjectName}</span>
+              <span class="badge badge-muted">${current.typeLabel}</span>
+            </div>
+            <span class="badge badge-err">我的作答：${current.myAns.join('、')}</span>
+          </div>
+          <div class="q-stem">${current.q.stem}</div>
+          ${current.q.hasFigure ? `
+            <div class="q-figure-box">
+              ${BIO_FIGURE_SVG}
+              <div class="q-figure-bar">
+                <span>${current.q.figureCaption}</span>
+                <button type="button" class="btn btn-soft" style="min-height:44px;padding:0 14px;font-size:14px;" onclick="openLightbox()">${ICONS.zoom} 放大读图</button>
+              </div>
+            </div>` : ''}
+          <div class="option-list">
+            ${current.q.options.map(opt => {
+              const isCor = current.q.correct.includes(opt.key);
+              const isMine = current.myAns.includes(opt.key);
+              const cls = isCor ? 'correct' : (isMine ? 'wrong' : '');
+              return `
+                <button type="button" class="option-item ${cls}" disabled style="opacity:1;cursor:default;">
+                  <span class="option-key">${opt.key}</span>
+                  <span class="option-text">${opt.text}</span>
+                </button>`;
+            }).join('')}
+          </div>
+          <div class="analysis-box">
+            <div class="analysis-row"><span class="analysis-label">正确答案：</span><span style="color:var(--ok-fg);font-weight:700;">${current.q.correct.join('、')}</span></div>
+            <div class="analysis-row"><span class="analysis-label">解析：</span>${current.q.analyze}</div>
+            <div class="analysis-row" style="font-size:13px;color:var(--ink-muted);"><span class="analysis-label">来源：</span>${current.q.source}</div>
+          </div>
+        </article>` : ''}
+    </div>`;
+  return `${renderStudentHeader()}<main class="student-main">${body}</main>`;
+}
+
+/* =========================================================
+   Admin Pages (Parent Console)
+   ========================================================= */
+function renderAdminLogin() {
+  return `
+    <div class="login-shell" style="background:linear-gradient(180deg, #1E2A32 0%, #263540 100%);">
+      <div class="card login-card">
+        <div class="login-head">
+          <div class="brand-mark" style="width:44px;height:44px;background:#1E2A32;">${ICONS.shield}</div>
+          <h1 class="login-title">青卷 · 管理端</h1>
+          <p class="login-desc">查看练习进度、重置学生密码与管理试卷题库</p>
+        </div>
+        <div class="form-group">
+          <label class="form-label">管理员账号</label>
+          <input class="input" value="admin">
+        </div>
+        <div class="form-group">
+          <label class="form-label">管理员密码</label>
+          <div class="pwd-wrap">
+            <input class="input" type="${state.showPwd ? 'text' : 'password'}" value="••••••••">
+            <button type="button" class="pwd-toggle" onclick="state.showPwd=!state.showPwd;render()" aria-label="切换密码可见性">${state.showPwd ? ICONS.eyeOff : ICONS.eye}</button>
+          </div>
+        </div>
+        <div style="padding:10px 12px;border-radius:10px;background:var(--warn-bg);border:1px solid var(--warn-border);color:var(--warn-fg);font-size:13px;margin-bottom:18px;">
+          安全提醒：建议管理员密码与学生账号密码保持不同，避免孩子直接进入管理端。
+        </div>
+        <button class="btn btn-primary" style="width:100%;min-height:48px;" onclick="state.adminPage='dashboard';render()">登录管理端</button>
+      </div>
+    </div>`;
+}
+
+function renderAdminShell(innerHtml) {
+  const navs = [
+    { id: 'dashboard', label: '概览首页', icon: ICONS.home },
+    { id: 'students', label: '学生账号管理', icon: ICONS.users },
+    { id: 'papers', label: '试卷管理', icon: ICONS.list },
+    { id: 'login', label: '退出登录', icon: ICONS.shield }
+  ];
+  return `
+    <div class="admin-shell">
+      <aside class="admin-side">
+        <div class="admin-brand">
+          <div style="font-size:17px;font-weight:700;color:#FFFFFF;">青卷 · 管理端</div>
+        </div>
+        ${navs.map(n => `
+          <button class="admin-nav-btn ${state.adminPage===n.id?'active':''}" onclick="state.adminPage='${n.id}';render()">
+            ${n.icon}<span>${n.label}</span>
+          </button>`).join('')}
+      </aside>
+      <main class="admin-content">${innerHtml}</main>
+    </div>`;
+}
+
+function renderAdminDashboard() {
+  const sim = renderSimStateOverlay('统计数据');
+  if (sim) return renderAdminShell(sim);
+  return renderAdminShell(`
+    <h1 style="font-size:24px;font-weight:700;margin-bottom:18px;">学习与题库概览</h1>
+    <div class="kpi-grid">
+      <div class="card kpi-card"><div class="kpi-label">题库总题量</div><div class="kpi-num tabular">2,396</div><div class="kpi-sub">生物 1,000 · 化学 1,396</div></div>
+      <div class="card kpi-card"><div class="kpi-label">试卷总数</div><div class="kpi-num tabular">121</div><div class="kpi-sub">全部归属高三（grade=12）</div></div>
+      <div class="card kpi-card"><div class="kpi-label">累计交卷次数</div><div class="kpi-num tabular">9</div><div class="kpi-sub">含 1 份待批改简答卷</div></div>
+      <div class="card kpi-card"><div class="kpi-label">当前错题数</div><div class="kpi-num tabular">14</div><div class="kpi-sub">近 7 日新增 5 题</div></div>
+    </div>
+    <div class="card" style="padding:20px;">
+      <div class="section-head" style="margin-bottom:12px;">
+        <h2 class="section-title"><span class="section-dot"></span>最近刷题动态</h2>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>学生</th><th>试卷名称</th><th>学科</th><th>得分</th><th>状态</th><th>提交时间</th></tr></thead>
+          <tbody>
+            ${MOCK_RECORDS.map(r => `
+              <tr>
+                <td><strong>student</strong></td>
+                <td>${r.title}</td>
+                <td><span class="badge ${r.subject==='bio'?'badge-bio':'badge-chem'}">${r.subjectName}</span></td>
+                <td class="tabular">${r.score} / ${r.totalScore}</td>
+                <td>${r.status==='pending'?'<span class="badge badge-warn">待批改</span>':'<span class="badge badge-ok">完成</span>'}</td>
+                <td style="color:var(--ink-secondary);">${r.date}</td>
+              </tr>`).join('')}
+          </tbody>
+        </table>
+      </div>
+    </div>`);
+}
+
+function renderAdminStudents() {
+  const sim = renderSimStateOverlay('学生账号');
+  if (sim) return renderAdminShell(sim);
+  const kw = state.adminStudentSearch.trim().toLowerCase();
+  const rows = MOCK_STUDENTS.filter(s => !kw || s.username.toLowerCase().includes(kw) || s.realName.toLowerCase().includes(kw));
+  return renderAdminShell(`
+    <div class="section-head" style="margin-bottom:18px;flex-wrap:wrap;">
+      <h1 style="font-size:24px;font-weight:700;">学生账号管理</h1>
+      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+        <div class="search-box">
+          <span class="search-ico">${ICONS.search}</span>
+          <input id="admin-student-search-input" class="input" value="${state.adminStudentSearch}" oninput="onSearchInput('adminStudentSearch', 'admin-student-search-input', this.value)" placeholder="按用户名或姓名筛选...">
+          ${state.adminStudentSearch ? `<button class="search-clear" style="width:44px;height:44px;" onclick="state.adminStudentSearch='';render()" aria-label="清空搜索">✕</button>` : ''}
+        </div>
+        <button class="btn btn-primary" onclick="showToast('沿用原新增学生表单（大热区样式）')">新增学生账号</button>
+      </div>
+    </div>
+    ${rows.length === 0 ? `
+      <div class="card state-panel">
+        <div class="state-title">没有找到匹配的学生账号</div>
+        <div class="state-desc">未匹配到“${state.adminStudentSearch}”，请核对用户名或姓名后重试。</div>
+        <button class="btn btn-secondary" onclick="state.adminStudentSearch='';render()">重置搜索</button>
+      </div>
+    ` : `
+      <div class="card" style="overflow:hidden;">
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>ID</th><th>用户名</th><th>姓名</th><th>年级</th><th>状态</th><th>操作</th></tr></thead>
+            <tbody>
+              ${rows.map(s => `
+                <tr>
+                  <td class="tabular">${s.id}</td><td><strong>${s.username}</strong></td><td>${s.realName}</td><td>${s.grade}</td>
+                  <td><span class="badge badge-ok">${s.status}</span></td>
+                  <td style="display:flex;gap:8px;flex-wrap:wrap;">
+                    <button class="btn btn-secondary" onclick="showToast('打开编辑/重置密码抽屉')">重置密码</button>
+                    <button class="btn btn-ghost" onclick="showToast('查看该生作答日志')">学习日志</button>
+                  </td>
+                </tr>`).join('')}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    `}`);
+}
+
+function renderAdminPapers() {
+  const sim = renderSimStateOverlay('试卷列表');
+  if (sim) return renderAdminShell(sim);
+  const kw = state.adminSearch.trim().toLowerCase();
+  const rows = MOCK_PAPERS.filter(p => !kw || p.title.toLowerCase().includes(kw) || p.subjectName.toLowerCase().includes(kw));
+  return renderAdminShell(`
+    <div class="section-head" style="margin-bottom:16px;flex-wrap:wrap;">
+      <h1 style="font-size:24px;font-weight:700;">试卷管理（共 121 套）</h1>
+      <div class="search-box">
+        <span class="search-ico">${ICONS.search}</span>
+        <input id="admin-search-input" class="input" value="${state.adminSearch}" oninput="onSearchInput('adminSearch', 'admin-search-input', this.value)" placeholder="按试卷名称筛选...">
+        ${state.adminSearch ? `<button class="search-clear" style="width:44px;height:44px;" onclick="state.adminSearch='';render()" aria-label="清空搜索">✕</button>` : ''}
+      </div>
+    </div>
+    ${rows.length === 0 ? `
+      <div class="card state-panel">
+        <div class="state-title">没有找到匹配的试卷</div>
+        <div class="state-desc">未匹配到“${state.adminSearch}”，请核对试卷名称关键词后重试。</div>
+        <button class="btn btn-secondary" onclick="state.adminSearch='';render()">重置搜索</button>
+      </div>
+    ` : `
+      <div class="card" style="overflow:hidden;">
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>ID</th><th>学科</th><th>试卷名称</th><th>题数 / 总分</th><th>操作</th></tr></thead>
+            <tbody>
+              ${rows.map(p => `
+                <tr>
+                  <td class="tabular">${p.id}</td>
+                  <td><span class="badge ${p.subject==='bio'?'badge-bio':'badge-chem'}">${p.subjectName}</span></td>
+                  <td><strong>${p.title}</strong></td>
+                  <td class="tabular">${p.count} 题 / ${p.totalScore} 分</td>
+                  <td><button class="btn btn-secondary" onclick="showToast('打开试卷编辑页（ID: ${p.id}）')">编辑</button></td>
+                </tr>`).join('')}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    `}`);
+}
+
+/* =========================================================
+   Actions & Interactions
+   ========================================================= */
+function goStudent(page) {
+  state.studentPage = page;
+  if (page === 'do') startTimer(); else stopTimer();
+  render();
+  window.scrollTo({ top: 0 });
+}
+function startExam(paperId) {
+  state.examPaper = MOCK_PAPERS.find(p => p.id === paperId) || MOCK_PAPERS[0];
+  state.studentPage = 'do';
+  state.onlyUnanswered = false;
+  startTimer();
+  render();
+  window.scrollTo({ top: 0 });
+}
+function handleStudentLogin() {
+  if (!state.loginUser.trim() || !state.loginPwd.trim()) {
+    state.loginErr = '请输入账号和密码';
+    render();
+    return;
+  }
+  state.loginErr = '';
+  goStudent('dashboard');
+  showToast('欢迎回来，已进入青卷');
+}
+function showForgetPwdModal() {
+  openModal({
+    title: '如何重置学生密码？',
+    body: '本系统为家庭本地部署环境，不支持短信或邮箱自助找回。请联系家长打开电脑端「管理端 → 学生账号管理」为您重置密码。',
+    actions: '<button class="btn btn-primary" onclick="closeModal()">我知道了</button>'
+  });
+}
+function toggleOption(qId, key, type) {
+  const cur = Array.isArray(state.answers[qId]) ? [...state.answers[qId]] : [];
+  if (type === 'single') {
+    state.answers[qId] = [key];
+  } else {
+    const idx = cur.indexOf(key);
+    if (idx >= 0) cur.splice(idx, 1); else cur.push(key);
+    state.answers[qId] = cur; // Empty array resets sheet status immediately!
+  }
+  state.activeQId = qId;
+  render();
+}
+function setShortAnswer(qId, val) {
+  state.answers[qId] = val;
+  // Update sheet badge without losing textarea focus
+  const cell = document.querySelector(`.sheet-cell[onclick*="(${qId},"]`);
+  if (cell) cell.classList.toggle('done', val.trim().length > 0);
+}
+function jumpToQuestion(qId, idx) {
+  state.activeQId = qId;
+  state.singleIdx = idx;
+  state.onlyUnanswered = false;
+  render();
+  if (state.examViewMode === 'scroll') {
+    const el = document.getElementById('q-card-' + qId);
+    if (el) {
+      const top = el.getBoundingClientRect().top + window.scrollY - 84;
+      window.scrollTo({ top, behavior: 'smooth' });
+    }
+  }
+}
+function clearDraft() {
+  state.answers = {};
+  state.draftRestored = false;
+  state.remainSec = 2700;
+  render();
+  showToast('已清空草稿并重置计时');
+}
+function simulateRefreshRecovery() {
+  state.draftRestored = true;
+  render();
+  showToast('已模拟页面刷新：从 sessionStorage 完整恢复作答与剩余计时');
+}
+function confirmLeaveExam() {
+  openModal({
+    title: '确认离开当前答题页？',
+    body: `当前已作答 <strong>${answeredCount()} / ${EXAM_QUESTIONS.length}</strong> 题，进度已自动保存在本机草稿中，下次可继续答题。`,
+    actions: `
+      <button class="btn btn-secondary" onclick="closeModal()">留在本页继续</button>
+      <button class="btn btn-primary" onclick="closeModal();goStudent('paper')">保存草稿并返回</button>`
+  });
+}
+function confirmSubmitExam() {
+  const un = EXAM_QUESTIONS.filter(q => !isAnswered(q)).map(q => `第 ${q.id} 题`);
+  openModal({
+    title: '确认提交试卷？',
+    body: un.length > 0
+      ? `您已完成 <strong>${answeredCount()} / ${EXAM_QUESTIONS.length}</strong> 题，还有 <strong>${un.length} 题未作答</strong>（${un.join('、')}）。交卷后客观题立即判分，综合简答题可进入自评批改。`
+      : `全部 ${EXAM_QUESTIONS.length} 题均已作答，确认现在交卷并查看解析吗？`,
+    actions: `
+      <button class="btn btn-secondary" onclick="closeModal()">继续检查</button>
+      <button class="btn btn-primary" onclick="closeModal();state.gradingSubmitted=false;state.draftRestored=false;goStudent('result');showToast('交卷成功，客观题已自动判分')">确认交卷</button>`
+  });
+}
+function submitGrading() {
+  state.gradingSubmitted = true;
+  render();
+  showToast('主观题批改已提交，答卷状态更新为「已完成」');
+}
+function openMobileSheetModal() {
+  openModal({
+    title: `答题卡（已答 ${answeredCount()} / ${EXAM_QUESTIONS.length}）`,
+    body: `<div class="sheet-grid" style="margin-top:8px;">
+      ${EXAM_QUESTIONS.map((q, idx) => `<button type="button" class="sheet-cell tabular ${isAnswered(q)?'done':''}" onclick="closeModal();jumpToQuestion(${q.id},${idx})">${q.id}</button>`).join('')}
+    </div>`,
+    actions: '<button class="btn btn-secondary" onclick="closeModal()">关闭</button>'
+  });
+}
+
+function startTimer() {
+  stopTimer();
+  state.timerHandle = setInterval(() => {
+    if (state.studentPage !== 'do') return;
+    if (state.remainSec > 0) {
+      state.remainSec--;
+      const el = document.getElementById('exam-timer-val');
+      if (el) el.textContent = fmtTime(state.remainSec);
+    }
+  }, 1000);
+}
+function stopTimer() {
+  if (state.timerHandle) { clearInterval(state.timerHandle); state.timerHandle = null; }
+}
+
+/* =========================================================
+   Prototype Controls & Tweaks
+   ========================================================= */
+function onSearchInput(stateKey, inputId, val) {
+  state[stateKey] = val;
+  render();
+  const el = document.getElementById(inputId);
+  if (el) {
+    el.focus();
+    el.setSelectionRange(val.length, val.length);
+  }
+}
+function selectWrong(id) {
+  state.activeWrongId = id;
+  render();
+  if (state.viewport === 'portrait' || window.innerWidth <= 960) {
+    const el = document.getElementById('wrong-detail-card');
+    if (el) {
+      const top = el.getBoundingClientRect().top + window.scrollY - 76;
+      window.scrollTo({ top, behavior: 'smooth' });
+    }
+  }
+}
+function quickJump(val) {
+  const [mode, page] = val.split(':');
+  state.appMode = mode;
+  document.getElementById('mode-student').classList.toggle('active', mode === 'student');
+  document.getElementById('mode-admin').classList.toggle('active', mode === 'admin');
+  if (mode === 'student') {
+    goStudent(page);
+  } else {
+    stopTimer();
+    state.adminPage = page;
+    render();
+  }
+}
+function setAppMode(mode) {
+  state.appMode = mode;
+  document.getElementById('mode-student').classList.toggle('active', mode === 'student');
+  document.getElementById('mode-admin').classList.toggle('active', mode === 'admin');
+  render();
+}
+function setViewport(vp) {
+  state.viewport = vp;
+  ['auto', 'landscape', 'portrait'].forEach(k => document.getElementById('vp-' + k).classList.toggle('active', k === vp));
+  const stage = document.getElementById('viewport-stage');
+  const frame = document.getElementById('app-frame');
+  stage.classList.toggle('framed', vp !== 'auto');
+  frame.classList.remove('vp-landscape', 'vp-portrait');
+  if (vp === 'landscape') frame.classList.add('vp-landscape');
+  if (vp === 'portrait') frame.classList.add('vp-portrait');
+}
+function setSimState(st) {
+  state.simState = st;
+  ['normal', 'loading', 'empty', 'error'].forEach(k => document.getElementById('st-' + k).classList.toggle('active', k === st));
+  render();
+}
+function toggleTweaks() {
+  document.getElementById('tweaks-panel').classList.toggle('open');
+}
+function setTheme(t) {
+  document.documentElement.setAttribute('data-theme', t);
+  ['paper', 'sage', 'night'].forEach(k => document.getElementById('th-' + k).classList.toggle('active', k === t));
+}
+function setFontSize(fs) {
+  document.documentElement.setAttribute('data-fontsize', fs);
+  ['normal', 'large'].forEach(k => document.getElementById('fs-' + k).classList.toggle('active', k === fs));
+}
+function setExamViewMode(m) {
+  state.examViewMode = m;
+  ['scroll', 'single'].forEach(k => document.getElementById('em-' + k).classList.toggle('active', k === m));
+  render();
+}
+
+/* =========================================================
+   Main Render
+   ========================================================= */
+function render() {
+  const qj = document.getElementById('quick-jump');
+  if (qj) qj.value = `${state.appMode}:${state.appMode === 'admin' ? state.adminPage : state.studentPage}`;
+  const frame = document.getElementById('app-frame');
+  if (state.appMode === 'admin') {
+    if (state.adminPage === 'login') frame.innerHTML = renderAdminLogin();
+    else if (state.adminPage === 'students') frame.innerHTML = renderAdminStudents();
+    else if (state.adminPage === 'papers') frame.innerHTML = renderAdminPapers();
+    else frame.innerHTML = renderAdminDashboard();
+    return;
+  }
+  switch (state.studentPage) {
+    case 'login': frame.innerHTML = renderStudentLogin(); break;
+    case 'paper': frame.innerHTML = renderPaperCenter(); break;
+    case 'do': frame.innerHTML = renderExamDo(); break;
+    case 'result': frame.innerHTML = renderResultPage(); break;
+    case 'record': frame.innerHTML = renderRecordPage(); break;
+    case 'wrong': frame.innerHTML = renderWrongPage(); break;
+    default: frame.innerHTML = renderStudentDashboard();
+  }
+}
+render();
+</script>
+</body>
+</html>
