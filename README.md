@@ -1,6 +1,6 @@
-# 家庭刷题系统（home-quiz）
+# 青卷（home-quiz）
 
-面向高中阶段家庭自主刷题的本地部署环境，当前基于学之思开源考试系统 `xzs-mysql`（3.9.0）提供高三生物、化学试卷练习。
+面向高中阶段家庭自主刷题的本地部署环境，当前基于学之思开源考试系统 `xzs-mysql`（3.9.0）提供高三生物、化学试卷练习。应用正式名称为 **青卷**（学生端无副标；管理端为 **青卷 · 管理端**），仓库/目录名保持 `home-quiz`。
 
 ## 快速启停
 
@@ -22,25 +22,30 @@
 
 全部题目归属高三（`grade_level = 12`），题号、答案、解析与配图均已校验。
 
-## v1.0.3 离线一键发布包（Phase 1 基线 / 当前版本）
+## v1.0.3 离线一键发布包（Phase 2 青卷 v2.1 UI 重设计 + Phase 1 后端修复 / 当前版本）
 
-在 v1.0.2（`722ed47`）基础上完成审计问题修复并重新打包；本次交付为 **Phase 1 基线**（后续将由产品经理用新原型整体重设计 UI，再基于本基线替换视图/样式层），已完成后端三项修复、前端行为修复、可复现构建脚本、合规与风险文档及冒烟回归。发布分支 `chenwy2013/release-v1.0.3`（未合入 `main`、未 push），上游二开分支 `xzs-mysql` `home-quiz/v1.0.3`（基于 `3b95aa8`）：
+在 v1.0.2（`722ed47`）基础上完成审计问题修复（Phase 1 基线 `2b073bc`）与已锁定 PRD v2.1 的「青卷」整体 UI 重设计（Phase 2），并重新打包。发布分支 `chenwy2013/release-v1.0.3`（未合入 `main`、未 push），上游二开分支 `xzs-mysql` `home-quiz/v1.0.3`（最新提交 `9ceaae3`，基于 `3b95aa8`）：
 
-- **发布包**：`D:\05 Project\home-quiz\release\home-quiz-1.0.3-win-x64.zip`（本机构建产物，不纳入 Git；**258,660,140 字节 / 246.68 MB**，SHA256 `a3fb8b77161e27be1324223f7cd55816cf1a6a286e49e83435a5ea0d6e31840c`，**639 个文件**；v1.0.0/v1.0.1/v1.0.2 zip 保持不变）。
-- **上游 xzs 二开（jar 文件名仍为 `xzs-3.9.0.jar`，但内容为基于上游 3.9.0 的二开版本）**：jar 大小 **40,018,400 字节**，SHA256 `14eb9450f5e5f0c99ea09bc30527214246ceef0dfe2e44fc786b14f0d89148cc`；
+- **发布包**：`D:\05 Project\home-quiz\release\home-quiz-1.0.3-win-x64.zip`（本机构建产物，不纳入 Git；**258,715,548 字节 / 246.73 MB**，SHA256 `62b6b440e2682a00ec34781872174ba6aee7d513ce0433ca3256a2f9cbeb577a`，**639 个文件**；v1.0.0/v1.0.1/v1.0.2 zip 保持不变）。
+- **上游 xzs 二开（jar 文件名仍为 `xzs-3.9.0.jar`，但内容为基于上游 3.9.0 的二开版本）**：jar 大小 **40,020,039 字节**，SHA256 `bdf68d9443320a6ff8ef7c4c5a123f9f83b4ea129d96a8b1c65a800134be6985`；
   - **B-01 学生拿卷去答案**：`POST /api/student/exam/paper/select/{id}` 返回前将全部题目 `correct`、`correctArray`、`analyze` 置为 `null`；试卷不存在返回 `code=2` “试卷不存在”；管理端 `examPaperToVM` 与交卷后 `/read/{id}` 不受影响；
   - **B-02 答卷 read/edit 越权与不存在友好错误**：`read/{id}` 与 `edit` 校验答卷存在且 `createUser == 当前用户`，越权或不存在统一返回 `code=403`（“无权访问该答卷”/“无权操作该答卷”），不返回 500、不泄露存在性；
   - **B-03 综合简答题批改 SQL 修复（D-01）**：`ExamPaperQuestionCustomerAnswerMapper.xml` 由多语句 `updateScore` 改为单条 `updateScoreById`（按 `id` 且限定 `exam_paper_answer_id` 更新 `customer_score`、`do_right`），在 `judge` 事务内逐条更新并校验条目归属当前答卷，未开启 `allowMultiQueries=true`；
   - 答卷分页响应 VM 增加 `examPaperId` 字段（不改库结构），供学生端试卷中心标记已做/未做。
-- **前端行为修复（Phase 1，不含后续新原型视觉重设计）**：选项单列与 ≥44px 触控热区/字号升级、首页瘦身与家庭快捷入口/学科色标卡片、试卷中心名称搜索与“全部/未做/已做”筛选、登录页改名“家庭刷题系统”并隐藏注册入口/忘记密码中文引导/密码显隐切换、答题页取消返回/顶部交卷/交卷二次确认/刷新恢复作答与剩余时间/离开提醒、答题卡状态复位与填空响应式、批改页客观题只读、`request.js` 中文错误与核心页面重试/无效 id 兜底、学生端与管理端移除百度统计外链、页脚精简与头像回退。
-- **构建与合规**：新增 `tools/build-xzs.ps1`（前端构建并同步静态资源 → `mvnw.cmd` 打包 → 输出 jar 与 SHA256；Node 26 下以 `sass@1.77.8` 最小替换 `node-sass` 并设置 `NODE_OPTIONS=--openssl-legacy-provider`）；生成 AGPLv3 二开补丁 `docs/release/xzs-3.9.0-home-quiz-v1.0.3.patch`（113,954 字节，随发布包 `licenses\` 分发，排除压缩静态产物与二进制 jar）；`docs/release/xzs-SOURCE-OFFER.txt` 升至 `1.0.3` 并披露二开事实、修改摘要、构建与源码获取方式；`tools/build-release.ps1` 默认 `-Version` 升至 `1.0.3`、更新 `$Expected.Jar` 并打入补丁；`docs/RELEASE-v1.0.3.md` 记录完整变更与边界。
+- **Phase 2 青卷 v2.1 UI 重设计（PRD v2.1 / prototype 已锁定）**：
+  - **设计系统**：学生端与管理端分别新增 `styles/tokens.scss` + `styles/element-override.scss`，集中落地暖纸白 / 柔绿纸护眼切换、标准 17px / 大字 19px 字号切换（纯 CSS 属性 + `localStorage`）、暖纸/墨青/生物青绿/化学靛蓝/语义色令牌、本地离线字体栈、`tabular-nums` 等宽数字、全局按钮/输入/题号/选项 ≥44px 触控热区；全站零 Emoji 图标、零外链字体/统计/头像；`position: sticky` 元素到滚动根之间无 `overflow: hidden/auto/scroll` 祖先，横向防溢出统一 `overflow-x: clip`（横屏答题卡 296px 侧栏、竖屏底部操作条、管理端深石板青侧栏均实测吸顶/吸底）。
+  - **学生端 7 页**：登录（暖纸卡片、「青卷」无副标、密码显隐 44px、隐藏注册、忘记密码中文弹窗、失败保留账号与 `role="alert"`）；首页（无轮播、空任务/时段节隐藏、草稿恢复提示条、生物/化学双卡与进度、响应式推荐卷、最近记录）；试卷中心（生物/化学分段、全部/未做/已做、名称实时搜索不失焦+一键清空、客户端 20 条/页分页与中文空态重置）；答题页（64px sticky 顶栏、等宽倒计时 ≤5 分钟琥珀预警、草稿恢复提示/清空重做、单列 ≥52px 选项与字母徽标、多选全取消/简答清空即时回退绿标、ImageLightbox 读图灯箱 1.0×/1.5×/2.0×、横屏 sticky 答题卡+“只看未答题”/竖屏底部操作条与答题卡弹窗、交卷二次确认含未答题号与防重、离开确认、无效 id/断网中文错误面板）；结果/批改/解析页（成绩概览、全部/错题/待批改筛选、客观题只读禁用与绿/红高亮、主观题 ≥44px 给分芯片与提交批改闭环、暖灰解析块）；考试记录（卡片列表、状态标签、≥44px 去批改/查看解析、中文空态/断网重试）；错题本（学科筛选、横屏 340px 列表+详情分栏、竖屏点击自动滚动至详情、原图灯箱、误选/正确答案/解析）。
+  - **管理端 4 页**：登录（「青卷 · 管理端」、暖纸卡片、密码显隐、黄色同密/公网隧道安全提示）；概览首页（暖纸 4 张 KPI 卡 + 自适应趋势图表）；学生账号列表与试卷列表（深石板青 `#1E2A32` 侧栏、平板竖屏横向滑动导航零页面溢出、关键词实时过滤不失焦、无匹配中文空态与「重置搜索」、表格横向滚动容器、操作按钮/分页 ≥44px）；保留原有查询/分页/编辑/删除/日志/启停用功能。
+- **Phase 1 纯行为修复保留**：答题页取消/顶部交卷/二次确认/刷新恢复作答与剩余时间/离开提醒、答题卡复位与填空响应式、批改页客观题只读、`request.js` 中文错误与核心页面重试/无效 id 兜底、移除百度统计外链、本地头像回退。Phase 2 未新增后端接口、未修改数据库表结构、未修改任何账号口令与 `Start-Tunnel.cmd`。
+- **构建与合规**：新增 `tools/build-xzs.ps1`（前端构建并同步静态资源 → `mvnw.cmd` 打包 → 输出 jar 与 SHA256；Node 26 下以 `sass@1.77.8` 最小替换 `node-sass` 并设置 `NODE_OPTIONS=--openssl-legacy-provider`）；重新生成 AGPLv3 二开补丁 `docs/release/xzs-3.9.0-home-quiz-v1.0.3.patch`（342,951 字节，随发布包 `licenses\` 分发，排除压缩静态产物与二进制 jar）；`docs/release/xzs-SOURCE-OFFER.txt` 升至 `1.0.3` 并披露二开事实、Phase 1 修复 + Phase 2 UI 重设计修改摘要、构建与源码获取方式；`docs/RELEASE-v1.0.3.md` 记录完整变更、实测结果与边界。
 - **弱口令与改强密码要求（重要）**：初始学生密码为 6 位纯数字**弱口令**，管理端与学生端若使用同一密码（同密码风险）则学生端泄露即等同管理端失守；为遵守红线本版本**未修改运行库与种子库任何账号口令**，请首次使用后立即分别改为不同的**强密码**（建议 ≥12 位，含大小写字母、数字与符号，不含姓名/生日/连续数字）。学生端登录页“忘记密码?”仅提示联系家长在管理端重置。
 - **公网隧道暴露面风险（重要）**：`Start-Tunnel.cmd` **未作任何修改**；开启 Cloudflare 临时公网隧道会把**包含管理端的整站**暴露到公网，任何拿到链接者可访问学生端、管理端登录页并可触达上游开放注册入口，叠加弱口令与开放注册存在被登录/滥用风险。强烈建议**不对公网开放管理端**；如确需使用，必须先把两端改成不同强密码并**短开即关**（用完立即 Ctrl+C 关闭），不要转发链接到公开场合。
 - **含图题 2x 源图清晰度限制**：含图题按 `max-width:100%; height:auto` 不拉伸超过原始尺寸；受原始题库配图分辨率上限限制，在 2x/3x 高分屏或放大查看时个别配图可能略糊，本版本未重制题库图片，必要时可放大页面或对照纸质原书。
 - **构建/冒烟命令（Windows PowerShell 5.1）**：
   `powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File tools\build-xzs.ps1 -JavaHome "D:\Android\Jdk17"`；
   `powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File tools\build-release.ps1 -Version 1.0.3`；
-  `powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File tools\smoke-test.ps1 -ZipPath "D:\05 Project\home-quiz\release\home-quiz-1.0.3-win-x64.zip" -CredentialsPath "D:\05 Project\home-quiz\build-artifacts\seed\seed-credentials.json" -ReportPath "D:\05 Project\home-quiz\release\smoke-report.md" -UseExpandArchive`（Windows PowerShell 5.1，**121 项断言全部 PASS / 0 FAIL**；报告见 `release\smoke-report.md`、`release\build-report.md`，不纳入 Git）。
+  `powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File tools\smoke-test.ps1 -ZipPath "D:\05 Project\home-quiz\release\home-quiz-1.0.3-win-x64.zip" -CredentialsPath "D:\05 Project\home-quiz\build-artifacts\seed\seed-credentials.json" -ReportPath "D:\05 Project\home-quiz\release\smoke-report.md" -UseExpandArchive`（Windows PowerShell 5.1，**124 项断言全部 PASS / 0 FAIL**；报告见 `release\smoke-report.md`、`release\build-report.md`，不纳入 Git）。
+- **开发自测 UI 实测（非真机验收）**：在隔离发布包（`release\staging\home-quiz-1.0.3`，端口 19100/19010，种子空库）上以 Microsoft Edge headless CDP 在 1280×800 与 800×1280 遍历学生端 7 页 + 管理端 4 页执行 80 项自动化检查全部 PASS：含品牌/无注册/忘记密码/密码显隐、主题与字号切换、sticky 顶栏/答题卡/移动底栏/管理端侧栏、零横向溢出、单列选项热区与字号、灯箱 1.0×→2.0×、多选全取消绿标复位、草稿刷新恢复与继续练习横幅、交卷确认与批改闭环（提交后记录变“已完成”）、错题本分栏与详情切换、管理端 KPI/图表/搜索不失焦/中文空态重置/表格内滚动；无未捕获运行时错误。真机与正式黑盒验收仍由测试工程师执行。
 
 ## v1.0.2 离线一键发布包（历史版本）
 

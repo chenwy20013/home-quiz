@@ -769,15 +769,21 @@ try {
             try { $adminHtml = $sr.ReadToEnd() } finally { $sr.Close() }
         }
         $baiduHits = 0
+        $legacyBrandHits = 0
+        $brandQingjuanHits = 0
         foreach ($e in $jarZip.Entries) {
             if ($e.FullName -notlike 'BOOT-INF/classes/static/*') { continue }
             if ($e.FullName -notmatch '\.(html|js)$') { continue }
             $sr = New-Object System.IO.StreamReader($e.Open(), [Text.Encoding]::UTF8)
             try { $t = $sr.ReadToEnd() } finally { $sr.Close() }
             if ($t.Contains('hm.baidu.com') -or $t.Contains('_hmt.push')) { $baiduHits++ }
+            if ($t.Contains('家庭刷题系统') -or $t.Contains('青卷答题系统')) { $legacyBrandHits++ }
+            if ($t.Contains('青卷')) { $brandQingjuanHits++ }
         }
-        $studentTitleOk = $studentHtml.Contains('家庭刷题系统')
-        $adminTitleOk = $adminHtml.Contains('家庭刷题系统管理端')
+        $studentTitleOk = $studentHtml.Contains('<title>青卷</title>')
+        $adminTitleOk = $adminHtml.Contains('<title>青卷 · 管理端</title>')
+        $studentNoLegacy = (-not $studentHtml.Contains('家庭刷题系统')) -and (-not $studentHtml.Contains('青卷答题系统'))
+        $adminNoLegacy = (-not $adminHtml.Contains('家庭刷题系统')) -and (-not $adminHtml.Contains('青卷答题系统'))
         $jarStaticOk = ($studentIndex -ne $null -and $adminIndex -ne $null -and $studentTitleOk -and $adminTitleOk -and $baiduHits -eq 0)
         $jarStaticDetail = 'studentIndex=' + ($studentIndex -ne $null) + ', adminIndex=' + ($adminIndex -ne $null) + ', studentTitle=' + $studentTitleOk + ', adminTitle=' + $adminTitleOk + ', baiduHits=' + $baiduHits
     } catch {
@@ -787,6 +793,9 @@ try {
         if ($jarZip) { $jarZip.Dispose() }
     }
     Check 'package_jar_static_no_baidu' $jarStaticOk $jarStaticDetail
+    Check 'package_jar_static_qingjuan_student_title' ($studentTitleOk -and $studentNoLegacy) ('title=青卷, noLegacy=' + ($studentNoLegacy -eq $true) + ', htmlContainsTitle=' + ($studentHtml -ne $null))
+    Check 'package_jar_static_qingjuan_admin_title' ($adminTitleOk -and $adminNoLegacy) ('title=青卷 · 管理端, noLegacy=' + ($adminNoLegacy -eq $true) + ', htmlContainsTitle=' + ($adminHtml -ne $null))
+    Check 'package_jar_static_brand_no_baidu_or_legacy' ($legacyBrandHits -eq 0 -and $baiduHits -eq 0 -and $brandQingjuanHits -gt 0) ('legacyBrandHits=' + $legacyBrandHits + ', baiduHits=' + $baiduHits + ', qingjuanHits=' + $brandQingjuanHits)
 
     $pkgJarSha = Get-Sha256 $jarPath
     Check 'package_jar_is_v103_build' ($pkgJarSha -ne '744a519d43f955d4e4d0c6e67248ffb19551d8675e1331de902c71ab4ca71c01') ('jar sha256=' + $pkgJarSha + ' differs from v1.0.2 baseline')

@@ -1,103 +1,76 @@
-# home-quiz v1.0.3 发布说明（审计问题修复与学生端体验升级）
+# 青卷（home-quiz）v1.0.3 发布说明（Phase 2 UI 重设计 + Phase 1 后端安全修复）
 
-- 发布分支：`chenwy2013/release-v1.0.3`（基于 `main @ 722ed47`，tag `v1.0.2`，未合入 `main`、未 push）
-- 上游二开分支：`home-quiz/v1.0.3`（位于 `xzs-mysql`，基于上游 `3b95aa8`）
+- 发布分支：`chenwy2013/release-v1.0.3`（基于 `main @ 722ed47` / tag `v1.0.2`，未合入 `main`、未 push）
+- 上游二开分支：`home-quiz/v1.0.3`（位于 `xzs-mysql`，最新提交 `9ceaae3`，基于上游 `3b95aa8`）
+- 应用正式名称：**青卷**（学生端无副标，页面 `<title>` 为 `青卷`）；管理端：**青卷 · 管理端**（页面 `<title>` 为 `青卷 · 管理端`）；仓库/目录名保持 `home-quiz`
 - 发布日期：2026-12-31
-- 发布包：`D:\05 Project\home-quiz\release\home-quiz-1.0.3-win-x64.zip`（本机构建产物，不纳入 Git）
-- 验收状态：开发自测（可复现构建 + Windows PowerShell 5.1 全量冒烟）完成；正式黑盒验收待测试工程师与架构设计师执行。
+- 发布包：`release\home-quiz-1.0.3-win-x64.zip`（本机构建产物，不纳入 Git）
+- 验收状态：开发自测（可复现构建 + Windows PowerShell 5.1 全量冒烟 124/124 PASS + Edge headless 1280×800/800×1280 80 项 UI 检查 PASS）完成；正式黑盒/真机验收待测试工程师与架构设计师执行。
 
-## 1. 变更范围
+## 1. 需求与范围
 
-### 1.1 后端二开（`xzs-mysql`，AGPLv3 二开补丁 `docs/release/xzs-3.9.0-home-quiz-v1.0.3.patch`）
+- 需求依据：已锁定 `docs/handoff/PRD.md`（v2.1 `LOCKED`）与高保真原型 `docs/handoff/prototype.html`；技术契约 `docs/handoff/SPEC.md`。
+- 技术栈：保持 Vue 2.7 + ElementUI 2.15.14 既有前端栈；**零新增后端接口、不改数据库表结构**；保留 Phase 1 全部后端修复与纯行为修复。
+- 明确未做：不迁移 Vue 3/React/Tailwind；不重制源题库扫描图；不改 `Start-Tunnel.cmd`；不改运行库（`xzs-local/mysql-data`）与种子库（`build-artifacts/seed/*`）任何账号口令；不引入错题间隔重复算法/知识点视频等新业务。
 
-- **B-01 学生拿卷去答案**：`POST /api/student/exam/paper/select/{id}` 走新增 `ExamPaperService.studentExamPaperToVM(id)`，返回前将全部 `titleItems[*].questionItems[*]` 的 `correct`、`correctArray`、`analyze` 置为 `null`；`selectByPrimaryKey(id) == null` 时返回 `RestResponse.fail(2, "试卷不存在")`，不再 NPE 500。管理端 `examPaperToVM(id)` 与交卷后 `/read/{id}` 保持完整答案与解析返回。
-- **B-02 答卷 read/edit 横向越权与不存在友好错误**：
-  - `read/{id}`：答卷不存在或 `createUser != 当前用户` 统一返回 `RestResponse.fail(403, "无权访问该答卷")`，不泄露答卷是否存在；
-  - `edit`：方法入口即校验答卷存在性与 `createUser`，否则统一返回 `RestResponse.fail(403, "无权操作该答卷")`。
-- **B-03 综合简答题批改 SQL 修复（D-01）**：`ExamPaperQuestionCustomerAnswerMapper.xml` 移除多语句 `updateScore`（`<foreach>` 拼接多条 `update ... ;`），新增单条 `updateScoreById`（按 `id` 且限定 `exam_paper_answer_id` 更新 `customer_score`、`do_right`）；`ExamPaperQuestionCustomerAnswerServiceImpl.updateScore(examPaperAnswerId, updates)` 在 `judge` 的 `@Transactional` 事务内逐条更新，列表为空安全跳过；`judge` 校验提交条目必须属于当前答卷且仅允许修改待批改题目，更新行数不一致抛异常回滚。未开启 `allowMultiQueries=true`。
-- **F-04 配套字段**：`ExamPaperAnswerPageResponseVM` 新增 `examPaperId` 字段（不改库结构），供学生端试卷中心标记已做/未做。
+## 2. 后端二开（`xzs-mysql`，保留 Phase 1）
 
-### 1.2 学生端前端体验修复（`source/vue/xzs-student`）
+对应补丁 `docs/release/xzs-3.9.0-home-quiz-v1.0.3.patch`（342,951 字节，仅源码可读改动，排除 `static/` 构建产物与二进制 jar）：
 
-- **F-01 触控热区与单列选项**：`.q-content` 单选/多选选项固定单列竖排，`min-height: 48px`；顶部答题卡题号 44×44px 且自动换行；全局按钮、输入框、表格行内按钮、弹窗按钮高度/宽度 ≥44px。
-- **F-02 字号升级**：题干 17px、选项与解析正文 16px、行高 1.7–1.75；题号/按钮/列表/表格 ≥14–15px；登录卡片宽 420px（小屏 100% 自适应），输入字号 16px。
-- **F-03 首页瘦身与家庭场景化**：移除 330px 轮播图；无数据时隐藏“任务中心”“时段试卷”整个区块；新增“试卷中心 / 错题本”快捷引导；固定试卷去掉 5 张同图 `show1.png` 占位图，改为按卷名识别生物/化学的学科色带与徽标卡片 + 响应式网格（桌面/平板横屏 4 列、中等 3 列、平板竖屏 2 列、窄屏 1 列）；节标题左色条统一为品牌主色 `#0081C6`。
-- **F-04 试卷中心搜索与筛选**：学科标签页内新增名称关键词搜索（即时过滤、可清空）与“全部 / 未做 / 已做”筛选及表格状态列；拉取当前用户 `pageList({pageIndex:1,pageSize:500})` 提取 `examPaperId` 作为已做集合，拉取单科单类型试卷 `pageSize:200` 在前端做名称模糊筛选、状态筛选与客户端分页；工具栏自动换行无横向溢出。
-- **F-05 死链、反馈与异常兜底**：
-  - 登录页标题改为“家庭刷题系统”，移除注册入口；忘记密码改为中文弹窗引导联系家长在管理端重置；密码框增加眼睛图标显隐切换；
-  - 答题页/批改页“取消”按 `history.length > 1` 返回否则跳回 `/paper/index` / `/record/index`；顶部固定栏右侧新增“交卷”/“提交批改”按钮；答题页提交前弹中文二次确认（显示已答/未答题数）并加防重复提交锁；批改页 `QuestionAnswerShow` 对客观题只读展示，仅主观题（判断为待批改）可打分；
-  - `utils/request.js` 将网络错误/超时/HTTP 异常统一转为中文提示；首页、试卷中心、答题页、批改页、查看页、考试记录、错题本均补 `.catch()` 中文错误态与“重试”按钮，缺少有效 `id` 或无效 `id` 时显示中文提示与返回入口，不白屏。
-- **F-06 草稿、复位与离开提醒**：`do.vue` 使用 `sessionStorage` 键 `hq_exam_draft_<userName>_<paperId>` 保存 `answerItems/doTime/remainTime/updatedAt`，作答变更与每秒计时均更新；刷新时校验题目列表一致后恢复作答、已答标记与剩余时间；交卷成功立即清除；`QuestionEdit.vue` 单选/判断/简答按 `content` 非空、多选按 `contentArray.length > 0`、填空按任一空非空重算 `completed`（清空即回退答题卡绿标，填空改 `$set` 保证响应式）；`beforeunload` 与 `beforeRouteLeave` 在存在未交卷进度时提醒，交卷成功解除监听。
-- **F-07 品牌文案、页脚、外链清理与图片**：学生端与管理端 `public/index.html` 及 `main.js` 移除 `hm.baidu.com` 与 `_hmt.push` 调用；学生端 `layout` 页脚移除思多多/维多多/小程序码/推广外链，精简为简洁版权页脚（`Copyright ©2019-2026 武汉思维跳跃科技有限公司 版权所有 · 家庭刷题系统`）；头像加载失败回退本地头像；含图题图片保持 `max-width:100%; height:auto`。
+- **B-01 学生拿卷去答案**：`POST /api/student/exam/paper/select/{id}` 走 `ExamPaperService.studentExamPaperToVM(id)`，返回前将全部题目 `correct`、`correctArray`、`analyze` 置为 `null`；试卷不存在返回 `RestResponse.fail(2, "试卷不存在")`，不再 NPE 500；管理端 `examPaperToVM` 与交卷后 `/read/{id}` 保持完整答案与解析返回。
+- **B-02 答卷 read/edit 越权与不存在友好错误**：`read/{id}` 与 `edit` 校验答卷存在且 `createUser == 当前用户`，越权或不存在统一返回 `code=403`（“无权访问该答卷”/“无权操作该答卷”），不返回 500、不泄露存在性。
+- **B-03 综合简答题批改 SQL 修复（D-01）**：`ExamPaperQuestionCustomerAnswerMapper.xml` 由多条 `update` 语句（`updateScore`）改为单条 `updateScoreById`（按 `id` 且限定 `exam_paper_answer_id` 更新 `customer_score`、`do_right`）；`judge` 事务内逐条更新并校验条目归属当前答卷与仅待批改题目，更新行数不一致回滚；未开启 `allowMultiQueries=true`。
+- **F-04 配套字段**：`ExamPaperAnswerPageResponseVM` 增加 `examPaperId`（不改库结构），供学生端试卷中心与首页标记已做/未做。
 
-### 1.3 构建、合规与文档
+## 3. Phase 2 前端 UI 重设计
 
-- 新增 `tools/build-xzs.ps1`（PS 5.1 兼容、ASCII 输出、UTF-8 BOM/CRLF）：构建 Vue 静态资源并同步到 `source/xzs/src/main/resources/static/{student,admin}`；自动解压 `node_modules.zip`、移除 Node 26 不兼容的 `node-sass` 并按需安装 `sass@1.77.8`（设置 `NODE_OPTIONS=--openssl-legacy-provider`）；自动补全 `.mvn/wrapper` 后以 `JAVA_HOME=D:\Android\Jdk17`（或 `-JavaHome`）调用 `mvnw.cmd` 打包并复制到 `xzs-mysql\docker\release\xzs-3.9.0.jar`，打印 jar 大小与 SHA256。
-- 学生端/管理端 `package.json` 将 `node-sass` 最小替换为 `sass@^1.77.8`（`package-lock.json` 未改，构建脚本负责安装 sass）。
-- 新增二开补丁 `docs/release/xzs-3.9.0-home-quiz-v1.0.3.patch`（相对上游 `3b95aa8` 的源码 diff，不含 `static/` 构建产物与二进制 jar，113,954 字节）。
-- `docs/release/xzs-SOURCE-OFFER.txt` 升至 `1.0.3`，明确披露 `xzs-3.9.0.jar` 为基于上游 3.9.0 的二开版本、修改摘要、构建说明、补丁与完整源码获取方式；`docs/release/使用说明.txt`、`docs/release/初始账号密码.template.txt` 同步弱口令/同密码风险、公网隧道暴露面风险与 2x 含图题清晰度限制。
-- `tools/build-release.ps1` 默认 `-Version` 升至 `1.0.3`，`$Expected.Jar` 更新为新 jar SHA256，并将补丁打入发布包 `licenses\` 目录及必需文件校验。
-- `tools/smoke-test.ps1` 新增 v1.0.3 回归断言：拿卷无答案与不存在友好错误、越权/不存在返回 403、综合简答题交卷→批改→完成闭环与数据库更新、篡改条目 id 拒绝、无 SQL 语法报错日志、答卷分页 `examPaperId`、jar 静态资源无百度统计与学生端/管理端标题、发布包文档与风险披露、补丁存在、`tools/build-xzs.ps1` BOM/CRLF/PS5.1 解析。
+### 3.1 设计系统与公共组件
 
-## 2. 风险说明
+- 学生端 `xzs-student/src/styles/tokens.scss` + `element-override.scss`、管理端 `xzs-admin/src/styles/tokens.scss` + `element-override.scss`：集中定义暖纸白 `--bg-canvas: #F7F5F0`、卡片白 `#FFFFFF`、次级底 `#EFECE5`、细边框 `#E4DFD5`、墨色文字 `#1C242B / #52606D / #7B8794`、静谧墨青主色 `#1E5F5C`、生物 `#1F7A5A` / 化学 `#2B5B9E` 双色、语义色 `#1F7A5A / #C23B2B / #B86B11`、管理端深石板青 `--admin-shell: #1E2A32`。
+- 护眼与字号切换：默认暖纸白 / `[data-theme="sage"]` 柔绿纸；标准 17px / `[data-fontsize="large"]` 大字 19px；纯 CSS 属性 + `localStorage`（`hq_theme` / `hq_fontsize`），学生端顶栏提供 ≥44px 切换按钮。
+- 字体与数字：本地离线字体栈（PingFang SC / MiSans / HarmonyOS Sans SC / Microsoft YaHei），倒计时、分数、题号、KPI 启用 `font-variant-numeric: tabular-nums`；无 Google Fonts 等外链字体。
+- 触控与图标：全局按钮/输入/题号/筛选芯片/管理端操作按钮 ≥44px，选项最小高度 52px；纯图标按钮带 `aria-label`；全站不使用 Emoji 图标。
+- 公共组件：`components/ImageLightbox.vue`（配图放大灯箱，支持 1.0×/1.5×/2.0× 缩放、滚动/拖动与 ≥44px 关闭按钮，答题/批改/解析/错题本复用）；`components/StatePanel.vue`（统一中文错误/空态块，提示文案 + 重试/返回按钮）。
+- Sticky 与溢出约束：所有 sticky 元素到滚动根之间无 `overflow: hidden/auto/scroll` 祖先；`html/body/#app/.admin-shell` 等统一使用 `overflow-x: clip` 防横向溢出。实测学生顶栏、答题顶栏、横屏答题卡侧栏（top=84）、竖屏底部操作条（bottom=1280）、管理端侧栏（top=0）吸顶/吸底正常。
 
-- **弱口令与同密码风险**：初始学生密码为 6 位纯数字弱口令，极易被猜测；若管理端与学生端复用同一密码，学生端密码泄露将导致管理端同时失守。为遵守“不修改运行库与种子库任何账号口令”的红线，本版本未改动任何初始账号密码，请首次使用后立即将管理端与学生端分别改为不同的强密码（建议 ≥12 位，含大小写字母、数字与符号，不含姓名/生日/连续数字）。学生端登录页“忘记密码?”仅提示联系家长在管理端重置。
-- **公网隧道暴露面风险**：`Start-Tunnel.cmd` 未作任何修改。开启 Cloudflare 临时公网隧道会把包含管理端的整站暴露到公网，任何拿到链接者可访问学生端、管理端登录页并可触达上游开放注册入口，叠加初始弱口令与开放注册存在现实滥用风险。强烈建议不对公网开放管理端；如确需使用，须先改强密码并短开即关（用完立即 Ctrl+C 关闭），不要转发链接到公开场合，日常仅使用家庭局域网/本机访问。
-- **含图题 2x 源图清晰度限制**：含图题图片按 `max-width:100%; height:auto` 展示、不拉伸超过原始尺寸；受原始题库配图分辨率上限限制，2x/3x 高分屏或放大查看时个别配图可能略糊，本版本未重制题库图片，必要时请放大页面或对照纸质原书。
-- **其他边界**：HTTP 明文、同 Wi-Fi 可访问管理端、上游开放注册接口未移除（仅隐藏学生端注册入口）、`xzs-3.9.0.jar` 文件名保持不变但内容为二开版本（已披露与提供补丁）、`mysql-root.ini`/`application-local.properties`/`初始账号密码.txt` 含明文凭据、`mysql-data` 与 `seed` 未改动。
+### 3.2 学生端 7 页（`xzs-student`）
 
-## 3. 构建与发布包（实际执行）
+1. **全局壳体与登录**：`public/index.html` `<title>青卷</title>`，无百度统计；64px sticky 顶栏（品牌“青卷”无副标、首页/试卷中心/考试记录/错题本 4 主入口、护眼/字号切换、本地头像失败回退、退出）；单行合规页脚 `青卷 · 基于 xzs 开源考试系统本地定制 © 2019-2026`。登录页暖纸居中 440px 卡片，副说明“高三生物 · 化学真题练习（局域网离线版）”，账号/密码 48px、16px，密码显隐 ≥44px，登录按钮 48px，隐藏注册入口，忘记密码弹中文弹窗，失败保留账号并展示 `role="alert"` 错误。
+2. **首页**：移除 330px 轮播；无数据隐藏“任务中心”“时段试卷”；问候与快捷入口；扫描 `sessionStorage` 中 `hq_exam_draft_*` 条件渲染“继续上次未交卷练习”条（卷名/学科/已答进度/剩余时间/继续答题）；生物/化学双学科进度卡（复用 `dashboardApi.index`、`examPaperApi.pageList`、`examPaperAnswerApi.pageList`、`questionAnswerApi.pageList` 聚合，零新增接口）；推荐试卷响应式 3/2/1 列（无 `show1.png` 同图占位）；最近练习记录直达去批改/看解析。
+3. **试卷中心**：生物/化学分段切换 + 全部/未做/已做筛选 + 卷名关键词实时搜索（不失焦、一键清空 ≥44px）；单科 `pageSize:200` + 答卷 `pageSize:500` 前端聚合已做/待批改状态；卡片行列表（题数/总分/状态标签）与客户端 20 条/页分页；无匹配中文空态 +「重置筛选」；错误重试。
+4. **答题页**：64px sticky 顶栏（返回触发离开确认并兼容 `history.length <= 1` 回退 `/paper/index`、学科徽标、试卷标题、等宽倒计时 ≤5 分钟琥珀预警、横屏进度胶囊、≥44px 交卷）；草稿恢复提示条（清空重做/知道了）；题干 17px（竖屏 ≥16px，行高 1.75）；单选/多选/判断固定单列竖排 ≥52px 整行可点带字母徽标；多选全取消/填空与简答清空时 `completed` 即时回退绿标；读图题白底画框与“放大读图”灯箱；简答 textarea min-height 120px/16px + 自动保存提示；横屏 296px sticky 答题卡（≥44×44 题号、锚点平滑跳转扣减顶栏、只看未答题）；竖屏 sticky 底部操作条（答题卡弹窗 + 交卷）；交卷二次确认含已答/未答数与未答题号、防重提交、成功后清草稿并解除离开拦截；无效/缺 id 与断网中文错误面板+重试/返回。
+5. **结果/批改/解析页**：顶部成绩概览卡（大号等宽得分/总分、客观题答对、耗时、批改状态）；筛选全部/只看错题/待批改主观题；`QuestionAnswerShow` 客观题强制只读禁用并按绿对/红误选高亮；主观题 ≥44px 给分芯片 +「提交批改」调用 `/edit`，成功后总分更新且状态变“已完成”；每题暖灰解析块（正确答案/题目解析/批改说明）与配图灯箱；缺少/无效 id 与断网中文兜底。
+6. **考试记录**：卡片列表（卷名、学科徽标、提交时间、耗时、得分/总分、待批改/已完成标签、≥44px 去批改/查看解析按钮）；中文空态、断网重试、分页保留。
+7. **错题本**：全部/生物/化学筛选（计数）；横屏左 340px 列表右详情双栏，竖屏上下流且点击错题后平滑滚动到详情卡；详情保留原图放大灯箱、我的作答/误选高亮、正确答案与解析；错误重试与空态。
 
-- 构建命令（Windows PowerShell 5.1）：
-  `powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File tools\build-xzs.ps1 -JavaHome "D:\Android\Jdk17"`（实际默认参数等价可省略 `-JavaHome`）
-- 二开 jar：`D:\05 Project\home-quiz\xzs-mysql\docker\release\xzs-3.9.0.jar`
-  - 大小：**40,018,400 字节**
-  - SHA256：**`14eb9450f5e5f0c99ea09bc30527214246ceef0dfe2e44fc786b14f0d89148cc`**
-  - 说明：构建脚本对 Maven 打包使用 `clean package`，避免旧版 static 静态资源残留在 jar 中。
-- 发布脚本命令（Windows PowerShell 5.1）：
-  `powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File tools\build-release.ps1 -Version 1.0.3`
-- 构建结果：`BUILD OK`，退出码 0。
-- 发布包：`D:\05 Project\home-quiz\release\home-quiz-1.0.3-win-x64.zip`
-  - 大小：**258,660,140 字节（246.68 MB）**
-  - SHA256：**`a3fb8b77161e27be1324223f7cd55816cf1a6a286e49e83435a5ea0d6e31840c`**
-  - 文件数：**639**（含新增 `licenses\xzs-3.9.0-home-quiz-v1.0.3.patch`），条目均以 `/` 分隔位于 `home-quiz-1.0.3/` 下
-- Staging：`release\staging\home-quiz-1.0.3\`，**751,340,175 字节（716.53 MB）**，639 个文件，`CHECKSUMS.sha256` 638 条
-- 构建断言全部 PASS：输入资产 SHA256 匹配（含新 jar）、MySQL PE 导入 0 未解析并复制 17 个运行库 DLL、禁止项 0 命中、个人路径泄漏扫描 0 命中、编码契约 0 问题、必需文件 30 项齐全、zip 全量解压往返 639 文件 0 不一致。
-- 既有发布包未覆盖：`home-quiz-1.0.0-win-x64.zip`、`home-quiz-1.0.1-win-x64.zip`、`home-quiz-1.0.2-win-x64.zip` 保持不变。
+### 3.3 管理端 4 页（`xzs-admin`）
 
-## 4. 冒烟测试（`release\smoke-report.md`）
+- `public/index.html` `<title>青卷 · 管理端</title>`，无百度统计；`main.js` 统一标题；`request.js` 网络/超时/HTTP 异常中文化。
+- **壳体**：暖纸画布 + 深石板青 `#1E2A32` sticky 侧栏，顶部/侧栏品牌“青卷 · 管理端”；平板竖屏（≤1023px，含 800×1280）侧栏转顶部横向滑动导航，页面零横向溢出；完整保留概览/学生/试卷/题目/任务/学科/成绩/消息/日志入口与原有权限路由。
+- **登录页**：暖纸居中卡片、标题“青卷 · 管理端”、密码显隐 ≥44px、错误 `role="alert"`、黄色安全提示条（管理员密码切勿与学生账号相同、开启公网隧道前先改强密码）。
+- **概览首页**：4 张暖纸 KPI 卡（试卷总数、题目总数、答卷总数、答题总数，等宽数字）+ 两张趋势图表（自适应容器宽度、零溢出）；加载失败中文错误与重试。
+- **学生账号列表**：一次加载全部学生后前端按用户名/真实姓名实时过滤（输入不失焦）+ 清空按钮，无匹配中文空态与「重置搜索」；保留新增/编辑/日志/启停用/删除与分页；操作按钮与分页 ≥44px；表格横向滚动容器，页面零溢出。
+- **试卷列表**：保留试卷 ID/年级/学科查询与重置、添加/编辑/删除与分页；新增按名称/学科关键词实时筛选（不失焦）+ 清空与无匹配中文空态「重置搜索」；表格横向滚动容器，页面零溢出。
 
-- 运行命令（Windows PowerShell 5.1）：
-  `powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File tools\smoke-test.ps1 -ZipPath "D:\05 Project\home-quiz\release\home-quiz-1.0.3-win-x64.zip" -CredentialsPath "D:\05 Project\home-quiz\build-artifacts\seed\seed-credentials.json" -ReportPath "D:\05 Project\home-quiz\release\smoke-report.md" -UseExpandArchive`
-- 结果：**PASS（121 通过 / 0 失败 / 121 项断言）**，退出号 0；Windows PowerShell 5.1.26100.10248；`Expand-Archive` 解压至独立 ASCII 临时目录，使用高位端口 `19000/19080`，结束后进程残留 0、临时目录已清理；未触碰主工作区 `xzs-local\mysql-data`、端口 `3308/8000` 或宿主机真实防火墙。
-- 全流程实测：首次启动使用 `seed\xzs-seed.sql` 退出码 0；题库 2396（生物 1000 / 化学 1396）、试卷 121（生物 50 / 化学 71）、账号 2；admin/student 登录 API HTTP 200 且 `code=1`；幂等重启配置哈希/mtime/PID 不变；备份文件有效且含 `CREATE TABLE` / `INSERT INTO` / `USE xzs`；停止后端口释放、残留进程 0；停止后重启数据保持；最终停止与重复停止退出码 0。
-- 新增 18 项 v1.0.3 回归断言全部 PASS（总断言数由 103 增至 121）：
+## 4. 构建、合规与实测结果
 
-| 断言 | 覆盖 | 实测摘要 |
-|---|---|---|
-| `package_jar_static_no_baidu` | AC-05/F-07 | 发布包内 jar 的 `BOOT-INF/classes/static/{student,admin}/index.html` 均含“家庭刷题系统/家庭刷题系统管理端”标题，扫描 jar 内全部 111 个静态 html/js 文件 `hm.baidu.com`/`_hmt.push` 命中 0（旧版 static 残留为 0） |
-| `package_jar_is_v103_build` | AC-08 | 包内 jar SHA256 与 v1.0.2 基线不同，为 `14eb9450…48cc` |
-| `package_docs_version_and_dll_disclosure_103` | AC-08/EDGE-07 | 包内 `VERSION=home-quiz 1.0.3`，使用说明为 v1.0.3，SOURCE-OFFER 为 1.0.3 且含二开、补丁、`build-xzs.ps1` 与 17 个 DLL 披露 |
-| `package_docs_risk_disclosure_103` | EDGE-07 | 包内使用说明包含弱口令、强密码、公网隧道、`Start-Tunnel.cmd`、管理端、清晰度等风险说明 |
-| `package_source_patch_present` | AGPLv3 | 包内 `licenses\xzs-3.9.0-home-quiz-v1.0.3.patch` 存在，含 `studentExamPaperToVM`、`updateScoreById`、`ExamPaperAnswerController.java` 与学生端 Vue 改动 |
-| `student_paper_select_strips_answers` | AC-01/B-01 | 学生 `POST /api/student/exam/paper/select/3` 返回 HTTP 200、`code=1`、20 题；`correct`/`correctArray`/`analyze` 字段齐全且非空值 0 个 |
-| `student_paper_select_missing_friendly` | AC-01/B-01 | `select/999999` 返回 HTTP 200、`code=2`、“试卷不存在”，非 500 |
-| `student_answer_read_forbidden_other` / `student_answer_read_forbidden_missing` | AC-02/B-02 | 学生读取 admin 名下答卷 id 与不存在 id 均 HTTP 200、`code=403`、“无权访问该答卷”，消息完全一致不泄露存在性 |
-| `student_answer_edit_forbidden_other` / `student_answer_edit_forbidden_missing` | AC-02/B-02 | 学生编辑他人答卷或不存在答卷均 HTTP 200、`code=403`、“无权操作该答卷”，消息完全一致 |
-| `subjective_submit_wait_judge` | AC-03/B-03 | 含 19 单选 + 1 简答题（题 60，10 分）的试卷 3 交卷 `code=1`，DB 新答卷 `status=1`（待批改）且 `user_score=system_score` |
-| `student_answer_read_owner_has_solution` | AC-01/B-01 | 本人交卷后 `read/{id}` 返回 `code=1`、20 条 answerItems、20 道题均带非空答案/解析（管理端/交卷后返回答案不受影响） |
-| `subjective_edit_success_score` | AC-03/B-03 | 按 read 回显提交批改（主观题给满分 10 分），`code=1`，返回总分由 9 分更新为 19 分 |
-| `subjective_edit_db_completed` | AC-03/B-03 | DB `t_exam_paper_answer.status=2`、`user_score=190`、`question_correct=4`；`t_exam_paper_question_customer_answer` 题 60 行 `customer_score=100`、`do_right=1` |
-| `student_answer_read_after_judge_consistent` | AC-03 | 批改后再次 `read/{id}`：总分 19、主观题 `doRight=true`、`score=questionScore=10` |
-| `student_answer_pageList_completed_with_examPaperId` | AC-03/F-04 | 答卷分页返回该记录 `status=2` 且 `examPaperId=3`（支撑试卷中心已做/未做筛选） |
-| `judge_submit_no_sql_error_in_logs` | AC-03/D-01 | 批改提交后扫描包内 `xzs-local\logs` 全部 `xzs.*.log` 与 `web-*`，`SQLSyntaxErrorException`/`BadSqlGrammarException` 命中 0 |
-| `student_answer_edit_tampered_item_forbidden` | B-03 | 再次提交产生待批改答卷，把其一条题目记录 id 替换为其他答卷的题目记录 id 提交批改：`code=403`，该答卷 `status` 仍为 1（拒绝越权修改其他答卷题目记录） |
-| `repo_modified_ps1_bom_crlf_ps51_contract` 扩展 | AC-04 | 新增 `tools\build-xzs.ps1` 纳入 BOM/CRLF/PS5.1 解析契约校验 |
+- 二开 jar：`xzs-mysql\docker\release\xzs-3.9.0.jar`，大小 **40,020,039 字节**，SHA256 **`bdf68d9443320a6ff8ef7c4c5a123f9f83b4ea129d96a8b1c65a800134be6985`**。
+- 发布包：`release\home-quiz-1.0.3-win-x64.zip`，大小 **258,715,548 字节（246.73 MB）**，SHA256 **`62b6b440e2682a00ec34781872174ba6aee7d513ce0433ca3256a2f9cbeb577a`**，**639 个文件**；staging 639 文件（751,572,523 字节）；既有 `1.0.0`/`1.0.1`/`1.0.2` zip 未覆盖。
+- 构建脚本：`tools/build-xzs.ps1`（Vue 生产构建并同步静态资源 → `mvnw.cmd clean package` → 复制 jar 并打印 SHA256）；`tools/build-release.ps1` 更新 `$Expected.Jar` 为最新 jar SHA256，版本 `1.0.3`，强制项全部 PASS（禁止路径 0 命中、个人路径泄漏 0 命中、launcher 编码契约 0 问题、必需文件 30 项齐全、zip 全量解压往返 639 文件 0 不一致）。
+- 发布包文档：`docs/release/使用说明.txt`（“青卷 v1.0.3”说明与 Phase 1/2 变更、弱口令/强密码/公网隧道/清晰度风险说明）、`docs/release/xzs-SOURCE-OFFER.txt`（1.0.3 二开事实、Phase 1 后端修复 + Phase 2 UI 重设计摘要、补丁/源码获取）、`docs/release/初始账号密码.template.txt`（标题改“青卷”，保留弱口令/同密/隧道风险提示）；`docs/handoff/PRD.md`（LOCKED）纳入主仓库本分支提交；`TEST_REPORT.md` 与临时证据不提交。
+- 冒烟（Windows PowerShell 5.1，`tools/smoke-test.ps1 -ZipPath ... -UseExpandArchive`）：**124 通过 / 0 失败 / 124 项断言**，退出号 0，报告 `release\smoke-report.md`。在原有 121 项断言上：更新 `package_jar_static_no_baidu` 标题期望为青卷/青卷 · 管理端；新增 `package_jar_static_qingjuan_student_title`、`package_jar_static_qingjuan_admin_title`、`package_jar_static_brand_no_baidu_or_legacy` 三项；T-AC-01 后端拿卷去答案/越权 403/主观题批改闭环与 DB 更新/无 SQL 报错全部回归 PASS。
+- 开发自测 UI（Edge headless CDP，隔离 `release\staging\home-quiz-1.0.3` 种子空库，线程/端口 19100/19010，日志与脚本存 `D:\05 Project\90 临时文件\qingjuan-ui-*`，不纳入仓库）：**80 项检查全部 PASS**。覆盖：登录品牌/触控/显隐/忘记密码/错误保留账号；首页无轮播、双学科卡、推荐卷、主题与字号切换、advisory sticky；试卷中心搜索不失焦/清空/空态重置/学科计数/分页；答题页 sticky 顶栏与横屏侧栏/竖屏底栏、单列 ≥52px 选项与 16px 文字、灯箱 1.0×→2.0×、多选取消复位、草稿恢复提示与首页继续练习、清空重做、交卷确认未答数、记录→批改→完成→解析闭环；错题本分栏/筛选/详情切换/竖屏单列滚动；管理端登录安全提示、4 KPI+双图表、侧栏 sticky/竖屏横向、学生/试卷列表筛选不失焦/空态重置/表格内滚动/按钮 ≥44px；所有遍历页面 1280×800 与 800×1280 均 `scrollWidth <= clientWidth` 且无未捕获运行时错误。
+- 红线核对：`git diff main -- Start-Tunnel.cmd` 为空；`xzs-local/mysql-data` 与 `build-artifacts/seed/*` 未修改；无新增后端接口/库表迁移；未合入 `main`、未 push。
 
-- 冒烟脚本加固：`-UseExpandArchive` 分支显式从 `$PSHOME\Modules\Microsoft.PowerShell.Archive` 导入当前 PowerShell 对应的 Archive 模块，避免在 PowerShell 7 父进程中启动 Windows PowerShell 5.1 时因继承的 `PSModulePath` 误加载 PS7 模块导致 `ExtractToDirectory` 重载不存在；`fatal_error` 详情补充行号与语句便于定位；日志扫描以 `FileShare.ReadWrite` 读取避免占用中的 `web-err.log` 抛异常；v1.0.3 构建脚本使用 `clean package` 避免旧版静态资源残留在 jar。
+## 5. 风险说明
 
-## 5. 验收边界与待人工项
+- **弱口令与同密码风险**：初始学生密码为 6 位纯数字弱口令，极易被猜测；若管理端与学生端复用同一密码，学生端密码泄露将导致管理端同时失守。本版本未改动任何初始账号口令，请首次使用后立即分别改为不同的强密码（建议 ≥12 位，含大小写字母、数字与符号，不含姓名/生日/连续数字）。学生端登录页“忘记密码?”仅提示联系家长在管理端重置；管理端登录页已增加黄色安全提示条。
+- **公网隧道暴露面风险**：`Start-Tunnel.cmd` 未作任何修改。开启 Cloudflare 临时公网隧道会把包含管理端的整站暴露到公网；叠加弱口令与上游开放注册接口风险，强烈建议不对公网开放管理端，如确需使用须先把两端改成不同强密码并短开即关。
+- **含图题清晰度限制**：含图题在白色画框内 `max-width:100%; height:auto` 不裁切不变形；新增 1.0×/1.5×/2.0× 灯箱改善读图，但受源图分辨率上限限制，2x/3x 高分屏放大时个别配图仍可能略糊，本版本未重制题库图片。
+- **其他边界**：HTTP 明文、同 Wi-Fi 可访问管理端、上游开放注册接口未移除（仅隐藏学生端入口）、`xzs-3.9.0.jar` 文件名不变但为二开版本、`mysql-root.ini`/`application-local.properties`/`初始账号密码.txt` 含明文凭据。
 
-- 自动化冒烟对真实防火墙/UAC 路径仍使用 `-SkipFirewall`，未修改宿主机真实防火墙；沿用 v1.0.2 的隔离桩测与假 `mysqld.exe` 假包验证。
-- 前端触控热区、字号、搜索筛选、草稿刷新恢复、答题卡复位、离开提醒、断网提示与 Pad/AVD 真机体验项需由测试工程师按 SPEC §5/§6 黑盒验收；本机仅完成了 Vue 生产构建与静态检查（构建日志确认 `student`/`admin` 构建成功、无 `_hmt` 残留）。
-- 后续产品经理提供新原型后，将基于本 Phase 1 基线（`chenwy2013/release-v1.0.3` + `xzs-mysql` `home-quiz/v1.0.3`）替换视图/样式层实施新 UI。
+## 6. 验收边界与待人工项
+
+- 自动化冒烟对真实防火墙/UAC 仍跳过（沿用 `-SkipFirewall` 与隔离桩测），不改宿主机真实防火墙。
+- 本机 UI 实测为 Microsoft Edge headless（1280×800/800×1280）+ 隔离种子空库，不等同小米 Pad 8 真机/澎湃 OS 浏览器，不替代测试工程师的 AVD `MiPad8_API35` 与真机正式黑盒验收（P-AC-01 ~ P-AC-12、T-AC-01/02）。
+- 未在本次实现中覆盖：错题本按知识点/错误次数排序与间隔复习、源题库高清矢量重绘、家长端学习周报（均属 PRD 明确 Backlog 非本期范围）。
