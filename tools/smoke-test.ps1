@@ -500,6 +500,10 @@ try {
         $extractDir = Join-Path $WorkRoot 'unzipped'
         New-Item -ItemType Directory -Path $extractDir -Force | Out-Null
         if ($UseExpandArchive) {
+            $psArchiveManifest = Join-Path $PSHOME 'Modules\Microsoft.PowerShell.Archive\Microsoft.PowerShell.Archive.psd1'
+            if (Test-Path -LiteralPath $psArchiveManifest -PathType Leaf) {
+                Import-Module -Name $psArchiveManifest -Force -ErrorAction Stop
+            }
             Expand-Archive -LiteralPath $ZipPath -DestinationPath $extractDir -Force
         } else {
             [System.IO.Compression.ZipFile]::ExtractToDirectory($ZipPath, $extractDir)
@@ -515,7 +519,7 @@ try {
         $PackageDir = [IO.Path]::GetFullPath($PackageDir)
         if (-not (Test-Path -LiteralPath $PackageDir -PathType Container)) { throw ('Missing PackageDir: ' + $PackageDir) }
         $sourceInfo = 'PackageDir=' + $PackageDir
-        $copyDest = Join-Path $WorkRoot 'home-quiz-1.0.2'
+        $copyDest = Join-Path $WorkRoot 'home-quiz-package'
         Copy-Item -LiteralPath $PackageDir -Destination $copyDest -Recurse -Force
         $script:pkgRoot = [IO.Path]::GetFullPath($copyDest)
     }
@@ -531,7 +535,7 @@ try {
     $layoutItems = @('启动家庭刷题.cmd', '停止家庭刷题.cmd', '备份数据.cmd', 'Start-Local.cmd', 'Stop-All.cmd', '使用说明.txt', '初始账号密码.txt', 'VERSION', 'CHECKSUMS.sha256',
         'xzs-local\Start-Xzs.ps1', 'xzs-local\Start-Xzs.cmd', 'xzs-local\Stop-Xzs.ps1', 'xzs-local\Backup-Xzs.ps1', 'xzs-local\Ensure-Network.ps1',
         'xzs-local\jre\bin\java.exe', 'xzs-local\mysql-8.4.13-winx64\bin\mysqld.exe',
-        'xzs-mysql\docker\release\xzs-3.9.0.jar', 'seed\xzs-seed.sql', 'licenses\xzs-AGPLv3.txt', 'licenses\xzs-SOURCE-OFFER.txt')
+        'xzs-mysql\docker\release\xzs-3.9.0.jar', 'seed\xzs-seed.sql', 'licenses\xzs-AGPLv3.txt', 'licenses\xzs-SOURCE-OFFER.txt', 'licenses\xzs-3.9.0-home-quiz-v1.0.3.patch')
     $missingLayout = @()
     foreach ($it in $layoutItems) { if (-not (Test-Path -LiteralPath (Join-Path $pkgRoot $it) -PathType Leaf)) { $missingLayout += $it } }
     Check 'package_layout_chinese_names' ($missingLayout.Count -eq 0) ('checked=' + $layoutItems.Count + ' missing=' + $missingLayout.Count)
@@ -708,7 +712,7 @@ try {
     }
     Check 'package_ps1_bom_crlf_ps51_contract' ($ps1Files.Count -ge 4 -and $pkgPs1Issues.Count -eq 0) ('files=' + $ps1Files.Count + ', issues=' + $pkgPs1Issues.Count + $(if ($pkgPs1Issues.Count -gt 0) { ' -> ' + ($pkgPs1Issues -join '; ') } else { '' }))
 
-    $repoPs1Rel = @('xzs-local\Start-Xzs.ps1', 'xzs-local\Stop-Xzs.ps1', 'xzs-local\Ensure-Network.ps1', 'tools\build-release.ps1', 'tools\smoke-test.ps1')
+    $repoPs1Rel = @('xzs-local\Start-Xzs.ps1', 'xzs-local\Stop-Xzs.ps1', 'xzs-local\Ensure-Network.ps1', 'tools\build-release.ps1', 'tools\smoke-test.ps1', 'tools\build-xzs.ps1')
     $repoPs1Issues = @()
     foreach ($rp in $repoPs1Rel) {
         $iss = @(Get-Ps1ContractIssues (Join-Path $repo $rp))
@@ -730,8 +734,62 @@ try {
     $pkgVersionText = ([IO.File]::ReadAllText((Join-Path $pkgRoot 'VERSION'), [Text.Encoding]::UTF8)).Trim()
     $pkgUsageText = [IO.File]::ReadAllText((Join-Path $pkgRoot '使用说明.txt'), [Text.Encoding]::UTF8)
     $pkgOfferText = [IO.File]::ReadAllText((Join-Path $pkgRoot 'licenses\xzs-SOURCE-OFFER.txt'), [Text.Encoding]::UTF8)
-    $docsV102Ok = ($pkgVersionText -eq 'home-quiz 1.0.2') -and $pkgUsageText.Contains('home-quiz v1.0.2') -and $pkgUsageText.Contains('home-quiz-1.0.2-win-x64.zip') -and $pkgUsageText.Contains('D:\home-quiz-1.0.2') -and (-not $pkgUsageText.Contains('1.0.1')) -and $pkgOfferText.Contains('home-quiz 1.0.2') -and $pkgOfferText.Contains('home-quiz-1.0.2-win-x64.zip') -and $pkgOfferText.Contains('17 个 Microsoft VC++/UCRT 运行库 DLL') -and $pkgOfferText.Contains('mysql-8.4.13-winx64') -and $pkgOfferText.Contains('jre\bin') -and $pkgOfferText.Contains('*.pdb') -and $pkgOfferText.Contains('MySQL 主程序未修改')
-    Check 'package_docs_version_and_dll_disclosure_102' $docsV102Ok ('VERSION=' + $pkgVersionText + ', usageV102=' + $pkgUsageText.Contains('home-quiz v1.0.2') + ', offerDllDisclosure=' + $pkgOfferText.Contains('17 个 Microsoft VC++/UCRT 运行库 DLL'))
+    $docsV103Ok = ($pkgVersionText -eq 'home-quiz 1.0.3') -and $pkgUsageText.Contains('home-quiz v1.0.3') -and $pkgUsageText.Contains('home-quiz-1.0.3-win-x64.zip') -and $pkgUsageText.Contains('D:\home-quiz-1.0.3') -and (-not $pkgUsageText.Contains('home-quiz v1.0.2')) -and $pkgOfferText.Contains('home-quiz 1.0.3') -and $pkgOfferText.Contains('home-quiz-1.0.3-win-x64.zip') -and $pkgOfferText.Contains('17 个 Microsoft VC++/UCRT 运行库 DLL') -and $pkgOfferText.Contains('mysql-8.4.13-winx64') -and $pkgOfferText.Contains('jre\bin') -and $pkgOfferText.Contains('*.pdb') -and $pkgOfferText.Contains('MySQL 主程序未修改') -and $pkgOfferText.Contains('xzs-3.9.0-home-quiz-v1.0.3.patch') -and $pkgOfferText.Contains('build-xzs.ps1') -and $pkgOfferText.Contains('二开')
+    Check 'package_docs_version_and_dll_disclosure_103' $docsV103Ok ('VERSION=' + $pkgVersionText + ', usageV103=' + $pkgUsageText.Contains('home-quiz v1.0.3') + ', offerV103=' + $pkgOfferText.Contains('home-quiz 1.0.3') + ', offerDllDisclosure=' + $pkgOfferText.Contains('17 个 Microsoft VC++/UCRT 运行库 DLL') + ', offerPatch=' + $pkgOfferText.Contains('xzs-3.9.0-home-quiz-v1.0.3.patch'))
+
+    $riskDocsOk = $pkgUsageText.Contains('弱口令') -and $pkgUsageText.Contains('强密码') -and $pkgUsageText.Contains('Start-Tunnel.cmd') -and $pkgUsageText.Contains('公网隧道') -and $pkgUsageText.Contains('管理端') -and $pkgUsageText.Contains('清晰度')
+    Check 'package_docs_risk_disclosure_103' $riskDocsOk ('usageHasWeakPassword=' + $pkgUsageText.Contains('弱口令') + ', usageHasTunnelRisk=' + $pkgUsageText.Contains('公网隧道') + ', usageHasImageLimit=' + $pkgUsageText.Contains('清晰度'))
+
+    $patchFile = Join-Path $pkgRoot 'licenses\xzs-3.9.0-home-quiz-v1.0.3.patch'
+    $patchText = ''
+    if (Test-Path -LiteralPath $patchFile -PathType Leaf) { $patchText = [IO.File]::ReadAllText($patchFile, [Text.Encoding]::UTF8) }
+    $patchOk = ($patchText.Length -gt 5000) -and $patchText.Contains('studentExamPaperToVM') -and $patchText.Contains('updateScoreById') -and ($patchText.Contains('ExamPaperAnswerController.java')) -and ($patchText.Contains('xzs-student'))
+    Check 'package_source_patch_present' $patchOk ('bytes=' + $patchText.Length + ', hasHideAnswers=' + $patchText.Contains('studentExamPaperToVM') + ', hasSingleRowUpdate=' + $patchText.Contains('updateScoreById') + ', hasVueChanges=' + $patchText.Contains('xzs-student'))
+
+    $jarPath = Join-Path $pkgRoot 'xzs-mysql\docker\release\xzs-3.9.0.jar'
+    $jarStaticOk = $false
+    $jarStaticDetail = ''
+    $jarZip = $null
+    try {
+        Add-Type -AssemblyName System.IO.Compression
+        Add-Type -AssemblyName System.IO.Compression.FileSystem
+        $jarZip = [System.IO.Compression.ZipFile]::OpenRead($jarPath)
+        $entryNames = @{}
+        foreach ($e in $jarZip.Entries) { $entryNames[$e.FullName] = $e }
+        $studentIndex = $entryNames['BOOT-INF/classes/static/student/index.html']
+        $adminIndex = $entryNames['BOOT-INF/classes/static/admin/index.html']
+        $studentHtml = ''
+        $adminHtml = ''
+        if ($studentIndex) {
+            $sr = New-Object System.IO.StreamReader($studentIndex.Open(), [Text.Encoding]::UTF8)
+            try { $studentHtml = $sr.ReadToEnd() } finally { $sr.Close() }
+        }
+        if ($adminIndex) {
+            $sr = New-Object System.IO.StreamReader($adminIndex.Open(), [Text.Encoding]::UTF8)
+            try { $adminHtml = $sr.ReadToEnd() } finally { $sr.Close() }
+        }
+        $baiduHits = 0
+        foreach ($e in $jarZip.Entries) {
+            if ($e.FullName -notlike 'BOOT-INF/classes/static/*') { continue }
+            if ($e.FullName -notmatch '\.(html|js)$') { continue }
+            $sr = New-Object System.IO.StreamReader($e.Open(), [Text.Encoding]::UTF8)
+            try { $t = $sr.ReadToEnd() } finally { $sr.Close() }
+            if ($t.Contains('hm.baidu.com') -or $t.Contains('_hmt.push')) { $baiduHits++ }
+        }
+        $studentTitleOk = $studentHtml.Contains('家庭刷题系统')
+        $adminTitleOk = $adminHtml.Contains('家庭刷题系统管理端')
+        $jarStaticOk = ($studentIndex -ne $null -and $adminIndex -ne $null -and $studentTitleOk -and $adminTitleOk -and $baiduHits -eq 0)
+        $jarStaticDetail = 'studentIndex=' + ($studentIndex -ne $null) + ', adminIndex=' + ($adminIndex -ne $null) + ', studentTitle=' + $studentTitleOk + ', adminTitle=' + $adminTitleOk + ', baiduHits=' + $baiduHits
+    } catch {
+        $jarStaticOk = $false
+        $jarStaticDetail = 'error=' + $_.Exception.Message
+    } finally {
+        if ($jarZip) { $jarZip.Dispose() }
+    }
+    Check 'package_jar_static_no_baidu' $jarStaticOk $jarStaticDetail
+
+    $pkgJarSha = Get-Sha256 $jarPath
+    Check 'package_jar_is_v103_build' ($pkgJarSha -ne '744a519d43f955d4e4d0c6e67248ffb19551d8675e1331de902c71ab4ca71c01') ('jar sha256=' + $pkgJarSha + ' differs from v1.0.2 baseline')
 
     # EDGE-07: make sure the Add-JreBinToPath check is not vacuous (definition-only text must fail)
     $addJreSelfTestOk = $true
@@ -1337,6 +1395,241 @@ SELECT 'PAPER_TYPE1', COUNT(*) FROM t_exam_paper WHERE paper_type=1 AND deleted=
     Check 'login_event_log_written' ([string]$postLogin.Map['EVENT_ROWS'] -ne '' -and [int]$postLogin.Map['EVENT_ROWS'] -ge 2) ('t_user_event_log rows=' + $postLogin.Map['EVENT_ROWS'])
 
     # -----------------------------------------------------------------------
+    # 4b. v1.0.3 backend security & grading regression (AC-01/02/03)
+    # -----------------------------------------------------------------------
+    Write-Log '[smoke] v1.0.3 backend security and subjective grading regression...'
+    $apiBase = 'http://127.0.0.1:' + $actualWebPort
+
+    # B-01: student paper select strips correct/correctArray/analyze; missing paper returns friendly code 2
+    $selectRes = Invoke-JsonPost -Url ($apiBase + '/api/student/exam/paper/select/3') -Body '{}' -Cookies $studentCookies
+    $selCode = -1
+    $selQCount = 0
+    $selLeak = 0
+    $selMissingProp = 0
+    $selItemsMeta = @()
+    if ($selectRes.Body) {
+        try {
+            $sj = $selectRes.Body | ConvertFrom-Json
+            $selCode = [int]$sj.code
+            $allQuestions = @()
+            foreach ($ti in @($sj.response.titleItems)) {
+                foreach ($q in @($ti.questionItems)) { $allQuestions += $q }
+            }
+            $allQuestions = @($allQuestions | Sort-Object @{ Expression = { [int]$_.itemOrder } })
+            $selQCount = $allQuestions.Count
+            foreach ($q in $allQuestions) {
+                $props = @($q.PSObject.Properties.Name)
+                foreach ($requiredProp in @('correct', 'correctArray', 'analyze')) {
+                    if ($props -notcontains $requiredProp) { $selMissingProp++ }
+                }
+                if (-not [string]::IsNullOrEmpty([string]$q.correct)) { $selLeak++ }
+                if ($null -ne $q.correctArray -and @($q.correctArray).Count -gt 0) { $selLeak++ }
+                if (-not [string]::IsNullOrEmpty([string]$q.analyze)) { $selLeak++ }
+                $selItemsMeta += [pscustomobject]@{
+                    questionId = [int]$q.id
+                    questionType = [int]$q.questionType
+                    itemOrder = [int]$q.itemOrder
+                }
+            }
+        } catch {}
+    }
+    Check 'student_paper_select_strips_answers' ($selectRes.Status -eq 200 -and $selCode -eq 1 -and $selQCount -eq 20 -and $selLeak -eq 0 -and $selMissingProp -eq 0) ('HTTP=' + $selectRes.Status + ' code=' + $selCode + ' questions=' + $selQCount + ' leakedFieldValues=' + $selLeak + ' missingProps=' + $selMissingProp)
+
+    $missingSel = Invoke-JsonPost -Url ($apiBase + '/api/student/exam/paper/select/999999') -Body '{}' -Cookies $studentCookies
+    $msCode = -1
+    $msMsg = ''
+    if ($missingSel.Body) { try { $mj = $missingSel.Body | ConvertFrom-Json; $msCode = [int]$mj.code; $msMsg = [string]$mj.message } catch {} }
+    Check 'student_paper_select_missing_friendly' ($missingSel.Status -eq 200 -and $msCode -eq 2 -and $msMsg.Contains('试卷不存在')) ('HTTP=' + $missingSel.Status + ' code=' + $msCode + ' message=' + $msMsg)
+
+    # B-02: horizontal privilege checks on read/{id} and edit (other user's answer and non-existent answer)
+    $otherIns = Invoke-Sql -Sql "INSERT INTO t_exam_paper_answer (exam_paper_id, paper_name, create_user, status) VALUES (1, 'smoke-other-answer', 2, 1); SELECT LAST_INSERT_ID();" -Tag 'otheranswer' -PkgRoot $pkgRoot -IniPath $iniPath -MysqlPort $actualMysqlPort
+    $otherAnsId = 0
+    if ($otherIns.Lines.Count -gt 0) { try { $otherAnsId = [int]$otherIns.Lines[0].Trim() } catch { $otherAnsId = 0 } }
+
+    $readOther = Invoke-JsonPost -Url ($apiBase + '/api/student/exampaper/answer/read/' + $otherAnsId) -Body '{}' -Cookies $studentCookies
+    $roCode = -1
+    $roMsg = ''
+    if ($readOther.Body) { try { $rj = $readOther.Body | ConvertFrom-Json; $roCode = [int]$rj.code; $roMsg = [string]$rj.message } catch {} }
+    $readMissing = Invoke-JsonPost -Url ($apiBase + '/api/student/exampaper/answer/read/999999') -Body '{}' -Cookies $studentCookies
+    $rmCode = -1
+    $rmMsg = ''
+    if ($readMissing.Body) { try { $rj2 = $readMissing.Body | ConvertFrom-Json; $rmCode = [int]$rj2.code; $rmMsg = [string]$rj2.message } catch {} }
+    Check 'student_answer_read_forbidden_other' ($readOther.Status -eq 200 -and $roCode -eq 403 -and $roMsg.Contains('无权访问该答卷')) ('otherId=' + $otherAnsId + ' HTTP=' + $readOther.Status + ' code=' + $roCode + ' message=' + $roMsg)
+    Check 'student_answer_read_forbidden_missing' ($readMissing.Status -eq 200 -and $rmCode -eq 403 -and $rmMsg.Contains('无权访问该答卷') -and $rmMsg -eq $roMsg) ('HTTP=' + $readMissing.Status + ' code=' + $rmCode + ' message=' + $rmMsg)
+
+    $editOtherBody = (@{ id = $otherAnsId; doTime = 1; answerItems = @(@{ id = 999999; questionId = 1; doRight = $null; score = '0'; questionScore = '3' }) } | ConvertTo-Json -Depth 6 -Compress)
+    $editOther = Invoke-JsonPost -Url ($apiBase + '/api/student/exampaper/answer/edit') -Body $editOtherBody -Cookies $studentCookies
+    $eoCode = -1
+    $eoMsg = ''
+    if ($editOther.Body) { try { $ej = $editOther.Body | ConvertFrom-Json; $eoCode = [int]$ej.code; $eoMsg = [string]$ej.message } catch {} }
+    $editMissingBody = (@{ id = 999999; doTime = 1; answerItems = @(@{ id = 999999; questionId = 1; doRight = $null; score = '0'; questionScore = '3' }) } | ConvertTo-Json -Depth 6 -Compress)
+    $editMissing = Invoke-JsonPost -Url ($apiBase + '/api/student/exampaper/answer/edit') -Body $editMissingBody -Cookies $studentCookies
+    $emCode = -1
+    $emMsg = ''
+    if ($editMissing.Body) { try { $ej2 = $editMissing.Body | ConvertFrom-Json; $emCode = [int]$ej2.code; $emMsg = [string]$ej2.message } catch {} }
+    Check 'student_answer_edit_forbidden_other' ($editOther.Status -eq 200 -and $eoCode -eq 403 -and $eoMsg.Contains('无权操作该答卷')) ('otherId=' + $otherAnsId + ' HTTP=' + $editOther.Status + ' code=' + $eoCode + ' message=' + $eoMsg)
+    Check 'student_answer_edit_forbidden_missing' ($editMissing.Status -eq 200 -and $emCode -eq 403 -and $emMsg.Contains('无权操作该答卷') -and $emMsg -eq $eoMsg) ('HTTP=' + $editMissing.Status + ' code=' + $emCode + ' message=' + $emMsg)
+
+    # B-03 / AC-03: paper 3 has 19 single-choice + 1 short-answer (question id 60, score 10.0)
+    $submitItems = @()
+    foreach ($meta in $selItemsMeta) {
+        $content = 'A'
+        $contentArray = @()
+        if ($meta.questionType -eq 5) { $content = 'smoke subjective answer' }
+        elseif ($meta.questionType -eq 2 -or $meta.questionType -eq 4) { $content = $null; $contentArray = @('A') }
+        $submitItems += @{ questionId = $meta.questionId; content = $content; contentArray = $contentArray; itemOrder = $meta.itemOrder }
+    }
+    $submitBody = (@{ id = 3; doTime = 12; answerItems = $submitItems } | ConvertTo-Json -Depth 8 -Compress)
+    $subRes = Invoke-JsonPost -Url ($apiBase + '/api/student/exampaper/answer/answerSubmit') -Body $submitBody -Cookies $studentCookies
+    $subCode = -1
+    if ($subRes.Body) { try { $subCode = [int](($subRes.Body | ConvertFrom-Json).code) } catch {} }
+    $ansQ = Invoke-Sql -Sql "SELECT 'ANS', CONCAT_WS(',', id, status, IFNULL(user_score,0), IFNULL(question_correct,0), IFNULL(system_score,0)) FROM t_exam_paper_answer WHERE exam_paper_id=3 AND create_user=1 ORDER BY id DESC LIMIT 1;" -Tag 'ansafter' -PkgRoot $pkgRoot -IniPath $iniPath -MysqlPort $actualMysqlPort
+    $ansParts = @([string]$ansQ.Map['ANS'] -split ',')
+    $ansId = 0; $ansStatus = -1; $ansUserScore = 0; $ansQCorrect = 0; $ansSystemScore = 0
+    if ($ansParts.Count -ge 5) {
+        try {
+            $ansId = [int]$ansParts[0]; $ansStatus = [int]$ansParts[1]; $ansUserScore = [int]$ansParts[2]; $ansQCorrect = [int]$ansParts[3]; $ansSystemScore = [int]$ansParts[4]
+        } catch {}
+    }
+    Check 'subjective_submit_wait_judge' ($subRes.Status -eq 200 -and $subCode -eq 1 -and $ansId -gt 0 -and $ansStatus -eq 1 -and $ansUserScore -eq $ansSystemScore) ('code=' + $subCode + ' answerId=' + $ansId + ' status=' + $ansStatus + ' userScore=' + $ansUserScore + ' systemScore=' + $ansSystemScore)
+
+    $readOwner = Invoke-JsonPost -Url ($apiBase + '/api/student/exampaper/answer/read/' + $ansId) -Body '{}' -Cookies $studentCookies
+    $ro2Code = -1; $ro2Items = 0; $ro2SolutionCount = 0; $ro2Answer = $null
+    if ($readOwner.Body) {
+        try {
+            $rj3 = $readOwner.Body | ConvertFrom-Json
+            $ro2Code = [int]$rj3.code
+            $ro2Answer = $rj3.response.answer
+            $ro2Items = @($ro2Answer.answerItems).Count
+            foreach ($ti in @($rj3.response.paper.titleItems)) {
+                foreach ($q in @($ti.questionItems)) {
+                    if ((-not [string]::IsNullOrEmpty([string]$q.correct)) -or (-not [string]::IsNullOrEmpty([string]$q.analyze)) -or ($null -ne $q.correctArray -and @($q.correctArray).Count -gt 0)) { $ro2SolutionCount++ }
+                }
+            }
+        } catch {}
+    }
+    Check 'student_answer_read_owner_has_solution' ($readOwner.Status -eq 200 -and $ro2Code -eq 1 -and $ro2Items -eq 20 -and $ro2SolutionCount -eq 20) ('code=' + $ro2Code + ' answerItems=' + $ro2Items + ' questionsWithSolution=' + $ro2SolutionCount)
+
+    $editItems = @()
+    $subjectiveCount = 0
+    $addedUnits = 0
+    if ($ro2Answer) {
+        foreach ($ai in @($ro2Answer.answerItems)) {
+            $scoreVal = $ai.score
+            if ($null -eq $ai.doRight) {
+                $scoreVal = [string]$ai.questionScore
+                $subjectiveCount++
+                $addedUnits += [int]([double]$ai.questionScore * 10)
+            }
+            $editItems += @{
+                id = $ai.id
+                questionId = $ai.questionId
+                doRight = $ai.doRight
+                content = $ai.content
+                itemOrder = $ai.itemOrder
+                contentArray = $ai.contentArray
+                score = $scoreVal
+                questionScore = $ai.questionScore
+            }
+        }
+    }
+    $editBody = (@{ id = $ansId; doTime = $ro2Answer.doTime; answerItems = $editItems } | ConvertTo-Json -Depth 8 -Compress)
+    $editRes = Invoke-JsonPost -Url ($apiBase + '/api/student/exampaper/answer/edit') -Body $editBody -Cookies $studentCookies
+    $edCode = -1
+    $edScore = ''
+    if ($editRes.Body) { try { $edj = $editRes.Body | ConvertFrom-Json; $edCode = [int]$edj.code; $edScore = [string]$edj.response } catch {} }
+    $expectedUnits = $ansUserScore + $addedUnits
+    $expectedQCorrect = $ansQCorrect + $subjectiveCount
+    $scoreOk = $false
+    try { $scoreOk = ([double]$edScore -eq ($expectedUnits / 10.0)) } catch {}
+    Check 'subjective_edit_success_score' ($editRes.Status -eq 200 -and $edCode -eq 1 -and $subjectiveCount -ge 1 -and $scoreOk) ('HTTP=' + $editRes.Status + ' code=' + $edCode + ' editScore=' + $edScore + ' expectedScore=' + ($expectedUnits / 10.0) + ' subjectiveCount=' + $subjectiveCount + ' addedUnits=' + $addedUnits)
+
+    $afterQ = Invoke-Sql -Sql "SELECT 'ANS', CONCAT_WS(',', status, IFNULL(user_score,0), IFNULL(question_correct,0)) FROM t_exam_paper_answer WHERE id=$ansId; SELECT 'SUBJ', CONCAT_WS(',', COUNT(*), IFNULL(SUM(customer_score),0), IFNULL(SUM(do_right+0),0)) FROM t_exam_paper_question_customer_answer WHERE exam_paper_answer_id=$ansId AND question_id=60;" -Tag 'ansafteredit' -PkgRoot $pkgRoot -IniPath $iniPath -MysqlPort $actualMysqlPort
+    $afterAns = @([string]$afterQ.Map['ANS'] -split ',')
+    $afterSubj = @([string]$afterQ.Map['SUBJ'] -split ',')
+    $dbStatus = -1; $dbUserScore = -1; $dbQCorrect = -1; $dbSubjCnt = 0; $dbSubjScore = 0; $dbSubjRight = 0
+    if ($afterAns.Count -ge 3) { $dbStatus = [int]$afterAns[0]; $dbUserScore = [int]$afterAns[1]; $dbQCorrect = [int]$afterAns[2] }
+    if ($afterSubj.Count -ge 3) { $dbSubjCnt = [int]$afterSubj[0]; $dbSubjScore = [int]$afterSubj[1]; $dbSubjRight = [int]$afterSubj[2] }
+    Check 'subjective_edit_db_completed' ($dbStatus -eq 2 -and $dbUserScore -eq $expectedUnits -and $dbQCorrect -eq $expectedQCorrect -and $dbSubjCnt -eq 1 -and $dbSubjScore -eq $addedUnits -and $dbSubjRight -eq 1) ('status=' + $dbStatus + ' userScore=' + $dbUserScore + ' expected=' + $expectedUnits + ' questionCorrect=' + $dbQCorrect + ' expected=' + $expectedQCorrect + ' subjRows=' + $dbSubjCnt + ' subjScore=' + $dbSubjScore + ' subjDoRight=' + $dbSubjRight)
+
+    $readAfter = Invoke-JsonPost -Url ($apiBase + '/api/student/exampaper/answer/read/' + $ansId) -Body '{}' -Cookies $studentCookies
+    $raCode = -1; $raSubjDoRight = $null; $raSubjScore = ''; $raSubjQuestionScore = ''; $raScore = ''
+    if ($readAfter.Body) {
+        try {
+            $raj = $readAfter.Body | ConvertFrom-Json
+            $raCode = [int]$raj.code
+            $raScore = [string]$raj.response.answer.score
+            foreach ($ai2 in @($raj.response.answer.answerItems)) {
+                if ([int]$ai2.questionId -eq 60) {
+                    $raSubjDoRight = $ai2.doRight
+                    $raSubjScore = [string]$ai2.score
+                    $raSubjQuestionScore = [string]$ai2.questionScore
+                }
+            }
+        } catch {}
+    }
+    Check 'student_answer_read_after_judge_consistent' ($readAfter.Status -eq 200 -and $raCode -eq 1 -and $raSubjDoRight -eq $true -and $raSubjScore -eq $raSubjQuestionScore -and $raScore -eq $edScore) ('code=' + $raCode + ' score=' + $raScore + ' subjDoRight=' + $raSubjDoRight + ' subjScore=' + $raSubjScore + ' subjQuestionScore=' + $raSubjQuestionScore)
+
+    $ansPageRes = Invoke-JsonPost -Url ($apiBase + '/api/student/exampaper/answer/pageList') -Body '{"pageIndex":1,"pageSize":50}' -Cookies $studentCookies
+    $apCode = -1; $apFound = $false; $apStatus = -1; $apPaperId = -1
+    if ($ansPageRes.Body) {
+        try {
+            $apj = $ansPageRes.Body | ConvertFrom-Json
+            $apCode = [int]$apj.code
+            foreach ($rec in @($apj.response.list)) {
+                if ([int]$rec.id -eq $ansId) {
+                    $apFound = $true
+                    $apStatus = [int]$rec.status
+                    if ($null -ne $rec.examPaperId) { $apPaperId = [int]$rec.examPaperId }
+                }
+            }
+        } catch {}
+    }
+    Check 'student_answer_pageList_completed_with_examPaperId' ($ansPageRes.Status -eq 200 -and $apCode -eq 1 -and $apFound -and $apStatus -eq 2 -and $apPaperId -eq 3) ('code=' + $apCode + ' found=' + $apFound + ' status=' + $apStatus + ' examPaperId=' + $apPaperId)
+
+    $logDir = Join-Path $pkgRoot 'xzs-local\logs'
+    $sqlErrHits = 0
+    $logFiles = @(Get-ChildItem -LiteralPath $logDir -File -ErrorAction SilentlyContinue | Where-Object { $_.Name -like 'xzs.*.log' -or $_.Name -like 'web-*' })
+    foreach ($lf in $logFiles) {
+        $lt = Read-TextFileRetry $lf.FullName
+        if ($lt.Contains('SQLSyntaxErrorException') -or $lt.Contains('BadSqlGrammarException')) { $sqlErrHits++ }
+    }
+    Check 'judge_submit_no_sql_error_in_logs' ($sqlErrHits -eq 0) ('scannedLogs=' + $logFiles.Count + ' sqlErrorHits=' + $sqlErrHits)
+
+    # B-03: tampered answer item id (belongs to another answer) must be rejected without changing status
+    $subRes2 = Invoke-JsonPost -Url ($apiBase + '/api/student/exampaper/answer/answerSubmit') -Body $submitBody -Cookies $studentCookies
+    $ansQ2 = Invoke-Sql -Sql "SELECT 'ANS2', CONCAT_WS(',', id, status) FROM t_exam_paper_answer WHERE exam_paper_id=3 AND create_user=1 ORDER BY id DESC LIMIT 1; SELECT 'ITEM1', IFNULL((SELECT id FROM t_exam_paper_question_customer_answer WHERE exam_paper_answer_id=$ansId ORDER BY id LIMIT 1), 0);" -Tag 'ans2' -PkgRoot $pkgRoot -IniPath $iniPath -MysqlPort $actualMysqlPort
+    $ans2Parts = @([string]$ansQ2.Map['ANS2'] -split ',')
+    $ansId2 = 0; $firstItemId = 0
+    if ($ans2Parts.Count -ge 2) { $ansId2 = [int]$ans2Parts[0] }
+    if ([string]$ansQ2.Map['ITEM1'] -ne '') { $firstItemId = [int]$ansQ2.Map['ITEM1'] }
+    $tamperRejected = $false
+    $tamperCode = -1
+    if ($ansId2 -gt 0 -and $ansId2 -ne $ansId -and $firstItemId -gt 0) {
+        $read2 = Invoke-JsonPost -Url ($apiBase + '/api/student/exampaper/answer/read/' + $ansId2) -Body '{}' -Cookies $studentCookies
+        $tamperItems = @()
+        if ($read2.Body) {
+            try {
+                $rj4 = $read2.Body | ConvertFrom-Json
+                $idx = 0
+                foreach ($ai3 in @($rj4.response.answer.answerItems)) {
+                    $itemId = $ai3.id
+                    if ($idx -eq 0) { $itemId = $firstItemId }
+                    $idx++
+                    $tamperItems += @{ id = $itemId; questionId = $ai3.questionId; doRight = $ai3.doRight; content = $ai3.content; itemOrder = $ai3.itemOrder; contentArray = $ai3.contentArray; score = $ai3.score; questionScore = $ai3.questionScore }
+                }
+                $tamperBody = (@{ id = $ansId2; doTime = 1; answerItems = $tamperItems } | ConvertTo-Json -Depth 8 -Compress)
+                $tamperRes = Invoke-JsonPost -Url ($apiBase + '/api/student/exampaper/answer/edit') -Body $tamperBody -Cookies $studentCookies
+                if ($tamperRes.Body) { try { $tj = $tamperRes.Body | ConvertFrom-Json; $tamperCode = [int]$tj.code; $tamperRejected = ($tamperCode -eq 403) } catch {} }
+            } catch {}
+        }
+    }
+    $ans2After = Invoke-Sql -Sql "SELECT 'ST2', IFNULL((SELECT status FROM t_exam_paper_answer WHERE id=$ansId2), -1);" -Tag 'ans2after' -PkgRoot $pkgRoot -IniPath $iniPath -MysqlPort $actualMysqlPort
+    $ans2StatusAfter = -1
+    if ([string]$ans2After.Map['ST2'] -ne '') { $ans2StatusAfter = [int]$ans2After.Map['ST2'] }
+    Check 'student_answer_edit_tampered_item_forbidden' ($ansId2 -gt 0 -and $tamperRejected -and $ans2StatusAfter -eq 1) ('answerId2=' + $ansId2 + ' borrowedItemId=' + $firstItemId + ' editCode=' + $tamperCode + ' statusAfter=' + $ans2StatusAfter)
+
+    # -----------------------------------------------------------------------
     # 5. Idempotent re-start while running
     # -----------------------------------------------------------------------
     Write-Log '[smoke] Idempotent re-start...'
@@ -1445,8 +1738,10 @@ SELECT 'PAPER_TYPE1', COUNT(*) FROM t_exam_paper WHERE paper_type=1 AND deleted=
 catch {
     $exitCode = 1
     $msg = $_.Exception.Message
-    Check 'fatal_error' $false $msg
-    Write-Log ('[smoke] FATAL: ' + $msg)
+    $where = ''
+    try { $where = ' @ line ' + $_.InvocationInfo.ScriptLineNumber + ': ' + ([string]$_.InvocationInfo.Line).Trim() } catch {}
+    Check 'fatal_error' $false ($msg + $where)
+    Write-Log ('[smoke] FATAL: ' + $msg + $where)
 }
 finally {
     # Stop anything this test may have left running, only inside our package root / ports.
@@ -1482,7 +1777,7 @@ try {
     $resultText = 'FAIL'
     if ($exitCode -eq 0 -and $script:failCount -eq 0) { $resultText = 'PASS' }
     $lines = New-Object System.Collections.Generic.List[string]
-    $lines.Add('# home-quiz v1.0.2 smoke test report') | Out-Null
+    $lines.Add('# home-quiz v1.0.3 smoke test report') | Out-Null
     $lines.Add('') | Out-Null
     $lines.Add('- Result: **' + $resultText + '** (' + $script:passCount + ' passed, ' + $script:failCount + ' failed, ' + $script:results.Count + ' total checks)') | Out-Null
     $lines.Add('- Executed: ' + (Get-Date -Format 'yyyy-MM-dd HH:mm:ss zzz')) | Out-Null
@@ -1510,6 +1805,7 @@ try {
     $lines.Add('- Master runtime (main worktree xzs-local/mysql-data, its config files) and ports 3308/8000 were never used or modified.') | Out-Null
     $lines.Add('- Firewall/UAC path was intentionally skipped via `-SkipFirewall`; real firewall rule creation and Public->Private profile switch remain manual acceptance items.') | Out-Null
     $lines.Add('- v1.0.2 coverage: baseline PE import tables, app-local 17 VC++/UCRT DLLs and minimal-PATH checks retained; new isolated checks cover Ensure-Network PARTIAL protocol, firewall cancel-UAC/partial yellow guidance, exact command-line path boundaries, MySQL stop timeout/exit confirmation, int64 exit hint, pre-existing empty mysql-data init-failure cleanup, non-vacuous Add-JreBinToPath assertion, package docs/DLL disclosure and BOM/CRLF/PS5.1 parse contracts. Real firewall/UAC changes remain skipped in this automated run.') | Out-Null
+    $lines.Add('- v1.0.3 coverage: student paper select strips correct/correctArray/analyze, missing paper friendly code 2, read/edit cross-user and missing answer return code 403 without existence leak, subjective answer submit -> wait-judge -> full-score edit -> completed with DB user_score/question_correct/customer_score/do_right updates and no SQL syntax error in logs, tampered answer-item id rejected, pageList exposes examPaperId/status, release docs risk disclosure, jar static no hm.baidu, source patch present.') | Out-Null
     $lines.Add('- Real Pad/browser UI interaction and real mouse double-click are manual acceptance items; this script validates HTTP/API/SQL end-to-end.') | Out-Null
     $lines.Add('') | Out-Null
     [IO.File]::WriteAllText($ReportPath, (($lines -join "`r`n") + "`r`n"), (New-Object System.Text.UTF8Encoding($false)))

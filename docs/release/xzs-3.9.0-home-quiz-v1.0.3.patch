@@ -1,0 +1,3053 @@
+diff --git a/source/vue/xzs-admin/package.json b/source/vue/xzs-admin/package.json
+index 9341491..d1a6605 100644
+--- a/source/vue/xzs-admin/package.json
++++ b/source/vue/xzs-admin/package.json
+@@ -70,7 +70,7 @@
+         "babel-eslint": "^10.1.0",
+         "eslint": "^5.16.0",
+         "eslint-plugin-vue": "^5.2.3",
+-        "node-sass": "^6.0.1",
++        "sass": "^1.77.8",
+         "sass-loader": "^10.5.2",
+         "svg-sprite-loader": "4.1.6",
+         "vue-template-compiler": "^2.7.16"
+diff --git a/source/vue/xzs-admin/public/index.html b/source/vue/xzs-admin/public/index.html
+index 3d6c67e..6b712c0 100644
+--- a/source/vue/xzs-admin/public/index.html
++++ b/source/vue/xzs-admin/public/index.html
+@@ -1,5 +1,5 @@
+ <!DOCTYPE html>
+-<html lang="en">
++<html lang="zh-CN">
+ <head>
+   <meta charset="utf-8">
+   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+@@ -8,7 +8,7 @@
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width,initial-scale=1.0">
+   <link rel="icon" href="<%= BASE_URL %>favicon.ico">
+-  <title>学之思管理系统</title>
++  <title>家庭刷题系统管理端</title>
+   <style>
+     html {
+       height: 100%;
+@@ -32,16 +32,6 @@
+   <script src='./admin/components/ueditor/kityformula-plugin/getKfContent.js'></script>
+   <script src='./admin/components/ueditor/kityformula-plugin/defaultFilterFix.js'></script>
+ 
+-  <script>
+-    var _hmt = _hmt || [];
+-    (function () {
+-      var hm = document.createElement('script')
+-      hm.src = 'https://hm.baidu.com/hm.js?cd8218cd51f800ed2b73e5751cb3f4f9'
+-      var s = document.getElementsByTagName('script')[0]
+-      s.parentNode.insertBefore(hm, s)
+-    })()
+-  </script>
+-
+ </head>
+ <body>
+ <noscript>
+diff --git a/source/vue/xzs-admin/src/main.js b/source/vue/xzs-admin/src/main.js
+index 4f3e6b0..a38c900 100644
+--- a/source/vue/xzs-admin/src/main.js
++++ b/source/vue/xzs-admin/src/main.js
+@@ -29,11 +29,6 @@ router.beforeEach(async (to, from, next) => {
+   }
+   store.commit('router/initRoutes')
+ 
+-  if (to.path) {
+-    // eslint-disable-next-line no-undef
+-    _hmt.push(['_trackPageview', '/#' + to.fullPath])
+-  }
+-
+   next()
+ })
+ 
+diff --git a/source/vue/xzs-student/package.json b/source/vue/xzs-student/package.json
+index 85d6dca..c0dd10d 100644
+--- a/source/vue/xzs-student/package.json
++++ b/source/vue/xzs-student/package.json
+@@ -57,7 +57,7 @@
+     "babel-eslint": "^10.1.0",
+     "eslint": "^5.16.0",
+     "eslint-plugin-vue": "^5.2.3",
+-    "node-sass": "^6.0.1",
++    "sass": "^1.77.8",
+     "sass-loader": "^10.5.2",
+     "svg-sprite-loader": "4.1.6",
+     "vue-template-compiler": "^2.7.16"
+diff --git a/source/vue/xzs-student/public/index.html b/source/vue/xzs-student/public/index.html
+index f0e70cb..7d8e6b8 100644
+--- a/source/vue/xzs-student/public/index.html
++++ b/source/vue/xzs-student/public/index.html
+@@ -1,5 +1,5 @@
+ <!DOCTYPE html>
+-<html lang="en">
++<html lang="zh-CN">
+ <head>
+     <meta charset="utf-8">
+     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+@@ -8,7 +8,7 @@
+     <meta http-equiv="X-UA-Compatible" content="IE=edge">
+     <meta name="viewport" content="width=device-width,initial-scale=1.0">
+     <link rel="icon" href="<%= BASE_URL %>favicon.ico">
+-    <title>学之思开源考试系统</title>
++    <title>家庭刷题系统</title>
+     <style>
+         html {
+             height: 100%;
+@@ -33,16 +33,6 @@
+       <script src='<%= BASE_URL %>/student/components/ueditor/kityformula-plugin/getKfContent.js'></script>
+       <script src='<%= BASE_URL %>/student/components/ueditor/kityformula-plugin/defaultFilterFix.js'></script>-->
+ 
+-    <script>
+-      var _hmt = _hmt || [];
+-      (function () {
+-        var hm = document.createElement('script')
+-        hm.src = 'https://hm.baidu.com/hm.js?cd8218cd51f800ed2b73e5751cb3f4f9'
+-        var s = document.getElementsByTagName('script')[0]
+-        s.parentNode.insertBefore(hm, s)
+-      })()
+-    </script>
+-
+ </head>
+ <body>
+ <noscript>
+diff --git a/source/vue/xzs-student/src/layout/index.vue b/source/vue/xzs-student/src/layout/index.vue
+index 57ee22c..954a6b2 100644
+--- a/source/vue/xzs-student/src/layout/index.vue
++++ b/source/vue/xzs-student/src/layout/index.vue
+@@ -4,7 +4,9 @@
+       <div class="head-user">
+         <el-dropdown trigger="click" placement="bottom">
+           <el-badge :is-dot="messageCount!==0" >
+-            <el-avatar  class="el-dropdown-avatar" size="medium"  :src="userInfo.imagePath === null ? require('@/assets/avatar.png') : userInfo.imagePath"></el-avatar>
++            <el-avatar class="el-dropdown-avatar" :size="40">
++              <img :src="avatarSrc" alt="头像" class="avatar-img" @error="onAvatarError">
++            </el-avatar>
+           </el-badge>
+           <el-dropdown-menu slot="dropdown">
+             <el-dropdown-item @click.native="$router.push({path:'/user/index'})">个人中心</el-dropdown-item>
+@@ -31,34 +33,12 @@
+     <el-main class="student-main">
+       <router-view/>
+     </el-main>
+-    <el-footer height="340" class="student-footer">
+-      <div class="foot-container">
+-        <div class="footer-main">
+-          <h4>产品介绍</h4>
+-          <a href="https://www.mindskip.net/sdd.html" target="_blank" class="footer-main-link">思多多智能考试系统</a>
+-          <a href="https://www.mindskip.net/wdd.html" target="_blank" class="footer-main-link">维多多培训考试系统</a>
+-          <a href="https://www.mindskip.net/xzs.html" target="_blank" class="footer-main-link">学之思开源考试系统</a>
+-        </div>
+-        <div class="footer-main">
+-          <h4>微信小程序</h4>
+-          <img src="@/assets/code/3.jpg" style="width: 100px;height: 100px;margin-right: 30px"/>
+-          <img src="@/assets/code/7.jpg" style="width: 100px;height: 100px;margin-right: 30px"/>
+-          <img src="@/assets/code/1.jpg" style="width: 100px;height: 100px;"/>
+-        </div>
+-        <div class="footer-main">
+-          <h4>关于我们</h4>
+-          <img src="@/assets/4.jpg" style="width: 100px;height: 100px;"/>
+-        </div>
+-        <div class="footer-main">
+-          <h4>文档中心</h4>
+-          <a href="https://gitee.com/mindskip" target="_blank" class="footer-main-link">学之思仓库地址</a>
+-          <a href="https://www.mindskip.net:999" target="_blank" class="footer-main-link">学之思开发文档</a>
+-          <a href="https://ke.qq.com/course/3614230" target="_blank" class="footer-main-link">学之思视频教程</a>
+-        </div>
+-      </div>
++    <el-footer height="auto" class="student-footer simple-footer">
++      <div class="footer-simple-title">家庭刷题系统</div>
++      <div class="footer-simple-desc">基于学之思开源考试系统（AGPLv3）本地部署 · 仅用于家庭内部学习</div>
+     </el-footer>
+     <div class="foot-copyright">
+-      <span>Copyright ©2019-2026 武汉思维跳跃科技有限公司 版权所有</span>
++      <span>Copyright ©2019-2026 武汉思维跳跃科技有限公司 版权所有 · 家庭刷题系统</span>
+     </div>
+   </el-container>
+ </template>
+@@ -70,8 +50,11 @@ import userApi from '@/api/user'
+ export default {
+   name: 'Layout',
+   data () {
++    const defaultAvatar = require('@/assets/avatar.png')
+     return {
+       defaultUrl: '/index',
++      defaultAvatar: defaultAvatar,
++      avatarSrc: defaultAvatar,
+       userInfo: {
+         imagePath: null
+       }
+@@ -82,8 +65,13 @@ export default {
+     this.defaultUrl = this.routeSelect(this.$route.path)
+     this.getUserMessageInfo()
+     userApi.getCurrentUser().then(re => {
+-      _this.userInfo = re.response
+-    })
++      _this.userInfo = re.response || { imagePath: null }
++      if (_this.userInfo && _this.userInfo.imagePath) {
++        _this.avatarSrc = _this.userInfo.imagePath
++      } else {
++        _this.avatarSrc = _this.defaultAvatar
++      }
++    }).catch(() => {})
+   },
+   watch: {
+     $route (to, from) {
+@@ -93,11 +81,14 @@ export default {
+   methods: {
+     routeSelect (path) {
+       let topPath = ['/', '/index', '/paper/index', '/record/index', '/question/index']
+-      if (topPath.indexOf(path)) {
++      if (topPath.indexOf(path) !== -1) {
+         return path
+       }
+       return null
+     },
++    onAvatarError () {
++      this.avatarSrc = this.defaultAvatar
++    },
+     logout () {
+       let _this = this
+       loginApi.logout().then(function (result) {
+@@ -105,7 +96,7 @@ export default {
+           _this.clearLogin()
+           _this.$router.push({ path: '/login' })
+         }
+-      })
++      }).catch(() => {})
+     },
+     ...mapActions('user', ['getUserMessageInfo']),
+     ...mapMutations('user', ['clearLogin'])
+@@ -119,5 +110,29 @@ export default {
+ </script>
+ 
+ <style lang="scss" scoped>
++  .avatar-img {
++    width: 100%;
++    height: 100%;
++    display: block;
++    object-fit: cover;
++  }
+ 
++  .simple-footer {
++    margin-top: 60px !important;
++    padding: 24px 20px !important;
++    text-align: center;
++  }
++
++  .footer-simple-title {
++    font-size: 16px;
++    font-weight: 600;
++    color: #303133;
++    margin-bottom: 8px;
++  }
++
++  .footer-simple-desc {
++    font-size: 14px;
++    color: #909399;
++    line-height: 1.6;
++  }
+ </style>
+diff --git a/source/vue/xzs-student/src/main.js b/source/vue/xzs-student/src/main.js
+index 7ae42a9..40fe746 100644
+--- a/source/vue/xzs-student/src/main.js
++++ b/source/vue/xzs-student/src/main.js
+@@ -34,10 +34,6 @@ router.beforeEach(async (to, from, next) => {
+     document.querySelector('body').removeAttribute('style')
+   }
+ 
+-  if (to.path) {
+-    // eslint-disable-next-line no-undef
+-    _hmt.push(['_trackPageview', '/#' + to.fullPath])
+-  }
+   next()
+ })
+ 
+diff --git a/source/vue/xzs-student/src/styles/index.scss b/source/vue/xzs-student/src/styles/index.scss
+index 4f0834f..c450136 100644
+--- a/source/vue/xzs-student/src/styles/index.scss
++++ b/source/vue/xzs-student/src/styles/index.scss
+@@ -163,10 +163,17 @@ html {
+ 
+ .q-title {
+   margin: 5px 5px 0px 5px;
++  font-size: 17px;
++  line-height: 1.75;
+ 
+   p {
+     display: inline !important;
+   }
++
++  img {
++    max-width: 100%;
++    height: auto;
++  }
+ }
+ 
+ 
+@@ -177,10 +184,43 @@ html {
+     display: inline !important;
+   }
+ 
++  .el-radio-group,
++  .el-checkbox-group {
++    display: flex;
++    flex-direction: column;
++    align-items: stretch;
++    width: 100%;
++  }
++
++  .el-radio,
++  .el-checkbox {
++    display: flex;
++    align-items: flex-start;
++    min-height: 48px;
++    height: auto;
++    margin-left: 0;
++    margin-right: 0;
++    padding: 8px 4px;
++    line-height: 1.7;
++    white-space: normal;
++  }
++
++  .el-radio__input,
+   .el-checkbox__input {
++    margin-top: 4px;
++    flex-shrink: 0;
+     line-height: 1.8;
+     vertical-align: top;
+   }
++
++  .el-radio__label,
++  .el-checkbox__label {
++    flex: 1;
++    font-size: 16px;
++    line-height: 1.7;
++    white-space: normal;
++    word-break: break-word;
++  }
+ }
+ 
+ .q-item-prefix {
+@@ -197,16 +237,30 @@ html {
+ 
+ .q-item-span-content {
+   white-space: normal;
+-  line-height: 1.8;
++  font-size: 16px;
++  line-height: 1.75;
++  word-break: break-word;
+ 
+   p {
+     display: inline !important;
+   }
++
++  img {
++    max-width: 100%;
++    height: auto;
++  }
+ }
+ 
+ .question-prefix {
+   padding-right: 20px;
+   font-weight: 600 !important;
++  font-size: 16px;
++  line-height: 1.7;
++
++  img {
++    max-width: 100%;
++    height: auto;
++  }
+ }
+ 
+ .gapfilling-span {
+@@ -299,16 +353,146 @@ html {
+   padding: 5px 0px;
+ }
+ 
++.do-exam-title .el-col,
++.do-exam-title-hidden .el-col {
++  display: flex;
++  flex-wrap: wrap;
++  align-items: center;
++  padding: 0 8px;
++}
++
+ .do-exam-title-tag {
+-  margin-left: 5px;
++  display: inline-flex;
++  align-items: center;
++  justify-content: center;
++  min-width: 44px;
++  height: 44px;
++  line-height: 44px;
++  margin: 4px;
++  padding: 0 10px;
++  font-size: 15px;
+   cursor: pointer;
+ }
+ 
+ .do-exam-time {
+-  float: right;
+-  line-height: 2;
++  display: inline-flex;
++  align-items: center;
++  margin-left: auto;
++  line-height: 44px;
++  font-size: 15px;
++  padding-right: 10px;
++}
++
++.do-exam-bar-actions {
++  display: inline-flex;
++  align-items: center;
++  gap: 8px;
++  margin-left: 8px;
++  padding-right: 8px;
++
++  .el-button {
++    min-width: 92px;
++    min-height: 44px;
++  }
++}
++
++.do-exam-bar-actions-hidden {
++  visibility: hidden;
++}
++
++.do-exam-title-hidden {
++  height: 68px;
++}
++
++/* v1.0.3 global touch target and typography upgrades (student) */
++.el-button {
++  min-height: 44px;
++  min-width: 44px;
++  font-size: 15px;
++}
++
++.el-button--mini,
++.el-button--small,
++.el-button--medium {
++  min-height: 44px;
++  min-width: 44px;
+   font-size: 14px;
+-  padding-right: 5px;
++}
++
++.el-input__inner {
++  min-height: 44px;
++  line-height: 44px;
++  font-size: 15px;
++}
++
++.el-input--medium .el-input__inner,
++.el-input--small .el-input__inner,
++.el-input--mini .el-input__inner {
++  height: 44px;
++  line-height: 44px;
++  font-size: 15px;
++}
++
++.el-textarea__inner {
++  font-size: 16px;
++  line-height: 1.7;
++}
++
++.el-table {
++  font-size: 14px;
++}
++
++.el-table .cell {
++  line-height: 1.6;
++  font-size: 14px;
++}
++
++.el-table .el-button,
++.el-table .el-button--small,
++.el-table .el-button--text {
++  font-size: 15px;
++}
++
++.el-table .el-tag {
++  font-size: 14px;
++  height: 30px;
++  line-height: 28px;
++}
++
++.el-message-box__btns .el-button,
++.el-dialog__footer .el-button {
++  min-height: 44px;
++  min-width: 88px;
++  font-size: 15px;
++}
++
++.paper-filter .el-radio {
++  min-height: 44px;
++  line-height: 44px;
++  margin-right: 16px;
++  font-size: 15px;
++}
++
++.paper-filter .el-radio__label {
++  font-size: 15px;
++}
++
++.page-error {
++  text-align: center;
++  padding: 60px 20px 80px 20px;
++  color: #606266;
++  font-size: 16px;
++}
++
++.page-error-text {
++  margin-bottom: 18px;
++}
++
++.page-error-actions {
++  display: flex;
++  justify-content: center;
++  flex-wrap: wrap;
++  gap: 12px;
+ }
+ 
+ .do-align-center {
+diff --git a/source/vue/xzs-student/src/utils/request.js b/source/vue/xzs-student/src/utils/request.js
+index 9844ab3..fee66f5 100644
+--- a/source/vue/xzs-student/src/utils/request.js
++++ b/source/vue/xzs-student/src/utils/request.js
+@@ -1,8 +1,34 @@
+ import axios from 'axios'
+ import vue from 'vue'
+ 
++function normalizeErrorMessage (error) {
++  if (error && typeof error === 'object' && typeof error.code === 'number') {
++    return error.message || '请求失败，请稍后重试'
++  }
++  if (error && error.response) {
++    return '服务请求异常（HTTP ' + error.response.status + '），请稍后重试'
++  }
++  const msg = (error && error.message) ? String(error.message) : ''
++  if (/timeout/i.test(msg) || (error && error.code === 'ECONNABORTED')) {
++    return '请求超时，请检查网络连接后重试'
++  }
++  if (/Network Error/i.test(msg) || (error && error.request)) {
++    return '网络连接失败，请检查本地服务是否已启动后重试'
++  }
++  if (/^Request failed/i.test(msg)) {
++    return '服务请求异常，请稍后重试'
++  }
++  return msg || '网络请求失败，请稍后重试'
++}
++
+ const request = function (loadtip, query) {
+-  let loading
++  let loading = null
++  const closeLoading = function () {
++    if (loading) {
++      try { loading.close() } catch (e) {}
++      loading = null
++    }
++  }
+   if (loadtip) {
+     loading = vue.prototype.$loading({
+       lock: false,
+@@ -13,29 +39,30 @@ const request = function (loadtip, query) {
+   }
+   return axios.request(query)
+     .then(res => {
+-      if (loadtip) {
+-        loading.close()
+-      }
+-      if (res.data.code === 401) {
++      closeLoading()
++      const data = res.data || {}
++      if (data.code === 401) {
+         vue.prototype.$$router.push({ path: '/login' })
+-        return Promise.reject(res.data)
+-      } else if (res.data.code === 500) {
+-        return Promise.reject(res.data)
+-      } else if (res.data.code === 501) {
+-        return Promise.reject(res.data)
+-      } else if (res.data.code === 502) {
++        return Promise.reject({ code: 401, message: data.message || '登录已失效，请重新登录' })
++      } else if (data.code === 500) {
++        return Promise.reject({ code: 500, message: data.message || '服务暂时不可用，请稍后重试' })
++      } else if (data.code === 501) {
++        return Promise.reject({ code: 501, message: data.message || '请求参数有误，请稍后重试' })
++      } else if (data.code === 502) {
+         vue.prototype.$$router.push({ path: '/login' })
+-        return Promise.reject(res.data)
++        return Promise.reject({ code: 502, message: data.message || '登录已失效，请重新登录' })
+       } else {
+-        return Promise.resolve(res.data)
++        return Promise.resolve(data)
+       }
+     })
+     .catch(e => {
+-      if (loadtip) {
+-        loading.close()
+-      }
+-      vue.prototype.$message.error(e.message)
+-      return Promise.reject(e.message)
++      closeLoading()
++      const message = normalizeErrorMessage(e)
++      try { vue.prototype.$message.error(message) } catch (err) {}
++      const rejected = (e && typeof e === 'object' && typeof e.code === 'number')
++        ? Object.assign({}, e, { message: message })
++        : { message: message }
++      return Promise.reject(rejected)
+     })
+ }
+ 
+diff --git a/source/vue/xzs-student/src/views/dashboard/index.vue b/source/vue/xzs-student/src/views/dashboard/index.vue
+index 93906ab..c11da47 100644
+--- a/source/vue/xzs-student/src/views/dashboard/index.vue
++++ b/source/vue/xzs-student/src/views/dashboard/index.vue
+@@ -1,25 +1,31 @@
+ <template>
+   <div style="margin-top: 10px">
+-    <el-row>
+-      <el-carousel :interval="5000" arrow="always" type="card">
+-        <el-carousel-item >
+-          <img src="@/assets/carousel/1.png" class="carousel-img">
+-        </el-carousel-item>
+-        <el-carousel-item >
+-          <img src="@/assets/carousel/2.png" class="carousel-img">
+-        </el-carousel-item>
+-        <el-carousel-item >
+-          <img src="@/assets/carousel/3.png" class="carousel-img">
+-        </el-carousel-item>
+-        <el-carousel-item >
+-          <img src="@/assets/carousel/4.png" class="carousel-img">
+-        </el-carousel-item>
+-      </el-carousel>
++    <el-row class="app-item-contain quick-guide-row">
++      <div class="quick-guide">
++        <router-link to="/paper/index" class="quick-card quick-card-primary">
++          <div class="quick-card-title">试卷中心</div>
++          <div class="quick-card-desc">选择学科试卷，开始今日刷题</div>
++          <el-button type="primary" class="quick-card-btn">去刷题</el-button>
++        </router-link>
++        <router-link to="/question/index" class="quick-card quick-card-warn">
++          <div class="quick-card-title">错题本</div>
++          <div class="quick-card-desc">回顾做错的题目与解析，及时查漏补缺</div>
++          <el-button type="warning" class="quick-card-btn">看错题</el-button>
++        </router-link>
++      </div>
+     </el-row>
+-    <el-row class="app-item-contain">
+-      <h3 class="index-title-h3" style="border-left: solid 10px #3651d4;">任务中心</h3>
++
++    <div v-if="loadError" class="page-error">
++      <div class="page-error-text">{{ loadError }}</div>
++      <div class="page-error-actions">
++        <el-button type="primary" @click="loadAll">重试</el-button>
++      </div>
++    </div>
++
++    <el-row class="app-item-contain" v-if="taskList.length > 0">
++      <h3 class="index-title-h3">任务中心</h3>
+       <div style="padding-left: 15px">
+-        <el-collapse  v-loading="taskLoading"  accordion v-if="taskList.length!==0">
++        <el-collapse v-loading="taskLoading" accordion>
+           <el-collapse-item :title="taskItem.title" :name="taskItem.id" :key="taskItem.id" v-for="taskItem in taskList">
+             <table class="index-task-table">
+               <tr v-for="paperItem in taskItem.paperItems" :key="paperItem.examPaperId">
+@@ -31,15 +37,15 @@
+                     {{ statusTextFormatter(paperItem.status) }}
+                   </el-tag>
+                 </td>
+-                <td width="80px">
++                <td width="110px">
+                   <router-link target="_blank" :to="{path:'/do',query:{id:paperItem.examPaperId}}" v-if="paperItem.status === null">
+-                    <el-button  type="text" size="small">开始答题</el-button>
++                    <el-button type="text" size="small">开始答题</el-button>
+                   </router-link>
+                   <router-link target="_blank" :to="{path:'/edit',query:{id:paperItem.examPaperAnswerId}}" v-else-if="paperItem.status === 1">
+-                    <el-button  type="text" size="small">批改试卷</el-button>
++                    <el-button type="text" size="small">批改试卷</el-button>
+                   </router-link>
+                   <router-link target="_blank" :to="{path:'/read',query:{id:paperItem.examPaperAnswerId}}" v-else-if="paperItem.status === 2">
+-                    <el-button  type="text" size="small">查看试卷</el-button>
++                    <el-button type="text" size="small">查看试卷</el-button>
+                   </router-link>
+                 </td>
+               </tr>
+@@ -48,45 +54,42 @@
+         </el-collapse>
+       </div>
+     </el-row>
+-    <el-row class="app-item-contain">
++
++    <el-row class="app-item-contain" v-loading="loading">
+       <h3 class="index-title-h3">固定试卷</h3>
+-      <div style="padding-left: 15px">
+-        <el-col :span="4" v-for="(item, index) in fixedPaper" :key="index" :offset="index > 0 ? 1 : 0">
+-          <el-card :body-style="{ padding: '0px' }" v-loading="loading">
+-            <img src="@/assets/exam-paper/show1.png" class="image">
+-            <div style="padding: 14px;">
+-              <span>{{item.name}}</span>
+-              <div class="bottom clearfix">
+-                <router-link target="_blank" :to="{path:'/do',query:{id:item.id}}">
+-                  <el-button type="text" class="button">开始做题</el-button>
+-                </router-link>
+-              </div>
+-            </div>
+-          </el-card>
+-        </el-col>
++      <div class="paper-grid">
++        <div class="paper-card" v-for="(item, index) in fixedPaper" :key="'fixed-' + index">
++          <div class="paper-card-band" :class="subjectClass(item.name)">
++            <span class="paper-card-badge">{{ subjectBadge(item.name) }}</span>
++          </div>
++          <div class="paper-card-body">
++            <div class="paper-card-name">{{ item.name }}</div>
++            <router-link target="_blank" :to="{path:'/do',query:{id:item.id}}" class="paper-card-link">
++              <el-button type="primary" class="paper-card-btn">开始做题</el-button>
++            </router-link>
++          </div>
++        </div>
+       </div>
++      <div v-if="!loading && !loadError && fixedPaper.length === 0" class="empty-tip">暂无固定试卷</div>
+     </el-row>
+-    <el-row class="app-item-contain">
+-      <h3 class="index-title-h3" style="border-left: solid 10px rgb(220, 208, 65);">时段试卷</h3>
+-      <div style="padding-left: 15px">
+-        <el-col :span="4" v-for="(item, index) in timeLimitPaper" :key="index" :offset="index > 0 ? 1 : 0">
+-          <el-card :body-style="{ padding: '0px' }" v-loading="loading">
+-            <img src="@/assets/exam-paper/show2.png" class="image">
+-            <div style="padding: 14px;">
+-              <span>{{item.name}}</span>
+-              <p class="index-limit-paper-time">
+-                <span>{{item.startTime}}</span>
+-                <br/>
+-                <span>{{item.endTime}}</span>
+-              </p>
+-              <div class="bottom clearfix">
+-                <router-link target="_blank" :to="{path:'/do',query:{id:item.id}}">
+-                  <el-button type="text" class="button">开始做题</el-button>
+-                </router-link>
+-              </div>
+-            </div>
+-          </el-card>
+-        </el-col>
++
++    <el-row class="app-item-contain" v-if="timeLimitPaper.length > 0">
++      <h3 class="index-title-h3">时段试卷</h3>
++      <div class="paper-grid">
++        <div class="paper-card" v-for="(item, index) in timeLimitPaper" :key="'limit-' + index">
++          <div class="paper-card-band" :class="subjectClass(item.name)">
++            <span class="paper-card-badge">{{ subjectBadge(item.name) }}</span>
++          </div>
++          <div class="paper-card-body">
++            <div class="paper-card-name">{{ item.name }}</div>
++            <p class="index-limit-paper-time">
++              <span>{{item.startTime}} 至 {{item.endTime}}</span>
++            </p>
++            <router-link target="_blank" :to="{path:'/do',query:{id:item.id}}" class="paper-card-link">
++              <el-button type="primary" class="paper-card-btn">开始做题</el-button>
++            </router-link>
++          </div>
++        </div>
+       </div>
+     </el-row>
+   </div>
+@@ -103,26 +106,55 @@ export default {
+       pushPaper: [],
+       loading: false,
+       taskLoading: false,
+-      taskList: []
++      taskList: [],
++      loadError: ''
+     }
+   },
+   created () {
+-    let _this = this
+-    this.loading = true
+-    indexApi.index().then(re => {
+-      _this.fixedPaper = re.response.fixedPaper
+-      _this.timeLimitPaper = re.response.timeLimitPaper
+-      _this.pushPaper = re.response.pushPaper
+-      _this.loading = false
+-    })
+-
+-    this.taskLoading = true
+-    indexApi.task().then(re => {
+-      _this.taskList = re.response
+-      _this.taskLoading = false
+-    })
++    this.loadAll()
+   },
+   methods: {
++    loadAll () {
++      let _this = this
++      _this.loadError = ''
++      _this.loading = true
++      _this.taskLoading = true
++      let indexReq = indexApi.index().then(re => {
++        const data = re.response || {}
++        _this.fixedPaper = data.fixedPaper || []
++        _this.timeLimitPaper = data.timeLimitPaper || []
++        _this.pushPaper = data.pushPaper || []
++        _this.loading = false
++      }).catch(e => {
++        _this.loading = false
++        _this.loadError = (e && e.message) || '首页数据加载失败，请稍后重试'
++        throw e
++      })
++      let taskReq = indexApi.task().then(re => {
++        _this.taskList = re.response || []
++        _this.taskLoading = false
++      }).catch(e => {
++        _this.taskLoading = false
++        _this.taskList = []
++        if (!_this.loadError) {
++          _this.loadError = (e && e.message) || '任务数据加载失败，请稍后重试'
++        }
++        throw e
++      })
++      Promise.all([indexReq.catch(() => {}), taskReq.catch(() => {})])
++    },
++    subjectClass (name) {
++      const text = name || ''
++      if (text.indexOf('生物') !== -1) { return 'subject-bio' }
++      if (text.indexOf('化学') !== -1) { return 'subject-chem' }
++      return 'subject-other'
++    },
++    subjectBadge (name) {
++      const text = name || ''
++      if (text.indexOf('生物') !== -1) { return '生物' }
++      if (text.indexOf('化学') !== -1) { return '化学' }
++      return '综合'
++    },
+     statusTagFormatter (status) {
+       return this.enumFormat(this.statusTag, status)
+     },
+@@ -145,52 +177,171 @@ export default {
+ <style lang="scss" scoped>
+   .index-title-h3 {
+     font-size: 22px;
+-    font-weight: 400;
++    font-weight: 500;
+     color: #1f2f3d;
+-    border-left: solid 10px #2ce8b4;
++    border-left: solid 10px #0081C6;
+     padding-left: 10px;
++    margin: 18px 0 12px 0;
+   }
+ 
+-  .el-carousel__item h3 {
+-    color: #475669;
+-    font-size: 18px;
+-    opacity: 0.75;
+-    line-height: 300px;
+-    margin: 0;
++  .quick-guide-row {
++    padding-top: 10px !important;
+   }
+ 
+-  .el-carousel__item:nth-child(2n) {
+-    background-color: #99a9bf;
++  .quick-guide {
++    display: grid;
++    grid-template-columns: repeat(2, minmax(0, 1fr));
++    gap: 16px;
+   }
+ 
+-  .el-carousel__item:nth-child(2n+1) {
+-    background-color: #d3dce6;
++  .quick-card {
++    display: block;
++    padding: 18px 20px;
++    border-radius: 8px;
++    background: #f2f9fd;
++    border: 1px solid #d4ecf8;
++    text-decoration: none;
++    color: #303133;
++    transition: box-shadow .2s;
++
++    &:hover {
++      box-shadow: 0 4px 14px rgba(0, 129, 198, .12);
++    }
+   }
+ 
+-  .bottom {
+-    margin-top: 13px;
+-    line-height: 12px;
++  .quick-card-warn {
++    background: #fdf8ef;
++    border-color: #f6dfb8;
+   }
+ 
+-  .button {
+-    padding: 0;
+-    float: right;
++  .quick-card-title {
++    font-size: 20px;
++    font-weight: 600;
++    color: #0081C6;
++    margin-bottom: 6px;
+   }
+ 
+-  .image {
+-    width: 50%;
+-    height: 80%;
+-    display: block;
+-    margin: 20px auto 10px auto;
++  .quick-card-warn .quick-card-title {
++    color: #d48806;
++  }
++
++  .quick-card-desc {
++    font-size: 14px;
++    color: #606266;
++    line-height: 1.6;
++    margin-bottom: 12px;
++  }
++
++  .quick-card-btn {
++    min-width: 104px;
++    min-height: 44px;
++    font-size: 15px;
++  }
++
++  .paper-grid {
++    display: grid;
++    grid-template-columns: repeat(4, minmax(0, 1fr));
++    gap: 16px;
++    padding-left: 10px;
++  }
++
++  @media (max-width: 1199px) {
++    .paper-grid {
++      grid-template-columns: repeat(3, minmax(0, 1fr));
++    }
++  }
++
++  @media (max-width: 899px) {
++    .paper-grid {
++      grid-template-columns: repeat(2, minmax(0, 1fr));
++    }
++  }
++
++  @media (max-width: 599px) {
++    .paper-grid {
++      grid-template-columns: repeat(1, minmax(0, 1fr));
++    }
++
++    .quick-guide {
++      grid-template-columns: repeat(1, minmax(0, 1fr));
++    }
++  }
++
++  .paper-card {
++    background: #fff;
++    border: 1px solid #e4e7ed;
++    border-radius: 8px;
++    overflow: hidden;
++    display: flex;
++    flex-direction: column;
++    min-width: 0;
++  }
++
++  .paper-card-band {
++    height: 12px;
++    background: #0081C6;
++  }
++
++  .paper-card-band.subject-bio {
++    background: #20a37a;
++  }
++
++  .paper-card-band.subject-chem {
++    background: #e6873c;
++  }
++
++  .paper-card-band.subject-other {
++    background: #0081C6;
++  }
++
++  .paper-card-badge {
++    display: inline-block;
++    margin: 8px 0 0 12px;
++    padding: 2px 10px;
++    border-radius: 10px;
++    font-size: 13px;
++    color: #fff;
++    background: rgba(0, 0, 0, .18);
++  }
++
++  .paper-card-body {
++    padding: 12px 14px 16px 14px;
++    display: flex;
++    flex-direction: column;
++    flex: 1;
++  }
++
++  .paper-card-name {
++    font-size: 16px;
++    line-height: 1.5;
++    color: #303133;
++    margin-bottom: 12px;
++    word-break: break-word;
++    min-height: 48px;
++  }
++
++  .paper-card-link {
++    text-decoration: none;
++    margin-top: auto;
++  }
++
++  .paper-card-btn {
++    width: 100%;
++    min-height: 44px;
++    font-size: 15px;
+   }
+ 
+-  .clearfix:before,
+-  .clearfix:after {
+-    display: table;
+-    content: "";
++  .index-limit-paper-time {
++    font-size: 13px;
++    line-height: 1.5;
++    color: #909399;
++    margin: 0 0 10px 0;
++    text-align: left;
+   }
+ 
+-  .clearfix:after {
+-    clear: both
++  .empty-tip {
++    padding: 16px 10px;
++    color: #909399;
++    font-size: 15px;
+   }
+ </style>
+diff --git a/source/vue/xzs-student/src/views/exam/components/QuestionAnswerShow.vue b/source/vue/xzs-student/src/views/exam/components/QuestionAnswerShow.vue
+index da7f677..46f2810 100644
+--- a/source/vue/xzs-student/src/views/exam/components/QuestionAnswerShow.vue
++++ b/source/vue/xzs-student/src/views/exam/components/QuestionAnswerShow.vue
+@@ -1,11 +1,11 @@
+ <template>
+-  <div v-loading="qLoading" style="line-height:1.8">
++  <div v-loading="qLoading" class="question-readonly" :class="{ 'is-readonly': readonly }" style="line-height:1.8">
+     <div v-if="qType==1||qType==2||qType==3||qType==4||qType==5">
+       <div v-if="qType==1" >
+         <div class="q-title" v-html="question.title"/>
+         <div class="q-content">
+           <el-radio-group v-model="answer.content">
+-            <el-radio  v-for="item in question.items"  :key="item.prefix"  :label="item.prefix" >
++            <el-radio v-for="item in question.items" :key="item.prefix" :label="item.prefix" :disabled="readonly">
+               <span class="question-prefix">{{item.prefix}}.</span>
+               <span v-html="item.content" class="q-item-span-content"></span>
+             </el-radio>
+@@ -16,7 +16,7 @@
+         <div class="q-title" v-html="question.title"/>
+         <div class="q-content">
+           <el-checkbox-group v-model="answer.contentArray" >
+-            <el-checkbox v-for="item in question.items" :label="item.prefix" :key="item.prefix" >
++            <el-checkbox v-for="item in question.items" :label="item.prefix" :key="item.prefix" :disabled="readonly">
+               <span class="question-prefix">{{item.prefix}}.</span>
+               <span v-html="item.content"  class="q-item-span-content"></span>
+             </el-checkbox>
+@@ -27,7 +27,7 @@
+         <div class="q-title" v-html="question.title" style="display: inline;margin-right: 10px"/>
+         <span style="padding-right: 10px;">(</span>
+         <el-radio-group v-model="answer.content">
+-          <el-radio  v-for="item in question.items"  :key="item.prefix"  :label="item.prefix">
++          <el-radio v-for="item in question.items" :key="item.prefix" :label="item.prefix" :disabled="readonly">
+             <span v-html="item.content" class="q-item-span-content"></span>
+           </el-radio>
+         </el-radio-group>
+@@ -36,15 +36,15 @@
+       <div v-else-if="qType==4" >
+         <div class="q-title" v-html="question.title"/>
+         <div v-if="answer.contentArray!==null">
+-          <el-form-item :label="item.prefix" :key="item.prefix"  v-for="item in question.items"  label-width="50px" style="margin-top: 10px;margin-bottom: 10px;">
+-            <el-input v-model="answer.contentArray[item.prefix-1]"  />
++          <el-form-item :label="item.prefix" :key="item.prefix" v-for="item in question.items" label-width="50px" style="margin-top: 10px;margin-bottom: 10px;">
++            <el-input v-model="answer.contentArray[item.prefix-1]" :readonly="readonly" />
+           </el-form-item>
+         </div>
+       </div>
+       <div v-else-if="qType==5">
+         <div class="q-title" v-html="question.title"/>
+         <div>
+-          <el-input  v-model="answer.content" type="textarea" rows="5" ></el-input>
++          <el-input v-model="answer.content" type="textarea" rows="5" :readonly="readonly"></el-input>
+         </div>
+       </div>
+       <div class="question-answer-show-item" style="margin-top: 15px">
+@@ -103,11 +103,19 @@ export default {
+     qType: {
+       type: Number,
+       default: 0
++    },
++    readonly: {
++      type: Boolean,
++      default: true
+     }
+   },
+   methods: {
+     trueFalseFormatter (question) {
+-      return question.items.filter(d => d.prefix === question.correct)[0].content
++      if (!question || !question.items || !question.items.length) {
++        return ''
++      }
++      const hit = question.items.filter(d => d.prefix === question.correct)[0]
++      return hit ? hit.content : ''
+     },
+     doRightTagFormatter (status) {
+       return this.enumFormat(this.doRightTag, status)
+@@ -125,3 +133,12 @@ export default {
+   }
+ }
+ </script>
++
++<style lang="scss" scoped>
++  .question-readonly.is-readonly {
++    .q-content {
++      pointer-events: none;
++      cursor: default;
++    }
++  }
++</style>
+diff --git a/source/vue/xzs-student/src/views/exam/components/QuestionEdit.vue b/source/vue/xzs-student/src/views/exam/components/QuestionEdit.vue
+index 7144d56..8928ad8 100644
+--- a/source/vue/xzs-student/src/views/exam/components/QuestionEdit.vue
++++ b/source/vue/xzs-student/src/views/exam/components/QuestionEdit.vue
+@@ -3,8 +3,8 @@
+     <div v-if="qType==1" v-loading="qLoading">
+       <div class="q-title" v-html="question.title"/>
+       <div class="q-content">
+-        <el-radio-group v-model="answer.content" @change="answer.completed = true" >
+-          <el-radio  v-for="item in question.items"  :key="item.prefix"  :label="item.prefix" >
++        <el-radio-group v-model="answer.content" @change="updateCompleted">
++          <el-radio v-for="item in question.items" :key="item.prefix" :label="item.prefix">
+             <span class="question-prefix">{{item.prefix}}.</span>
+             <span v-html="item.content" class="q-item-span-content"></span>
+           </el-radio>
+@@ -14,8 +14,8 @@
+     <div v-else-if="qType==2" v-loading="qLoading">
+       <div class="q-title" v-html="question.title"/>
+       <div class="q-content">
+-        <el-checkbox-group v-model="answer.contentArray" @change="answer.completed = true" >
+-          <el-checkbox v-for="item in question.items" :label="item.prefix" :key="item.prefix"  >
++        <el-checkbox-group v-model="answer.contentArray" @change="updateCompleted">
++          <el-checkbox v-for="item in question.items" :label="item.prefix" :key="item.prefix">
+             <span class="question-prefix">{{item.prefix}}.</span>
+             <span v-html="item.content" class="q-item-span-content"></span>
+           </el-checkbox>
+@@ -25,8 +25,8 @@
+     <div v-else-if="qType==3" v-loading="qLoading">
+       <div class="q-title" v-html="question.title" style="display: inline;margin-right: 10px"/>
+       <span style="padding-right: 10px;">(</span>
+-      <el-radio-group v-model="answer.content" @change="answer.completed = true" >
+-        <el-radio  v-for="item in question.items"  :key="item.prefix"  :label="item.prefix" >
++      <el-radio-group v-model="answer.content" @change="updateCompleted">
++        <el-radio v-for="item in question.items" :key="item.prefix" :label="item.prefix">
+           <span v-html="item.content" class="q-item-span-content"></span>
+         </el-radio>
+       </el-radio-group>
+@@ -35,15 +35,15 @@
+     <div v-else-if="qType==4" v-loading="qLoading">
+       <div class="q-title" v-html="question.title"/>
+       <div>
+-        <el-form-item :label="item.prefix" :key="item.prefix"  v-for="item in question.items"  label-width="50px" style="margin-top: 10px;margin-bottom: 10px;">
+-          <el-input v-model="answer.contentArray[item.prefix-1]"  @change="answer.completed = true" />
++        <el-form-item :label="item.prefix" :key="item.prefix" v-for="item in question.items" label-width="50px" style="margin-top: 10px;margin-bottom: 10px;">
++          <el-input :value="getGapValue(item.prefix)" @input="setGapAnswer(item.prefix, $event)"/>
+         </el-form-item>
+       </div>
+     </div>
+     <div v-else-if="qType==5" v-loading="qLoading">
+       <div class="q-title" v-html="question.title"/>
+       <div>
+-        <el-input v-model="answer.content" type="textarea" rows="5"  @change="answer.completed = true"/>
++        <el-input v-model="answer.content" type="textarea" rows="5" @input="updateCompleted" @change="updateCompleted"/>
+       </div>
+     </div>
+     <div v-else>
+@@ -78,6 +78,31 @@ export default {
+     }
+   },
+   methods: {
++    updateCompleted () {
++      const type = Number(this.qType)
++      const ans = this.answer || {}
++      const contentArray = Array.isArray(ans.contentArray) ? ans.contentArray : []
++      if (type === 2) {
++        ans.completed = contentArray.length > 0
++      } else if (type === 4) {
++        ans.completed = contentArray.some(v => v !== null && v !== undefined && String(v).trim().length > 0)
++      } else {
++        ans.completed = ans.content !== null && ans.content !== undefined && String(ans.content).trim().length > 0
++      }
++    },
++    getGapValue (prefix) {
++      const idx = Number(prefix) - 1
++      const arr = this.answer && Array.isArray(this.answer.contentArray) ? this.answer.contentArray : []
++      return arr[idx] !== undefined && arr[idx] !== null ? arr[idx] : ''
++    },
++    setGapAnswer (prefix, value) {
++      const idx = Number(prefix) - 1
++      if (!this.answer || !Array.isArray(this.answer.contentArray)) {
++        this.$set(this.answer, 'contentArray', [])
++      }
++      this.$set(this.answer.contentArray, idx, value)
++      this.updateCompleted()
++    }
+   }
+ }
+ </script>
+diff --git a/source/vue/xzs-student/src/views/exam/paper/do.vue b/source/vue/xzs-student/src/views/exam/paper/do.vue
+index 5b2735a..c15f231 100644
+--- a/source/vue/xzs-student/src/views/exam/paper/do.vue
++++ b/source/vue/xzs-student/src/views/exam/paper/do.vue
+@@ -1,27 +1,21 @@
+ <template>
+   <div>
+-    <el-row  class="do-exam-title">
+-      <el-col :span="24">
+-        <span :key="item.itemOrder"  v-for="item in answer.answerItems">
+-             <el-tag :type="questionCompleted(item.completed)" class="do-exam-title-tag" @click="goAnchor('#question-'+item.itemOrder)">{{item.itemOrder}}</el-tag>
++    <div class="do-exam-title" ref="topBar">
++      <div class="do-exam-title-inner">
++        <span :key="item.itemOrder" v-for="item in answer.answerItems">
++          <el-tag :type="questionCompleted(item.completed)" class="do-exam-title-tag" @click="goAnchor('#question-'+item.itemOrder)">{{item.itemOrder}}</el-tag>
+         </span>
+         <span class="do-exam-time">
+           <label>剩余时间：</label>
+           <label>{{formatSeconds(remainTime)}}</label>
+         </span>
+-      </el-col>
+-    </el-row>
+-    <el-row  class="do-exam-title-hidden">
+-      <el-col :span="24">
+-        <span :key="item.itemOrder"  v-for="item in answer.answerItems">
+-             <el-tag  class="do-exam-title-tag" >{{item.itemOrder}}</el-tag>
++        <span class="do-exam-bar-actions">
++          <el-button type="primary" size="small" :disabled="formLoading || submitting || submitted" @click="handleSubmitClick">{{ submitting ? '交卷中…' : '交卷' }}</el-button>
+         </span>
+-        <span class="do-exam-time">
+-          <label>剩余时间：</label>
+-        </span>
+-      </el-col>
+-    </el-row>
+-    <el-container  class="app-item-contain">
++      </div>
++    </div>
++    <div class="do-exam-title-hidden" :style="{ height: barHeight + 'px' }"></div>
++    <el-container class="app-item-contain">
+       <el-header class="align-center">
+         <h1>{{form.name}}</h1>
+         <div>
+@@ -30,8 +24,21 @@
+         </div>
+       </el-header>
+       <el-main>
+-        <el-form :model="form" ref="form" v-loading="formLoading" label-width="100px">
+-          <el-row :key="index"  v-for="(titleItem,index) in form.titleItems">
++        <div v-if="invalidId" class="page-error">
++          <div class="page-error-text">缺少有效的试卷参数，无法开始答题。</div>
++          <div class="page-error-actions">
++            <el-button type="primary" @click="goPaperCenter">返回试卷中心</el-button>
++          </div>
++        </div>
++        <div v-else-if="loadError" class="page-error">
++          <div class="page-error-text">{{ loadError }}</div>
++          <div class="page-error-actions">
++            <el-button type="primary" @click="loadPaper">重试</el-button>
++            <el-button @click="goPaperCenter">返回试卷中心</el-button>
++          </div>
++        </div>
++        <el-form v-else :model="form" ref="form" v-loading="formLoading" label-width="100px">
++          <el-row :key="index" v-for="(titleItem,index) in form.titleItems">
+             <h3>{{titleItem.name}}</h3>
+             <el-card class="exampaper-item-box" v-if="titleItem.questionItems.length!==0">
+               <el-form-item :key="questionItem.itemOrder" :label="questionItem.itemOrder+'.'"
+@@ -42,10 +49,10 @@
+               </el-form-item>
+             </el-card>
+           </el-row>
+-           <el-row class="do-align-center">
+-             <el-button type="primary" @click="submitForm">提交</el-button>
+-             <el-button>取消</el-button>
+-           </el-row>
++          <el-row class="do-align-center">
++            <el-button type="primary" :disabled="formLoading || submitting || submitted" @click="handleSubmitClick">{{ submitting ? '交卷中…' : '提交' }}</el-button>
++            <el-button @click="handleCancel">取消</el-button>
++          </el-row>
+         </el-form>
+       </el-main>
+     </el-container>
+@@ -65,73 +72,264 @@ export default {
+     return {
+       form: {},
+       formLoading: false,
++      loadError: '',
++      invalidId: false,
++      paperId: null,
+       answer: {
+-        questionId: null,
++        id: null,
+         doTime: 0,
+         answerItems: []
+       },
++      questionMeta: [],
+       timer: null,
+-      remainTime: 0
++      remainTime: 0,
++      submitting: false,
++      submitted: false,
++      draftReady: false,
++      barHeight: 68
+     }
+   },
+   created () {
+-    let id = this.$route.query.id
+-    let _this = this
+-    if (id && parseInt(id) !== 0) {
+-      _this.formLoading = true
+-      examPaperApi.select(id).then(re => {
+-        _this.form = re.response
+-        _this.remainTime = re.response.suggestTime * 60
+-        _this.initAnswer()
+-        _this.timeReduce()
+-        _this.formLoading = false
+-      })
++    const rawId = this.$route.query.id
++    const id = parseInt(rawId, 10)
++    if (!rawId || !id || id <= 0) {
++      this.invalidId = true
++      return
+     }
++    this.paperId = id
++    this.loadPaper()
+   },
+   mounted () {
+-
++    window.addEventListener('beforeunload', this.handleBeforeUnload)
++    window.addEventListener('resize', this.updateBarHeight)
++    this.updateBarHeight()
+   },
+   beforeDestroy () {
+-    window.clearInterval(this.timer)
++    this.stopTimer()
++    window.removeEventListener('beforeunload', this.handleBeforeUnload)
++    window.removeEventListener('resize', this.updateBarHeight)
++  },
++  beforeRouteLeave (to, from, next) {
++    if (this.submitted || !this.hasUnsubmittedProgress()) {
++      next()
++      return
++    }
++    this.$confirm('当前试卷尚未交卷，确定要离开吗？已作答内容会保留在本次浏览器会话中，重新打开本试卷时可恢复。', '离开确认', {
++      confirmButtonText: '确定离开',
++      cancelButtonText: '继续答题',
++      type: 'warning'
++    }).then(() => {
++      next()
++    }).catch(() => {
++      next(false)
++    })
++  },
++  watch: {
++    'answer.answerItems': {
++      deep: true,
++      handler () {
++        if (this.draftReady && !this.submitted) {
++          this.saveDraft()
++        }
++      }
++    }
+   },
+   methods: {
+     formatSeconds (theTime) {
+       return formatSeconds(theTime)
+     },
+-    timeReduce () {
++    loadPaper () {
+       let _this = this
+-      this.timer = setInterval(function () {
+-        if (_this.remainTime <= 0) {
+-          _this.submitForm()
+-        } else {
+-          ++_this.answer.doTime
+-          --_this.remainTime
++      if (!_this.paperId) {
++        _this.invalidId = true
++        return
++      }
++      _this.loadError = ''
++      _this.formLoading = true
++      examPaperApi.select(_this.paperId).then(re => {
++        if (!re || re.code !== 1 || !re.response) {
++          _this.formLoading = false
++          _this.loadError = (re && re.message) || '试卷加载失败，请稍后重试'
++          return
+         }
+-      }, 1000)
+-    },
+-    questionCompleted (completed) {
+-      return this.enumFormat(this.doCompletedTag, completed)
+-    },
+-    goAnchor (selector) {
+-      this.$el.querySelector(selector).scrollIntoView({ behavior: 'instant', block: 'center', inline: 'nearest' })
++        _this.form = re.response
++        _this.remainTime = Number(re.response.suggestTime || 0) * 60
++        _this.initAnswer()
++        _this.formLoading = false
++        _this.startTimer()
++        _this.updateBarHeight()
++      }).catch(e => {
++        _this.formLoading = false
++        _this.loadError = (e && e.message) || '试卷加载失败，请检查网络后重试'
++      })
+     },
+     initAnswer () {
+       this.answer.id = this.form.id
+-      let titleItemArray = this.form.titleItems
++      this.answer.doTime = 0
++      this.answer.answerItems = []
++      this.questionMeta = []
++      let titleItemArray = this.form.titleItems || []
+       for (let tIndex in titleItemArray) {
+-        let questionArray = titleItemArray[tIndex].questionItems
++        let questionArray = titleItemArray[tIndex].questionItems || []
+         for (let qIndex in questionArray) {
+           let question = questionArray[qIndex]
+-          this.answer.answerItems.push({ questionId: question.id, content: null, contentArray: [], completed: false, itemOrder: question.itemOrder })
++          let qType = Number(question.questionType)
++          let itemCount = (question.items || []).length
++          let contentArray = []
++          if (qType === 4) {
++            for (let i = 0; i < itemCount; i++) {
++              contentArray.push('')
++            }
++          }
++          this.questionMeta.push({ questionType: qType, itemCount: itemCount })
++          this.answer.answerItems.push({
++            questionId: question.id,
++            content: null,
++            contentArray: contentArray,
++            completed: false,
++            itemOrder: question.itemOrder
++          })
++        }
++      }
++      this.draftReady = false
++      this.restoreDraft()
++      this.draftReady = true
++    },
++    getDraftKey () {
++      const userName = (this.$store && this.$store.state && this.$store.state.user && this.$store.state.user.userName) || 'anonymous'
++      return 'hq_exam_draft_' + userName + '_' + this.paperId
++    },
++    restoreDraft () {
++      const key = this.getDraftKey()
++      try {
++        const raw = window.sessionStorage.getItem(key)
++        if (!raw) { return }
++        const draft = JSON.parse(raw)
++        if (!draft || !Array.isArray(draft.answerItems)) { return }
++        if (draft.answerItems.length !== this.answer.answerItems.length) { return }
++        let same = true
++        for (let i = 0; i < draft.answerItems.length; i++) {
++          const d = draft.answerItems[i]
++          const cur = this.answer.answerItems[i]
++          if (!d || d.questionId !== cur.questionId || d.itemOrder !== cur.itemOrder) {
++            same = false
++            break
++          }
++        }
++        if (!same) { return }
++        draft.answerItems.forEach((d, i) => {
++          const target = this.answer.answerItems[i]
++          target.content = d.content !== undefined ? d.content : null
++          target.contentArray = Array.isArray(d.contentArray) ? d.contentArray.slice() : []
++          target.completed = this.computeCompleted(i)
++        })
++        const savedDoTime = Number(draft.doTime)
++        const savedRemain = Number(draft.remainTime)
++        if (isFinite(savedDoTime) && savedDoTime >= 0) {
++          this.answer.doTime = savedDoTime
++        }
++        if (isFinite(savedRemain) && savedRemain >= 0) {
++          this.remainTime = savedRemain
+         }
++      } catch (e) {
++        try { window.sessionStorage.removeItem(key) } catch (err) {}
++      }
++    },
++    saveDraft () {
++      if (!this.draftReady || this.submitted || !this.paperId) { return }
++      try {
++        const key = this.getDraftKey()
++        window.sessionStorage.setItem(key, JSON.stringify({
++          answerItems: this.answer.answerItems,
++          doTime: this.answer.doTime,
++          remainTime: this.remainTime,
++          updatedAt: Date.now()
++        }))
++      } catch (e) {}
++    },
++    clearDraft () {
++      try {
++        window.sessionStorage.removeItem(this.getDraftKey())
++      } catch (e) {}
++    },
++    computeCompleted (index) {
++      const meta = this.questionMeta[index] || {}
++      const ans = this.answer.answerItems[index] || {}
++      const type = Number(meta.questionType)
++      const contentArray = Array.isArray(ans.contentArray) ? ans.contentArray : []
++      if (type === 2) {
++        return contentArray.length > 0
++      }
++      if (type === 4) {
++        return contentArray.some(v => v !== null && v !== undefined && String(v).trim().length > 0)
++      }
++      return ans.content !== null && ans.content !== undefined && String(ans.content).trim().length > 0
++    },
++    stopTimer () {
++      if (this.timer) {
++        window.clearInterval(this.timer)
++        this.timer = null
++      }
++    },
++    startTimer () {
++      let _this = this
++      _this.stopTimer()
++      if (_this.submitted) { return }
++      _this.timer = window.setInterval(function () {
++        if (_this.submitted || _this.submitting) { return }
++        if (_this.remainTime <= 0) {
++          _this.remainTime = 0
++          _this.stopTimer()
++          _this.submitAnswer(true)
++          return
++        }
++        ++_this.answer.doTime
++        --_this.remainTime
++        _this.saveDraft()
++      }, 1000)
++    },
++    answeredCount () {
++      return this.answer.answerItems.filter(function (item) { return item.completed }).length
++    },
++    hasUnsubmittedProgress () {
++      if (this.submitted) { return false }
++      if (!this.answer || !this.answer.answerItems) { return false }
++      return this.answeredCount() > 0 || Number(this.answer.doTime) > 0
++    },
++    handleBeforeUnload (e) {
++      if (this.hasUnsubmittedProgress()) {
++        e.preventDefault()
++        e.returnValue = ''
++        return ''
+       }
+     },
+-    submitForm () {
++    handleSubmitClick () {
++      if (this.submitting || this.submitted) { return }
++      if (!this.answer.id) { return }
++      const total = this.answer.answerItems.length
++      const answered = this.answeredCount()
++      const unanswered = total - answered
++      this.$confirm('已答 ' + answered + ' 题，未答 ' + unanswered + ' 题，确认交卷吗？', '确认交卷', {
++        confirmButtonText: '确认交卷',
++        cancelButtonText: '继续答题',
++        type: 'warning'
++      }).then(() => {
++        this.submitAnswer(false)
++      }).catch(() => {})
++    },
++    submitAnswer (fromTimeout) {
+       let _this = this
+-      window.clearInterval(_this.timer)
++      if (_this.submitting || _this.submitted) { return }
++      _this.submitting = true
+       _this.formLoading = true
+-      examPaperAnswerApi.answerSubmit(this.answer).then(re => {
++      _this.stopTimer()
++      examPaperAnswerApi.answerSubmit(_this.answer).then(re => {
+         if (re.code === 1) {
++          _this.submitted = true
++          _this.clearDraft()
++          window.removeEventListener('beforeunload', _this.handleBeforeUnload)
++          _this.formLoading = false
++          _this.submitting = false
+           _this.$alert('试卷得分：' + re.response + '分', '考试结果', {
+             confirmButtonText: '返回考试记录',
+             callback: action => {
+@@ -139,11 +337,48 @@ export default {
+             }
+           })
+         } else {
+-          _this.$message.error(re.message)
++          _this.$message.error(re.message || '交卷失败，请稍后重试')
++          _this.formLoading = false
++          _this.submitting = false
++          if (!fromTimeout && _this.remainTime > 0) {
++            _this.startTimer()
++          }
+         }
+-        _this.formLoading = false
+       }).catch(e => {
+         _this.formLoading = false
++        _this.submitting = false
++        if (!fromTimeout && _this.remainTime > 0) {
++          _this.startTimer()
++        }
++      })
++    },
++    handleCancel () {
++      if (window.history.length > 1) {
++        this.$router.back()
++      } else {
++        this.$router.push('/paper/index')
++      }
++    },
++    goPaperCenter () {
++      this.$router.push('/paper/index')
++    },
++    questionCompleted (completed) {
++      return this.enumFormat(this.doCompletedTag, completed)
++    },
++    goAnchor (selector) {
++      const el = this.$el.querySelector(selector)
++      if (el) {
++        el.scrollIntoView({ behavior: 'instant', block: 'center', inline: 'nearest' })
++      }
++    },
++    updateBarHeight () {
++      this.$nextTick(() => {
++        if (this.$refs.topBar) {
++          const h = this.$refs.topBar.offsetHeight
++          if (h > 0) {
++            this.barHeight = h
++          }
++        }
+       })
+     }
+   },
+@@ -161,11 +396,18 @@ export default {
+     text-align: center
+   }
+ 
++  .do-exam-title-inner {
++    display: flex;
++    flex-wrap: wrap;
++    align-items: center;
++    padding: 2px 8px;
++  }
++
+   .exam-question-item {
+     padding: 10px;
+ 
+     .el-form-item__label {
+-      font-size: 15px !important;
++      font-size: 16px !important;
+     }
+   }
+ 
+diff --git a/source/vue/xzs-student/src/views/exam/paper/edit.vue b/source/vue/xzs-student/src/views/exam/paper/edit.vue
+index 79912be..613eacc 100644
+--- a/source/vue/xzs-student/src/views/exam/paper/edit.vue
++++ b/source/vue/xzs-student/src/views/exam/paper/edit.vue
+@@ -1,20 +1,17 @@
+ <template>
+ <div>
+-  <el-row  class="do-exam-title" style="background-color: #F5F5DC">
+-    <el-col :span="24">
+-        <span :key="item.itemOrder"  v-for="item in answer.answerItems">
+-             <el-tag :type="questionDoRightTag(item.doRight)" class="do-exam-title-tag" @click="goAnchor('#question-'+item.itemOrder)">{{item.itemOrder}}</el-tag>
+-        </span>
+-    </el-col>
+-  </el-row>
+-  <el-row  class="do-exam-title-hidden">
+-    <el-col :span="24">
+-        <span :key="item.itemOrder"  v-for="item in answer.answerItems">
+-             <el-tag  class="do-exam-title-tag" >{{item.itemOrder}}</el-tag>
+-        </span>
+-    </el-col>
+-  </el-row>
+-  <el-container  class="app-item-contain">
++  <div class="do-exam-title" ref="topBar">
++    <div class="do-exam-title-inner">
++      <span :key="item.itemOrder" v-for="item in answer.answerItems">
++        <el-tag :type="questionDoRightTag(item.doRight)" class="do-exam-title-tag" @click="goAnchor('#question-'+item.itemOrder)">{{item.itemOrder}}</el-tag>
++      </span>
++      <span class="do-exam-bar-actions">
++        <el-button type="primary" size="small" :disabled="formLoading || submitting || !canShowForm" @click="handleSubmitClick">{{ submitting ? '提交中…' : '提交批改' }}</el-button>
++      </span>
++    </div>
++  </div>
++  <div class="do-exam-title-hidden" :style="{ height: barHeight + 'px' }"></div>
++  <el-container class="app-item-contain">
+     <el-header class="align-center">
+       <h1>{{form.name}}</h1>
+       <div>
+@@ -23,30 +20,44 @@
+       </div>
+     </el-header>
+     <el-main>
+-      <el-form :model="form" ref="form" v-loading="formLoading" label-width="100px">
+-        <el-row :key="index"  v-for="(titleItem,index) in form.titleItems">
++      <div v-if="invalidId" class="page-error">
++        <div class="page-error-text">缺少有效的答卷参数，无法进入批改页面。</div>
++        <div class="page-error-actions">
++          <el-button type="primary" @click="goRecord">返回考试记录</el-button>
++        </div>
++      </div>
++      <div v-else-if="loadError" class="page-error">
++        <div class="page-error-text">{{ loadError }}</div>
++        <div class="page-error-actions">
++          <el-button type="primary" @click="loadAnswer">重试</el-button>
++          <el-button @click="goRecord">返回考试记录</el-button>
++        </div>
++      </div>
++      <el-form v-else :model="form" ref="form" v-loading="formLoading" label-width="100px">
++        <el-row :key="index" v-for="(titleItem,index) in form.titleItems">
+           <h3>{{titleItem.name}}</h3>
+           <el-card class="exampaper-item-box" v-if="titleItem.questionItems.length!==0">
+             <el-form-item :key="questionItem.itemOrder" :label="questionItem.itemOrder+'.'"
+                           v-for="questionItem in titleItem.questionItems"
+-                          class="exam-question-item"  label-width="50px" :id="'question-'+ questionItem.itemOrder">
++                          class="exam-question-item" label-width="50px" :id="'question-'+ questionItem.itemOrder">
+               <el-row>
+-                <QuestionAnswerShow :qType="questionItem.questionType" :question="questionItem"  :answer="answer.answerItems[questionItem.itemOrder-1]"/>
++                <QuestionAnswerShow :qType="questionItem.questionType" :question="questionItem" :answer="answer.answerItems[questionItem.itemOrder-1]" :readonly="true"/>
+               </el-row>
+-              <el-row v-if="answer.answerItems[questionItem.itemOrder-1].doRight === null">
+-                <label style="color: #e6a23c">批改：</label>
+-                <el-radio-group v-model="answer.answerItems[questionItem.itemOrder-1].score">
+-                  <el-radio  v-for="item in scoreSelect(questionItem.score)"  :key="item"  :label="item" >
++              <el-row v-if="isSubjective(questionItem) && answer.answerItems[questionItem.itemOrder-1] && answer.answerItems[questionItem.itemOrder-1].doRight === null">
++                <label style="color: #e6a23c">批改（满分 {{questionItem.score}} 分）：</label>
++                <el-radio-group v-model="answer.answerItems[questionItem.itemOrder-1].score" class="grade-radio">
++                  <el-radio v-for="item in scoreSelect(questionItem.score)" :key="item" :label="item">
+                     {{item}}
+                   </el-radio>
+                 </el-radio-group>
+               </el-row>
++              <div v-else-if="!isSubjective(questionItem)" class="objective-readonly-tip">客观题由系统自动判分，只读展示，无需批改。</div>
+             </el-form-item>
+           </el-card>
+         </el-row>
+         <el-row class="do-align-center">
+-          <el-button type="primary" @click="submitForm">提交</el-button>
+-          <el-button>取消</el-button>
++          <el-button type="primary" :disabled="formLoading || submitting" @click="handleSubmitClick">{{ submitting ? '提交中…' : '提交' }}</el-button>
++          <el-button @click="handleCancel">取消</el-button>
+         </el-row>
+       </el-form>
+     </el-main>
+@@ -65,6 +76,11 @@ export default {
+     return {
+       form: {},
+       formLoading: false,
++      loadError: '',
++      invalidId: false,
++      answerId: null,
++      submitting: false,
++      barHeight: 68,
+       answer: {
+         id: null,
+         score: 0,
+@@ -74,23 +90,73 @@ export default {
+       }
+     }
+   },
++  computed: {
++    canShowForm () {
++      return !this.invalidId && !this.loadError && this.form && this.form.titleItems && this.form.titleItems.length > 0
++    },
++    ...mapGetters('enumItem', ['enumFormat']),
++    ...mapState('enumItem', {
++      doRightTag: state => state.exam.question.answer.doRightTag
++    })
++  },
+   created () {
+-    let id = this.$route.query.id
+-    let _this = this
+-    if (id && parseInt(id) !== 0) {
+-      _this.formLoading = true
+-      examPaperAnswerApi.read(id).then(re => {
+-        _this.form = re.response.paper
+-        _this.answer = re.response.answer
+-        _this.formLoading = false
+-      })
++    const rawId = this.$route.query.id
++    const id = parseInt(rawId, 10)
++    if (!rawId || !id || id <= 0) {
++      this.invalidId = true
++      return
+     }
++    this.answerId = id
++    this.loadAnswer()
++  },
++  mounted () {
++    window.addEventListener('resize', this.updateBarHeight)
++    this.updateBarHeight()
++  },
++  beforeDestroy () {
++    window.removeEventListener('resize', this.updateBarHeight)
+   },
+   methods: {
++    loadAnswer () {
++      let _this = this
++      if (!_this.answerId) {
++        _this.invalidId = true
++        return
++      }
++      _this.loadError = ''
++      _this.formLoading = true
++      examPaperAnswerApi.read(_this.answerId).then(re => {
++        if (!re || re.code !== 1 || !re.response) {
++          _this.formLoading = false
++          _this.loadError = (re && re.message) || '答卷加载失败，请稍后重试'
++          return
++        }
++        _this.form = re.response.paper || {}
++        _this.answer = re.response.answer || { id: null, score: 0, doTime: 0, answerItems: [], doRight: false }
++        if (!Array.isArray(_this.answer.answerItems)) {
++          _this.answer.answerItems = []
++        }
++        _this.formLoading = false
++        _this.updateBarHeight()
++      }).catch(e => {
++        _this.formLoading = false
++        _this.loadError = (e && e.message) || '答卷加载失败，请检查网络后重试'
++      })
++    },
++    isSubjective (questionItem) {
++      const type = Number(questionItem && questionItem.questionType)
++      return type === 4 || type === 5
++    },
++    handleSubmitClick () {
++      if (this.submitting) { return }
++      this.submitForm()
++    },
+     submitForm () {
+       let _this = this
++      if (_this.submitting) { return }
++      _this.submitting = true
+       _this.formLoading = true
+-      examPaperAnswerApi.edit(this.answer).then(re => {
++      examPaperAnswerApi.edit(_this.answer).then(re => {
+         if (re.code === 1) {
+           _this.$alert('试卷得分：' + re.response + '分', '考试结果', {
+             confirmButtonText: '返回考试记录',
+@@ -99,19 +165,35 @@ export default {
+             }
+           })
+         } else {
+-          _this.$message.error(re.message)
++          _this.$message.error(re.message || '提交批改失败，请稍后重试')
+         }
++        _this.submitting = false
+         _this.formLoading = false
+       }).catch(e => {
++        _this.submitting = false
+         _this.formLoading = false
+       })
+     },
++    handleCancel () {
++      if (window.history.length > 1) {
++        this.$router.back()
++      } else {
++        this.$router.push('/record/index')
++      }
++    },
++    goRecord () {
++      this.$router.push('/record/index')
++    },
+     scoreSelect (score) {
+       let array = []
+-      for (let i = 0; i <= parseInt(score); i++) {
++      const maxScore = parseInt(score, 10)
++      if (isNaN(maxScore)) {
++        return array
++      }
++      for (let i = 0; i <= maxScore; i++) {
+         array.push(i.toString())
+       }
+-      if (score.indexOf('.') !== -1) {
++      if (String(score).indexOf('.') !== -1) {
+         array.push(score)
+       }
+       return array
+@@ -123,14 +205,21 @@ export default {
+       return this.enumFormat(this.doRightTag, status)
+     },
+     goAnchor (selector) {
+-      this.$el.querySelector(selector).scrollIntoView({ behavior: 'instant', block: 'center', inline: 'nearest' })
++      const el = this.$el.querySelector(selector)
++      if (el) {
++        el.scrollIntoView({ behavior: 'instant', block: 'center', inline: 'nearest' })
++      }
++    },
++    updateBarHeight () {
++      this.$nextTick(() => {
++        if (this.$refs.topBar) {
++          const h = this.$refs.topBar.offsetHeight
++          if (h > 0) {
++            this.barHeight = h
++          }
++        }
++      })
+     }
+-  },
+-  computed: {
+-    ...mapGetters('enumItem', ['enumFormat']),
+-    ...mapState('enumItem', {
+-      doRightTag: state => state.exam.question.answer.doRightTag
+-    })
+   }
+ }
+ </script>
+@@ -140,10 +229,17 @@ export default {
+     text-align: center
+   }
+ 
++  .do-exam-title-inner {
++    display: flex;
++    flex-wrap: wrap;
++    align-items: center;
++    padding: 2px 8px;
++  }
++
+   .exam-question-item{
+     padding: 10px;
+     .el-form-item__label{
+-      font-size: 15px !important;
++      font-size: 16px !important;
+     }
+   }
+ 
+@@ -151,4 +247,24 @@ export default {
+     padding-left: 25px;
+     padding-right: 25px;
+   }
++
++  .grade-radio {
++    display: flex;
++    flex-wrap: wrap;
++    align-items: center;
++
++    .el-radio {
++      min-height: 44px;
++      line-height: 44px;
++      margin-right: 16px;
++      font-size: 16px;
++    }
++  }
++
++  .objective-readonly-tip {
++    color: #909399;
++    font-size: 14px;
++    line-height: 1.6;
++    margin-top: 4px;
++  }
+ </style>
+diff --git a/source/vue/xzs-student/src/views/exam/paper/read.vue b/source/vue/xzs-student/src/views/exam/paper/read.vue
+index 35ebcaf..503facd 100644
+--- a/source/vue/xzs-student/src/views/exam/paper/read.vue
++++ b/source/vue/xzs-student/src/views/exam/paper/read.vue
+@@ -1,20 +1,14 @@
+ <template>
+ <div>
+-  <el-row  class="do-exam-title" style="background-color: #F5F5DC">
+-    <el-col :span="24">
+-        <span :key="item.itemOrder"  v-for="item in answer.answerItems">
+-             <el-tag :type="questionDoRightTag(item.doRight)" class="do-exam-title-tag" @click="goAnchor('#question-'+item.itemOrder)">{{item.itemOrder}}</el-tag>
+-        </span>
+-    </el-col>
+-  </el-row>
+-  <el-row  class="do-exam-title-hidden">
+-    <el-col :span="24">
+-        <span :key="item.itemOrder"  v-for="item in answer.answerItems">
+-             <el-tag  class="do-exam-title-tag" >{{item.itemOrder}}</el-tag>
+-        </span>
+-    </el-col>
+-  </el-row>
+-  <el-container  class="app-item-contain">
++  <div class="do-exam-title" ref="topBar">
++    <div class="do-exam-title-inner">
++      <span :key="item.itemOrder" v-for="item in answer.answerItems">
++        <el-tag :type="questionDoRightTag(item.doRight)" class="do-exam-title-tag" @click="goAnchor('#question-'+item.itemOrder)">{{item.itemOrder}}</el-tag>
++      </span>
++    </div>
++  </div>
++  <div class="do-exam-title-hidden" :style="{ height: barHeight + 'px' }"></div>
++  <el-container class="app-item-contain">
+     <el-header class="align-center">
+       <h1>{{form.name}}</h1>
+       <div>
+@@ -23,14 +17,27 @@
+       </div>
+     </el-header>
+     <el-main>
+-      <el-form :model="form" ref="form" v-loading="formLoading" label-width="100px">
+-        <el-row :key="index"  v-for="(titleItem,index) in form.titleItems">
++      <div v-if="invalidId" class="page-error">
++        <div class="page-error-text">缺少有效的答卷参数，无法查看试卷。</div>
++        <div class="page-error-actions">
++          <el-button type="primary" @click="goRecord">返回考试记录</el-button>
++        </div>
++      </div>
++      <div v-else-if="loadError" class="page-error">
++        <div class="page-error-text">{{ loadError }}</div>
++        <div class="page-error-actions">
++          <el-button type="primary" @click="loadAnswer">重试</el-button>
++          <el-button @click="goRecord">返回考试记录</el-button>
++        </div>
++      </div>
++      <el-form v-else :model="form" ref="form" v-loading="formLoading" label-width="100px">
++        <el-row :key="index" v-for="(titleItem,index) in form.titleItems">
+           <h3>{{titleItem.name}}</h3>
+           <el-card class="exampaper-item-box" v-if="titleItem.questionItems.length!==0">
+             <el-form-item :key="questionItem.itemOrder" :label="questionItem.itemOrder+'.'"
+                           v-for="questionItem in titleItem.questionItems"
+-                          class="exam-question-item"  label-width="50px" :id="'question-'+ questionItem.itemOrder">
+-              <QuestionAnswerShow :qType="questionItem.questionType" :question="questionItem"  :answer="answer.answerItems[questionItem.itemOrder-1]"/>
++                          class="exam-question-item" label-width="50px" :id="'question-'+ questionItem.itemOrder">
++              <QuestionAnswerShow :qType="questionItem.questionType" :question="questionItem" :answer="answer.answerItems[questionItem.itemOrder-1]" :readonly="true"/>
+             </el-form-item>
+           </el-card>
+         </el-row>
+@@ -51,6 +58,10 @@ export default {
+     return {
+       form: {},
+       formLoading: false,
++      loadError: '',
++      invalidId: false,
++      answerId: null,
++      barHeight: 68,
+       answer: {
+         id: null,
+         score: 0,
+@@ -61,18 +72,49 @@ export default {
+     }
+   },
+   created () {
+-    let id = this.$route.query.id
+-    let _this = this
+-    if (id && parseInt(id) !== 0) {
+-      _this.formLoading = true
+-      examPaperAnswerApi.read(id).then(re => {
+-        _this.form = re.response.paper
+-        _this.answer = re.response.answer
+-        _this.formLoading = false
+-      })
++    const rawId = this.$route.query.id
++    const id = parseInt(rawId, 10)
++    if (!rawId || !id || id <= 0) {
++      this.invalidId = true
++      return
+     }
++    this.answerId = id
++    this.loadAnswer()
++  },
++  mounted () {
++    window.addEventListener('resize', this.updateBarHeight)
++    this.updateBarHeight()
++  },
++  beforeDestroy () {
++    window.removeEventListener('resize', this.updateBarHeight)
+   },
+   methods: {
++    loadAnswer () {
++      let _this = this
++      if (!_this.answerId) {
++        _this.invalidId = true
++        return
++      }
++      _this.loadError = ''
++      _this.formLoading = true
++      examPaperAnswerApi.read(_this.answerId).then(re => {
++        if (!re || re.code !== 1 || !re.response) {
++          _this.formLoading = false
++          _this.loadError = (re && re.message) || '答卷加载失败，请稍后重试'
++          return
++        }
++        _this.form = re.response.paper || {}
++        _this.answer = re.response.answer || { id: null, score: 0, doTime: 0, answerItems: [], doRight: false }
++        if (!Array.isArray(_this.answer.answerItems)) {
++          _this.answer.answerItems = []
++        }
++        _this.formLoading = false
++        _this.updateBarHeight()
++      }).catch(e => {
++        _this.formLoading = false
++        _this.loadError = (e && e.message) || '答卷加载失败，请检查网络后重试'
++      })
++    },
+     formatSeconds (theTime) {
+       return formatSeconds(theTime)
+     },
+@@ -80,7 +122,23 @@ export default {
+       return this.enumFormat(this.doRightTag, status)
+     },
+     goAnchor (selector) {
+-      this.$el.querySelector(selector).scrollIntoView({ behavior: 'instant', block: 'center', inline: 'nearest' })
++      const el = this.$el.querySelector(selector)
++      if (el) {
++        el.scrollIntoView({ behavior: 'instant', block: 'center', inline: 'nearest' })
++      }
++    },
++    goRecord () {
++      this.$router.push('/record/index')
++    },
++    updateBarHeight () {
++      this.$nextTick(() => {
++        if (this.$refs.topBar) {
++          const h = this.$refs.topBar.offsetHeight
++          if (h > 0) {
++            this.barHeight = h
++          }
++        }
++      })
+     }
+   },
+   computed: {
+@@ -97,10 +155,17 @@ export default {
+     text-align: center
+   }
+ 
++  .do-exam-title-inner {
++    display: flex;
++    flex-wrap: wrap;
++    align-items: center;
++    padding: 2px 8px;
++  }
++
+   .exam-question-item{
+     padding: 10px;
+     .el-form-item__label{
+-      font-size: 15px !important;
++      font-size: 16px !important;
+     }
+   }
+ 
+diff --git a/source/vue/xzs-student/src/views/login/index.vue b/source/vue/xzs-student/src/views/login/index.vue
+index 554b30f..301f338 100644
+--- a/source/vue/xzs-student/src/views/login/index.vue
++++ b/source/vue/xzs-student/src/views/login/index.vue
+@@ -7,31 +7,30 @@
+       <div class="lowin-box lowin-login">
+         <div class="lowin-box-inner">
+           <el-form ref="loginForm" :model="loginForm" :rules="loginRules">
+-            <p>学之思开源考试系统</p>
++            <p class="login-title">家庭刷题系统</p>
+             <div class="lowin-group">
+               <label>用户名 </label>
+               <el-input ref="userName" v-model="loginForm.userName" class="lowin-input" placeholder="用户名" name="userName" type="text" tabindex="1" auto-complete="on"/>
+             </div>
+             <div class="lowin-group password-group">
+-              <label>密码 <a href="#" class="forgot-link">忘记密码?</a></label>
+-              <el-input  class="lowin-input" :key="passwordType" ref="password" v-model="loginForm.password" :type="passwordType"
+-                placeholder="密码" name="password" tabindex="2" auto-complete="on" @keyup.native="checkCapslock" @blur="capsTooltip = false" @keyup.enter.native="handleLogin"/>
++              <label>密码</label>
++              <div class="password-field">
++                <el-input class="lowin-input" :key="passwordType" ref="password" v-model="loginForm.password" :type="passwordType"
++                  placeholder="密码" name="password" tabindex="2" auto-complete="on" @keyup.native="checkCapslock" @blur="capsTooltip = false" @keyup.enter.native="handleLogin"/>
++                <span class="show-pwd" role="button" tabindex="0" aria-label="切换密码可见性" @click="showPwd" @keyup.enter="showPwd">
++                  <svg-icon :icon-class="passwordType === 'password' ? 'eye' : 'eye-open'" />
++                </span>
++              </div>
++              <button type="button" class="forgot-link" @click="showForgotPassword">忘记密码?</button>
+             </div>
+ 
+             <el-button :loading="loading" type="text" class="lowin-btn login-btn"  @click.native.prevent="handleLogin">登录</el-button>
+-
+-            <div class="text-foot">
+-              还没有账号?
+-              <router-link to="/register" class="register-link">
+-                注册
+-              </router-link>
+-            </div>
+           </el-form>
+         </div>
+       </div>
+     </div>
+     <div class="account-foot-copyright">
+-      <span>Copyright ©2019-2026 武汉思维跳跃科技有限公司 版权所有</span>
++      <span>Copyright ©2019-2026 武汉思维跳跃科技有限公司 版权所有 · 家庭刷题系统</span>
+     </div>
+   </div>
+ </template>
+@@ -107,7 +106,14 @@ export default {
+         this.passwordType = 'password'
+       }
+       this.$nextTick(() => {
+-        this.$refs.password.focus()
++        if (this.$refs.password) {
++          this.$refs.password.focus()
++        }
++      })
++    },
++    showForgotPassword () {
++      this.$alert('请联系家长在管理端重置密码：请家长登录管理端 → 用户管理 → 找到对应学生账号 → 编辑并设置新密码。', '忘记密码', {
++        confirmButtonText: '知道了'
+       })
+     },
+     handleLogin () {
+@@ -141,6 +147,11 @@ export default {
+     .el-input__inner{
+       background-color: transparent !important;
+       border: 0px !important;
++      height: 44px !important;
++      line-height: 44px !important;
++      font-size: 16px !important;
++      color: #1f2f3d !important;
++      padding: 0 20px !important;
+     }
+   }
+ </style>
+@@ -168,10 +179,52 @@ export default {
+     perspective: 1000px;
+     position: relative;
+     height: 100%;
+-    width: 360px;
++    width: 100%;
++    max-width: 420px;
+     margin: 0 auto;
+   }
+ 
++  .login-title {
++    font-size: 20px !important;
++    color: #0081C6 !important;
++  }
++
++  .password-field {
++    position: relative;
++  }
++
++  .password-field .lowin-input {
++    padding-right: 44px !important;
++  }
++
++  .show-pwd {
++    position: absolute;
++    right: 8px;
++    top: 0;
++    width: 44px;
++    height: 44px;
++    display: flex;
++    align-items: center;
++    justify-content: center;
++    font-size: 18px;
++    color: #0081C6;
++    cursor: pointer;
++    user-select: none;
++  }
++
++  .forgot-link {
++    display: inline-block;
++    margin-top: 8px;
++    padding: 6px 0;
++    border: none;
++    background: transparent;
++    color: var(--color-primary);
++    font-size: 14px;
++    font-weight: 700;
++    cursor: pointer;
++    text-decoration: underline dotted;
++  }
++
+   .lowin.lowin-blue {
+     --color-primary: #0081C6;
+     --color-grey: rgba(0, 129, 198, .05);
+@@ -279,14 +332,24 @@ export default {
+     border-radius: 3px;
+     padding: 5px 20px;
+     width: 100%;
++    min-height: 44px;
++    font-size: 16px;
+     outline: 0;
+   }
+ 
++  .lowin .lowin-box .lowin-input .el-input__inner {
++    height: 44px;
++    line-height: 44px;
++    font-size: 16px;
++  }
++
+   .lowin .lowin-box .lowin-btn {
+     display: inline-block;
+     width: 100%;
++    min-height: 48px;
+     border: none;
+     color: #fff;
++    font-size: 16px;
+     padding: 15px;
+     border-radius: 3px;
+     background-color: var(--color-primary);
+@@ -407,9 +470,12 @@ export default {
+     transform-origin: 0 0;
+   }
+ 
+-  @media screen and (max-width: 320px) {
++  @media screen and (max-width: 480px) {
+     .lowin .lowin-wrapper {
+       width: 100%;
++      max-width: none;
++      padding: 0 12px;
++      box-sizing: border-box;
+     }
+     .lowin .lowin-box {
+       padding: 0 10px;
+diff --git a/source/vue/xzs-student/src/views/paper/index.vue b/source/vue/xzs-student/src/views/paper/index.vue
+index 97f0b59..982a291 100644
+--- a/source/vue/xzs-student/src/views/paper/index.vue
++++ b/source/vue/xzs-student/src/views/paper/index.vue
+@@ -1,28 +1,60 @@
+ <template>
+-  <div style="margin-top: 10px" class="app-contain">
+-    <el-tabs tab-position="left"  v-model="tabId"  @tab-click="subjectChange" >
+-      <el-tab-pane :label="item.name"  :key="item.id" :name="item.id" v-for="item in subjectList" style="margin-left: 20px;" >
+-        <el-row  style="float: right">
+-          <el-radio-group v-model="queryParam.paperType" size="mini" @change="paperTypeChange" >
+-            <el-radio v-for="item in paperTypeEnum" size="mini" :key="item.key" :label="item.key">{{item.value}}</el-radio>
+-          </el-radio-group>
+-        </el-row>
+-        <el-table v-loading="listLoading" :data="tableData" fit highlight-current-row style="width: 100%">
+-          <el-table-column prop="id" label="序号" width="90px"/>
+-          <el-table-column prop="name" label="名称"  />
+-          <el-table-column align="right">
+-            <template slot-scope="{row}">
+-              <router-link target="_blank" :to="{path:'/do',query:{id:row.id}}">
+-                <el-button  type="text" size="small">开始答题</el-button>
+-              </router-link>
+-            </template>
+-          </el-table-column>
+-        </el-table>
+-        <pagination v-show="total>0" :total="total" :background="false" :page.sync="queryParam.pageIndex" :limit.sync="queryParam.pageSize"
+-                    @pagination="search" style="margin-top: 20px"/>
++  <div style="margin-top: 10px" class="app-contain paper-page">
++    <div v-if="subjectError" class="page-error">
++      <div class="page-error-text">{{ subjectError }}</div>
++      <div class="page-error-actions">
++        <el-button type="primary" @click="initSubject">重试</el-button>
++      </div>
++    </div>
++    <el-tabs v-else tab-position="left" v-model="tabId" @tab-click="subjectChange">
++      <el-tab-pane :label="item.name" :key="item.id" :name="item.id" v-for="item in subjectList" style="margin-left: 16px;">
++        <div class="paper-toolbar">
++          <el-input v-model="keyword" class="paper-search" placeholder="输入试卷名称关键词" clearable prefix-icon="el-icon-search"/>
++          <div class="paper-filter">
++            <span class="filter-label">做题状态：</span>
++            <el-radio-group v-model="statusFilter">
++              <el-radio label="all">全部</el-radio>
++              <el-radio label="undone">未做</el-radio>
++              <el-radio label="done">已做</el-radio>
++            </el-radio-group>
++          </div>
++          <div class="paper-filter">
++            <span class="filter-label">试卷类型：</span>
++            <el-radio-group v-model="queryParam.paperType" @change="paperTypeChange">
++              <el-radio v-for="item in paperTypeEnum" :key="item.key" :label="item.key">{{item.value}}</el-radio>
++            </el-radio-group>
++          </div>
++        </div>
++        <div v-if="loadError" class="page-error">
++          <div class="page-error-text">{{ loadError }}</div>
++          <div class="page-error-actions">
++            <el-button type="primary" @click="search">重试</el-button>
++          </div>
++        </div>
++        <template v-else>
++          <el-table v-loading="listLoading" :data="pagedPapers" fit highlight-current-row style="width: 100%">
++            <el-table-column prop="id" label="序号" width="90px"/>
++            <el-table-column prop="name" label="名称" min-width="180"/>
++            <el-table-column label="状态" width="100px">
++              <template slot-scope="{row}">
++                <el-tag :type="doneIds[row.id] ? 'success' : 'info'">{{ doneIds[row.id] ? '已做' : '未做' }}</el-tag>
++              </template>
++            </el-table-column>
++            <el-table-column label="操作" width="140px" align="right">
++              <template slot-scope="{row}">
++                <router-link target="_blank" :to="{path:'/do',query:{id:row.id}}">
++                  <el-button type="primary" size="small" class="start-btn">开始答题</el-button>
++                </router-link>
++              </template>
++            </el-table-column>
++          </el-table>
++          <div v-if="!listLoading && allPapers.length === 0" class="empty-tip">当前分类暂无试卷</div>
++          <div v-if="!listLoading && allPapers.length > 0 && total === 0" class="empty-tip">没有符合条件的试卷</div>
++          <pagination v-show="total > 0" :total="total" :background="false" :page.sync="queryParam.pageIndex" :limit.sync="queryParam.pageSize"
++                      @pagination="handlePageChange" style="margin-top: 20px"/>
++        </template>
+       </el-tab-pane>
+     </el-tabs>
+-
+   </div>
+ </template>
+ 
+@@ -30,6 +62,7 @@
+ import { mapState } from 'vuex'
+ import Pagination from '@/components/Pagination'
+ import examPaperApi from '@/api/examPaper'
++import examPaperAnswerApi from '@/api/examPaperAnswer'
+ import subjectApi from '@/api/subject'
+ 
+ export default {
+@@ -42,11 +75,51 @@ export default {
+         pageIndex: 1,
+         pageSize: 10
+       },
++      keyword: '',
++      statusFilter: 'all',
+       tabId: '',
+-      listLoading: true,
++      listLoading: false,
++      subjectError: '',
++      loadError: '',
+       subjectList: [],
+-      tableData: [],
+-      total: 0
++      allPapers: [],
++      doneIds: {}
++    }
++  },
++  computed: {
++    ...mapState('enumItem', {
++      paperTypeEnum: state => state.exam.examPaper.paperTypeEnum
++    }),
++    filteredPapers () {
++      const kw = (this.keyword || '').trim().toLowerCase()
++      return this.allPapers.filter(paper => {
++        if (kw && (paper.name || '').toLowerCase().indexOf(kw) === -1) {
++          return false
++        }
++        const done = !!this.doneIds[paper.id]
++        if (this.statusFilter === 'done' && !done) {
++          return false
++        }
++        if (this.statusFilter === 'undone' && done) {
++          return false
++        }
++        return true
++      })
++    },
++    total () {
++      return this.filteredPapers.length
++    },
++    pagedPapers () {
++      const start = (this.queryParam.pageIndex - 1) * this.queryParam.pageSize
++      return this.filteredPapers.slice(start, start + this.queryParam.pageSize)
++    }
++  },
++  watch: {
++    keyword () {
++      this.queryParam.pageIndex = 1
++    },
++    statusFilter () {
++      this.queryParam.pageIndex = 1
+     }
+   },
+   created () {
+@@ -55,36 +128,116 @@ export default {
+   methods: {
+     initSubject () {
+       let _this = this
++      _this.subjectError = ''
+       subjectApi.list().then(re => {
+-        _this.subjectList = re.response
++        _this.subjectList = re.response || []
++        if (_this.subjectList.length === 0) {
++          _this.subjectError = '暂无可用学科，请先在管理端配置学科与试卷'
++          return
++        }
+         let subjectId = _this.subjectList[0].id
+         _this.queryParam.subjectId = subjectId
+         _this.tabId = subjectId.toString()
+         _this.search()
++      }).catch(e => {
++        _this.subjectError = (e && e.message) || '学科列表加载失败，请稍后重试'
+       })
+     },
+     search () {
+-      this.listLoading = true
+-      examPaperApi.pageList(this.queryParam).then(data => {
+-        const re = data.response
+-        this.tableData = re.list
+-        this.total = re.total
+-        this.queryParam.pageIndex = re.pageNum
+-        this.listLoading = false
++      let _this = this
++      _this.listLoading = true
++      _this.loadError = ''
++      let answerReq = examPaperAnswerApi.pageList({ pageIndex: 1, pageSize: 500 })
++      let paperReq = examPaperApi.pageList({
++        paperType: _this.queryParam.paperType,
++        subjectId: _this.queryParam.subjectId,
++        pageIndex: 1,
++        pageSize: 200
++      })
++      Promise.all([answerReq, paperReq]).then(results => {
++        const answerRe = results[0]
++        const paperRe = results[1]
++        const doneList = (answerRe.response && answerRe.response.list) || []
++        const doneMap = {}
++        doneList.forEach(item => {
++          if (item.examPaperId !== null && item.examPaperId !== undefined) {
++            doneMap[item.examPaperId] = true
++          }
++        })
++        _this.doneIds = doneMap
++        _this.allPapers = (paperRe.response && paperRe.response.list) || []
++        _this.queryParam.pageIndex = 1
++        _this.listLoading = false
++      }).catch(e => {
++        _this.listLoading = false
++        _this.loadError = (e && e.message) || '试卷列表加载失败，请稍后重试'
+       })
+     },
+-    paperTypeChange (val) {
++    paperTypeChange () {
++      this.queryParam.pageIndex = 1
+       this.search()
+     },
+-    subjectChange (tab, event) {
++    subjectChange () {
+       this.queryParam.subjectId = Number(this.tabId)
++      this.queryParam.pageIndex = 1
+       this.search()
++    },
++    handlePageChange (payload) {
++      if (payload && payload.limit) {
++        this.queryParam.pageSize = payload.limit
++      }
++      const maxPage = Math.max(1, Math.ceil(this.total / this.queryParam.pageSize))
++      if (this.queryParam.pageIndex > maxPage) {
++        this.queryParam.pageIndex = 1
++      }
+     }
+-  },
+-  computed: {
+-    ...mapState('enumItem', {
+-      paperTypeEnum: state => state.exam.examPaper.paperTypeEnum
+-    })
+   }
+ }
+ </script>
++
++<style lang="scss" scoped>
++  .paper-page {
++    max-width: 100%;
++    overflow-x: hidden;
++  }
++
++  .paper-toolbar {
++    display: flex;
++    flex-wrap: wrap;
++    align-items: center;
++    gap: 10px 20px;
++    margin-bottom: 16px;
++  }
++
++  .paper-search {
++    width: 280px;
++    max-width: 100%;
++    flex: 0 1 280px;
++  }
++
++  .paper-filter {
++    display: flex;
++    align-items: center;
++    flex-wrap: wrap;
++  }
++
++  .filter-label {
++    font-size: 14px;
++    color: #606266;
++    margin-right: 4px;
++    line-height: 44px;
++  }
++
++  .start-btn {
++    min-width: 104px;
++    min-height: 44px;
++    font-size: 15px;
++  }
++
++  .empty-tip {
++    padding: 20px 0;
++    color: #909399;
++    font-size: 15px;
++    text-align: center;
++  }
++</style>
+diff --git a/source/vue/xzs-student/src/views/question-error/index.vue b/source/vue/xzs-student/src/views/question-error/index.vue
+index 7e1a4ba..04e1a89 100644
+--- a/source/vue/xzs-student/src/views/question-error/index.vue
++++ b/source/vue/xzs-student/src/views/question-error/index.vue
+@@ -1,6 +1,12 @@
+ <template>
+   <div style="margin-top: 10px" class="app-contain">
+-    <el-row :gutter="50">
++    <div v-if="loadError" class="page-error">
++      <div class="page-error-text">{{ loadError }}</div>
++      <div class="page-error-actions">
++        <el-button type="primary" @click="search">重试</el-button>
++      </div>
++    </div>
++    <el-row v-else :gutter="50">
+       <el-col :span="14">
+         <el-table v-loading="listLoading" :data="tableData" fit highlight-current-row style="width: 100%" @row-click="itemSelect">
+           <el-table-column prop="shortTitle" label="题干"  show-overflow-tooltip />
+@@ -13,9 +19,15 @@
+       </el-col>
+       <el-col  :span="10" >
+         <el-card  class="record-answer-info">
+-          <el-form>
++          <div v-if="detailError" class="page-error">
++            <div class="page-error-text">{{ detailError }}</div>
++            <div class="page-error-actions">
++              <el-button type="primary" @click="retryDetail">重试</el-button>
++            </div>
++          </div>
++          <el-form v-else>
+             <el-form-item>
+-              <QuestionAnswerShow :qType="selectItem.questionType" :qLoading="qAnswerLoading" :question="selectItem.questionItem"  :answer="selectItem.answerItem"/>
++              <QuestionAnswerShow :qType="selectItem.questionType" :qLoading="qAnswerLoading" :question="selectItem.questionItem"  :answer="selectItem.answerItem" :readonly="true"/>
+             </el-form-item>
+           </el-form>
+         </el-card>
+@@ -39,6 +51,9 @@ export default {
+         pageSize: 10
+       },
+       listLoading: false,
++      loadError: '',
++      detailError: '',
++      lastDetailId: null,
+       tableData: [],
+       total: 0,
+       qAnswerLoading: false,
+@@ -55,30 +70,48 @@ export default {
+   methods: {
+     search () {
+       this.listLoading = true
++      this.loadError = ''
+       let _this = this
+       questionAnswerApi.pageList(this.queryParam).then(data => {
+-        const re = data.response
+-        _this.tableData = re.list
+-        _this.total = re.total
+-        _this.queryParam.pageIndex = re.pageNum
++        const re = data.response || { list: [], total: 0, pageNum: _this.queryParam.pageIndex }
++        _this.tableData = re.list || []
++        _this.total = re.total || 0
++        _this.queryParam.pageIndex = re.pageNum || _this.queryParam.pageIndex
+         _this.listLoading = false
+-        if (re.list.length !== 0) {
+-          _this.qAnswerShow(re.list[0].id)
++        if (_this.tableData.length !== 0) {
++          _this.qAnswerShow(_this.tableData[0].id)
+         }
++      }).catch(e => {
++        _this.listLoading = false
++        _this.loadError = (e && e.message) || '错题本加载失败，请稍后重试'
+       })
+     },
+     itemSelect (row, column, event) {
+       this.qAnswerShow(row.id)
+     },
++    retryDetail () {
++      if (this.lastDetailId !== null) {
++        this.qAnswerShow(this.lastDetailId)
++      } else if (this.tableData.length !== 0) {
++        this.qAnswerShow(this.tableData[0].id)
++      }
++    },
+     qAnswerShow (id) {
+       let _this = this
+-      this.qAnswerLoading = true
++      _this.lastDetailId = id
++      _this.detailError = ''
++      _this.qAnswerLoading = true
+       questionAnswerApi.select(id).then(re => {
+-        let response = re.response
+-        _this.selectItem.questionType = response.questionVM.questionType
+-        _this.selectItem.questionItem = response.questionVM
+-        _this.selectItem.answerItem = response.questionAnswerVM
++        let response = (re && re.response) || {}
++        let questionVM = response.questionVM || {}
++        let answerVM = response.questionAnswerVM || {}
++        _this.selectItem.questionType = questionVM.questionType
++        _this.selectItem.questionItem = questionVM
++        _this.selectItem.answerItem = answerVM
++        _this.qAnswerLoading = false
++      }).catch(e => {
+         _this.qAnswerLoading = false
++        _this.detailError = (e && e.message) || '错题详情加载失败，请稍后重试'
+       })
+     },
+     questionTypeFormatter (row, column, cellValue, index) {
+diff --git a/source/vue/xzs-student/src/views/record/index.vue b/source/vue/xzs-student/src/views/record/index.vue
+index 54e11a1..26d58de 100644
+--- a/source/vue/xzs-student/src/views/record/index.vue
++++ b/source/vue/xzs-student/src/views/record/index.vue
+@@ -1,6 +1,12 @@
+ <template>
+   <div style="margin-top: 10px" class="app-contain">
+-     <el-row :gutter="50">
++    <div v-if="loadError" class="page-error">
++      <div class="page-error-text">{{ loadError }}</div>
++      <div class="page-error-actions">
++        <el-button type="primary" @click="search">重试</el-button>
++      </div>
++    </div>
++    <el-row v-else :gutter="50">
+        <el-col :span="18">
+          <el-table v-loading="listLoading" :data="tableData" fit highlight-current-row style="width: 100%" @row-click="itemSelect">
+            <el-table-column prop="id" label="序号" width="90px"/>
+@@ -14,13 +20,13 @@
+              </template>
+            </el-table-column>
+            <el-table-column prop="createTime" label="做题时间"  width="170" />
+-           <el-table-column  align="right" width="70">
++           <el-table-column  align="right" width="120">
+              <template slot-scope="{row}">
+                <router-link target="_blank" :to="{path:'/edit',query:{id:row.id}}" v-if="row.status === 1 ">
+-                 <el-button  type="text" size="small">批改</el-button>
++                 <el-button type="primary" size="small">批改</el-button>
+                </router-link>
+                <router-link target="_blank" :to="{path:'/read',query:{id:row.id}}" v-if="row.status === 2 ">
+-                 <el-button  type="text" size="small">查看试卷</el-button>
++                 <el-button size="small">查看试卷</el-button>
+                </router-link>
+              </template>
+            </el-table-column>
+@@ -70,6 +76,7 @@ export default {
+         pageSize: 10
+       },
+       listLoading: false,
++      loadError: '',
+       tableData: [],
+       total: 0,
+       selectItem: {
+@@ -89,13 +96,17 @@ export default {
+   methods: {
+     search () {
+       this.listLoading = true
++      this.loadError = ''
+       let _this = this
+       examPaperAnswerApi.pageList(this.queryParam).then(data => {
+-        const re = data.response
+-        _this.tableData = re.list
+-        _this.total = re.total
+-        _this.queryParam.pageIndex = re.pageNum
++        const re = data.response || { list: [], total: 0, pageNum: _this.queryParam.pageIndex }
++        _this.tableData = re.list || []
++        _this.total = re.total || 0
++        _this.queryParam.pageIndex = re.pageNum || _this.queryParam.pageIndex
+         _this.listLoading = false
++      }).catch(e => {
++        _this.listLoading = false
++        _this.loadError = (e && e.message) || '考试记录加载失败，请稍后重试'
+       })
+     },
+     itemSelect (row, column, event) {
+diff --git a/source/vue/xzs-student/src/views/user-info/index.vue b/source/vue/xzs-student/src/views/user-info/index.vue
+index cf7e020..ee8f424 100644
+--- a/source/vue/xzs-student/src/views/user-info/index.vue
++++ b/source/vue/xzs-student/src/views/user-info/index.vue
+@@ -8,7 +8,9 @@
+           </div>
+           <el-row style="text-align: center">
+             <el-upload action="/api/student/upload/image"  accept=".jpg,.png" :show-file-list="false"  :on-success="uploadSuccess">
+-              <el-avatar class="el-dropdown-avatar" :size="100" :src="form.imagePath === null ? require('@/assets/avatar.png') : form.imagePath"></el-avatar>
++              <el-avatar class="el-dropdown-avatar" :size="100">
++                <img :src="avatarSrc" alt="头像" style="width:100%;height:100%;display:block;object-fit:cover" @error="avatarFailed = true">
++              </el-avatar>
+             </el-upload>
+           </el-row>
+           <el-row class="user-info-userName">
+@@ -82,6 +84,8 @@ export default {
+   data () {
+     return {
+       event: [],
++      avatarFailed: false,
++      defaultAvatar: require('@/assets/avatar.png'),
+       form: {
+         userName: '',
+         realName: '',
+@@ -113,6 +117,14 @@ export default {
+       _this.form = re.response
+     })
+   },
++  computed: {
++    avatarSrc () {
++      if (!this.avatarFailed && this.form && this.form.imagePath) {
++        return this.form.imagePath
++      }
++      return this.defaultAvatar
++    }
++  },
+   methods: {
+     uploadSuccess (re, file) {
+       if (re.code === 1) {
+diff --git a/source/xzs/src/main/java/com/mindskip/xzs/controller/student/ExamPaperAnswerController.java b/source/xzs/src/main/java/com/mindskip/xzs/controller/student/ExamPaperAnswerController.java
+index 52c3abc..9129f80 100644
+--- a/source/xzs/src/main/java/com/mindskip/xzs/controller/student/ExamPaperAnswerController.java
++++ b/source/xzs/src/main/java/com/mindskip/xzs/controller/student/ExamPaperAnswerController.java
+@@ -85,17 +85,25 @@ public class ExamPaperAnswerController extends BaseApiController {
+ 
+     @RequestMapping(value = "/edit", method = RequestMethod.POST)
+     public RestResponse edit(@RequestBody @Valid ExamPaperSubmitVM examPaperSubmitVM) {
++        ExamPaperAnswer examPaperAnswer = examPaperAnswerService.selectById(examPaperSubmitVM.getId());
++        if (examPaperAnswer == null || !examPaperAnswer.getCreateUser().equals(getCurrentUser().getId())) {
++            return RestResponse.fail(403, "无权操作该答卷");
++        }
+         boolean notJudge = examPaperSubmitVM.getAnswerItems().stream().anyMatch(i -> i.getDoRight() == null && i.getScore() == null);
+         if (notJudge) {
+             return RestResponse.fail(2, "有未批改题目");
+         }
+ 
+-        ExamPaperAnswer examPaperAnswer = examPaperAnswerService.selectById(examPaperSubmitVM.getId());
+         ExamPaperAnswerStatusEnum examPaperAnswerStatusEnum = ExamPaperAnswerStatusEnum.fromCode(examPaperAnswer.getStatus());
+         if (examPaperAnswerStatusEnum == ExamPaperAnswerStatusEnum.Complete) {
+             return RestResponse.fail(3, "试卷已完成");
+         }
+-        String score = examPaperAnswerService.judge(examPaperSubmitVM);
++        String score;
++        try {
++            score = examPaperAnswerService.judge(examPaperSubmitVM);
++        } catch (IllegalArgumentException e) {
++            return RestResponse.fail(403, "无权操作该答卷");
++        }
+         User user = getCurrentUser();
+         UserEventLog userEventLog = new UserEventLog(user.getId(), user.getUserName(), user.getRealName(), new Date());
+         String content = user.getUserName() + " 批改试卷：" + examPaperAnswer.getPaperName() + " 得分：" + score;
+@@ -107,6 +115,9 @@ public class ExamPaperAnswerController extends BaseApiController {
+     @RequestMapping(value = "/read/{id}", method = RequestMethod.POST)
+     public RestResponse<ExamPaperReadVM> read(@PathVariable Integer id) {
+         ExamPaperAnswer examPaperAnswer = examPaperAnswerService.selectById(id);
++        if (examPaperAnswer == null || !examPaperAnswer.getCreateUser().equals(getCurrentUser().getId())) {
++            return RestResponse.fail(403, "无权访问该答卷");
++        }
+         ExamPaperReadVM vm = new ExamPaperReadVM();
+         ExamPaperEditRequestVM paper = examPaperService.examPaperToVM(examPaperAnswer.getExamPaperId());
+         ExamPaperSubmitVM answer = examPaperAnswerService.examPaperAnswerToVM(examPaperAnswer.getId());
+diff --git a/source/xzs/src/main/java/com/mindskip/xzs/controller/student/ExamPaperController.java b/source/xzs/src/main/java/com/mindskip/xzs/controller/student/ExamPaperController.java
+index 9ec1659..f95788c 100644
+--- a/source/xzs/src/main/java/com/mindskip/xzs/controller/student/ExamPaperController.java
++++ b/source/xzs/src/main/java/com/mindskip/xzs/controller/student/ExamPaperController.java
+@@ -35,7 +35,10 @@ public class ExamPaperController extends BaseApiController {
+ 
+     @RequestMapping(value = "/select/{id}", method = RequestMethod.POST)
+     public RestResponse<ExamPaperEditRequestVM> select(@PathVariable Integer id) {
+-        ExamPaperEditRequestVM vm = examPaperService.examPaperToVM(id);
++        ExamPaperEditRequestVM vm = examPaperService.studentExamPaperToVM(id);
++        if (vm == null) {
++            return RestResponse.fail(2, "试卷不存在");
++        }
+         return RestResponse.ok(vm);
+     }
+ 
+diff --git a/source/xzs/src/main/java/com/mindskip/xzs/repository/ExamPaperQuestionCustomerAnswerMapper.java b/source/xzs/src/main/java/com/mindskip/xzs/repository/ExamPaperQuestionCustomerAnswerMapper.java
+index 112a7c3..0c53017 100644
+--- a/source/xzs/src/main/java/com/mindskip/xzs/repository/ExamPaperQuestionCustomerAnswerMapper.java
++++ b/source/xzs/src/main/java/com/mindskip/xzs/repository/ExamPaperQuestionCustomerAnswerMapper.java
+@@ -23,5 +23,5 @@ public interface ExamPaperQuestionCustomerAnswerMapper extends BaseMapper<ExamPa
+ 
+     List<KeyValue> selectCountByDate(@Param("startTime") Date startTime, @Param("endTime") Date endTime);
+ 
+-    int updateScore(List<ExamPaperAnswerUpdate> examPaperAnswerUpdates);
++    int updateScoreById(@Param("id") Integer id, @Param("examPaperAnswerId") Integer examPaperAnswerId, @Param("customerScore") Integer customerScore, @Param("doRight") Boolean doRight);
+ }
+diff --git a/source/xzs/src/main/java/com/mindskip/xzs/service/ExamPaperQuestionCustomerAnswerService.java b/source/xzs/src/main/java/com/mindskip/xzs/service/ExamPaperQuestionCustomerAnswerService.java
+index 20e17ab..cda496d 100644
+--- a/source/xzs/src/main/java/com/mindskip/xzs/service/ExamPaperQuestionCustomerAnswerService.java
++++ b/source/xzs/src/main/java/com/mindskip/xzs/service/ExamPaperQuestionCustomerAnswerService.java
+@@ -34,5 +34,5 @@ public interface ExamPaperQuestionCustomerAnswerService extends BaseService<Exam
+ 
+     List<Integer> selectMothCount();
+ 
+-    int updateScore(List<ExamPaperAnswerUpdate> examPaperAnswerUpdates);
++    int updateScore(Integer examPaperAnswerId, List<ExamPaperAnswerUpdate> examPaperAnswerUpdates);
+ }
+diff --git a/source/xzs/src/main/java/com/mindskip/xzs/service/ExamPaperService.java b/source/xzs/src/main/java/com/mindskip/xzs/service/ExamPaperService.java
+index b815850..d9cf01a 100644
+--- a/source/xzs/src/main/java/com/mindskip/xzs/service/ExamPaperService.java
++++ b/source/xzs/src/main/java/com/mindskip/xzs/service/ExamPaperService.java
+@@ -23,6 +23,8 @@ public interface ExamPaperService extends BaseService<ExamPaper> {
+ 
+     ExamPaperEditRequestVM examPaperToVM(Integer id);
+ 
++    ExamPaperEditRequestVM studentExamPaperToVM(Integer id);
++
+     List<PaperInfo> indexPaper(PaperFilter paperFilter);
+ 
+     Integer selectAllCount();
+diff --git a/source/xzs/src/main/java/com/mindskip/xzs/service/impl/ExamPaperAnswerServiceImpl.java b/source/xzs/src/main/java/com/mindskip/xzs/service/impl/ExamPaperAnswerServiceImpl.java
+index 4187f92..df29b9e 100644
+--- a/source/xzs/src/main/java/com/mindskip/xzs/service/impl/ExamPaperAnswerServiceImpl.java
++++ b/source/xzs/src/main/java/com/mindskip/xzs/service/impl/ExamPaperAnswerServiceImpl.java
+@@ -111,15 +111,33 @@ public class ExamPaperAnswerServiceImpl extends BaseServiceImpl<ExamPaperAnswer>
+     @Transactional
+     public String judge(ExamPaperSubmitVM examPaperSubmitVM) {
+         ExamPaperAnswer examPaperAnswer = examPaperAnswerMapper.selectByPrimaryKey(examPaperSubmitVM.getId());
++        List<ExamPaperQuestionCustomerAnswer> existingAnswers = examPaperQuestionCustomerAnswerService.selectListByPaperAnswerId(examPaperAnswer.getId());
++        java.util.Map<Integer, ExamPaperQuestionCustomerAnswer> existingAnswerMap = new java.util.HashMap<>();
++        for (ExamPaperQuestionCustomerAnswer existing : existingAnswers) {
++            existingAnswerMap.put(existing.getId(), existing);
++        }
++        for (ExamPaperSubmitItemVM item : examPaperSubmitVM.getAnswerItems()) {
++            if (item.getId() == null || !existingAnswerMap.containsKey(item.getId())) {
++                throw new IllegalArgumentException("答卷题目不属于当前答卷");
++            }
++        }
+         List<ExamPaperSubmitItemVM> judgeItems = examPaperSubmitVM.getAnswerItems().stream().filter(d -> d.getDoRight() == null).collect(Collectors.toList());
+         List<ExamPaperAnswerUpdate> examPaperAnswerUpdates = new ArrayList<>(judgeItems.size());
+         Integer customerScore = examPaperAnswer.getUserScore();
+         Integer questionCorrect = examPaperAnswer.getQuestionCorrect();
+         for (ExamPaperSubmitItemVM d : judgeItems) {
++            ExamPaperQuestionCustomerAnswer existing = existingAnswerMap.get(d.getId());
++            if (existing.getDoRight() != null) {
++                throw new IllegalArgumentException("该题目不属于待批改题目");
++            }
++            Integer customerScoreValue = ExamUtil.scoreFromVM(d.getScore());
++            if (customerScoreValue == null) {
++                throw new IllegalArgumentException("批改分数不能为空");
++            }
+             ExamPaperAnswerUpdate examPaperAnswerUpdate = new ExamPaperAnswerUpdate();
+             examPaperAnswerUpdate.setId(d.getId());
+-            examPaperAnswerUpdate.setCustomerScore(ExamUtil.scoreFromVM(d.getScore()));
+-            boolean doRight = examPaperAnswerUpdate.getCustomerScore().equals(ExamUtil.scoreFromVM(d.getQuestionScore()));
++            examPaperAnswerUpdate.setCustomerScore(customerScoreValue);
++            boolean doRight = customerScoreValue.equals(existing.getQuestionScore());
+             examPaperAnswerUpdate.setDoRight(doRight);
+             examPaperAnswerUpdates.add(examPaperAnswerUpdate);
+             customerScore += examPaperAnswerUpdate.getCustomerScore();
+@@ -131,7 +149,10 @@ public class ExamPaperAnswerServiceImpl extends BaseServiceImpl<ExamPaperAnswer>
+         examPaperAnswer.setQuestionCorrect(questionCorrect);
+         examPaperAnswer.setStatus(ExamPaperAnswerStatusEnum.Complete.getCode());
+         examPaperAnswerMapper.updateByPrimaryKeySelective(examPaperAnswer);
+-        examPaperQuestionCustomerAnswerService.updateScore(examPaperAnswerUpdates);
++        int updatedRows = examPaperQuestionCustomerAnswerService.updateScore(examPaperAnswer.getId(), examPaperAnswerUpdates);
++        if (updatedRows != examPaperAnswerUpdates.size()) {
++            throw new IllegalStateException("批改题目更新数量不一致");
++        }
+ 
+         ExamPaperTypeEnum examPaperTypeEnum = ExamPaperTypeEnum.fromCode(examPaperAnswer.getPaperType());
+         switch (examPaperTypeEnum) {
+diff --git a/source/xzs/src/main/java/com/mindskip/xzs/service/impl/ExamPaperQuestionCustomerAnswerServiceImpl.java b/source/xzs/src/main/java/com/mindskip/xzs/service/impl/ExamPaperQuestionCustomerAnswerServiceImpl.java
+index 1b2997f..42983c6 100644
+--- a/source/xzs/src/main/java/com/mindskip/xzs/service/impl/ExamPaperQuestionCustomerAnswerServiceImpl.java
++++ b/source/xzs/src/main/java/com/mindskip/xzs/service/impl/ExamPaperQuestionCustomerAnswerServiceImpl.java
+@@ -85,8 +85,15 @@ public class ExamPaperQuestionCustomerAnswerServiceImpl extends BaseServiceImpl<
+     }
+ 
+     @Override
+-    public int updateScore(List<ExamPaperAnswerUpdate> examPaperAnswerUpdates) {
+-        return examPaperQuestionCustomerAnswerMapper.updateScore(examPaperAnswerUpdates);
++    public int updateScore(Integer examPaperAnswerId, List<ExamPaperAnswerUpdate> examPaperAnswerUpdates) {
++        if (examPaperAnswerUpdates == null || examPaperAnswerUpdates.isEmpty()) {
++            return 0;
++        }
++        int rows = 0;
++        for (ExamPaperAnswerUpdate item : examPaperAnswerUpdates) {
++            rows += examPaperQuestionCustomerAnswerMapper.updateScoreById(item.getId(), examPaperAnswerId, item.getCustomerScore(), item.getDoRight());
++        }
++        return rows;
+     }
+ 
+     private void setSpecialToVM(ExamPaperSubmitItemVM examPaperSubmitItemVM, ExamPaperQuestionCustomerAnswer examPaperQuestionCustomerAnswer) {
+diff --git a/source/xzs/src/main/java/com/mindskip/xzs/service/impl/ExamPaperServiceImpl.java b/source/xzs/src/main/java/com/mindskip/xzs/service/impl/ExamPaperServiceImpl.java
+index b35f36f..c629cb1 100644
+--- a/source/xzs/src/main/java/com/mindskip/xzs/service/impl/ExamPaperServiceImpl.java
++++ b/source/xzs/src/main/java/com/mindskip/xzs/service/impl/ExamPaperServiceImpl.java
+@@ -144,6 +144,31 @@ public class ExamPaperServiceImpl extends BaseServiceImpl<ExamPaper> implements
+         return vm;
+     }
+ 
++    @Override
++    public ExamPaperEditRequestVM studentExamPaperToVM(Integer id) {
++        ExamPaper examPaper = examPaperMapper.selectByPrimaryKey(id);
++        if (examPaper == null) {
++            return null;
++        }
++        ExamPaperEditRequestVM vm = examPaperToVM(id);
++        if (vm != null && vm.getTitleItems() != null) {
++            for (ExamPaperTitleItemVM titleItem : vm.getTitleItems()) {
++                if (titleItem == null || titleItem.getQuestionItems() == null) {
++                    continue;
++                }
++                for (QuestionEditRequestVM questionItem : titleItem.getQuestionItems()) {
++                    if (questionItem == null) {
++                        continue;
++                    }
++                    questionItem.setCorrect(null);
++                    questionItem.setCorrectArray(null);
++                    questionItem.setAnalyze(null);
++                }
++            }
++        }
++        return vm;
++    }
++
+     @Override
+     public List<PaperInfo> indexPaper(PaperFilter paperFilter) {
+         return examPaperMapper.indexPaper(paperFilter);
+diff --git a/source/xzs/src/main/java/com/mindskip/xzs/viewmodel/student/exampaper/ExamPaperAnswerPageResponseVM.java b/source/xzs/src/main/java/com/mindskip/xzs/viewmodel/student/exampaper/ExamPaperAnswerPageResponseVM.java
+index 33aab1a..496a447 100644
+--- a/source/xzs/src/main/java/com/mindskip/xzs/viewmodel/student/exampaper/ExamPaperAnswerPageResponseVM.java
++++ b/source/xzs/src/main/java/com/mindskip/xzs/viewmodel/student/exampaper/ExamPaperAnswerPageResponseVM.java
+@@ -28,6 +28,8 @@ public class ExamPaperAnswerPageResponseVM {
+ 
+     private String paperName;
+ 
++    private Integer examPaperId;
++
+     private String userName;
+ 
+     public Integer getId() {
+@@ -134,6 +136,14 @@ public class ExamPaperAnswerPageResponseVM {
+         this.paperName = paperName;
+     }
+ 
++    public Integer getExamPaperId() {
++        return examPaperId;
++    }
++
++    public void setExamPaperId(Integer examPaperId) {
++        this.examPaperId = examPaperId;
++    }
++
+     public String getUserName() {
+         return userName;
+     }
+diff --git a/source/xzs/src/main/resources/mapper/ExamPaperQuestionCustomerAnswerMapper.xml b/source/xzs/src/main/resources/mapper/ExamPaperQuestionCustomerAnswerMapper.xml
+index 6dd0465..e8c8ed6 100644
+--- a/source/xzs/src/main/resources/mapper/ExamPaperQuestionCustomerAnswerMapper.xml
++++ b/source/xzs/src/main/resources/mapper/ExamPaperQuestionCustomerAnswerMapper.xml
+@@ -271,12 +271,12 @@
+ 		GROUP BY create_time
+   </select>
+ 
+-  <update id="updateScore" parameterType="java.util.List">
+-    <foreach collection="list" item="item" >
+-        update t_exam_paper_question_customer_answer
+-        set customer_score=#{item.customerScore} , do_right=#{item.doRight}
+-        where id=#{item.id} ;
+-    </foreach>
++  <update id="updateScoreById">
++    update t_exam_paper_question_customer_answer
++    set customer_score = #{customerScore,jdbcType=INTEGER},
++        do_right = #{doRight,jdbcType=BIT}
++    where id = #{id,jdbcType=INTEGER}
++      and exam_paper_answer_id = #{examPaperAnswerId,jdbcType=INTEGER}
+   </update>
+ 
+ </mapper>

@@ -4,12 +4,13 @@
 # All messages are ASCII so this script stays safe to parse without a BOM in PS 5.1.
 [CmdletBinding()]
 param(
-    [string]$Version = '1.0.2',
+    [string]$Version = '1.0.3',
     [string]$OutDir = '',
     [string]$AssetsRoot = '',
     [string]$MysqlZip = '',
     [string]$JarPath = '',
     [string]$XzsLicensePath = '',
+    [string]$XzsPatchPath = '',
     [string]$SchemaPath = '',
     [string]$SeedPath = '',
     [string]$CredentialsPath = '',
@@ -35,13 +36,14 @@ $JreCacheDir = [IO.Path]::GetFullPath($JreCacheDir)
 if (-not $MysqlZip) { $MysqlZip = Join-Path $AssetsRoot 'xzs-local\mysql-8.4.13-winx64.zip' }
 if (-not $JarPath) { $JarPath = Join-Path $AssetsRoot 'xzs-mysql\docker\release\xzs-3.9.0.jar' }
 if (-not $XzsLicensePath) { $XzsLicensePath = Join-Path $AssetsRoot 'xzs-mysql\LICENSE' }
+if (-not $XzsPatchPath) { $XzsPatchPath = Join-Path $AssetsRoot 'docs\release\xzs-3.9.0-home-quiz-v1.0.3.patch' }
 if (-not $SchemaPath) { $SchemaPath = Join-Path $AssetsRoot 'xzs-mysql\sql\xzs-mysql.sql' }
 if (-not $SeedPath) { $SeedPath = Join-Path $AssetsRoot 'build-artifacts\seed\xzs-seed.sql' }
 if (-not $CredentialsPath) { $CredentialsPath = Join-Path $AssetsRoot 'build-artifacts\seed\seed-credentials.json' }
 if (-not $JreZip) { $JreZip = Join-Path $JreCacheDir 'OpenJDK11U-jre_x64_windows_hotspot_11.0.33.1_1.zip' }
 
 $Expected = @{
-    Jar     = '744a519d43f955d4e4d0c6e67248ffb19551d8675e1331de902c71ab4ca71c01'
+    Jar     = '14eb9450f5e5f0c99ea09bc30527214246ceef0dfe2e44fc786b14f0d89148cc'
     Mysql   = 'e9cd98b1d23f122987b1afca26ad942efec5891481103d48ae3cde237fa3ea54'
     Jre     = '030d00896d3f2c1078e9f7e958b8e5c98c3334d3f4c50276fced97f43e65db19'
     Seed    = '0c1d0fd81626ac39fd0149cfe7bd20fb5f733d5394aa0d6b5d3d5bac70701492'
@@ -159,7 +161,7 @@ try {
     $jreSha = Assert-FileHash 'jre zip' $JreZip $Expected.Jre
     $inputChecks += ("jre zip: " + $JreZip + " | " + (Get-Item -LiteralPath $JreZip).Length + " bytes | sha256=" + $jreSha + " | expected=" + $Expected.Jre + " | OK")
 
-    foreach ($req in @($XzsLicensePath, $SchemaPath, $CredentialsPath)) {
+    foreach ($req in @($XzsLicensePath, $XzsPatchPath, $SchemaPath, $CredentialsPath)) {
         if (-not (Test-Path -LiteralPath $req -PathType Leaf)) { throw ("Missing required input: " + $req) }
     }
     $templateDir = Join-Path $repo 'docs\release'
@@ -347,6 +349,7 @@ try {
     Copy-FileStrict (Join-Path $mysqlTarget 'LICENSE') (Join-Path $licDir 'MySQL-LICENSE.txt')
     Copy-FileStrict (Join-Path $mysqlTarget 'README') (Join-Path $licDir 'MySQL-README.txt')
     Copy-FileStrict (Join-Path $templateDir 'xzs-SOURCE-OFFER.txt') (Join-Path $licDir 'xzs-SOURCE-OFFER.txt')
+    Copy-FileStrict $XzsPatchPath (Join-Path $licDir 'xzs-3.9.0-home-quiz-v1.0.3.patch')
 
     # ------------------------------------------------------------------
     # 5. Forbidden content checks
@@ -439,7 +442,7 @@ try {
         'xzs-local\mysql-8.4.13-winx64\LICENSE', 'xzs-local\mysql-8.4.13-winx64\README',
         'xzs-mysql\docker\release\xzs-3.9.0.jar', 'xzs-mysql\LICENSE', 'xzs-mysql\sql\xzs-mysql.sql',
         'seed\xzs-seed.sql',
-        'licenses\xzs-AGPLv3.txt', 'licenses\MySQL-LICENSE.txt', 'licenses\MySQL-README.txt', 'licenses\xzs-SOURCE-OFFER.txt'
+        'licenses\xzs-AGPLv3.txt', 'licenses\MySQL-LICENSE.txt', 'licenses\MySQL-README.txt', 'licenses\xzs-SOURCE-OFFER.txt', 'licenses\xzs-3.9.0-home-quiz-v1.0.3.patch'
     )
     $missing = @()
     foreach ($r in $required) {

@@ -1,16 +1,47 @@
-﻿home-quiz 1.0.2 开源组件与源码获取说明
+﻿home-quiz 1.0.3 开源组件与源码获取说明
 =====================================
 
-本离线发布包（home-quiz-1.0.2-win-x64.zip）包含以下第三方组件，均按各自许可证分发：
+本离线发布包（home-quiz-1.0.3-win-x64.zip）包含以下第三方组件，均按各自许可证分发：
 
-1. xzs-mysql（学之思开源考试系统）3.9.0
+1. xzs-mysql（学之思开源考试系统）3.9.0（home-quiz v1.0.3 二开版本）
    - 包内文件：xzs-mysql\docker\release\xzs-3.9.0.jar
    - 许可证：GNU Affero General Public License v3.0（全文见 licenses\xzs-AGPLv3.txt）
-   - 修改说明：本项目未修改 xzs-mysql 3.9.0 的 Java 程序，jar 为上游构建产物；
-     运行配置通过外部 application-local.properties / 环境变量提供，未改动 jar 内代码。
-   - 对应源码获取方式：https://github.com/mindskip/xzs-mysql （3.9.0 对应版本），
-     如上游仓库不可用，可联系发布者获取同版本完整对应源码。
-   - 依据 AGPLv3 第 6 条，使用本软件的用户有权获取对应源码。
+   - 重要说明：本发布包内的 xzs-3.9.0.jar 并非上游原版构建产物，而是本项目基于上游
+     xzs-mysql 3.9.0（上游基线提交 3b95aa8）进行二次开发（二开）后的修改版本；
+     文件名保持 xzs-3.9.0.jar 不变仅为兼容既有启停脚本。
+   - 二开修改摘要（对应发布包内 licenses\xzs-3.9.0-home-quiz-v1.0.3.patch 完整补丁）：
+     1) 学生拿卷接口 POST /api/student/exam/paper/select/{id} 返回前将题目 correct、
+        correctArray、analyze 置空，禁止未交卷时泄露答案与解析；试卷不存在时返回
+        RestResponse.fail(2, "试卷不存在")；管理端 examPaperToVM 与交卷后 read/{id} 保持原行为。
+     2) 学生答卷 read/{id} 与 edit 增加存在性与 createUser==当前用户校验，越权或不存在
+        统一返回 code=403（"无权访问该答卷" / "无权操作该答卷"），不泄露答卷是否存在。
+     3) 综合简答题批改提交由多条 update 语句（updateScore）改为单条 updateScoreById，
+        按 id 且限定 exam_paper_answer_id 更新 customer_score/do_right，在 judge 事务内逐条更新；
+     4) 答卷分页响应 VM 增加 examPaperId 字段，供学生端试卷中心标记已做/未做；
+     5) 学生端前端体验修复：触控热区≥44px、字号升级、首页瘦身与家庭场景化、试卷中心名称
+        搜索与已做/未做筛选、登录页改名并隐藏注册入口、忘记密码提示、密码显隐切换、
+        答题页取消/顶部交卷/二次确认/草稿刷新恢复/离开提醒、答题卡状态复位、批改页客观题
+        只读、请求错误中文化与重试、精简页脚与头像回退；学生端与管理端均移除百度统计外链；
+     6) 构建适配：前端 node-sass 不可用时替换为 sass（Node 26 构建），静态资源重新构建后
+        打包进 jar。
+   - 构建与复现说明：
+     * 项目提供可复现构建脚本 tools/build-xzs.ps1（Windows PowerShell 5.1 兼容）：
+       依次构建 xzs-student / xzs-admin 前端静态资源并同步至
+       xzs-mysql\source\xzs\src\main\resources\static\{student,admin}，
+       再以 JAVA_HOME=D:\Android\Jdk17（或 -JavaHome 参数）调用 xzs-mysql\source\xzs\mvnw.cmd
+       执行 package，最后复制 target\xzs-3.9.0.jar 到 xzs-mysql\docker\release\xzs-3.9.0.jar
+       并打印 jar 大小与 SHA256。
+     * 完整二开源码位于项目主仓库的 xzs-mysql 仓库分支 home-quiz/v1.0.3（基于上游 3b95aa8），
+       补丁文件 xzs-3.9.0-home-quiz-v1.0.3.patch 位于发布包 licenses\ 目录且随主仓库
+       docs\release\ 目录保存；补丁仅包含可读源码改动，不包含压缩后的静态构建产物
+       （static\ 目录可由 build-xzs.ps1 从 Vue 源码重新生成）。
+   - 源码获取方式：
+     * 上游原版：https://github.com/mindskip/xzs-mysql （3.9.0，基线提交 3b95aa8），
+       或联系发布者获取同版本完整对应源码；
+     * 二开对应源码：向发布者索取 home-quiz v1.0.3 对应的完整 xzs-mysql 源码
+       （含分支 home-quiz/v1.0.3 与本说明所述补丁/构建脚本），发布者承诺按 AGPLv3
+       第 6 条向使用本软件的用户提供对应完整源码；
+     * 依据 AGPLv3 第 6 条，使用本软件的用户有权获取、修改并再分发对应源码。
 
 2. MySQL Community Server 8.4.13 (Win64)
    - 包内目录：xzs-local\mysql-8.4.13-winx64\
