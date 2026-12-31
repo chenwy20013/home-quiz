@@ -759,6 +759,12 @@ try {
     $jarPath = Join-Path $pkgRoot 'xzs-mysql\docker\release\xzs-3.9.0.jar'
     $jarStaticOk = $false
     $jarStaticDetail = ''
+    $studentLegacyHits = -1
+    $adminLegacyHits = -1
+    $studentBaiduHits = -1
+    $adminBaiduHits = -1
+    $studentStaticFiles = 0
+    $adminStaticFiles = 0
     $jarZip = $null
     try {
         Add-Type -AssemblyName System.IO.Compression
@@ -781,15 +787,36 @@ try {
         $baiduHits = 0
         $legacyBrandHits = 0
         $brandQingjuanHits = 0
+        $legacyFamilyWordText = '家庭' + '刷题'
         $legacyFamilySystemText = '家庭' + '刷题系统'
         $legacyQingjuanBrandText = '青卷答题系统'
+        $studentLegacyHits = 0
+        $adminLegacyHits = 0
+        $studentBaiduHits = 0
+        $adminBaiduHits = 0
+        $studentStaticFiles = 0
+        $adminStaticFiles = 0
         foreach ($e in $jarZip.Entries) {
             if ($e.FullName -notlike 'BOOT-INF/classes/static/*') { continue }
             if ($e.FullName -notmatch '\.(html|js)$') { continue }
             $sr = New-Object System.IO.StreamReader($e.Open(), [Text.Encoding]::UTF8)
             try { $t = $sr.ReadToEnd() } finally { $sr.Close() }
-            if ($t.Contains('hm.baidu.com') -or $t.Contains('_hmt.push')) { $baiduHits++ }
-            if ($t.Contains($legacyFamilySystemText) -or $t.Contains($legacyQingjuanBrandText)) { $legacyBrandHits++ }
+            $isStudentStatic = ($e.FullName -like 'BOOT-INF/classes/static/student/*')
+            $isAdminStatic = ($e.FullName -like 'BOOT-INF/classes/static/admin/*')
+            if ($isStudentStatic) { $studentStaticFiles++ }
+            if ($isAdminStatic) { $adminStaticFiles++ }
+            $hasBaidu = ($t.Contains('hm.baidu.com') -or $t.Contains('_hmt.push'))
+            if ($hasBaidu) {
+                $baiduHits++
+                if ($isStudentStatic) { $studentBaiduHits++ }
+                if ($isAdminStatic) { $adminBaiduHits++ }
+            }
+            $hasLegacy = ($t.Contains($legacyFamilyWordText) -or $t.Contains($legacyFamilySystemText) -or $t.Contains($legacyQingjuanBrandText))
+            if ($hasLegacy) {
+                $legacyBrandHits++
+                if ($isStudentStatic) { $studentLegacyHits++ }
+                if ($isAdminStatic) { $adminLegacyHits++ }
+            }
             if ($t.Contains('青卷')) { $brandQingjuanHits++ }
         }
         $studentTitleOk = $studentHtml.Contains('<title>青卷</title>')
@@ -808,6 +835,12 @@ try {
     Check 'package_jar_static_qingjuan_student_title' ($studentTitleOk -and $studentNoLegacy) ('title=青卷, noLegacy=' + ($studentNoLegacy -eq $true) + ', htmlContainsTitle=' + ($studentHtml -ne $null))
     Check 'package_jar_static_qingjuan_admin_title' ($adminTitleOk -and $adminNoLegacy) ('title=青卷 · 管理端, noLegacy=' + ($adminNoLegacy -eq $true) + ', htmlContainsTitle=' + ($adminHtml -ne $null))
     Check 'package_jar_static_brand_no_baidu_or_legacy' ($legacyBrandHits -eq 0 -and $baiduHits -eq 0 -and $brandQingjuanHits -gt 0) ('legacyBrandHits=' + $legacyBrandHits + ', baiduHits=' + $baiduHits + ', qingjuanHits=' + $brandQingjuanHits)
+    $staticStudentLegacyOk = ($studentStaticFiles -gt 0 -and $studentLegacyHits -eq 0)
+    $staticAdminLegacyOk = ($adminStaticFiles -gt 0 -and $adminLegacyHits -eq 0)
+    Check 'package_static_student_admin_no_legacy_family_text' ($staticStudentLegacyOk -and $staticAdminLegacyOk) ('studentFiles=' + $studentStaticFiles + ', studentLegacyHits=' + $studentLegacyHits + ', adminFiles=' + $adminStaticFiles + ', adminLegacyHits=' + $adminLegacyHits)
+    $staticStudentBaiduOk = ($studentStaticFiles -gt 0 -and $studentBaiduHits -eq 0)
+    $staticAdminBaiduOk = ($adminStaticFiles -gt 0 -and $adminBaiduHits -eq 0)
+    Check 'package_static_student_admin_no_baidu' ($staticStudentBaiduOk -and $staticAdminBaiduOk) ('studentFiles=' + $studentStaticFiles + ', studentBaiduHits=' + $studentBaiduHits + ', adminFiles=' + $adminStaticFiles + ', adminBaiduHits=' + $adminBaiduHits)
 
     $pkgJarSha = Get-Sha256 $jarPath
     Check 'package_jar_is_v103_build' ($pkgJarSha -ne '744a519d43f955d4e4d0c6e67248ffb19551d8675e1331de902c71ab4ca71c01') ('jar sha256=' + $pkgJarSha + ' differs from v1.0.2 baseline')

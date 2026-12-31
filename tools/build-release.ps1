@@ -43,7 +43,7 @@ if (-not $CredentialsPath) { $CredentialsPath = Join-Path $AssetsRoot 'build-art
 if (-not $JreZip) { $JreZip = Join-Path $JreCacheDir 'OpenJDK11U-jre_x64_windows_hotspot_11.0.33.1_1.zip' }
 
 $Expected = @{
-    Jar     = 'bdf68d9443320a6ff8ef7c4c5a123f9f83b4ea129d96a8b1c65a800134be6985'
+    Jar     = '7c8cccaf76e7026bb88a1b904042e7a5bb1597366c4e546c520714e0a66419a7'
     Mysql   = 'e9cd98b1d23f122987b1afca26ad942efec5891481103d48ae3cde237fa3ea54'
     Jre     = '030d00896d3f2c1078e9f7e958b8e5c98c3334d3f4c50276fced97f43e65db19'
     Seed    = '0c1d0fd81626ac39fd0149cfe7bd20fb5f733d5394aa0d6b5d3d5bac70701492'
